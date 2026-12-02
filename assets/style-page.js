@@ -307,9 +307,7 @@
         <div class="export-box">
           <div class="section-lbl">Export Size &amp; Video Options <span id="size-summary">1920 × 1080</span></div>
           <div class="size-row">
-            <select class="neu-select" id="size-select" aria-label="Export dimensions">
-              ${SIZES.map(([val, lbl]) => `<option value="${val}" ${val === state.size ? 'selected' : ''}>${lbl}</option>`).join('')}
-            </select>
+            <div id="dd-size" style="flex:1;min-width:210px"></div>
             <div id="custom-size-row" hidden style="display:flex;gap:8px;align-items:center">
               <input class="neu-input neu-num" type="number" id="cust-w" value="1600" min="64" max="4096" aria-label="Custom width">
               <span>×</span>
@@ -318,19 +316,10 @@
           </div>
 
           <div class="export-opts">
-            <select class="neu-select" id="opt-dur" aria-label="Video or GIF loop duration">
-              <option value="2">Loop: 2s</option>
-              <option value="4" selected>Loop: 4s</option>
-              <option value="6">Loop: 6s</option>
-              <option value="10">Loop: 10s</option>
-            </select>
-            <select class="neu-select" id="opt-fps" aria-label="Video FPS">
-              <option value="24">24 FPS</option>
-              <option value="30" selected>30 FPS</option>
-              <option value="60">60 FPS</option>
-            </select>
-            <label class="neu-chk"><input type="checkbox" id="opt-seamless" checked>Seamless Loop</label>
-            <label class="neu-chk"><input type="checkbox" id="opt-dither" checked>Ordered Dither</label>
+            <div id="dd-dur" style="min-width:120px"></div>
+            <div id="dd-fps" style="min-width:115px"></div>
+            <div id="tgl-seamless-host"></div>
+            <div id="tgl-dither-host"></div>
           </div>
 
           <div class="dl-grid">
@@ -361,11 +350,10 @@
 
           <div class="stop-bar-wrap">
             <div class="stop-bar" id="stop-bar" title="Click bar to add stop; drag dots to move"></div>
+            <div class="stop-quick-row" id="stop-quick-row" aria-label="Color stops quick swatches"></div>
             <div class="stop-toolbar">
-              <div class="color-pill" style="flex:1;min-width:130px">
-                <span class="color-swatch" id="sel-sw">
-                  <input type="color" id="sel-ci" aria-label="Selected stop color">
-                </span>
+              <div class="color-pill" style="flex:1;min-width:140px">
+                <button type="button" class="color-swatch" id="sel-sw-btn" aria-label="Open custom neumorphic colour picker"></button>
                 <input class="color-hex" type="text" maxlength="7" id="sel-hi" aria-label="Selected stop hex">
               </div>
               <button class="neu-btn sm" id="btn-add-stop" title="Add color stop">+ Stop</button>
@@ -380,69 +368,31 @@
             `).join('')}
           </div>
 
-          <div class="slider-grid" style="margin-top:12px">
-            <div class="slider-item">
-              <label for="sl-bias">Ramp Bias <b id="val-bias">${state.params.bias}</b></label>
-              <input class="neu-range" type="range" id="sl-bias" min="-0.45" max="0.45" step="0.02" value="${state.params.bias}">
-            </div>
-            <div class="slider-item">
-              <label for="sl-sharpness">Sharpness <b id="val-sharpness">${state.params.sharpness}</b></label>
-              <input class="neu-range" type="range" id="sl-sharpness" min="0.4" max="2.8" step="0.05" value="${state.params.sharpness}">
-            </div>
+          <div class="slider-grid" style="margin-top:14px">
+            <div id="sl-host-bias"></div>
+            <div id="sl-host-sharpness"></div>
           </div>
         </div>
 
         ${EXTRA_MODES[slug] ? `
         <div class="ctrl-group">
           <div class="section-lbl">${EXTRA_MODES[slug].label}</div>
-          <select class="neu-select" id="extra-mode" style="width:100%">
-            ${EXTRA_MODES[slug].options.map(([val, lbl]) => `<option value="${val}" ${(state.params.mode || '') === val ? 'selected' : ''}>${lbl}</option>`).join('')}
-          </select>
+          <div id="dd-mode"></div>
         </div>` : ''}
 
         <div class="ctrl-group">
           <div class="section-lbl">Shader, Grade &amp; Motion <button class="neu-btn sm" id="btn-reset">Reset</button></div>
           <div class="slider-grid">
-            <div class="slider-item">
-              <label for="sl-seed">Seed <b id="val-seed">${state.params.seed}</b></label>
-              <input class="neu-range" type="range" id="sl-seed" min="0" max="999" step="1" value="${state.params.seed}">
-            </div>
-            <div class="slider-item">
-              <label for="sl-speed">Speed <b id="val-speed">${state.params.speed}</b></label>
-              <input class="neu-range" type="range" id="sl-speed" min="0" max="3" step="0.05" value="${state.params.speed}">
-            </div>
-            <div class="slider-item">
-              <label for="sl-scale">Scale <b id="val-scale">${state.params.scale}</b></label>
-              <input class="neu-range" type="range" id="sl-scale" min="0.3" max="2.6" step="0.05" value="${state.params.scale}">
-            </div>
-            <div class="slider-item">
-              <label for="sl-intensity">Glow / Intensity <b id="val-intensity">${state.params.intensity}</b></label>
-              <input class="neu-range" type="range" id="sl-intensity" min="0.3" max="2.0" step="0.05" value="${state.params.intensity}">
-            </div>
-            <div class="slider-item">
-              <label for="sl-warp">Warp / Distortion <b id="val-warp">${state.params.warp}</b></label>
-              <input class="neu-range" type="range" id="sl-warp" min="0" max="2.0" step="0.05" value="${state.params.warp}">
-            </div>
-            <div class="slider-item">
-              <label for="sl-grain">Film Grain <b id="val-grain">${state.params.grain}</b></label>
-              <input class="neu-range" type="range" id="sl-grain" min="0" max="0.6" step="0.02" value="${state.params.grain}">
-            </div>
-            <div class="slider-item">
-              <label for="sl-angle">Angle <b id="val-angle">${state.params.angle}°</b></label>
-              <input class="neu-range" type="range" id="sl-angle" min="0" max="360" step="1" value="${state.params.angle}">
-            </div>
-            <div class="slider-item">
-              <label for="sl-density">Detail / Density <b id="val-density">${state.params.density}</b></label>
-              <input class="neu-range" type="range" id="sl-density" min="0.4" max="2.4" step="0.05" value="${state.params.density}">
-            </div>
-            <div class="slider-item">
-              <label for="sl-exposure">Exposure <b id="val-exposure">${state.params.exposure}</b></label>
-              <input class="neu-range" type="range" id="sl-exposure" min="0.5" max="1.6" step="0.05" value="${state.params.exposure}">
-            </div>
-            <div class="slider-item">
-              <label for="sl-vignette">Vignette <b id="val-vignette">${state.params.vignette}</b></label>
-              <input class="neu-range" type="range" id="sl-vignette" min="0" max="0.9" step="0.05" value="${state.params.vignette}">
-            </div>
+            <div id="sl-host-seed"></div>
+            <div id="sl-host-speed"></div>
+            <div id="sl-host-scale"></div>
+            <div id="sl-host-intensity"></div>
+            <div id="sl-host-warp"></div>
+            <div id="sl-host-grain"></div>
+            <div id="sl-host-angle"></div>
+            <div id="sl-host-density"></div>
+            <div id="sl-host-exposure"></div>
+            <div id="sl-host-vignette"></div>
           </div>
         </div>
 

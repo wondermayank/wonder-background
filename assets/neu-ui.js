@@ -1,4 +1,4 @@
-/* Wonder Backgrounds — Custom Neumorphic UI Kit (Custom HSV Colour Picker & Custom Dropdowns — Zero Browser Default UI) */
+/* Wonder Backgrounds — Custom Neumorphic UI Kit (Large HSV Colour Picker, Dropdowns, Toggles & Sliders — Zero Browser Default UI) */
 window.NeuUI = (() => {
   function hexToHsl(hex) {
     let h = (hex || '#5b46f6').replace('#', '');
@@ -32,24 +32,34 @@ window.NeuUI = (() => {
   }
 
   function createColorPicker() {
-    const QUICK = ['#0b0614','#5b46f6','#e0476a','#ffd29c','#0f3854','#38bdf8','#19b58b','#f59e0b','#f43f5e','#a855f7','#ec4899','#f8fafc'];
+    const QUICK = [
+      '#0b0614', '#1e1b4b', '#3b0764', '#0f3854', '#064e3b', '#451a03',
+      '#5b46f6', '#7c3aed', '#e0476a', '#f43f5e', '#f97316', '#f59e0b',
+      '#22d3ee', '#38bdf8', '#10b981', '#a855f7', '#ffd29c', '#f8fafc'
+    ];
     const pop = document.createElement('div');
     pop.className = 'neu-pk-pop';
     pop.setAttribute('role', 'dialog');
     pop.setAttribute('aria-label', 'Neumorphic Colour Picker');
     pop.hidden = true;
     pop.innerHTML = `
+      <div class="neu-pk-head">
+        <span>Colour Picker</span>
+        <button class="neu-btn icon sm pk-close" type="button" aria-label="Close colour picker">
+          <svg viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
       <div class="neu-pk-sv" tabindex="0" role="slider" aria-label="Saturation and brightness"><i class="pk-svt"></i></div>
       <div class="neu-pk-hue" tabindex="0" role="slider" aria-label="Hue" aria-valuemin="0" aria-valuemax="360"><i class="pk-hut"></i></div>
       <div class="neu-pk-row">
-        <div class="color-pill" style="flex:1">
+        <div class="color-pill pk-hex-pill">
           <span class="neu-pk-pv"></span>
           <input class="color-hex pk-hex" type="text" maxlength="7" aria-label="Hex color">
         </div>
-        <button class="neu-btn icon sm pk-eye" type="button" hidden title="Pick from screen" aria-label="Pick from screen">
+        <button class="neu-btn icon pk-eye" type="button" hidden title="Pick from screen" aria-label="Pick from screen">
           <svg viewBox="0 0 24 24"><path d="m2 22 1-1h3l9-9M3 21v-3l9-9M15 6l3.4-3.4a2.1 2.1 0 1 1 3 3L18 9l.4.4a2.1 2.1 0 1 1-3 3l-3.8-3.8a2.1 2.1 0 1 1 3-3l.4.4Z"/></svg>
         </button>
-        <button class="neu-btn primary sm pk-done" type="button">Done</button>
+        <button class="neu-btn primary pk-done" type="button">Done</button>
       </div>
       <div class="neu-pk-swatches">
         ${QUICK.map(c => `<button type="button" class="neu-pk-sw" data-q="${c}" style="background:${c}" aria-label="Use ${c}"></button>`).join('')}
@@ -65,6 +75,7 @@ window.NeuUI = (() => {
     const hexIn = pop.querySelector('.pk-hex');
     const eyeBtn = pop.querySelector('.pk-eye');
     const doneBtn = pop.querySelector('.pk-done');
+    const closeBtn = pop.querySelector('.pk-close');
 
     const st = { h: 250, s: 80, v: 90, anchor: null, cb: null };
     const clamp01 = x => Math.max(0, Math.min(1, x));
@@ -148,6 +159,7 @@ window.NeuUI = (() => {
 
     function close() { pop.hidden = true; st.anchor = null; }
     doneBtn.onclick = close;
+    closeBtn.onclick = close;
     document.addEventListener('pointerdown', e => {
       if (!pop.hidden && !pop.contains(e.target) && e.target !== st.anchor && !st.anchor?.contains(e.target)) {
         close();
@@ -163,10 +175,11 @@ window.NeuUI = (() => {
         [st.h, st.s, st.v] = hexToHsv(initialHex || '#5b46f6');
         pop.hidden = false;
         const r = anchorEl.getBoundingClientRect();
-        const ph = pop.offsetHeight || 300;
+        const pw = Math.min(350, window.innerWidth - 20);
+        const ph = pop.offsetHeight || 420;
         let top = r.bottom + 10;
         if (top + ph > window.innerHeight - 10) top = Math.max(10, r.top - ph - 10);
-        const left = Math.max(10, Math.min(r.left, window.innerWidth - 294));
+        const left = Math.max(10, Math.min(r.left, window.innerWidth - pw - 10));
         pop.style.top = `${top}px`;
         pop.style.left = `${left}px`;
         paint(initialHex);
@@ -188,9 +201,7 @@ window.NeuUI = (() => {
     btn.setAttribute('aria-label', ariaLabel);
 
     const lblSpan = document.createElement('span');
-    lblSpan.style.overflow = 'hidden';
-    lblSpan.style.textOverflow = 'ellipsis';
-    lblSpan.style.whiteSpace = 'nowrap';
+    lblSpan.style.cssText = 'overflow:hidden;text-overflow:ellipsis;white-space:nowrap';
     btn.appendChild(lblSpan);
     btn.insertAdjacentHTML('beforeend', '<svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>');
 
@@ -244,5 +255,114 @@ window.NeuUI = (() => {
     };
   }
 
-  return { createColorPicker, createDropdown, hexToHsl, hslToHex };
+  function createToggle(hostEl, labelText, initialChecked, onChange) {
+    let checked = !!initialChecked;
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'neu-tgl';
+    btn.setAttribute('role', 'switch');
+    btn.setAttribute('aria-checked', checked ? 'true' : 'false');
+    btn.innerHTML = `<span class="neu-tgl-track"><span class="neu-tgl-knob"></span></span><span class="neu-tgl-lbl">${labelText}</span>`;
+
+    function setChecked(next) {
+      checked = !!next;
+      btn.setAttribute('aria-checked', checked ? 'true' : 'false');
+      btn.classList.toggle('on', checked);
+    }
+
+    btn.onclick = () => {
+      setChecked(!checked);
+      if (onChange) onChange(checked);
+    };
+    setChecked(checked);
+    if (hostEl) {
+      hostEl.innerHTML = '';
+      hostEl.appendChild(btn);
+    }
+    return { setChecked, getChecked: () => checked, el: btn };
+  }
+
+  function createSlider(hostEl, { label, min = 0, max = 100, step = 1, value = 0, suffix = '', onInput, onCommit }) {
+    const decimals = String(step).includes('.') ? String(step).split('.')[1].length : 0;
+    const initVal = Number(value);
+    let cur = initVal;
+
+    const wrap = document.createElement('div');
+    wrap.className = 'neu-sl-item';
+    wrap.innerHTML = `
+      <div class="neu-sl-head"><span>${label}</span><b class="neu-sl-val"></b></div>
+      <div class="neu-sl-track" tabindex="0" role="slider" aria-label="${label}" aria-valuemin="${min}" aria-valuemax="${max}" aria-valuenow="${cur}">
+        <div class="neu-sl-fill"></div>
+        <div class="neu-sl-knob"></div>
+      </div>
+    `;
+
+    const valEl = wrap.querySelector('.neu-sl-val');
+    const track = wrap.querySelector('.neu-sl-track');
+    const fill = wrap.querySelector('.neu-sl-fill');
+    const knob = wrap.querySelector('.neu-sl-knob');
+
+    function snap(v) {
+      const clamped = Math.max(min, Math.min(max, v));
+      const stepped = Math.round((clamped - min) / step) * step + min;
+      return Number(Math.max(min, Math.min(max, stepped)).toFixed(decimals));
+    }
+
+    function render(v) {
+      cur = snap(v);
+      const pct = max === min ? 0 : ((cur - min) / (max - min)) * 100;
+      fill.style.width = `${pct}%`;
+      knob.style.left = `${pct}%`;
+      valEl.textContent = (decimals ? cur.toFixed(decimals) : String(cur)) + suffix;
+      track.setAttribute('aria-valuenow', String(cur));
+      return cur;
+    }
+
+    function fromClientX(clientX) {
+      const r = track.getBoundingClientRect();
+      const ratio = Math.max(0, Math.min(1, (clientX - r.left) / Math.max(1, r.width)));
+      const next = render(min + ratio * (max - min));
+      if (onInput) onInput(next);
+    }
+
+    track.onpointerdown = e => {
+      e.preventDefault();
+      track.focus({ preventScroll: true });
+      track.setPointerCapture(e.pointerId);
+      fromClientX(e.clientX);
+      track.onpointermove = mv => fromClientX(mv.clientX);
+      track.onpointerup = () => {
+        track.onpointermove = null;
+        if (onCommit) onCommit(cur);
+      };
+    };
+    track.ondblclick = () => {
+      const next = render(initVal);
+      if (onInput) onInput(next);
+      if (onCommit) onCommit(next);
+    };
+    track.onkeydown = e => {
+      const delta = e.key === 'ArrowRight' || e.key === 'ArrowUp' ? step : e.key === 'ArrowLeft' || e.key === 'ArrowDown' ? -step : 0;
+      if (e.key === 'Home') { e.preventDefault(); const n = render(min); onInput?.(n); onCommit?.(n); return; }
+      if (e.key === 'End') { e.preventDefault(); const n = render(max); onInput?.(n); onCommit?.(n); return; }
+      if (!delta) return;
+      e.preventDefault();
+      const n = render(cur + delta * (e.shiftKey ? 5 : 1));
+      if (onInput) onInput(n);
+      if (onCommit) onCommit(n);
+    };
+
+    render(cur);
+    if (hostEl) {
+      hostEl.innerHTML = '';
+      hostEl.appendChild(wrap);
+    }
+    return {
+      setValue(v) { render(Number(v)); },
+      getValue: () => cur,
+      el: wrap
+    };
+  }
+
+  return { createColorPicker, createDropdown, createToggle, createSlider, hexToHsl, hslToHex };
 })();

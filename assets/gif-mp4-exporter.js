@@ -141,6 +141,10 @@ window.WonderExport = (() => {
     };
   }
 
+  const LZW_HT_SIZE = 16384;
+  const lzwKeys = new Int32Array(LZW_HT_SIZE);
+  const lzwVals = new Int16Array(LZW_HT_SIZE);
+
   function encodeLZW(indices, minCodeSize = 8) {
     const clearCode = 1 << minCodeSize;
     const eofCode = clearCode + 1;
@@ -157,29 +161,34 @@ window.WonderExport = (() => {
       }
     }
 
-    let dict = new Int32Array(4096 * 256); // flat hash/trie? Simpler: Map per code or Int32 pair
     let codeSize = minCodeSize + 1;
     let nextCode = eofCode + 1;
-    const table = new Map();
 
     function resetTable() {
-      table.clear();
+      lzwKeys.fill(-1);
       codeSize = minCodeSize + 1;
       nextCode = eofCode + 1;
     }
 
+    resetTable();
     writeBits(clearCode, codeSize);
     let prefix = indices[0];
     for (let i = 1; i < indices.length; i++) {
       const k = indices[i];
       const key = (prefix << 8) | k;
-      const hit = table.get(key);
-      if (hit !== undefined) {
+      let slot = (Math.imul(key, 2654435761) >>> 18) & (LZW_HT_SIZE - 1);
+      let hit = -1;
+      while (lzwKeys[slot] !== -1) {
+        if (lzwKeys[slot] === key) { hit = lzwVals[slot]; break; }
+        slot = (slot + 1) & (LZW_HT_SIZE - 1);
+      }
+      if (hit !== -1) {
         prefix = hit;
       } else {
         writeBits(prefix, codeSize);
         if (nextCode < 4096) {
-          table.set(key, nextCode++);
+          lzwKeys[slot] = key;
+          lzwVals[slot] = nextCode++;
           if (nextCode > (1 << codeSize) && codeSize < 12) codeSize++;
         } else {
           writeBits(clearCode, codeSize);
@@ -192,14 +201,15 @@ window.WonderExport = (() => {
     writeBits(eofCode, codeSize);
     if (curBits > 0) bytes.push(curByte & 0xff);
 
-    // Split into GIF sub-blocks (max 255 bytes each)
-    const subBlocks = [];
+    const blocks = new Uint8Array(bytes.length + Math.ceil(bytes.length / 255) + 1);
+    let pos = 0;
     for (let i = 0; i < bytes.length; i += 255) {
-      const chunk = bytes.slice(i, i + 255);
-      subBlocks.push(chunk.length, ...chunk);
+      const len = Math.min(255, bytes.length - i);
+      blocks[pos++] = len;
+      for (let j = 0; j < len; j++) blocks[pos++] = bytes[i + j];
     }
-    subBlocks.push(0);
-    return subBlocks;
+    blocks[pos++] = 0;
+    return blocks;
   }
 
   async function exportGIF(state, targetW, targetH, onProgress, startTime = 3.5, opts = {}) {
@@ -217,17 +227,18 @@ window.WonderExport = (() => {
     cv.height = h;
     const ctx = cv.getContext('2d', { willReadFrequently: true });
 
-    const out = [];
-    const pushStr = s => { for (let i = 0; i < s.length; i++) out.push(s.charCodeAt(i)); };
-    const push16 = n => { out.push(n & 0xff, (n >> 8) & 0xff); };
+    const parts = [];
+    const header = [];
+    const pushStr = (arr, s) => { for (let i = 0; i < s.length; i++) arr.push(s.charCodeAt(i)); };
+    const push16 = (arr, n) => { arr.push(n & 0xff, (n >> 8) & 0xff); };
 
-    pushStr('GIF89a');
-    push16(w); push16(h);
-    out.push(0x70, 0x00, 0x00);
-
-    out.push(0x21, 0xff, 0x0b);
-    pushStr('NETSCAPE2.0');
-    out.push(0x03, 0x01, 0x00, 0x00, 0x00);
+    pushStr(header, 'GIF89a');
+    push16(header, w); push16(header, h);
+    header.push(0x70, 0x00, 0x00);
+    header.push(0x21, 0xff, 0x0b);
+    pushStr(header, 'NETSCAPE2.0');
+    header.push(0x03, 0x01, 0x00, 0x00, 0x00);
+    parts.push(new Uint8Array(header));
 
     let sharedPalette = null;
     let mapper = null;
@@ -247,24 +258,21 @@ window.WonderExport = (() => {
       const indices = mapper(rgba, w, h);
       const lzw = encodeLZW(indices, 8);
 
-      out.push(0x21, 0xf9, 0x04, 0x04);
-      push16(delayCs);
-      out.push(0x00, 0x00);
+      const fh = [];
+      fh.push(0x21, 0xf9, 0x04, 0x04);
+      push16(fh, delayCs);
+      fh.push(0x00, 0x00, 0x2c);
+      push16(fh, 0); push16(fh, 0); push16(fh, w); push16(fh, h);
+      fh.push(0x87);
 
-      out.push(0x2c);
-      push16(0); push16(0); push16(w); push16(h);
-      out.push(0x87);
-      for (let i = 0; i < sharedPalette.length; i++) out.push(sharedPalette[i]);
-
-      out.push(0x08);
-      for (let i = 0; i < lzw.length; i++) out.push(lzw[i]);
+      parts.push(new Uint8Array(fh), sharedPalette, new Uint8Array([0x08]), lzw);
 
       if (onProgress) onProgress(Math.round(((f + 1) / frames) * 100));
       await new Promise(r => setTimeout(r, 0));
     }
 
-    out.push(0x3b);
-    const blob = new Blob([new Uint8Array(out)], { type: 'image/gif' });
+    parts.push(new Uint8Array([0x3b]));
+    const blob = new Blob(parts, { type: 'image/gif' });
     downloadBlob(blob, `${safeName(state.style)}-${safeName(state.name)}-${w}x${h}.gif`);
   }
 
