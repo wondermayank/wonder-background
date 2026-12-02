@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gradient Maker: Free Colour Gradient Generator (PNG, SVG, WebP) | wonder-gradient</title>
+<meta name="description" content="Make beautiful gradients from one or two colours. Pick a harmony rule, drag the dots, add grain, then download as PNG, SVG or WebP. Free.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://background.wondermayank.in/gradient-maker.html">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#573AFC">
+<meta property="og:type" content="website"><meta property="og:site_name" content="wonder-gradient"><meta property="og:title" content="wonder-gradient: free gradient maker"><meta property="og:description" content="Pick one or two colours, choose a design rule and download your gradient as PNG, SVG or WebP."><meta property="og:url" content="https://background.wondermayank.in/gradient-maker.html">
+<meta name="twitter:card" content="summary"><meta name="twitter:title" content="wonder-gradient: free gradient maker"><meta name="twitter:description" content="Pick one or two colours, choose a design rule and download your gradient as PNG, SVG or WebP.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"wonder-gradient","url":"https://background.wondermayank.in/gradient-maker.html","description":"Free gradient maker with colour harmony rules, draggable colour dots, grain and PNG, SVG and WebP downloads.","applicationCategory":"DesignApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"WonderMayank","url":"https://wondermayank.in"}}</script>
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('theme')||'light'}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+/* Thunder clay tokens */
+:root{color-scheme:light;--canvas:#F4F1FC;--canvas-deep:#ECE6FB;--surface:#FAF8FE;--ink:#2B2640;--body-c:#5C5575;--muted:#8B84A0;--primary:#573AFC;--primary-active:#4527E0;--primary-soft:#E4DEFF;--on-primary:#fff;--clay-light:rgba(255,255,255,.9);--clay-dark:rgba(120,108,180,.5);--radius-card:28px;--radius-lg:24px;--radius-md:20px;--radius-pill:999px;--font:'Inter',system-ui,-apple-system,"Segoe UI",sans-serif;
+--e-sm:4px 4px 10px var(--clay-dark),-4px -4px 10px var(--clay-light);--e-md:6px 6px 14px var(--clay-dark),-6px -6px 14px var(--clay-light);--e-lg:10px 10px 24px var(--clay-dark),-10px -10px 24px var(--clay-light);--e-pressed:inset 4px 4px 10px var(--clay-dark),inset -4px -4px 10px var(--clay-light)}
+[data-theme="dark"]{color-scheme:dark;--canvas:#1A1730;--canvas-deep:#15122A;--surface:#221D3C;--ink:#F1EEFB;--body-c:#C7C0E0;--muted:#8E86AC;--primary:#9A7AFB;--primary-active:#B196FB;--primary-soft:#2E2650;--on-primary:#1A1730;--clay-light:rgba(255,255,255,.05);--clay-dark:rgba(0,0,0,.55)}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:inherit;margin:0}
+[hidden]{display:none!important}
+body{background:var(--canvas);color:var(--body-c);font:400 16px/1.5 var(--font);min-height:100vh}
+.wrap{max-width:1120px;margin:0 auto;padding:16px}
+.top{display:flex;align-items:center;justify-content:space-between;padding:8px 0 20px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:700;font-size:20px;letter-spacing:-.02em;color:var(--ink)}
+.logo{width:44px;height:44px;border-radius:50%;background:var(--primary);color:var(--on-primary);display:grid;place-items:center;box-shadow:var(--e-sm)}
+svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.grid{display:grid;gap:24px}
+@media(min-width:900px){.grid{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);align-items:start}}
+.card{min-width:0;background:var(--surface);border-radius:var(--radius-card);padding:24px;box-shadow:var(--e-lg)}
+.btn{min-height:44px;padding:8px 20px;max-width:100%;text-align:center;line-height:1.25;overflow-wrap:anywhere;border:0;border-radius:var(--radius-pill);background:var(--surface);color:var(--ink);font:600 14px var(--font);box-shadow:var(--e-sm);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:transform .2s,box-shadow .2s}
+.btn:hover{box-shadow:var(--e-md)}.btn:active{transform:scale(.95);box-shadow:var(--e-pressed)}
+.btn.pri{background:var(--primary);color:var(--on-primary)}.btn.pri:hover{background:var(--primary-active)}
+.btn.on{background:var(--primary-soft);color:var(--primary);box-shadow:var(--e-pressed)}
+:focus-visible{outline:none;box-shadow:0 0 0 4px var(--primary-soft),0 0 0 6px var(--primary)}
+.lbl{font:700 12px var(--font);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:22px 0 10px}
+.lbl span{color:var(--primary)}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.stage{display:grid;place-items:center;padding:16px;background:var(--canvas-deep);border-radius:var(--radius-lg);box-shadow:var(--e-pressed)}
+.prev{position:relative;width:min(100%,calc(55vh*var(--ar)));aspect-ratio:var(--ar);border-radius:var(--radius-md);box-shadow:var(--e-md)}
+.bar{position:relative;height:20px;margin:30px 16px 14px;border-radius:var(--radius-pill);box-shadow:var(--e-pressed)}
+.dot{position:absolute;top:50%;width:34px;height:34px;margin:-17px 0 0 -17px;padding:0;border:4px solid var(--surface);border-radius:50%;box-shadow:var(--e-sm);cursor:grab;touch-action:none}
+.dot.sel{box-shadow:0 0 0 3px var(--primary),var(--e-sm);z-index:2}
+.dot:active{cursor:grabbing}
+.well{margin-top:16px;padding:14px 18px;background:var(--canvas-deep);border-radius:var(--radius-md);box-shadow:var(--e-pressed);overflow-x:auto}
+code{font:400 12px/1.6 ui-monospace,Menlo,Consolas,monospace;color:var(--ink);white-space:pre-wrap;overflow-wrap:anywhere}
+.col{display:flex;align-items:center;gap:8px;min-height:48px;padding:6px 18px 6px 6px;background:var(--canvas-deep);border-radius:var(--radius-pill);box-shadow:var(--e-pressed)}
+.cb{width:36px;height:36px;padding:0;flex:none;border:3px solid var(--surface);border-radius:50%;box-shadow:var(--e-sm);cursor:pointer;transition:transform .2s}.cb:active{transform:scale(.92)}
+.pop{position:fixed;z-index:400;width:288px;padding:16px;background:var(--surface);border-radius:var(--radius-card);box-shadow:var(--e-lg)}
+.sv{position:relative;height:176px;border-radius:var(--radius-md);background-color:hsl(var(--h,250) 100% 50%);background-image:linear-gradient(to top,#000,transparent),linear-gradient(to right,#fff,transparent);box-shadow:var(--e-pressed);touch-action:none;cursor:crosshair}
+.hue{position:relative;height:20px;margin:20px 12px;border-radius:var(--radius-pill);background:linear-gradient(90deg,#f00,#ff0,#0f0,#0ff,#00f,#f0f,#f00);box-shadow:var(--e-pressed);touch-action:none;cursor:pointer}
+.sv i,.hue i{position:absolute;width:24px;height:24px;margin:-12px 0 0 -12px;border:4px solid #fff;border-radius:50%;box-shadow:0 2px 8px rgba(0,0,0,.35);pointer-events:none}.hue i{top:50%}
+.pv{width:32px;height:32px;flex:none;border-radius:50%;box-shadow:var(--e-sm)}
+.pr{justify-content:space-between;flex-wrap:nowrap}.ib{width:44px;padding:0}
+#psw{margin-top:16px;gap:8px}#psw .cb{width:36px;height:36px}
+@media(max-width:600px){.pop{left:0!important;right:0;top:auto!important;bottom:0;width:auto;border-radius:var(--radius-card) var(--radius-card) 0 0;padding-bottom:calc(16px + env(safe-area-inset-bottom,0px))}}
+.hex{width:84px;border:0;background:none;font:600 14px var(--font);color:var(--ink);text-transform:uppercase}
+input[type=range]{width:100%;height:44px;accent-color:var(--primary)}
+select{min-height:44px;padding:0 20px;border:0;border-radius:var(--radius-pill);background:var(--canvas-deep);color:var(--ink);font:600 14px var(--font);box-shadow:var(--e-pressed)}
+.chk{margin-top:18px;gap:12px;color:var(--ink);font-weight:600;font-size:14px;cursor:pointer}
+.chk input{width:22px;height:22px;accent-color:var(--primary)}
+.sw{width:56px;height:44px;border:0;border-radius:var(--radius-pill);box-shadow:var(--e-sm);cursor:pointer;transition:transform .2s}.sw:active{transform:scale(.92)}
+footer{text-align:center;color:var(--muted);font-size:13px;padding:32px 0 16px}
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translate(-50%,20px);opacity:0;background:var(--ink);color:var(--canvas);padding:12px 22px;border-radius:var(--radius-pill);font-weight:600;font-size:14px;transition:.25s;pointer-events:none;z-index:300}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.prev::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:var(--g,0);mix-blend-mode:overlay;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.ctr{position:absolute;z-index:2;width:28px;height:28px;margin:-14px 0 0 -14px;border:4px solid #fff;border-radius:50%;box-shadow:0 2px 10px rgba(0,0,0,.4);cursor:grab;touch-action:none}
+.num{width:96px;min-height:44px;padding:0 16px;border:0;border-radius:var(--radius-pill);background:var(--canvas-deep);box-shadow:var(--e-pressed);color:var(--ink);font:600 14px var(--font)}
+.tiles{display:flex;flex-wrap:wrap;gap:14px;align-items:flex-start}
+.pt{border-radius:var(--radius-md);box-shadow:var(--e-md);padding:16px;display:flex;flex-direction:column;gap:8px}
+.pt.tp{width:84px;aspect-ratio:9/16;border-radius:20px;align-items:center;font-weight:700;font-size:13px}
+.pt.cd{flex:1;min-width:200px}.pt b{font-size:18px;letter-spacing:-.02em}.pt small{font-size:13px}
+.pt u{align-self:flex-start;text-decoration:none;padding:8px 18px;border:2px solid currentColor;border-radius:var(--radius-pill);font-weight:600;font-size:13px}
+.bd{padding:6px 14px;border-radius:var(--radius-pill);background:var(--canvas-deep);box-shadow:var(--e-pressed);color:var(--ink);font:600 12px var(--font)}
+.grp{margin-top:24px;padding-top:22px;border-top:2px solid var(--canvas-deep)}.grp:first-child{margin-top:0;padding-top:0;border-top:0}
+.grp h2{font:700 17px/1.3 var(--font);letter-spacing:-.01em;color:var(--ink);margin-bottom:4px}.grp p{font-size:13px;color:var(--muted);margin-bottom:10px}
+.row>*{min-width:0}.row.fill>.btn{flex:1 1 auto}
+select{max-width:100%}.brand{min-width:0}.lbl,.bd,.pt{overflow-wrap:anywhere}
+.toast{max-width:calc(100% - 32px);text-align:center}
+#rules{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px}
+.rl{flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:8px;text-align:left;border-radius:var(--radius-md)}
+.mini{display:flex;padding-left:4px}.mini i{width:20px;height:20px;margin-left:-4px;border:2px solid var(--surface);border-radius:50%}
+.gd{margin-top:14px;padding:16px;background:var(--canvas-deep);border-radius:var(--radius-md);box-shadow:var(--e-pressed)}
+.gd>b{color:var(--ink);font-size:15px}.gd .gf{display:block;color:var(--body-c);font-size:13px;margin:2px 0 6px}
+.gs{height:16px;margin:4px 0 14px;border-radius:var(--radius-pill);box-shadow:var(--e-sm)}
+.gd ul{list-style:none;padding:0;display:grid;gap:10px}.gd li{display:flex;gap:12px;align-items:center}
+.gd li i{width:36px;height:36px;flex:none;border-radius:50%;box-shadow:var(--e-sm)}
+.gd li span{min-width:0;font-size:12px;color:var(--muted);overflow-wrap:anywhere}.gd li b{color:var(--ink);font-size:14px;margin-right:8px}.gd li small{display:block;font-size:13px;color:var(--body-c)}
+.gt{display:block;margin-top:12px;font-size:12px;color:var(--muted)}
+.tb{padding:14px;background:var(--canvas-deep);border-radius:var(--radius-md);box-shadow:var(--e-pressed)}.tb .col{background:var(--surface);box-shadow:var(--e-sm)}
+.cnt{font:600 13px var(--font);color:var(--muted)}.btn svg{width:18px;height:18px}
+.btn:disabled{opacity:.45;cursor:not-allowed;box-shadow:var(--e-sm)}
+.bar{margin-top:46px}
+.dot.sel::after{content:attr(data-p);position:absolute;bottom:calc(100% + 8px);left:50%;transform:translateX(-50%);padding:2px 8px;border-radius:var(--radius-pill);background:var(--ink);color:var(--canvas);font:600 11px var(--font);pointer-events:none}
+.ghost{position:absolute;top:50%;width:30px;height:30px;margin:-15px 0 0 -15px;display:grid;place-items:center;border-radius:50%;background:var(--surface);color:var(--primary);font:700 20px/1 var(--font);box-shadow:var(--e-sm);pointer-events:none}
+*{scrollbar-width:thin;scrollbar-color:var(--muted) transparent}
+::-webkit-scrollbar{width:10px;height:10px}::-webkit-scrollbar-thumb{background:var(--muted);border:3px solid transparent;border-radius:99px;background-clip:content-box}
+::selection{background:var(--primary-soft);color:var(--ink)}input{caret-color:var(--primary)}button{-webkit-tap-highlight-color:transparent}
+input[type=number]{-moz-appearance:textfield;appearance:textfield}input[type=number]::-webkit-inner-spin-button,input[type=number]::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
+input[type=range]{-webkit-appearance:none;appearance:none;background:none}
+input[type=range]::-webkit-slider-runnable-track{height:12px;border-radius:var(--radius-pill);background:linear-gradient(90deg,var(--primary) var(--p,0%),var(--canvas-deep) var(--p,0%));box-shadow:var(--e-pressed)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;box-sizing:border-box;width:28px;height:28px;margin-top:-8px;border:4px solid var(--surface);border-radius:50%;background:var(--primary);box-shadow:var(--e-sm)}
+input[type=range]::-moz-range-track{height:12px;border-radius:var(--radius-pill);background:var(--canvas-deep);box-shadow:var(--e-pressed)}
+input[type=range]::-moz-range-progress{height:12px;border-radius:var(--radius-pill);background:var(--primary)}
+input[type=range]::-moz-range-thumb{box-sizing:border-box;width:28px;height:28px;border:4px solid var(--surface);border-radius:50%;background:var(--primary);box-shadow:var(--e-sm)}
+.chk input{-webkit-appearance:none;appearance:none;position:relative;flex:none;width:48px;height:28px;border-radius:var(--radius-pill);background:var(--canvas-deep);box-shadow:var(--e-pressed);cursor:pointer;transition:background .2s}
+.chk input::after{content:"";position:absolute;top:4px;left:4px;width:20px;height:20px;border-radius:50%;background:var(--surface);box-shadow:var(--e-sm);transition:transform .2s,background .2s}
+.chk input:checked{background:var(--primary-soft)}.chk input:checked::after{transform:translateX(20px);background:var(--primary)}
+.dd{position:relative}.dt{width:100%;justify-content:space-between;text-align:left}.dt svg{flex:none;transition:transform .2s}.dd.open .dt svg{transform:rotate(180deg)}
+.dm{position:absolute;z-index:60;left:0;right:0;top:calc(100% + 10px);max-height:320px;overflow:auto;padding:8px;background:var(--surface);border-radius:var(--radius-lg);box-shadow:var(--e-lg)}
+.op{width:100%;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border:0;border-radius:var(--radius-md);background:none;color:var(--body-c);font:400 13px var(--font);text-align:left;cursor:pointer}
+.op b{margin-right:6px;font-size:14px;color:var(--ink)}.op small{display:block;font-size:12px;color:var(--muted)}
+.op svg{flex:none;width:18px;height:18px;color:var(--primary);opacity:0}.op:hover,.op:focus-visible{background:var(--canvas-deep)}
+.op[aria-selected=true]{background:var(--primary-soft)}.op[aria-selected=true] svg{opacity:1}
+#rules{display:block}.rgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px}.rg .lbl{margin:16px 0 8px}
+.mini i{width:18px;height:18px;margin-left:-6px}
+.logo img{width:100%;height:100%;border-radius:50%;object-fit:cover}.logo img:not([hidden])+svg{display:none}.logo:has(img:not([hidden])){background:none}
+footer a{color:var(--primary);font-weight:600;text-decoration:none}footer a:hover{text-decoration:underline}#help{font-size:18px;font-weight:700}
+.mod{position:fixed;inset:0;z-index:500;display:grid;place-items:center;padding:16px;background:rgba(30,24,60,.5)}
+.mc{width:min(640px,100%);max-height:calc(100vh - 32px);overflow:auto;padding:24px;background:var(--surface);border-radius:var(--radius-card);box-shadow:var(--e-lg)}
+.mh{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:8px}.mh h2{font:700 20px var(--font);letter-spacing:-.02em;color:var(--ink)}
+.mc p{margin-bottom:10px;font-size:14px}.mc>#mb>.lbl{margin-top:28px}
+@media(max-width:480px){.card{padding:18px}.wrap{padding:12px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+ <h1 class="brand"><span class="logo"><img src="/favicon.svg" alt="" width="44" height="44"><svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span>wonder-gradient</h1>
+ <div class="row" style="flex-wrap:nowrap"><button class="btn ib" id="help" aria-label="Colour guide: how design rules work" aria-haspopup="dialog">?</button><button class="btn ib" id="th" aria-label="Switch light or dark theme"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button></div>
+</header>
+<main class="grid">
+ <section class="card" aria-label="Preview">
+  <div class="stage"><div class="prev" id="prev"><i class="ctr" id="ctr"></i></div></div>
+  <div class="grp"><h2>Colour dots</h2><p>Drag a dot to move it. Tap the bar to add a new one.</p>
+  <div class="bar" id="bar"></div>
+  <div class="tb"><div class="row" style="justify-content:space-between"><div class="col"><button class="cb" data-k="stop" aria-label="Open selected dot colour picker" aria-haspopup="dialog"></button><input class="hex" data-k="stop" maxlength="7" aria-label="Selected dot hex"></div><span class="cnt" id="cnt"></span></div>
+  <div class="row fill" style="margin-top:12px"><button class="btn pri" id="add"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>Add dot</button><button class="btn" id="rm"><svg viewBox="0 0 24 24"><path d="M3 6h18M8 6V4h8v2M7 6l1 14h8l1-14"/></svg>Remove dot</button><button class="btn" id="rev"><svg viewBox="0 0 24 24"><path d="m17 3 4 4-4 4M3 7h18M7 21l-4-4 4-4M21 17H3"/></svg>Reverse</button></div></div>
+  <div class="row fill" style="margin-top:10px"><button class="btn" data-fmt="hex">Copy HEX</button><button class="btn" data-fmt="rgb">Copy RGB</button><button class="btn" data-fmt="hsl">Copy HSL</button></div>
+  </div>
+  <div class="grp"><h2>Download</h2><p>Pick a size, then a format.</p>
+  <div class="dd" id="dd"><input type="hidden" id="size" value="1080x1080"><button class="btn dt" id="dt" aria-haspopup="listbox" aria-expanded="false" aria-label="Download size"><span id="dl"></span><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></button><div class="dm" id="dm" role="listbox" hidden></div></div>
+  <div class="row" id="cust" hidden style="margin-top:10px"><input class="num" type="number" id="cw" value="1080" min="16" max="6000" aria-label="Width"><span>×</span><input class="num" type="number" id="ch" value="1080" min="16" max="6000" aria-label="Height"></div>
+  <div class="row fill" style="margin-top:14px"><button class="btn pri" data-dl="png">PNG</button><button class="btn pri" data-dl="webp">WebP</button><button class="btn pri" data-dl="svg">SVG</button></div>
+  </div>
+  <div class="grp"><h2>Copy code</h2><p>Paste it straight into your website.</p>
+  <div class="well"><code id="code"></code></div>
+  <div class="row fill" style="margin-top:12px"><button class="btn" id="cp">Copy CSS</button><button class="btn" data-cp="vars">CSS variables</button><button class="btn" data-cp="tw">Tailwind</button><button class="btn" data-cp="json">JSON</button><button class="btn" data-cp="anim">Animated CSS</button></div>
+  </div>
+  <div class="grp"><h2>Live preview</h2><p>See how text reads on your gradient.</p>
+  <div class="tiles"><div class="pt tp" data-g><span>9:41</span></div><div class="pt cd" data-g><b>Card title</b><small>Readable sample text on your gradient</small><u>Button</u></div></div>
+  <div class="row" id="cc" style="margin-top:14px"></div></div>
+ </section>
+ <section class="card" aria-label="Controls">
+  <div class="grp"><h2>1. Choose colours</h2><p>Start from one colour and a design rule, or pick two colours yourself.</p><div class="row fill"><button class="btn" data-mode="h">Design rule</button><button class="btn" data-mode="t">Two colours</button></div>
+  <div id="hm">
+   <div class="lbl">Pick one colour</div>
+   <div class="row"><div class="col"><button class="cb" data-k="base" aria-label="Open base colour picker" aria-haspopup="dialog"></button><input class="hex" data-k="base" maxlength="7" aria-label="Base colour hex"></div></div>
+   <div class="lbl">Design rule <span>pick one, the rest is chosen for you</span></div>
+   <div id="rules"></div><div class="gd" id="gd" aria-live="polite"></div>
+  </div>
+  <div id="tw" hidden>
+   <div class="lbl">Pick two colours</div><p>Colour 1 starts the gradient and colour 2 ends it. Keep the smooth middle colour on so the blend stays bright, never grey.</p>
+   <div class="row">
+    <div class="col"><button class="cb" data-k="a" aria-label="Open first colour picker" aria-haspopup="dialog"></button><input class="hex" data-k="a" maxlength="7" aria-label="First colour hex"></div>
+    <button class="btn" id="swap">Swap</button>
+    <div class="col"><button class="cb" data-k="b" aria-label="Open second colour picker" aria-haspopup="dialog"></button><input class="hex" data-k="b" maxlength="7" aria-label="Second colour hex"></div>
+   </div>
+  </div>
+  <label class="row chk" id="sm"><input type="checkbox" id="smooth" checked>Smooth middle colour, never grey</label>
+  </div>
+  <div class="grp"><h2>2. Shape</h2><p>Radial and conic gradients show a white handle on the preview. Drag it to move the centre.</p><div class="row fill"><button class="btn" data-type="linear">Linear</button><button class="btn" data-type="radial">Radial</button><button class="btn" data-type="conic">Conic</button></div>
+  <div id="angw"><div class="lbl">Angle <span id="av"></span></div><input type="range" id="ang" min="0" max="360" aria-label="Angle"></div>
+  </div>
+  <div class="grp"><h2>3. Add texture</h2><p>Grain adds a soft film look and smooths colour banding.</p><div class="lbl" style="margin-top:8px">Grain <span id="gv"></span></div><input type="range" id="grain" min="0" max="100" value="0" aria-label="Grain"></div>
+  <div class="grp"><h2>Quick ideas</h2><p>Try a preset, shuffle the colours, or build from a photo.</p>
+  <div class="row" id="pre"></div>
+  <div class="row fill" style="margin-top:14px"><button class="btn pri" id="rnd">Surprise me · Space</button><button class="btn" id="phb">Palette from photo</button><input type="file" id="ph" accept="image/*" hidden></div></div>
+ </section>
+</main>
+<footer>Made by <a href="https://wondermayank.in" target="_blank" rel="noopener">wondermayank.in</a> 💕</footer>
+</div>
+<div class="mod" id="mod" role="dialog" aria-modal="true" aria-labelledby="mt" hidden><div class="mc"><div class="mh"><h2 id="mt">Colour guide</h2><button class="btn ib" id="mx" aria-label="Close guide"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div><div id="mb"></div></div></div>
+<div class="pop" id="pk" role="dialog" aria-label="Colour picker" hidden>
+ <div class="sv" id="sv" tabindex="0" role="slider" aria-label="Saturation and brightness, arrow keys"><i id="svt"></i></div>
+ <div class="hue" id="hue" tabindex="0" role="slider" aria-label="Hue" aria-valuemin="0" aria-valuemax="360"><i id="hut"></i></div>
+ <div class="row pr"><label class="col"><span class="pv" id="pv"></span><input class="hex" id="phex" maxlength="7" aria-label="Hex colour"></label>
+  <button class="btn ib" id="eye" aria-label="Pick colour from screen" hidden><svg viewBox="0 0 24 24"><path d="m2 22 1-1h3l9-9M3 21v-3l9-9M15 6l3.4-3.4a2.1 2.1 0 1 1 3 3L18 9l.4.4a2.1 2.1 0 1 1-3 3l-3.8-3.8a2.1 2.1 0 1 1 3-3l.4.4Z"/></svg></button>
+  <button class="btn pri ib" id="pdone" aria-label="Done"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></button></div>
+ <div class="row" id="psw"></div>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const S={mode:'h',base:'#573afc',rule:'mono',a:'#573afc',b:'#22d3ee',smooth:true,type:'linear',angle:135,cx:50,cy:50,grain:0,size:'1080x1080',stops:[],sel:0};
+const R={
+mono:['Monochrome',0,'Calm and modern. One hue in dark, mid and light tones.','Same hue and saturation with the lightness stepped from dark to light. It never clashes.',[['Shadow','Depth, text, borders'],['Main','Backgrounds, big areas'],['Highlight','Glow, soft fills']]],
+ana:['Analogous',[-30,0,30],'Smooth and natural. Neighbours on the wheel flow into each other.','Your colour plus the colours 30° either side. Easy on the eye with gentle contrast.',[['Neighbour −30°','Soft backgrounds'],['Main','Hero areas'],['Neighbour +30°','Buttons, highlights']]],
+comp:['Complementary',[0,180],'Bold and energetic. Direct opposites make each other pop.','Your colour plus its opposite (180°). A bright middle colour is mixed in so the blend never turns grey.',[['Main','Large areas'],['Contrast','Calls to action']]],
+split:['Split complementary',[0,150,210],'Strong contrast, softer than complementary.','Your colour plus the two colours either side of its opposite (150° and 210°).',[['Main','Large areas'],['Accent A','Buttons'],['Accent B','Small pops, links']]],
+tri:['Triadic',[0,120,240],'Playful and balanced. Three colours evenly spaced.','Your colour plus colours at 120° and 240°. Let one lead and use the others sparingly.',[['Lead','Backgrounds'],['Support','Cards, shapes'],['Accent','Buttons, icons']]],
+tet:['Tetradic',[0,60,180,240],'Rich and varied. Two opposite pairs in a rectangle.','Colours at 0°, 60°, 180° and 240°. Needs one dominant colour to stay calm.',[['Lead','Backgrounds'],['Support','Secondary areas'],['Contrast','Calls to action'],['Accent','Tiny details']]],
+sq:['Square',[0,90,180,270],'Lively and even. Four colours at equal distance.','Colours at 0°, 90°, 180° and 270°. Pick one lead and soften the rest.',[['Lead','Backgrounds'],['Support','Secondary areas'],['Contrast','Calls to action'],['Accent','Tiny details']]],
+shade:['Shades',0,'Deep and moody. Your colour sinking into darker tones.','Same hue with the lightness stepped down from dark to your colour. Great for dark backgrounds.',[['Deep shadow','Dark backgrounds, text'],['Mid shade','Depth, cards'],['Main','Highlights, buttons']]],
+tint:['Tints',0,'Soft and airy. Your colour fading toward light.','Same hue mixed toward white with softer saturation. Great for pastel, calm designs.',[['Main','Buttons, accents'],['Soft tint','Cards, fills'],['Pale tint','Backgrounds']]],
+ana5:['Analogous wide',[-60,-30,0,30,60],'Gentle but richer. Five neighbours across a wide arc.','Your colour with two neighbours each side (30° and 60°). A smooth slice of the rainbow.',[['Far −60°','Backgrounds'],['Near −30°','Soft areas'],['Main','Hero areas'],['Near +30°','Buttons'],['Far +60°','Highlights']]],
+soft:['Soft shift',[0,15,30,45,60],'Warm and subtle. A slow drift in hue, like a sunset.','Your colour then 15°, 30°, 45° and 60° around the wheel. Very smooth, very low contrast.',[['Main','Large areas'],['Step 1','Blending'],['Step 2','Soft fills'],['Step 3','Buttons'],['Step 4','Highlights']]],
+dsplit:['Double split',[0,30,180,210],'Colourful and balanced. Two neighbour pairs facing each other.','Your colour, its 30° neighbour, and the opposite pair at 180° and 210°.',[['Main','Large areas'],['Partner','Secondary areas'],['Contrast','Calls to action'],['Contrast partner','Small pops']]],
+clash:['Clash',[0,90,270],'Edgy and playful. Colours at right angles to your base.','Your colour plus 90° and 270°. Deliberately bold, so give one colour the lead.',[['Lead','Backgrounds'],['Clash A','Buttons'],['Clash B','Small accents']]],
+tet2:['Four tone mirror',[0,120,180,300],'Rich like Tetradic, tilted the other way.','Colours at 0°, 120°, 180° and 300°. Two opposite pairs in a mirrored rectangle.',[['Lead','Backgrounds'],['Support','Secondary areas'],['Contrast','Calls to action'],['Accent','Tiny details']]],
+five:['Five tone',[0,115,155,205,245],'Lively but organised. A five-colour spread from colour libraries.','Colours at 0°, 115°, 155°, 205° and 245°. Lead with one and keep the rest for detail.',[['Lead','Backgrounds'],['Support A','Cards'],['Support B','Shapes'],['Contrast','Calls to action'],['Accent','Tiny details']]],
+six:['Six tone',[0,30,120,150,240,270],'Full spectrum, grouped in three pairs.','Three neighbour pairs at 0°, 120° and 240°. Use sparingly: let one pair lead.',[['Lead','Backgrounds'],['Lead partner','Soft areas'],['Support','Secondary areas'],['Support partner','Cards'],['Accent','Calls to action'],['Accent partner','Tiny details']]]};
+const P=['#573afc,#22d3ee','#ff6b6b,#ffd93d','#00c9a7,#845ec2','#f97316,#ec4899','#3b82f6,#10b981','#8b5cf6,#f472b6','#0ea5e9,#a3e635','#1e1b4b,#f43f5e'];
+function hsl(x){let[r,g,b]=[1,3,5].map(i=>parseInt(x.substr(i,2),16)/255),M=Math.max(r,g,b),m=Math.min(r,g,b),l=(M+m)/2,d=M-m,s=d?d/(1-Math.abs(2*l-1)):0,h=0;if(d){h=M==r?((g-b)/d+6)%6:M==g?(b-r)/d+2:(r-g)/d+4;h*=60}return[h,s*100,l*100]}
+function hex(h,s,l){h=(h%360+360)%360;s/=100;l/=100;const k=n=>(n+h/30)%12,a=s*Math.min(l,1-l),f=n=>l-a*Math.max(-1,Math.min(k(n)-3,9-k(n),1));return'#'+[f(0),f(8),f(4)].map(v=>Math.round(v*255).toString(16).padStart(2,'0')).join('')}
+function harmony(base,rule){const[h,s,l]=hsl(base);if(rule=='mono')return[hex(h,s,Math.max(10,Math.min(l,50)-28)),base,hex(h,s*.85,Math.min(94,Math.max(l,50)+28))];if(rule=='shade')return[hex(h,s,Math.max(8,l*.3)),hex(h,s,Math.max(10,l*.62)),base];if(rule=='tint')return[base,hex(h,s*.8,l+(94-l)*.5),hex(h,s*.5,Math.min(95,l+(94-l)*.9))];return R[rule][1].map(o=>o?hex(h+o,s,l):base)}
+function mid(a,b){const[h1,s1,l1]=hsl(a),[h2,s2,l2]=hsl(b),d=((h2-h1+540)%360)-180;let s=Math.max(s1,s2);if(s>25)s=Math.max(s,72);return hex(h1+d/2,s,(l1+l2)/2)}
+const sorted=()=>S.stops.slice().sort((a,b)=>a.p-b.p);
+const stopStr=()=>sorted().map(s=>s.c+' '+s.p+'%').join(',');
+function css(){const t=stopStr();return S.type=='linear'?`linear-gradient(${S.angle}deg,${t})`:S.type=='radial'?`radial-gradient(circle at ${S.cx}% ${S.cy}%,${t})`:`conic-gradient(from ${S.angle}deg at ${S.cx}% ${S.cy}%,${t})`}
+function build(){let c=S.mode=='h'?harmony(S.base,S.rule):[S.a,S.b];if(c.length==2&&S.smooth)c=[c[0],mid(c[0],c[1]),c[1]];S.stops=c.map((x,i)=>({c:x,p:Math.round(i/(c.length-1)*100)}));S.sel=Math.min(S.sel,c.length-1);dots();paint();guide()}
+function dots(){const b=$('#bar');b.innerHTML='';S.stops.forEach((s,i)=>{const d=document.createElement('button');d.className='dot';d.setAttribute('aria-label','Colour stop '+(i+1)+', arrow keys move it');
+d.onpointerdown=e=>{S.sel=i;d.setPointerCapture(e.pointerId);d.onpointermove=v=>{const r=b.getBoundingClientRect();s.p=Math.round(Math.max(0,Math.min(100,(v.clientX-r.left)/r.width*100)));paint()};d.onpointerup=()=>{d.onpointermove=null};paint()};
+d.onkeydown=e=>{if(e.key=='ArrowLeft'||e.key=='ArrowRight'){s.p=Math.max(0,Math.min(100,s.p+(e.key=='ArrowLeft'?-2:2)));S.sel=i;paint();e.preventDefault()}};b.append(d)});const gh=document.createElement('i');gh.className='ghost';gh.hidden=true;gh.textContent='+';b.append(gh)}
+function paint(){const g=css(),[w,h]=S.size.split('x');$('#prev').style.setProperty('--ar',w/h);$('#prev').style.background=g;$('#bar').style.background='linear-gradient(90deg,'+stopStr()+')';
+$$('.dot').forEach((d,i)=>{const s=S.stops[i];d.style.left=s.p+'%';d.style.background=s.c;d.dataset.p=s.p+'%';d.classList.toggle('sel',i==S.sel)});
+$('#code').textContent='background: '+g+';';$('#ang').value=S.angle;$('#av').textContent=S.angle+'°';sync('stop',S.stops[S.sel].c);extras()}
+function sync(k,v){$$('[data-k="'+k+'"]').forEach(i=>{if(i.tagName=='BUTTON')i.style.background=v;else if(document.activeElement!==i)i.value=v.toUpperCase()})}
+function ui(){$$('[data-mode]').forEach(b=>b.classList.toggle('on',b.dataset.mode==S.mode));$$('[data-rule]').forEach(b=>b.classList.toggle('on',b.dataset.rule==S.rule));$$('[data-type]').forEach(b=>b.classList.toggle('on',b.dataset.type==S.type));
+$('#hm').hidden=S.mode!='h';$('#tw').hidden=S.mode!='t';$('#sm').hidden=!(S.mode=='t'||S.rule=='comp');$('#angw').hidden=S.type=='radial';['base','a','b'].forEach(k=>sync(k,S[k]))}
+const G=[['One hue',['mono','shade','tint']],['Neighbours',['ana','ana5','soft']],['Opposites',['comp','split','dsplit']],['Balanced',['tri','clash','sq','tet','tet2','five','six']]];
+$('#rules').innerHTML=G.map(([t,ks])=>`<div class="rg"><div class="lbl">${t}</div><div class="rgrid">${ks.map(k=>`<button class="btn rl" data-rule="${k}"><span class="mini"></span>${R[k][0]}</button>`).join('')}</div></div>`).join('');
+$('#pre').innerHTML=P.map(p=>`<button class="sw" data-pre="${p}" aria-label="Preset ${p}" style="background:linear-gradient(135deg,${p})"></button>`).join('');
+document.addEventListener('click',e=>{const t=e.target.closest('[data-mode],[data-rule],[data-type],[data-pre]');if(!t)return;const d=t.dataset;if(d.mode)S.mode=d.mode;if(d.rule)S.rule=d.rule;if(d.type)S.type=d.type;if(d.pre){[S.a,S.b]=d.pre.split(',');S.mode='t'}ui();d.type?paint():build()});
+document.addEventListener('input',e=>{const t=e.target,k=t.dataset.k;if(!k)return;let v=t.value.trim();if(/^[0-9a-f]{6}$/i.test(v))v='#'+v;if(!/^#[0-9a-f]{6}$/i.test(v))return;v=v.toLowerCase();if(k=='stop'){S.stops[S.sel].c=v;paint();return}S[k]=v;ui();build()});
+$('#ang').oninput=e=>{S.angle=+e.target.value;paint()};
+$('#smooth').onchange=e=>{S.smooth=e.target.checked;build()};
+$('#size').onchange=e=>{S.size=e.target.value;paint()};
+$('#swap').onclick=()=>{[S.a,S.b]=[S.b,S.a];ui();build()};
+$('#rnd').onclick=()=>{const r=()=>hex(Math.random()*360,70+Math.random()*25,45+Math.random()*15);S.base=r();S.a=r();S.b=r();ui();build()};
+$('#th').onclick=()=>{const t=document.documentElement.dataset.theme=='dark'?'light':'dark';document.documentElement.dataset.theme=t;try{localStorage.setItem('theme',t)}catch(e){}};
+let tt;function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),2200)}
+function lin(w,h){const a=S.angle*Math.PI/180,L=Math.abs(w*Math.sin(a))+Math.abs(h*Math.cos(a)),dx=Math.sin(a)*L/2,dy=-Math.cos(a)*L/2;return[w/2-dx,h/2-dy,w/2+dx,h/2+dy]}
+function render(w,h){const c=document.createElement('canvas');c.width=w;c.height=h;const x=c.getContext('2d');let g;
+if(S.type=='linear')g=x.createLinearGradient(...lin(w,h));else if(S.type=='radial')g=x.createRadialGradient(S.cx/100*w,S.cy/100*h,0,S.cx/100*w,S.cy/100*h,rad(w,h));else g=x.createConicGradient((S.angle-90)*Math.PI/180,S.cx/100*w,S.cy/100*h);
+sorted().forEach(s=>g.addColorStop(s.p/100,s.c));x.fillStyle=g;x.fillRect(0,0,w,h);if(S.grain){const d=x.getImageData(0,0,w,h),a=d.data,k=S.grain*.9;for(let i=0;i<a.length;i+=4){const n=(Math.random()-.5)*k;a[i]+=n;a[i+1]+=n;a[i+2]+=n}x.putImageData(d,0,0)}return c}
+function svg(w,h){const st=sorted().map(s=>`<stop offset="${s.p}%" stop-color="${s.c}"/>`).join('');let d,f='url(#g)';
+if(S.type=='linear'){const[a,b,c,e]=lin(w,h).map(v=>v.toFixed(1));d=`<linearGradient id="g" gradientUnits="userSpaceOnUse" x1="${a}" y1="${b}" x2="${c}" y2="${e}">${st}</linearGradient>`}
+else if(S.type=='radial')d=`<radialGradient id="g" gradientUnits="userSpaceOnUse" cx="${(S.cx/100*w).toFixed(1)}" cy="${(S.cy/100*h).toFixed(1)}" r="${rad(w,h).toFixed(1)}">${st}</radialGradient>`;
+else return`<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}"><image width="${w}" height="${h}" href="${render(w,h).toDataURL('image/png')}"/></svg>`;
+const n=S.grain?`<filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>`:'',nr=S.grain?`<rect width="${w}" height="${h}" filter="url(#n)" opacity="${(S.grain/100*.7).toFixed(2)}" style="mix-blend-mode:overlay"/>`:'';return`<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}"><defs>${d}${n}</defs><rect width="${w}" height="${h}" fill="${f}"/>${nr}</svg>`}
+function save(b,n){const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=n;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1500);toast('Downloading '+n)}
+$$('[data-dl]').forEach(b=>b.onclick=()=>{const[w,h]=S.size.split('x').map(Number),f=b.dataset.dl,n='wonder-gradient.'+f;
+if(f=='svg')save(new Blob([svg(w,h)],{type:'image/svg+xml'}),n);else render(w,h).toBlob(bl=>{if(!bl||bl.type!='image/'+f)return toast('This browser cannot make '+f.toUpperCase());save(bl,n)},'image/'+f,.95)});
+$('#cp').onclick=()=>{const t=$('#code').textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>toast('CSS copied'),()=>toast('Copy not allowed here'))};
+/* custom clay colour picker */
+const K={k:null,h:250,s:100,v:100,b:null},pop=$('#pk'),sv=$('#sv'),hue=$('#hue'),phex=$('#phex'),cl=x=>Math.max(0,Math.min(1,x));
+const Q=['#573afc','#22d3ee','#ff6b6b','#ffd93d','#00c9a7','#f97316','#ec4899','#3b82f6','#10b981','#8b5cf6','#a3e635','#f43f5e'];
+function hsv(x){const[h,s,l]=hsl(x),L=l/100,v=L+s/100*Math.min(L,1-L);return[h,v?2*(1-L/v)*100:0,v*100]}
+function fromHsv(h,s,v){s/=100;v/=100;const l=v*(1-s/2);return hex(h,l&&l<1?(v-l)/Math.min(l,1-l)*100:0,l*100)}
+function pkPaint(c){c=c||fromHsv(K.h,K.s,K.v);sv.style.setProperty('--h',K.h);$('#svt').style.cssText=`left:${K.s}%;top:${100-K.v}%;background:${c}`;$('#hut').style.cssText=`left:${K.h/360*100}%;background:${hex(K.h,100,50)}`;$('#pv').style.background=c;if(document.activeElement!==phex)phex.value=c.toUpperCase();hue.setAttribute('aria-valuenow',Math.round(K.h));return c}
+function apply(c){c=pkPaint(c);if(K.k=='stop'){S.stops[S.sel].c=c;paint()}else{S[K.k]=c;ui();build()}}
+function setHex(c){[K.h,K.s,K.v]=hsv(c);apply(c)}
+function closePk(){pop.hidden=true}
+function openPk(b){K.k=b.dataset.k;K.b=b;[K.h,K.s,K.v]=hsv(K.k=='stop'?S.stops[S.sel].c:S[K.k]);pop.hidden=false;if(innerWidth<=600)pop.style.left=pop.style.top='';else{const r=b.getBoundingClientRect(),h=pop.offsetHeight;let t=r.bottom+10;if(t+h>innerHeight-8)t=Math.max(8,r.top-h-10);pop.style.left=Math.max(8,Math.min(r.left,innerWidth-296))+'px';pop.style.top=t+'px'}pkPaint();sv.focus({preventScroll:true})}
+function drag(el,fn){el.onpointerdown=e=>{el.setPointerCapture(e.pointerId);fn(e);el.onpointermove=fn;el.onpointerup=()=>{el.onpointermove=null}}}
+drag(sv,e=>{const r=sv.getBoundingClientRect();K.s=cl((e.clientX-r.left)/r.width)*100;K.v=100-cl((e.clientY-r.top)/r.height)*100;apply()});
+drag(hue,e=>{const r=hue.getBoundingClientRect();K.h=cl((e.clientX-r.left)/r.width)*360;apply()});
+sv.onkeydown=e=>{const m={ArrowLeft:[-2,0],ArrowRight:[2,0],ArrowUp:[0,2],ArrowDown:[0,-2]}[e.key];if(!m)return;K.s=cl((K.s+m[0])/100)*100;K.v=cl((K.v+m[1])/100)*100;apply();e.preventDefault()};
+hue.onkeydown=e=>{const d={ArrowLeft:-3,ArrowDown:-3,ArrowRight:3,ArrowUp:3}[e.key];if(!d)return;K.h=(K.h+d+360)%360;apply();e.preventDefault()};
+phex.oninput=()=>{let v=phex.value.trim();if(/^[0-9a-f]{6}$/i.test(v))v='#'+v;if(/^#[0-9a-f]{6}$/i.test(v))setHex(v.toLowerCase())};
+$('#pdone').onclick=()=>{closePk();K.b&&K.b.focus()};
+if(window.EyeDropper){$('#eye').hidden=false;$('#eye').onclick=()=>new EyeDropper().open().then(r=>setHex(r.sRGBHex)).catch(()=>{})}
+$('#psw').innerHTML=Q.map(c=>`<button class="cb" data-q="${c}" style="background:${c}" aria-label="Use ${c}"></button>`).join('');
+document.addEventListener('click',e=>{const q=e.target.closest('[data-q]');if(q){setHex(q.dataset.q);return}const b=e.target.closest('.cb[data-k]');if(b){pop.hidden||K.b!==b?openPk(b):closePk();return}if(!pop.hidden&&!e.target.closest('#pk'))closePk()});
+document.addEventListener('keydown',e=>{if(e.key=='Escape'&&!pop.hidden){closePk();K.b&&K.b.focus()}});
+addEventListener('scroll',()=>{if(innerWidth>600)closePk()},{passive:true});
+/* v2 features */
+const rad=(w,h)=>Math.hypot(Math.max(S.cx/100*w,w-S.cx/100*w),Math.max(S.cy/100*h,h-S.cy/100*h));
+const lum=c=>{const[r,g,b]=[1,3,5].map(i=>{const v=parseInt(c.substr(i,2),16)/255;return v<=.03928?v/12.92:((v+.055)/1.055)**2.4});return .2126*r+.7152*g+.0722*b};
+const cr=(a,b)=>(Math.max(a,b)+.05)/(Math.min(a,b)+.05);
+function contrast(){const L=S.stops.map(s=>lum(s.c)),dk=lum('#16132b'),w=Math.min(...L.map(l=>cr(1,l))),d=Math.min(...L.map(l=>cr(dk,l))),r=x=>x>=7?'AAA':x>=4.5?'AA':x>=3?'large text only':'fails';
+$$('[data-g]').forEach(t=>t.style.color=w>=d?'#fff':'#16132b');$('#cc').innerHTML=`<span class="bd">White text ${w.toFixed(1)}:1 ${r(w)}</span><span class="bd">Dark text ${d.toFixed(1)}:1 ${r(d)}</span>`}
+function extras(){$('#prev').style.setProperty('--g',S.grain/100*.7);const c=$('#ctr');c.hidden=S.type=='linear';c.style.left=S.cx+'%';c.style.top=S.cy+'%';$('#gv').textContent=S.grain+'%';$$('[data-g]').forEach(t=>t.style.background=css());$$('input[type=range]').forEach(r=>r.style.setProperty('--p',(r.value-r.min)/(r.max-r.min)*100+'%'));$('#rm').disabled=S.stops.length<3;$('#add').disabled=S.stops.length>=8;$('#cnt').textContent='Dot '+(S.sel+1)+' of '+S.stops.length+' · '+S.stops[S.sel].p+'%';contrast()}
+function at(p){const t=sorted();if(p<=t[0].p)return t[0].c;if(p>=t[t.length-1].p)return t[t.length-1].c;let a,b;for(let i=0;i<t.length-1;i++)if(p>=t[i].p&&p<=t[i+1].p){a=t[i];b=t[i+1]}const f=b.p==a.p?0:(p-a.p)/(b.p-a.p);return'#'+[1,3,5].map(i=>Math.round(parseInt(a.c.substr(i,2),16)*(1-f)+parseInt(b.c.substr(i,2),16)*f).toString(16).padStart(2,'0')).join('')}
+$('#bar').addEventListener('click',e=>{if(e.target!==e.currentTarget)return;if(S.stops.length>=8)return toast('Up to 8 dots');const r=e.currentTarget.getBoundingClientRect(),p=Math.round((e.clientX-r.left)/r.width*100);S.stops.push({c:at(p),p});S.sel=S.stops.length-1;dots();paint()});
+$('#rm').onclick=()=>{if(S.stops.length<3)return toast('Keep at least two dots');S.stops.splice(S.sel,1);S.sel=Math.max(0,S.sel-1);dots();paint()};
+$('#rev').onclick=()=>{S.stops.forEach(s=>s.p=100-s.p);paint()};
+$('#grain').oninput=e=>{S.grain=+e.target.value;paint()};
+drag($('#ctr'),e=>{const r=$('#prev').getBoundingClientRect();S.cx=Math.round(cl((e.clientX-r.left)/r.width)*100);S.cy=Math.round(cl((e.clientY-r.top)/r.height)*100);paint()});
+const n6=v=>Math.max(16,Math.min(6000,Math.round(+v)||1080));
+function setSize(){const v=$('#size').value;$('#cust').hidden=v!='custom';S.size=v=='custom'?n6($('#cw').value)+'x'+n6($('#ch').value):v;paint()}
+$('#size').onchange=$('#cw').oninput=$('#ch').oninput=setSize;
+function copy(t,m){(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>toast(m||'Copied'),()=>toast('Copy not allowed here'))}
+const cps={vars:()=>`:root{\n${sorted().map((s,i)=>`  --g${i+1}: ${s.c};`).join('\n')}\n  --gradient: ${css().replace(stopStr(),sorted().map((s,i)=>`var(--g${i+1}) ${s.p}%`).join(','))};\n}`,tw:()=>'bg-['+css().replace(/ /g,'_')+']',json:()=>JSON.stringify({type:S.type,angle:S.angle,center:[S.cx,S.cy],grain:S.grain,stops:sorted().map(s=>({color:s.c,position:s.p}))},null,2),anim:()=>`.animated {\n  background: ${css()};\n  background-size: 200% 200%;\n  animation: flow 8s ease infinite;\n}\n@keyframes flow {\n  0%,100% { background-position: 0% 50%; }\n  50% { background-position: 100% 50%; }\n}`};
+$$('[data-cp]').forEach(b=>b.onclick=()=>copy(cps[b.dataset.cp](),b.textContent+' copied'));
+$$('[data-fmt]').forEach(b=>b.onclick=()=>{const c=S.stops[S.sel].c,[r,g,bl]=[1,3,5].map(i=>parseInt(c.substr(i,2),16)),[h,s,l]=hsl(c).map(Math.round);copy({hex:c.toUpperCase(),rgb:`rgb(${r}, ${g}, ${bl})`,hsl:`hsl(${h}, ${s}%, ${l}%)`}[b.dataset.fmt],b.dataset.fmt.toUpperCase()+' copied')});
+document.addEventListener('keydown',e=>{if(e.code=='Space'&&!e.target.closest('button,input,select,textarea,[role=slider]')){e.preventDefault();$('#rnd').click()}});
+$('#phb').onclick=()=>$('#ph').click();
+$('#ph').onchange=e=>{const f=e.target.files[0];if(!f)return;const im=new Image();im.onload=()=>{const c=document.createElement('canvas');c.width=c.height=48;const x=c.getContext('2d');x.drawImage(im,0,0,48,48);const d=x.getImageData(0,0,48,48).data,m={};
+for(let i=0;i<d.length;i+=4){const k=[d[i]>>5,d[i+1]>>5,d[i+2]>>5].join();const v=m[k]=m[k]||[0,0,0,0];v[0]++;v[1]+=d[i];v[2]+=d[i+1];v[3]+=d[i+2]}
+const hx=(r,g,b)=>'#'+[r,g,b].map(v=>Math.round(v).toString(16).padStart(2,'0')).join(''),bins=Object.values(m).map(v=>{const c=hx(v[1]/v[0],v[2]/v[0],v[3]/v[0]);return{c,n:v[0]*(.3+hsl(c)[1]/100)}}).sort((a,b)=>b.n-a.n),out=[];
+for(const b of bins){const q=[1,3,5].map(i=>parseInt(b.c.substr(i,2),16));if(out.every(o=>Math.hypot(q[0]-o[0],q[1]-o[1],q[2]-o[2])>70))out.push([...q,b.c]);if(out.length==4)break}
+const cols=out.map(o=>o[3]).sort((a,b)=>lum(a)-lum(b));URL.revokeObjectURL(im.src);if(cols.length<2)return toast('Could not find enough colours');
+S.stops=cols.map((c,i)=>({c,p:Math.round(i/(cols.length-1)*100)}));S.sel=0;dots();paint();toast('Palette ready')};im.src=URL.createObjectURL(f);e.target.value=''};
+$('#add').onclick=()=>{if(S.stops.length>=8)return;const t=sorted();let g=0,p=50;for(let i=0;i<t.length-1;i++){const d=t[i+1].p-t[i].p;if(d>g){g=d;p=Math.round((t[i].p+t[i+1].p)/2)}}S.stops.push({c:at(p),p});S.sel=S.stops.length-1;dots();paint()};
+$('#bar').addEventListener('pointermove',e=>{const g=$('.ghost');if(!g)return;if(e.target!==e.currentTarget||S.stops.length>=8||e.pointerType=='touch'){g.hidden=true;return}const r=e.currentTarget.getBoundingClientRect();g.hidden=false;g.style.left=cl((e.clientX-r.left)/r.width)*100+'%'});
+$('#bar').addEventListener('pointerleave',()=>{const g=$('.ghost');if(g)g.hidden=true});
+function guide(){const r=R[S.rule],cs=harmony(S.base,S.rule);
+$$('.rl').forEach(b=>b.querySelector('.mini').innerHTML=harmony(S.base,b.dataset.rule).map(c=>`<i style="background:${c}"></i>`).join(''));
+const L=cs.map((c,i)=>[c,r[4][i][0],r[4][i][1]]);if(cs.length==2&&S.smooth)L.splice(1,0,[mid(cs[0],cs[1]),'Middle (auto)','Keeps the blend bright, never grey']);
+$('#gd').innerHTML=`<b>${r[0]}</b><span class="gf">${r[2]}</span><p>${r[3]}</p><div class="gs" style="background:linear-gradient(90deg,${L.map(x=>x[0]).join(',')})"></div><ul>${L.map(x=>`<li><i style="background:${x[0]}"></i><span><b>${x[1]}</b>${x[0].toUpperCase()}<small>${x[2]}</small></span></li>`).join('')}</ul><small class="gt">Blend order: ${L.map(x=>x[1]).join(' → ')}. Tip: use about 60% main colour, 30% support and 10% accent.</small>`}
+/* themed dropdown */
+const O=[['1080x1080','Square','1080 × 1080','Instagram post'],['1920x1080','Wide','1920 × 1080','Desktop wallpaper, YouTube'],['1080x1920','Story','1080 × 1920','Reels and stories'],['3840x2160','4K','3840 × 2160','Ultra HD wallpaper'],['1170x2532','iPhone','1170 × 2532','Phone wallpaper'],['1080x2400','Android','1080 × 2400','Phone wallpaper'],['custom','Custom','Your own size','Type a width and height']],dd=$('#dd'),dm=$('#dm'),dt=$('#dt');
+dm.innerHTML=O.map(o=>`<button class="op" role="option" aria-selected="false" data-v="${o[0]}"><span><b>${o[1]}</b>${o[2]}<small>${o[3]}</small></span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></button>`).join('');
+$('#dl').textContent=O[0][1]+' · '+O[0][2];dm.firstChild.setAttribute('aria-selected','true');
+function ddSet(v){$('#size').value=v;setSize();const o=O.find(x=>x[0]==v);$('#dl').textContent=v=='custom'?'Custom · '+S.size.replace('x',' × '):o[1]+' · '+o[2];$$('.op').forEach(b=>b.setAttribute('aria-selected',b.dataset.v==v))}
+function ddOpen(o){dm.hidden=!o;dt.setAttribute('aria-expanded',o);dd.classList.toggle('open',o);if(o)(dm.querySelector('[aria-selected=true]')||dm.firstChild).focus()}
+dt.onclick=()=>ddOpen(dm.hidden);
+dt.onkeydown=e=>{if(e.key=='ArrowDown'||e.key=='ArrowUp'){ddOpen(true);e.preventDefault()}};
+dm.onclick=e=>{const b=e.target.closest('.op');if(!b)return;ddSet(b.dataset.v);ddOpen(false);dt.focus()};
+dm.onkeydown=e=>{const a=[...dm.children],i=a.indexOf(document.activeElement);if(e.key=='ArrowDown'){a[Math.min(a.length-1,i+1)].focus();e.preventDefault()}else if(e.key=='ArrowUp'){a[Math.max(0,i-1)].focus();e.preventDefault()}else if(e.key=='Escape'){ddOpen(false);dt.focus()}else if(e.key=='Tab')ddOpen(false)};
+document.addEventListener('click',e=>{if(!dm.hidden&&!e.target.closest('#dd'))ddOpen(false)});
+$('#cw').oninput=$('#ch').oninput=()=>ddSet('custom');
+/* colour guide modal and logo fallback */
+const li=$('.logo img'),mod=$('#mod');li.onerror=()=>{li.hidden=true};if(li.complete&&!li.naturalWidth)li.hidden=true;
+function ruleCard(k){const r=R[k],cs=harmony(S.base,k);return`<div class="gd"><b>${r[0]}</b><span class="gf">${r[2]}</span><p>${r[3]}</p><div class="gs" style="background:linear-gradient(90deg,${cs.join(',')})"></div><ul>${cs.map((c,i)=>`<li><i style="background:${c}"></i><span><b>${r[4][i][0]}</b>${c.toUpperCase()}<small>${r[4][i][1]}</small></span></li>`).join('')}</ul><button class="btn pri" data-use="${k}" style="margin-top:14px">Use ${r[0]}</button></div>`}
+function helpOpen(o){mod.hidden=!o;document.documentElement.style.overflow=o?'hidden':'';if(o){$('#mb').innerHTML=`<p>Pick one base colour and a design rule. The rule decides which other colours are mixed with it, and each colour has a job. The examples below use your current base colour.</p><div class="gd"><b>Which colour goes where</b><ul><li><i style="background:var(--primary)"></i><span><b>Main or Lead · about 60%</b><small>Backgrounds and big areas</small></span></li><li><i style="background:var(--primary-soft)"></i><span><b>Support · about 30%</b><small>Cards, shapes, second areas</small></span></li><li><i style="background:var(--ink)"></i><span><b>Accent or Contrast · about 10%</b><small>Buttons, links, small details</small></span></li></ul></div>`+G.map(([t,ks])=>`<div class="lbl">${t}</div>${ks.map(ruleCard).join('')}`).join('');$('#mx').focus()}else $('#help').focus()}
+$('#help').onclick=()=>helpOpen(true);$('#mx').onclick=()=>helpOpen(false);
+mod.addEventListener('click',e=>{if(e.target===mod)return helpOpen(false);const b=e.target.closest('[data-use]');if(b){S.mode='h';S.rule=b.dataset.use;ui();build();helpOpen(false);toast(R[S.rule][0]+' applied')}});
+document.addEventListener('keydown',e=>{if(e.key=='Escape'&&!mod.hidden)helpOpen(false)});
+ui();build();
+</script>
+</body>
+</html>
