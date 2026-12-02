@@ -554,8 +554,11 @@
   function renderStopDots() {
     const bar = $('#stop-bar');
     bar.innerHTML = '';
+    const qRow = $('#stop-quick-row');
+    if (qRow) qRow.innerHTML = '';
     state.stops.forEach((st, idx) => {
       const btn = document.createElement('button');
+      btn.type = 'button';
       btn.className = 'stop-dot';
       btn.setAttribute('aria-label', `Color stop ${idx + 1}`);
       btn.onpointerdown = e => {
@@ -570,7 +573,35 @@
         btn.onpointerup = () => { btn.onpointermove = null; pushHistory(true); };
         syncUI(false);
       };
+      btn.ondblclick = e => {
+        e.stopPropagation();
+        state.selectedStop = idx;
+        picker.open(btn, st.color, hex => {
+          st.color = hex;
+          state.name = `${styleMeta.name} Custom`;
+          state.selectedId = '';
+          syncUI(true);
+        });
+      };
       bar.appendChild(btn);
+
+      if (qRow) {
+        const chip = document.createElement('button');
+        chip.type = 'button';
+        chip.className = 'stop-sw-chip';
+        chip.setAttribute('aria-label', `Edit color stop ${idx + 1}`);
+        chip.onclick = () => {
+          state.selectedStop = idx;
+          syncUI(false);
+          picker.open(chip, st.color, hex => {
+            st.color = hex;
+            state.name = `${styleMeta.name} Custom`;
+            state.selectedId = '';
+            syncUI(true);
+          });
+        };
+        qRow.appendChild(chip);
+      }
     });
   }
 
@@ -611,6 +642,70 @@
     hl.style.width = `${len}px`; hl.style.transform = `rotate(${deg}deg)`;
   }
 
+  // Custom Neumorphic Controls (Picker, Dropdowns, Toggles, Sliders)
+  const picker = NeuUI.createColorPicker();
+  $('#sel-sw-btn').onclick = () => {
+    const cur = state.stops[state.selectedStop] || state.stops[0];
+    picker.open($('#sel-sw-btn'), cur.color, hex => {
+      state.stops[state.selectedStop].color = hex;
+      state.name = `${styleMeta.name} Custom`;
+      state.selectedId = '';
+      syncUI(true);
+    });
+  };
+
+  const ddSize = NeuUI.createDropdown($('#dd-size'), SIZES, state.size, v => {
+    state.size = v;
+    $('#custom-size-row').hidden = v !== 'custom';
+    syncUI(false);
+  }, 'Export dimensions');
+  const ddDur = NeuUI.createDropdown($('#dd-dur'), [['2','Loop: 2s'],['4','Loop: 4s'],['6','Loop: 6s'],['10','Loop: 10s']], String(state.params.duration ?? 4), v => {
+    state.params.duration = Number(v);
+    syncUI(true);
+  }, 'Video or GIF loop duration');
+  const ddFps = NeuUI.createDropdown($('#dd-fps'), [['24','24 FPS'],['30','30 FPS'],['60','60 FPS']], String(state.params.fps ?? 30), v => {
+    state.params.fps = Number(v);
+    syncUI(true);
+  }, 'Video FPS');
+  const ddMode = EXTRA_MODES[slug] ? NeuUI.createDropdown($('#dd-mode'), EXTRA_MODES[slug].options, state.params.mode || EXTRA_MODES[slug].options[0][0], v => {
+    state.params.mode = v;
+    syncUI(true);
+  }, EXTRA_MODES[slug].label) : null;
+
+  const tglSeamless = NeuUI.createToggle($('#tgl-seamless-host'), 'Seamless Loop', state.params.seamlessLoop !== false, v => {
+    state.params.seamlessLoop = v;
+    syncUI(true);
+  });
+  const tglDither = NeuUI.createToggle($('#tgl-dither-host'), 'Ordered Dither', state.params.dither !== false, v => {
+    state.params.dither = v;
+    syncUI(true);
+  });
+
+  const SLIDER_DEFS = [
+    ['bias', 'Ramp Bias', -0.45, 0.45, 0.02, ''],
+    ['sharpness', 'Sharpness', 0.4, 2.8, 0.05, ''],
+    ['seed', 'Seed', 0, 999, 1, ''],
+    ['speed', 'Speed', 0, 3, 0.05, ''],
+    ['scale', 'Scale', 0.3, 2.6, 0.05, ''],
+    ['intensity', 'Glow / Intensity', 0.3, 2.0, 0.05, ''],
+    ['warp', 'Warp / Distortion', 0, 2.0, 0.05, ''],
+    ['grain', 'Film Grain', 0, 0.6, 0.02, ''],
+    ['angle', 'Angle', 0, 360, 1, '°'],
+    ['density', 'Detail / Density', 0.4, 2.4, 0.05, ''],
+    ['exposure', 'Exposure', 0.5, 1.6, 0.05, ''],
+    ['vignette', 'Vignette', 0, 0.9, 0.05, '']
+  ];
+  const sliders = {};
+  SLIDER_DEFS.forEach(([k, label, min, max, step, suffix]) => {
+    const host = $(`#sl-host-${k}`);
+    if (!host) return;
+    sliders[k] = NeuUI.createSlider(host, {
+      label, min, max, step, suffix, value: state.params[k],
+      onInput: val => { state.params[k] = val; syncUI(false); },
+      onCommit: () => pushHistory(true)
+    });
+  });
+
   // Mount live canvas renderer
   const stageCanvas = $('#stage-canvas');
   const live = WonderEngine.mount(stageCanvas, () => state);
@@ -633,27 +728,27 @@
       d.dataset.pos = `${st.pos}%`;
       d.classList.toggle('sel', idx === state.selectedStop);
     });
+    $$('#stop-quick-row .stop-sw-chip').forEach((chip, idx) => {
+      const st = state.stops[idx];
+      if (!st) return;
+      chip.style.background = st.color;
+      chip.title = `Stop ${idx + 1} (${st.pos}%) · Click to pick color`;
+      chip.classList.toggle('sel', idx === state.selectedStop);
+    });
 
     const curStop = state.stops[state.selectedStop] || state.stops[0];
-    $('#sel-sw').style.background = curStop.color;
-    $('#sel-ci').value = curStop.color;
+    $('#sel-sw-btn').style.background = curStop.color;
     if (document.activeElement !== $('#sel-hi')) $('#sel-hi').value = curStop.color.toUpperCase();
     $('#btn-add-stop').disabled = state.stops.length >= 8;
     $('#btn-rm-stop').disabled = state.stops.length <= 2;
 
-    ['seed', 'speed', 'scale', 'intensity', 'warp', 'grain', 'angle', 'density', 'exposure', 'vignette', 'bias', 'sharpness'].forEach(k => {
-      const sl = $(`#sl-${k}`);
-      const vl = $(`#val-${k}`);
-      if (sl) sl.value = state.params[k];
-      if (vl) vl.textContent = k === 'angle' ? `${state.params[k]}°` : state.params[k];
-    });
-
-    if ($('#extra-mode') && state.params.mode) $('#extra-mode').value = state.params.mode;
+    Object.entries(sliders).forEach(([k, sl]) => sl.setValue(state.params[k]));
+    if (ddMode && state.params.mode) ddMode.setValue(state.params.mode);
     $$('[data-blend]').forEach(b => b.classList.toggle('active', b.dataset.blend === (state.params.blend || 'oklab')));
-    $('#opt-dur').value = String(state.params.duration ?? 4);
-    $('#opt-fps').value = String(state.params.fps ?? 30);
-    $('#opt-seamless').checked = state.params.seamlessLoop !== false;
-    $('#opt-dither').checked = state.params.dither !== false;
+    ddDur.setValue(String(state.params.duration ?? 4));
+    ddFps.setValue(String(state.params.fps ?? 30));
+    tglSeamless.setChecked(state.params.seamlessLoop !== false);
+    tglDither.setChecked(state.params.dither !== false);
 
     document.documentElement.style.setProperty('--amb-1', `${state.colors[1] || state.colors[0]}33`);
     document.documentElement.style.setProperty('--amb-2', `${state.colors[state.colors.length - 1]}2b`);
@@ -736,26 +831,11 @@
     else frame.requestFullscreen?.().catch(() => {});
   };
 
-  // Size & Video Options
-  $('#size-select').onchange = e => {
-    state.size = e.target.value;
-    $('#custom-size-row').hidden = state.size !== 'custom';
-    syncUI(false);
-  };
+  // Custom Size Numeric Inputs
   $('#cust-w').oninput = e => { state.customW = e.target.value; syncUI(false); };
   $('#cust-h').oninput = e => { state.customH = e.target.value; syncUI(false); };
-  $('#opt-dur').onchange = e => { state.params.duration = Number(e.target.value); syncUI(true); };
-  $('#opt-fps').onchange = e => { state.params.fps = Number(e.target.value); syncUI(true); };
-  $('#opt-seamless').onchange = e => { state.params.seamlessLoop = e.target.checked; syncUI(true); };
-  $('#opt-dither').onchange = e => { state.params.dither = e.target.checked; syncUI(true); };
 
-  // Selected Stop Color & Add/Remove/Reverse
-  $('#sel-ci').oninput = e => {
-    state.stops[state.selectedStop].color = e.target.value.toLowerCase();
-    state.name = `${styleMeta.name} Custom`;
-    state.selectedId = '';
-    syncUI(true);
-  };
+  // Selected Stop Hex Input & Add/Remove/Reverse
   $('#sel-hi').oninput = e => {
     let v = e.target.value.trim();
     if (/^[0-9a-fA-F]{6}$/.test(v)) v = '#' + v;
@@ -844,17 +924,6 @@
     e.target.value = '';
   };
 
-  // Parameter Sliders
-  ['seed', 'speed', 'scale', 'intensity', 'warp', 'grain', 'angle', 'density', 'exposure', 'vignette', 'bias', 'sharpness'].forEach(k => {
-    const sl = $(`#sl-${k}`);
-    if (!sl) return;
-    sl.oninput = e => { state.params[k] = Number(e.target.value); syncUI(false); };
-    sl.onchange = () => pushHistory(true);
-  });
-  if ($('#extra-mode')) {
-    $('#extra-mode').onchange = e => { state.params.mode = e.target.value; syncUI(true); };
-  }
-
   // Undo / Redo / Randomize / Reset
   $('#btn-undo').onclick = undo;
   $('#btn-redo').onclick = redo;
@@ -912,8 +981,8 @@
       if (data.size && data.size.width && data.size.height) {
         const key = `${data.size.width}x${data.size.height}`;
         const opt = SIZES.find(s => s[0] === key);
-        if (opt) { state.size = key; $('#size-select').value = key; $('#custom-size-row').hidden = true; }
-        else { state.size = 'custom'; state.customW = data.size.width; state.customH = data.size.height; $('#size-select').value = 'custom'; $('#cust-w').value = data.size.width; $('#cust-h').value = data.size.height; $('#custom-size-row').hidden = false; }
+        if (opt) { state.size = key; ddSize.setValue(key); $('#custom-size-row').hidden = true; }
+        else { state.size = 'custom'; state.customW = data.size.width; state.customH = data.size.height; ddSize.setValue('custom'); $('#cust-w').value = data.size.width; $('#cust-h').value = data.size.height; $('#custom-size-row').hidden = false; }
       }
       state.selectedStop = 0;
       state.selectedId = '';

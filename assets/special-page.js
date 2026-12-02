@@ -185,8 +185,8 @@
           <div class="export-opts">
             <div id="dd-dur" style="min-width:120px"></div>
             <div id="dd-fps" style="min-width:115px"></div>
-            <label class="neu-chk"><input type="checkbox" id="opt-seamless" checked>Seamless Loop</label>
-            <label class="neu-chk"><input type="checkbox" id="opt-dither" checked>Ordered Dither</label>
+            <div id="tgl-seamless-host"></div>
+            <div id="tgl-dither-host"></div>
           </div>
 
           <div class="dl-grid">
@@ -217,6 +217,7 @@
 
           <div class="stop-bar-wrap">
             <div class="stop-bar" id="stop-bar" title="Click bar to add stop; drag dots to move"></div>
+            <div class="stop-quick-row" id="stop-quick-row" aria-label="Color stops quick swatches"></div>
             <div class="stop-toolbar">
               <div class="color-pill" style="flex:1;min-width:140px">
                 <button type="button" class="color-swatch" id="sel-sw-btn" aria-label="Open custom neumorphic colour picker"></button>
@@ -234,9 +235,9 @@
             `).join('')}
           </div>
 
-          <div class="slider-grid" style="margin-top:12px">
-            <div class="slider-item"><label>Ramp Bias <b id="val-bias">${state.params.bias}</b></label><input class="neu-range" type="range" id="sl-bias" min="-0.45" max="0.45" step="0.02" value="${state.params.bias}"></div>
-            <div class="slider-item"><label>Sharpness <b id="val-sharpness">${state.params.sharpness}</b></label><input class="neu-range" type="range" id="sl-sharpness" min="0.4" max="2.8" step="0.05" value="${state.params.sharpness}"></div>
+          <div class="slider-grid" style="margin-top:14px">
+            <div id="sl-host-bias"></div>
+            <div id="sl-host-sharpness"></div>
           </div>
         </div>
 
@@ -249,16 +250,16 @@
         <div class="ctrl-group">
           <div class="section-lbl">${styleMeta.name} Parameters <button class="neu-btn sm" id="btn-reset">Reset</button></div>
           <div class="slider-grid">
-            <div class="slider-item"><label>Seed <b id="val-seed">${state.params.seed}</b></label><input class="neu-range" type="range" id="sl-seed" min="0" max="999" step="1" value="${state.params.seed}"></div>
-            <div class="slider-item"><label>Speed <b id="val-speed">${state.params.speed}</b></label><input class="neu-range" type="range" id="sl-speed" min="0" max="3" step="0.05" value="${state.params.speed}"></div>
-            <div class="slider-item"><label>Scale <b id="val-scale">${state.params.scale}</b></label><input class="neu-range" type="range" id="sl-scale" min="0.3" max="2.5" step="0.05" value="${state.params.scale}"></div>
-            <div class="slider-item"><label>Intensity <b id="val-intensity">${state.params.intensity}</b></label><input class="neu-range" type="range" id="sl-intensity" min="0.3" max="2.0" step="0.05" value="${state.params.intensity}"></div>
-            <div class="slider-item"><label>Warp / Flow <b id="val-warp">${state.params.warp}</b></label><input class="neu-range" type="range" id="sl-warp" min="0" max="2.0" step="0.05" value="${state.params.warp}"></div>
-            <div class="slider-item"><label>Grain <b id="val-grain">${state.params.grain}</b></label><input class="neu-range" type="range" id="sl-grain" min="0" max="0.6" step="0.02" value="${state.params.grain}"></div>
-            <div class="slider-item"><label>Angle <b id="val-angle">${state.params.angle}°</b></label><input class="neu-range" type="range" id="sl-angle" min="0" max="360" step="1" value="${state.params.angle}"></div>
-            <div class="slider-item"><label>${styleMeta.paramLabel || 'Detail'} <b id="val-detail">${state.params.detail}</b></label><input class="neu-range" type="range" id="sl-detail" min="0.4" max="2.2" step="0.05" value="${state.params.detail}"></div>
-            <div class="slider-item"><label>Exposure <b id="val-exposure">${state.params.exposure}</b></label><input class="neu-range" type="range" id="sl-exposure" min="0.5" max="1.6" step="0.05" value="${state.params.exposure}"></div>
-            <div class="slider-item"><label>Vignette <b id="val-vignette">${state.params.vignette}</b></label><input class="neu-range" type="range" id="sl-vignette" min="0" max="0.9" step="0.05" value="${state.params.vignette}"></div>
+            <div id="sl-host-seed"></div>
+            <div id="sl-host-speed"></div>
+            <div id="sl-host-scale"></div>
+            <div id="sl-host-intensity"></div>
+            <div id="sl-host-warp"></div>
+            <div id="sl-host-grain"></div>
+            <div id="sl-host-angle"></div>
+            <div id="sl-host-detail"></div>
+            <div id="sl-host-exposure"></div>
+            <div id="sl-host-vignette"></div>
           </div>
         </div>
 
@@ -381,6 +382,38 @@
     state.params.mode = v; syncUI(true);
   }, `${styleMeta.name} mode`) : null;
 
+  const tglSeamless = NeuUI.createToggle($('#tgl-seamless-host'), 'Seamless Loop', state.params.seamlessLoop !== false, v => {
+    state.params.seamlessLoop = v; syncUI(true);
+  });
+  const tglDither = NeuUI.createToggle($('#tgl-dither-host'), 'Ordered Dither', state.params.dither !== false, v => {
+    state.params.dither = v; syncUI(true);
+  });
+
+  const SLIDER_DEFS = [
+    ['bias', 'Ramp Bias', -0.45, 0.45, 0.02, ''],
+    ['sharpness', 'Sharpness', 0.4, 2.8, 0.05, ''],
+    ['seed', 'Seed', 0, 999, 1, ''],
+    ['speed', 'Speed', 0, 3, 0.05, ''],
+    ['scale', 'Scale', 0.3, 2.5, 0.05, ''],
+    ['intensity', 'Intensity', 0.3, 2.0, 0.05, ''],
+    ['warp', 'Warp / Flow', 0, 2.0, 0.05, ''],
+    ['grain', 'Grain', 0, 0.6, 0.02, ''],
+    ['angle', 'Angle', 0, 360, 1, '°'],
+    ['detail', styleMeta.paramLabel || 'Detail', 0.4, 2.2, 0.05, ''],
+    ['exposure', 'Exposure', 0.5, 1.6, 0.05, ''],
+    ['vignette', 'Vignette', 0, 0.9, 0.05, '']
+  ];
+  const sliders = {};
+  SLIDER_DEFS.forEach(([k, label, min, max, step, suffix]) => {
+    const host = $(`#sl-host-${k}`);
+    if (!host) return;
+    sliders[k] = NeuUI.createSlider(host, {
+      label, min, max, step, suffix, value: state.params[k],
+      onInput: val => { state.params[k] = val; syncUI(false); },
+      onCommit: () => pushHist(true)
+    });
+  });
+
   function hexLum(hex) {
     const rgb = [1, 3, 5].map(i => { const v = parseInt(hex.slice(i, i + 2), 16) / 255; return v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4; });
     return 0.2126 * rgb[0] + 0.7152 * rgb[1] + 0.0722 * rgb[2];
@@ -421,8 +454,10 @@
 
   function renderStopDots() {
     const bar = $('#stop-bar'); bar.innerHTML = '';
+    const qRow = $('#stop-quick-row'); if (qRow) qRow.innerHTML = '';
     state.stops.forEach((st, idx) => {
       const btn = document.createElement('button');
+      btn.type = 'button';
       btn.className = 'stop-dot';
       btn.setAttribute('aria-label', `Stop ${idx + 1}`);
       btn.onpointerdown = e => {
@@ -437,6 +472,19 @@
         picker.open(btn, st.color, hex => { st.color = hex; syncUI(true); });
       };
       bar.appendChild(btn);
+
+      if (qRow) {
+        const chip = document.createElement('button');
+        chip.type = 'button';
+        chip.className = 'stop-sw-chip';
+        chip.setAttribute('aria-label', `Edit color stop ${idx + 1}`);
+        chip.onclick = () => {
+          state.selectedStop = idx;
+          syncUI(false);
+          picker.open(chip, st.color, hex => { st.color = hex; syncUI(true); });
+        };
+        qRow.appendChild(chip);
+      }
     });
   }
 
@@ -481,19 +529,25 @@
       d.style.left = `${st.pos}%`; d.style.background = st.color; d.dataset.pos = `${st.pos}%`;
       d.classList.toggle('sel', idx === state.selectedStop);
     });
+    $$('#stop-quick-row .stop-sw-chip').forEach((chip, idx) => {
+      const st = state.stops[idx]; if (!st) return;
+      chip.style.background = st.color;
+      chip.title = `Stop ${idx + 1} (${st.pos}%) · Click to pick color`;
+      chip.classList.toggle('sel', idx === state.selectedStop);
+    });
     const cur = state.stops[state.selectedStop] || state.stops[0];
     $('#sel-sw-btn').style.background = cur.color;
     if (document.activeElement !== $('#sel-hi')) $('#sel-hi').value = cur.color.toUpperCase();
     $('#btn-add-stop').disabled = state.stops.length >= 8;
     $('#btn-rm-stop').disabled = state.stops.length <= 2;
 
-    ['seed','speed','scale','intensity','warp','grain','angle','detail','exposure','vignette','bias','sharpness'].forEach(k => {
-      const sl = $(`#sl-${k}`), vl = $(`#val-${k}`);
-      if (sl) sl.value = state.params[k];
-      if (vl) vl.textContent = k === 'angle' ? `${state.params[k]}°` : state.params[k];
-    });
+    Object.entries(sliders).forEach(([k, sl]) => sl.setValue(state.params[k]));
     $$('[data-blend]').forEach(b => b.classList.toggle('active', b.dataset.blend === (state.params.blend || 'oklab')));
     if (ddMode && state.params.mode) ddMode.setValue(state.params.mode);
+    ddDur.setValue(String(state.params.duration ?? 4));
+    ddFps.setValue(String(state.params.fps ?? 30));
+    tglSeamless.setChecked(state.params.seamlessLoop !== false);
+    tglDither.setChecked(state.params.dither !== false);
     document.documentElement.style.setProperty('--amb-1', `${state.colors[1] || state.colors[0]}33`);
     document.documentElement.style.setProperty('--amb-2', `${state.colors[state.colors.length - 1]}2b`);
     $('#code-preview').textContent = buildCode(state.codeTab);
@@ -524,8 +578,6 @@
   $('#btn-fullscreen').onclick = () => document.fullscreenElement ? document.exitFullscreen() : frame.requestFullscreen?.().catch(() => {});
   $('#cust-w').oninput = e => { state.customW = e.target.value; syncUI(false); };
   $('#cust-h').oninput = e => { state.customH = e.target.value; syncUI(false); };
-  $('#opt-seamless').onchange = e => { state.params.seamlessLoop = e.target.checked; syncUI(true); };
-  $('#opt-dither').onchange = e => { state.params.dither = e.target.checked; syncUI(true); };
 
   $('#sel-hi').oninput = e => {
     let v = e.target.value.trim(); if (/^[0-9a-fA-F]{6}$/.test(v)) v = '#' + v;
@@ -560,12 +612,6 @@
     };
     im.src = URL.createObjectURL(f); e.target.value = '';
   };
-
-  ['seed','speed','scale','intensity','warp','grain','angle','detail','exposure','vignette','bias','sharpness'].forEach(k => {
-    const sl = $(`#sl-${k}`); if (!sl) return;
-    sl.oninput = e => { state.params[k] = Number(e.target.value); syncUI(false); };
-    sl.onchange = () => pushHist(true);
-  });
 
   $('#btn-undo').onclick = undo; $('#btn-redo').onclick = redo;
   $('#btn-shuffle').onclick = () => {
