@@ -1673,7 +1673,8 @@ window.WonderEngine = (() => {
 precision highp float;
 uniform vec2 R, U_CENTER;
 uniform float T, S, U_SCALE, U_INT, U_WARP, U_GRAIN, U_ANG, U_DENS, U_EXP, U_VIG, U_BIAS, U_SHARP, U_DITHER;
-uniform int U_BLEND;
+uniform float U_CA, U_HALATION, U_TILE;
+uniform int U_BLEND, U_SUBSTRATE, U_TOP_PASS;
 uniform vec3 U_COLS[8];
 uniform float U_POS[8];
 
@@ -1683,6 +1684,16 @@ float hash(vec2 p) {
 float noise(vec2 p) {
   vec2 i = floor(p), f = fract(p);
   f = f * f * (3.0 - 2.0 * f);
+  if (U_TILE > 0.5) {
+    float per = 6.0 * max(1.0, floor(U_SCALE * 2.0 + 0.5));
+    vec2 i0 = mod(i, per);
+    vec2 i1 = mod(i + vec2(1.0), per);
+    return mix(
+      mix(hash(i0), hash(vec2(i1.x, i0.y)), f.x),
+      mix(hash(vec2(i0.x, i1.y)), hash(i1), f.x),
+      f.y
+    );
+  }
   return mix(
     mix(hash(i), hash(i + vec2(1.0, 0.0)), f.x),
     mix(hash(i + vec2(0.0, 1.0)), hash(i + vec2(1.0, 1.0)), f.x),
@@ -1691,13 +1702,22 @@ float noise(vec2 p) {
 }
 float fbm(vec2 p) {
   float v = 0.0, a = 0.5;
-  mat2 rot = mat2(0.8, 0.6, -0.6, 0.8);
+  // ~37 deg irrational octave rotation to break Perlin grid axes
+  mat2 rot = mat2(0.7986, 0.6018, -0.6018, 0.7986);
   for (int i = 0; i < 5; i++) {
     v += a * noise(p);
-    p = rot * p * 2.02 + vec2(7.3, 4.1);
+    p = rot * p * 2.03 + vec2(7.3, 4.1);
     a *= 0.5;
   }
   return v;
+}
+vec2 curl(vec2 p, float t) {
+  float e = 0.04;
+  float n1 = fbm(p + vec2(0.0, e) + t * 0.07);
+  float n2 = fbm(p - vec2(0.0, e) + t * 0.07);
+  float n3 = fbm(p + vec2(e, 0.0) - t * 0.06);
+  float n4 = fbm(p - vec2(e, 0.0) - t * 0.06);
+  return vec2(n1 - n2, -(n3 - n4)) / (2.0 * e);
 }
 vec2 rot2(vec2 p, float a) {
   float c = cos(a), s = sin(a);
@@ -1713,6 +1733,13 @@ vec3 calcNormal(vec2 w, float t) {
     heightFn(w - e.yx, t) - heightFn(w + e.yx, t),
     0.18 / max(U_WARP, 0.25)
   ));
+}
+float roughSpec(vec3 N, vec3 L, vec2 q, float basePow) {
+  float rMap = noise(q * 8.5 + 3.1);
+  float pwr = mix(basePow * 0.35, basePow * 1.45, rMap);
+  float spec = pow(max(dot(reflect(-L, N), vec3(0.0, 0.0, 1.0)), 0.0), pwr);
+  float wrap = max(0.0, (dot(N, L) + 0.35) / 1.35);
+  return wrap * 0.58 + spec * mix(0.28, 0.78, rMap);
 }
 
 float cbrtApprox(float x) {
@@ -1810,11 +1837,24 @@ float bayer4(vec2 xy) {
 
 void main() {
   vec2 rawU = gl_FragCoord.xy / R;
+  if (U_TOP_PASS == 1) {
+    float rib = fract(rawU.x * 38.0 * U_DENS);
+    rawU.x += (rib - 0.5) * 0.018;
+  } else if (U_TOP_PASS == 2) {
+    vec2 dc = rawU - 0.5;
+    rawU = 0.5 + dc * (1.0 + 0.08 * dot(dc, dc));
+  } else if (U_TOP_PASS == 3) {
+    float w1 = sin(length(rawU - U_CENTER) * 32.0 * U_DENS - T * 2.2);
+    rawU += normalize(rawU - U_CENTER + 0.0001) * w1 * 0.009;
+  } else if (U_TOP_PASS == 4) {
+    rawU += (vec2(noise(rawU * 26.0), noise(rawU * 26.0 + 9.2)) - 0.5) * 0.014;
+  }
   vec2 u = clamp(rawU - (U_CENTER - 0.5) * 0.65, 0.0, 1.0);
-  vec2 p = (gl_FragCoord.xy - U_CENTER * R) / R.y;
+  vec2 p = (rawU * R - U_CENTER * R) / R.y;
+  if (U_TILE > 0.5) p = mod(rawU, 1.0) - 0.5;
   vec2 rp = rot2(p, U_ANG);
   vec2 seedOff = vec2(mod(S * 0.73, 37.0), mod(S * 0.37, 29.0));
-  vec2 q = rp * U_SCALE + seedOff;
+  vec2 q = rp * U_SCALE + (U_TILE > 0.5 ? vec2(0.0) : seedOff);
   float t = T;
   float v = 0.0;
   vec3 col = vec3(0.0);
@@ -1824,12 +1864,66 @@ void main() {
 
   const FS_TAIL = `
   if (!customCol) col = pal(v);
+  // Radial Chromatic Aberration
+  if (U_CA > 0.001) {
+    float rDist = length(rawU - U_CENTER);
+    float caShift = U_CA * 0.045 * rDist;
+    if (!customCol) {
+      col.r = pal(clamp(v + caShift, 0.0, 1.0)).r;
+      col.b = pal(clamp(v - caShift, 0.0, 1.0)).b;
+    } else {
+      col.r = clamp(col.r + caShift * 0.55, 0.0, 1.0);
+      col.b = clamp(col.b - caShift * 0.35, 0.0, 1.0);
+    }
+  }
   col *= U_EXP;
+  // Warm Highlight Halation + ACES roll-off
+  float lumPre = dot(col, vec3(0.2126, 0.7152, 0.0722));
+  if (U_HALATION > 0.001) {
+    float hal = smoothstep(0.55, 1.15, lumPre) * U_HALATION * 0.38;
+    col += vec3(1.0, 0.78, 0.56) * hal;
+  }
   col = mix(col, acesFilm(col * 1.18), 0.42);
-  float vig = 1.0 - U_VIG * 0.65 * dot(rawU - U_CENTER, rawU - U_CENTER) * 2.2;
-  col *= clamp(vig, 0.2, 1.0);
+  float hiDesat = smoothstep(0.75, 1.05, dot(col, vec3(0.299, 0.587, 0.114)));
+  col = mix(col, vec3(1.0, 0.98, 0.94), hiDesat * 0.16);
+  // Realistic shadow/highlight grading (cool shadow tint instead of flat black)
+  float vig = clamp(1.0 - U_VIG * 0.62 * dot(rawU - U_CENTER, rawU - U_CENTER) * 2.1, 0.22, 1.0);
+  vec3 shadowTint = mix(vec3(0.88, 0.93, 1.06), vec3(1.0), vig);
+  col *= vig * shadowTint;
+  // 2-Layer Optical Top Pass finish
+  if (U_TOP_PASS == 1) {
+    float ribSpec = pow(abs(sin(rawU.x * 38.0 * U_DENS * 3.14159)), 10.0);
+    col += vec3(0.18) * ribSpec;
+  } else if (U_TOP_PASS == 2) {
+    float scan = 0.86 + 0.14 * sin(gl_FragCoord.y * 1.6 + T * 4.0);
+    float grille = 0.92 + 0.08 * sin(gl_FragCoord.x * 2.1);
+    col *= scan * grille;
+  } else if (U_TOP_PASS == 3) {
+    float caus = pow(max(0.0, sin(length(rawU - U_CENTER) * 32.0 * U_DENS - T * 2.2)), 8.0);
+    col += U_COLS[7] * caus * 0.14;
+  } else if (U_TOP_PASS == 4) {
+    col = mix(col, vec3(0.84, 0.89, 0.94), 0.14);
+  }
+  // Physical Substrate Overlays
+  if (U_SUBSTRATE == 1) {
+    float fib = (noise(gl_FragCoord.xy * 0.35) * 0.6 + noise(gl_FragCoord.xy * 1.1) * 0.4) - 0.5;
+    col += fib * 0.055;
+  } else if (U_SUBSTRATE == 2) {
+    float speck = step(0.9965, hash(floor(gl_FragCoord.xy * 0.5) + floor(T * 4.0)));
+    float scratch = step(0.994, hash(vec2(floor(gl_FragCoord.x * 0.25), floor(T * 3.0)))) * 0.12;
+    col += speck * 0.22 + scratch;
+  } else if (U_SUBSTRATE == 3) {
+    float frost = (noise(gl_FragCoord.xy * 0.6) - 0.5) * 0.08;
+    col = mix(col, col + frost, 0.7);
+  } else if (U_SUBSTRATE == 4) {
+    float brush = (noise(vec2(gl_FragCoord.x * 0.08, gl_FragCoord.y * 1.4)) - 0.5) * 0.065;
+    col += brush;
+  }
+  // Luminance-aware 35mm film grain (strongest in midtones)
+  float lum = dot(col, vec3(0.2126, 0.7152, 0.0722));
+  float grainMask = 0.28 + 3.2 * lum * (1.0 - lum);
   float dith = U_DITHER > 0.5 ? (bayer4(gl_FragCoord.xy) - 0.5) * (3.0 / 255.0) : 0.0;
-  float grain = (hash(gl_FragCoord.xy + fract(t) * 31.0) - 0.5) * (0.018 + U_GRAIN * 0.24);
+  float grain = (hash(gl_FragCoord.xy + fract(t) * 31.0) - 0.5) * (0.014 + U_GRAIN * 0.24) * grainMask;
   gl_FragColor = vec4(clamp(col + dith + grain, 0.0, 1.0), 1.0);
 }
 `;
@@ -1877,10 +1971,9 @@ void main() {
       v = clamp((u.y * 0.55 + sheen * 0.65) * U_INT, 0.0, 1.0);
     `,
     'aurorix': `
-      vec3 N = calcNormal(q * 0.78, t);
-      float diff = max(dot(N, L), 0.0);
-      float spec = pow(max(dot(reflect(-L, N), vec3(0.0, 0.0, 1.0)), 0.0), 32.0);
-      v = clamp(diff * 0.75 + spec * 0.75 * U_INT, 0.0, 1.0);
+      vec2 cw = q * 0.78 + curl(q * 0.85, t) * (0.22 * U_WARP);
+      vec3 N = calcNormal(cw, t);
+      v = clamp(roughSpec(N, L, cw, 32.0) * 1.12 * U_INT, 0.0, 1.0);
     `,
     'etherial': `
       vec3 N = calcNormal(q * 0.8, t);
@@ -1898,7 +1991,8 @@ void main() {
       customCol = true;
     `,
     'flow-mesh': `
-      v = fbm(vec2(q.x + fbm(q * 1.5 + t * 0.15) * U_WARP, q.y + t * 0.1)) * 1.1 + u.x * 0.25 - 0.1;
+      vec2 cw = q + curl(q * 1.2, t) * (0.42 * U_WARP);
+      v = fbm(cw + t * 0.08) * 1.1 + u.x * 0.25 - 0.1;
       v = clamp(v * U_INT, 0.0, 1.0);
     `,
     'flora': `
@@ -2007,7 +2101,8 @@ void main() {
     `,
     'smoke': `
       vec2 w = q * 1.85;
-      v = fbm(w + fbm(w + fbm(w + t * 0.12) * U_WARP) * U_WARP) * 1.35 - 0.15;
+      w += curl(w * 0.9, t) * (0.38 * U_WARP);
+      v = fbm(w + fbm(w + t * 0.12) * 0.65 * U_WARP) * 1.32 - 0.14;
       v = clamp(v * U_INT, 0.0, 1.0);
     `,
     'smudge': `
@@ -2031,8 +2126,8 @@ void main() {
     `,
     'mesh-gradient': `
       vec2 w1 = q * 0.85;
-      w1 += vec2(noise(w1 * 1.4 + t * 0.14), noise(w1 * 1.4 - t * 0.12 + 3.7)) * (1.45 * U_WARP);
-      vec2 w2 = w1 + vec2(noise(w1 * 2.2 - t * 0.1), noise(w1 * 2.2 + t * 0.11 + 6.1)) * (0.75 * U_WARP);
+      w1 += curl(w1 * 0.95, t) * (0.55 * U_WARP);
+      vec2 w2 = w1 + vec2(noise(w1 * 2.2 - t * 0.1), noise(w1 * 2.2 + t * 0.11 + 6.1)) * (0.65 * U_WARP);
       float folds = smoothstep(0.12, 0.88, fbm(w2 * 1.15 + t * 0.08));
       vec2 p1 = vec2(-0.38, -0.28) + 0.18 * vec2(sin(t * 0.28 + S), cos(t * 0.24));
       vec2 p2 = vec2(0.42, -0.22) + 0.18 * vec2(cos(t * 0.25), sin(t * 0.3 + S));
@@ -2121,10 +2216,8 @@ void main() {
     `,
     'midnight-silk': `
       vec3 N = calcNormal(q * 0.72, t);
-      float l = dot(N, L);
-      float spec = pow(max(dot(reflect(-L, N), vec3(0.0, 0.0, 1.0)), 0.0), 26.0);
       float fog = fbm(q * 1.6 - t * 0.08) * 0.32 * U_WARP;
-      v = clamp((l * 0.75 + spec * 0.6 + fog) * U_INT, 0.0, 1.0);
+      v = clamp((roughSpec(N, L, q, 26.0) * 1.05 + fog) * U_INT, 0.0, 1.0);
     `,
     'sky-prism': `
       float band = exp(-pow((rp.x * 0.7 + rp.y * 0.7 - 0.05) * 4.2, 2.0));
@@ -2153,9 +2246,8 @@ void main() {
     `,
     'mercury': `
       vec3 N = calcNormal(q * 0.78, t);
-      float spec = pow(max(dot(reflect(-L, N), vec3(0.0, 0.0, 1.0)), 0.0), 22.0);
       float env = 0.5 + 0.5 * sin(N.x * 7.5 + N.y * 5.2 + 1.8);
-      v = clamp(pow(env, 1.3) * U_INT + spec * 0.45, 0.0, 1.0);
+      v = clamp(pow(env, 1.3) * 0.68 * U_INT + roughSpec(N, L, q, 28.0) * 0.55, 0.0, 1.0);
     `
   };
 
@@ -2251,7 +2343,7 @@ void main() {
       gl.linkProgram(prog);
       const loc = gl.getAttribLocation(prog, 'a_pos');
       const U = {};
-      ['R', 'U_CENTER', 'T', 'S', 'U_COLS[0]', 'U_POS[0]', 'U_SCALE', 'U_INT', 'U_WARP', 'U_GRAIN', 'U_ANG', 'U_DENS', 'U_EXP', 'U_VIG', 'U_BIAS', 'U_SHARP', 'U_DITHER', 'U_BLEND']
+      ['R', 'U_CENTER', 'T', 'S', 'U_COLS[0]', 'U_POS[0]', 'U_SCALE', 'U_INT', 'U_WARP', 'U_GRAIN', 'U_ANG', 'U_DENS', 'U_EXP', 'U_VIG', 'U_BIAS', 'U_SHARP', 'U_DITHER', 'U_BLEND', 'U_CA', 'U_HALATION', 'U_TILE', 'U_SUBSTRATE', 'U_TOP_PASS']
         .forEach(n => { U[n] = gl.getUniformLocation(prog, n); });
       const entry = { prog, loc, U };
       progs.set(slug, entry);
@@ -2259,6 +2351,8 @@ void main() {
     }
 
     const BLEND_MAP = { oklab: 0, oklch: 1, linear: 2, srgb: 3 };
+    const SUB_MAP = { none: 0, paper: 1, dust: 2, frost: 3, brushed: 4 };
+    const TOP_MAP = { none: 0, fluted: 1, crt: 2, ripples: 3, foggy: 4 };
     return (state, t) => {
       const { prog, loc, U } = getProg(state.style);
       const p = state.params || {};
@@ -2284,6 +2378,11 @@ void main() {
       gl.uniform1fv(U['U_POS[0]'], flatPos);
       gl.uniform1f(U.U_SCALE, Number(p.scale ?? 1.0));
       gl.uniform1f(U.U_INT, Number(p.intensity ?? 1.15));
+      gl.uniform1f(U.U_CA, Number(p.aberration ?? 0.25));
+      gl.uniform1f(U.U_HALATION, Number(p.halation ?? 0.35));
+      gl.uniform1f(U.U_TILE, p.tileable ? 1.0 : 0.0);
+      gl.uniform1i(U.U_SUBSTRATE, SUB_MAP[p.substrate || 'none'] ?? 0);
+      gl.uniform1i(U.U_TOP_PASS, TOP_MAP[p.topPass || 'none'] ?? 0);
       gl.uniform1f(U.U_WARP, Number(p.warp ?? 0.9));
       gl.uniform1f(U.U_GRAIN, Number(p.grain ?? 0.1));
       gl.uniform1f(U.U_ANG, (Number(p.angle ?? 0) * Math.PI) / 180);
@@ -2352,21 +2451,24 @@ void main() {
       const diag = Math.hypot(w, h) * 0.62;
       for (let y = -diag; y <= diag; y += step) {
         for (let x = -diag; x <= diag; x += step) {
-          const nx = (x * Math.cos(ang) - y * Math.sin(ang) + w / 2) / w;
-          const ny = (x * Math.sin(ang) + y * Math.cos(ang) + h / 2) / h;
+          const jx = (hash2(x * 0.13 + seed, y * 0.17) - 0.5) * step * 0.12;
+          const jy = (hash2(x * 0.19, y * 0.11 + seed) - 0.5) * step * 0.12;
+          const px = x + jx, py = y + jy;
+          const nx = (px * Math.cos(ang) - py * Math.sin(ang) + w / 2) / w;
+          const ny = (px * Math.sin(ang) + py * Math.cos(ang) + h / 2) / h;
           const val = evalField(nx, ny, state, t);
           const r = step * 0.46 * Math.pow(val, 0.85);
           if (r < 0.7) continue;
           ctx.fillStyle = rgbCss(lerpStops(stops, Math.min(1, 0.2 + val * 0.85), bias, sharp));
-          if (shape === 'square') ctx.fillRect(x - r, y - r, r * 2, r * 2);
+          if (shape === 'square') ctx.fillRect(px - r, py - r, r * 2, r * 2);
           else if (shape === 'diamond') {
-            ctx.beginPath(); ctx.moveTo(x, y - r * 1.2); ctx.lineTo(x + r * 1.2, y);
-            ctx.lineTo(x, y + r * 1.2); ctx.lineTo(x - r * 1.2, y); ctx.closePath(); ctx.fill();
+            ctx.beginPath(); ctx.moveTo(px, py - r * 1.2); ctx.lineTo(px + r * 1.2, py);
+            ctx.lineTo(px, py + r * 1.2); ctx.lineTo(px - r * 1.2, py); ctx.closePath(); ctx.fill();
           } else if (shape === 'ring') {
-            ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2);
-            ctx.lineWidth = Math.max(1.5, r * 0.35); ctx.strokeStyle = ctx.fillStyle; ctx.stroke();
+            ctx.beginPath(); ctx.arc(px, py, r, 0, Math.PI * 2);
+            ctx.lineWidth = Math.max(1.5, r * (0.3 + hash2(x, y) * 0.14)); ctx.strokeStyle = ctx.fillStyle; ctx.stroke();
           } else {
-            ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2); ctx.fill();
+            ctx.beginPath(); ctx.arc(px, py, r, 0, Math.PI * 2); ctx.fill();
           }
         }
       }
@@ -2651,9 +2753,29 @@ void main() {
       return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}"><defs>${def}${nf}</defs><rect width="${w}" height="${h}" fill="url(#g)"/>${nr}</svg>`;
     }
 
-    const pngData = snapDataURL(state, w, h, 'image/png', t);
+    // Pure-vector layered mesh & optical blur SVG (zero embedded raster PNG)
+    const ang = ((Number(p.angle ?? 45)) * Math.PI) / 180;
+    const cx0 = Number(p.cx ?? 50), cy0 = Number(p.cy ?? 50);
+    const seed = Math.round(Number(p.seed ?? 12));
+    const scale = Number(p.scale ?? 1.0);
+    const warp = Number(p.warp ?? 0.9);
+    const grain = Number(p.grain ?? 0.08);
+    const x1 = (50 - Math.cos(ang) * 50).toFixed(1), y1 = (50 - Math.sin(ang) * 50).toFixed(1);
+    const x2 = (50 + Math.cos(ang) * 50).toFixed(1), y2 = (50 + Math.sin(ang) * 50).toFixed(1);
     const stopTags = stops.map(s => `<stop offset="${s.pos}%" stop-color="${s.color}"/>`).join('');
-    return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}"><defs><linearGradient id="fallback" x1="0%" y1="0%" x2="100%" y2="100%">${stopTags}</linearGradient></defs><rect width="${w}" height="${h}" fill="url(#fallback)"/><image width="${w}" height="${h}" href="${pngData}"/></svg>`;
+    let radDefs = '', blobs = '';
+    stops.forEach((s, i) => {
+      const a = seed * 1.7 + i * 2.09 + t * 0.18;
+      const bx = Math.max(8, Math.min(92, cx0 + Math.cos(a) * (24 + warp * 14)));
+      const by = Math.max(8, Math.min(92, cy0 + Math.sin(a * 1.3) * (22 + warp * 14)));
+      const rx = (w * (0.28 + 0.12 * scale)).toFixed(1), ry = (h * (0.28 + 0.12 * scale)).toFixed(1);
+      radDefs += `<radialGradient id="rg${i}" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="${s.color}" stop-opacity="0.88"/><stop offset="100%" stop-color="${s.color}" stop-opacity="0"/></radialGradient>`;
+      blobs += `<ellipse cx="${(w * bx / 100).toFixed(1)}" cy="${(h * by / 100).toFixed(1)}" rx="${rx}" ry="${ry}" fill="url(#rg${i})"/>`;
+    });
+    const blurSd = Math.round(Math.min(w, h) * 0.06);
+    const grainDef = grain > 0.01 ? `<filter id="fg"><feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>` : '';
+    const grainRect = grain > 0.01 ? `<rect width="${w}" height="${h}" filter="url(#fg)" opacity="${Math.min(0.22, grain * 0.45).toFixed(2)}" style="mix-blend-mode:overlay"/>` : '';
+    return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}"><defs><linearGradient id="bg" x1="${x1}%" y1="${y1}%" x2="${x2}%" y2="${y2}%">${stopTags}</linearGradient>${radDefs}<filter id="mb" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="${blurSd}"/></filter>${grainDef}</defs><rect width="${w}" height="${h}" fill="url(#bg)"/><g filter="url(#mb)">${blobs}</g>${grainRect}</svg>`;
   }
 
   return {
@@ -2949,21 +3071,148 @@ window.WonderExport = (() => {
     downloadBlob(blob, `${safeName(state.style)}-${safeName(state.name)}-${w}x${h}.gif`);
   }
 
+  // Pure-JS ISO-BMFF H.264 MP4 Muxer for WebCodecs VideoEncoder
+  function buildMP4Box(type, ...chunks) {
+    let bodyLen = 0;
+    for (const c of chunks) bodyLen += c.byteLength;
+    const out = new Uint8Array(8 + bodyLen);
+    const dv = new DataView(out.buffer);
+    dv.setUint32(0, 8 + bodyLen);
+    for (let i = 0; i < 4; i++) out[4 + i] = type.charCodeAt(i);
+    let off = 8;
+    for (const c of chunks) {
+      out.set(c instanceof Uint8Array ? c : new Uint8Array(c), off);
+      off += c.byteLength;
+    }
+    return out;
+  }
+  function u32(n) { const b = new Uint8Array(4); new DataView(b.buffer).setUint32(0, n >>> 0); return b; }
+  function u16(n) { const b = new Uint8Array(2); new DataView(b.buffer).setUint16(0, n & 0xffff); return b; }
+  function u8(...vals) { return new Uint8Array(vals); }
+  function asciiBytes(s) { return Uint8Array.from(s, c => c.charCodeAt(0)); }
+
+  function muxH264ToMP4(chunks, avcC, width, height, fps) {
+    const timescale = 90000;
+    const sampleDur = Math.round(timescale / fps);
+    const totalDur = chunks.length * sampleDur;
+    let mdatSize = 0;
+    for (const ch of chunks) mdatSize += ch.data.byteLength;
+
+    const ftyp = buildMP4Box('ftyp', asciiBytes('isom'), u32(512), asciiBytes('isomiso2avc1mp41'));
+
+    const mdatHeader = new Uint8Array(8);
+    new DataView(mdatHeader.buffer).setUint32(0, 8 + mdatSize);
+    mdatHeader.set(asciiBytes('mdat'), 4);
+
+    // Precompute mdat sample offsets (ftyp + 8-byte mdatHeader)
+    let curOff = ftyp.byteLength + 8;
+    const stszEntries = new Uint8Array(chunks.length * 4);
+    const stszDv = new DataView(stszEntries.buffer);
+    const stcoEntries = new Uint8Array(chunks.length * 4);
+    const stcoDv = new DataView(stcoEntries.buffer);
+    const syncSamples = [];
+    chunks.forEach((ch, idx) => {
+      stszDv.setUint32(idx * 4, ch.data.byteLength);
+      stcoDv.setUint32(idx * 4, curOff);
+      curOff += ch.data.byteLength;
+      if (ch.isKey) syncSamples.push(idx + 1);
+    });
+
+    const mvhd = buildMP4Box('mvhd',
+      u32(0), u32(0), u32(0), u32(timescale), u32(totalDur),
+      u32(0x00010000), u16(0x0100), new Uint8Array(10),
+      u32(0x00010000), u32(0), u32(0), u32(0), u32(0x00010000), u32(0), u32(0), u32(0), u32(0x40000000),
+      new Uint8Array(24), u32(2)
+    );
+    const tkhd = buildMP4Box('tkhd',
+      u32(3), u32(0), u32(0), u32(1), u32(0), u32(totalDur),
+      new Uint8Array(8), u16(0), u16(0), u16(0), u16(0),
+      u32(0x00010000), u32(0), u32(0), u32(0), u32(0x00010000), u32(0), u32(0), u32(0), u32(0x40000000),
+      u32(width << 16), u32(height << 16)
+    );
+    const mdhd = buildMP4Box('mdhd', u32(0), u32(0), u32(0), u32(timescale), u32(totalDur), u16(0x55c4), u16(0));
+    const hdlr = buildMP4Box('hdlr', u32(0), u32(0), asciiBytes('vide'), new Uint8Array(12), asciiBytes('VideoHandler\0'));
+    const vmhd = buildMP4Box('vmhd', u32(1), u16(0), u16(0), u16(0), u16(0));
+    const dref = buildMP4Box('dref', u32(0), u32(1), buildMP4Box('url ', u32(1)));
+    const dinf = buildMP4Box('dinf', dref);
+    const avcCBox = buildMP4Box('avcC', avcC);
+    const avc1 = buildMP4Box('avc1',
+      new Uint8Array(6), u16(1), new Uint8Array(16),
+      u16(width), u16(height), u32(0x00480000), u32(0x00480000), u32(0), u16(1),
+      new Uint8Array(32), u16(0x0018), u16(0xffff), avcCBox
+    );
+    const stsd = buildMP4Box('stsd', u32(0), u32(1), avc1);
+    const stts = buildMP4Box('stts', u32(0), u32(1), u32(chunks.length), u32(sampleDur));
+    const stssBuf = new Uint8Array(syncSamples.length * 4);
+    const stssDv = new DataView(stssBuf.buffer);
+    syncSamples.forEach((s, i) => stssDv.setUint32(i * 4, s));
+    const stss = buildMP4Box('stss', u32(0), u32(syncSamples.length), stssBuf);
+    const stsc = buildMP4Box('stsc', u32(0), u32(1), u32(1), u32(1), u32(1));
+    const stsz = buildMP4Box('stsz', u32(0), u32(0), u32(chunks.length), stszEntries);
+    const stco = buildMP4Box('stco', u32(0), u32(chunks.length), stcoEntries);
+    const stbl = buildMP4Box('stbl', stsd, stts, stss, stsc, stsz, stco);
+    const minf = buildMP4Box('minf', vmhd, dinf, stbl);
+    const mdia = buildMP4Box('mdia', mdhd, hdlr, minf);
+    const trak = buildMP4Box('trak', tkhd, mdia);
+    const moov = buildMP4Box('moov', mvhd, trak);
+
+    const parts = [ftyp, mdatHeader, ...chunks.map(c => c.data), moov];
+    return new Blob(parts, { type: 'video/mp4' });
+  }
+
+  async function tryWebCodecsH264(cv, state, w, h, durationSec, fps, seamless, startTime, speed, onProgress) {
+    if (typeof VideoEncoder !== 'function' || typeof VideoFrame !== 'function') return null;
+    const codecs = ['avc1.4d002a', 'avc1.42001f', 'avc1.42E01E'];
+    let chosen = null;
+    for (const codec of codecs) {
+      try {
+        const sup = await VideoEncoder.isConfigSupported({ codec, width: w, height: h, bitrate: 4500000, framerate: fps, avc: { format: 'avc' } });
+        if (sup && sup.supported) { chosen = codec; break; }
+      } catch {}
+    }
+    if (!chosen) return null;
+
+    const encoded = [];
+    let avcC = null;
+    let encErr = null;
+    const encoder = new VideoEncoder({
+      output(chunk, meta) {
+        if (!avcC && meta?.decoderConfig?.description) {
+          avcC = new Uint8Array(meta.decoderConfig.description);
+        }
+        const buf = new Uint8Array(chunk.byteLength);
+        chunk.copyTo(buf);
+        encoded.push({ data: buf, isKey: chunk.type === 'key' });
+      },
+      error(e) { encErr = e; }
+    });
+
+    encoder.configure({ codec: chosen, width: w, height: h, bitrate: 4500000, framerate: fps, avc: { format: 'avc' } });
+    const totalFrames = Math.min(180, Math.max(24, Math.round(durationSec * fps)));
+    const frameUs = Math.round(1000000 / fps);
+    for (let i = 0; i < totalFrames; i++) {
+      if (encErr) throw encErr;
+      const phase = i / totalFrames;
+      const t = seamless ? WonderEngine.loopTime(phase, startTime, speed) : startTime + phase * durationSec * speed;
+      WonderEngine.renderFrameToCanvas(cv, state, t);
+      const vf = new VideoFrame(cv, { timestamp: i * frameUs, duration: frameUs });
+      encoder.encode(vf, { keyFrame: i % Math.round(fps) === 0 });
+      vf.close();
+      if (onProgress && i % 3 === 0) onProgress(Math.min(95, Math.round(((i + 1) / totalFrames) * 95)));
+      if (i % 6 === 0) await new Promise(r => setTimeout(r, 0));
+    }
+    await encoder.flush();
+    encoder.close();
+    if (encErr || !avcC || encoded.length === 0) return null;
+    if (onProgress) onProgress(100);
+    return { blob: muxH264ToMP4(encoded, avcC, w, h, fps), ext: 'mp4', width: w, height: h };
+  }
+
   async function exportMP4(state, targetW, targetH, onProgress, startTime = 3.5, opts = {}) {
     const maxEdge = 1280;
     const ratio = Math.min(1, maxEdge / Math.max(targetW, targetH));
     const w = Math.max(64, Math.round((targetW * ratio) / 2) * 2);
     const h = Math.max(64, Math.round((targetH * ratio) / 2) * 2);
-
-    const candidates = [
-      ['video/mp4', 'mp4'],
-      ['video/webm;codecs=vp9', 'webm'],
-      ['video/webm', 'webm']
-    ].filter(([m]) => window.MediaRecorder && MediaRecorder.isTypeSupported(m));
-
-    if (candidates.length === 0) {
-      throw new Error('Video recording is not supported in this browser.');
-    }
 
     const cv = document.createElement('canvas');
     cv.width = w;
@@ -2976,63 +3225,83 @@ window.WonderExport = (() => {
     const seamless = opts.seamless !== undefined ? opts.seamless : (state.params?.seamlessLoop !== false);
     const speed = Math.max(0.25, Number(state.params?.speed ?? 1.0));
 
-    function tryRecord(mime, ext) {
-      return new Promise((resolve, reject) => {
-        const stream = cv.captureStream(fps);
-        const track = stream.getVideoTracks()[0];
-        let rec;
-        try {
-          rec = new MediaRecorder(stream, { mimeType: mime });
-        } catch (e) {
-          stream.getTracks().forEach(t => t.stop());
-          return reject(e);
-        }
-        const chunks = [];
-        let stopped = false;
-        const t0 = performance.now();
-
-        rec.ondataavailable = e => { if (e.data && e.data.size > 0) chunks.push(e.data); };
-        rec.onerror = err => {
-          stopped = true;
-          stream.getTracks().forEach(t => t.stop());
-          reject(err);
-        };
-        rec.onstop = () => {
-          stream.getTracks().forEach(t => t.stop());
-          const blob = new Blob(chunks, { type: mime });
-          if (blob.size < 128) return reject(new Error('Empty recording for ' + mime));
-          resolve({ blob, ext, width: w, height: h });
-        };
-
-        const initT = seamless ? WonderEngine.loopTime(0, startTime, speed) : startTime;
-        WonderEngine.renderFrameToCanvas(cv, state, initT);
-        if (track && track.requestFrame) track.requestFrame();
-        ext === 'webm' ? rec.start(250) : rec.start();
-
-        function step() {
-          if (stopped) return;
-          const elapsed = (performance.now() - t0) / 1000;
-          const phase = Math.min(1, elapsed / durationSec);
-          const t = seamless
-            ? WonderEngine.loopTime(phase, startTime, speed)
-            : startTime + elapsed * speed;
-          WonderEngine.renderFrameToCanvas(cv, state, t);
-          if (track && track.requestFrame) track.requestFrame();
-          if (onProgress) onProgress(Math.min(99, Math.round(phase * 100)));
-          if (elapsed >= durationSec) {
-            stopped = true;
-            if (onProgress) onProgress(100);
-            setTimeout(() => { if (rec.state !== 'inactive') rec.stop(); }, 80);
-          } else {
-            requestAnimationFrame(() => setTimeout(step, 25));
-          }
-        }
-        requestAnimationFrame(step);
-      });
-    }
-
-    let lastErr = null;
     try {
+      // 1. Try native H.264 MP4 via WebCodecs + ISO-BMFF muxer first
+      try {
+        const wcRes = await tryWebCodecsH264(cv, state, w, h, durationSec, fps, seamless, startTime, speed, onProgress);
+        if (wcRes) {
+          downloadBlob(wcRes.blob, `${safeName(state.style)}-${safeName(state.name)}-${w}x${h}.mp4`);
+          return { ext: 'mp4', width: w, height: h };
+        }
+      } catch {}
+
+      // 2. Fallback to MediaRecorder
+      const candidates = [
+        ['video/mp4', 'mp4'],
+        ['video/webm;codecs=vp9', 'webm'],
+        ['video/webm', 'webm']
+      ].filter(([m]) => window.MediaRecorder && MediaRecorder.isTypeSupported(m));
+
+      if (candidates.length === 0) {
+        throw new Error('Video recording is not supported in this browser.');
+      }
+
+      function tryRecord(mime, ext) {
+        return new Promise((resolve, reject) => {
+          const stream = cv.captureStream(fps);
+          const track = stream.getVideoTracks()[0];
+          let rec;
+          try {
+            rec = new MediaRecorder(stream, { mimeType: mime });
+          } catch (e) {
+            stream.getTracks().forEach(t => t.stop());
+            return reject(e);
+          }
+          const chunks = [];
+          let stopped = false;
+          const t0 = performance.now();
+
+          rec.ondataavailable = e => { if (e.data && e.data.size > 0) chunks.push(e.data); };
+          rec.onerror = err => {
+            stopped = true;
+            stream.getTracks().forEach(t => t.stop());
+            reject(err);
+          };
+          rec.onstop = () => {
+            stream.getTracks().forEach(t => t.stop());
+            const blob = new Blob(chunks, { type: mime });
+            if (blob.size < 128) return reject(new Error('Empty recording for ' + mime));
+            resolve({ blob, ext, width: w, height: h });
+          };
+
+          const initT = seamless ? WonderEngine.loopTime(0, startTime, speed) : startTime;
+          WonderEngine.renderFrameToCanvas(cv, state, initT);
+          if (track && track.requestFrame) track.requestFrame();
+          ext === 'webm' ? rec.start(250) : rec.start();
+
+          function step() {
+            if (stopped) return;
+            const elapsed = (performance.now() - t0) / 1000;
+            const phase = Math.min(1, elapsed / durationSec);
+            const t = seamless
+              ? WonderEngine.loopTime(phase, startTime, speed)
+              : startTime + elapsed * speed;
+            WonderEngine.renderFrameToCanvas(cv, state, t);
+            if (track && track.requestFrame) track.requestFrame();
+            if (onProgress) onProgress(Math.min(99, Math.round(phase * 100)));
+            if (elapsed >= durationSec) {
+              stopped = true;
+              if (onProgress) onProgress(100);
+              setTimeout(() => { if (rec.state !== 'inactive') rec.stop(); }, 80);
+            } else {
+              requestAnimationFrame(() => setTimeout(step, 25));
+            }
+          }
+          requestAnimationFrame(step);
+        });
+      }
+
+      let lastErr = null;
       for (const [mime, ext] of candidates) {
         try {
           const res = await tryRecord(mime, ext);
@@ -3137,6 +3406,12 @@ window.WonderExport = (() => {
       seamlessLoop: true,
       duration: 4,
       fps: 30,
+      aberration: 0.25,
+      halation: 0.35,
+      substrate: 'none',
+      topPass: 'none',
+      tileable: false,
+      reactiveEmbed: true,
       ...firstPreset.params
     },
     size: '1920x1080',
@@ -3459,6 +3734,25 @@ window.WonderExport = (() => {
         </div>
 
         <div class="ctrl-group">
+          <div class="section-lbl">Optical Post-Processing &amp; Layer Stack</div>
+          <div class="slider-grid" style="margin-bottom:12px">
+            <div id="sl-host-aberration"></div>
+            <div id="sl-host-halation"></div>
+          </div>
+          <div class="slider-grid" style="margin-bottom:12px">
+            <div>
+              <div style="font-size:12px;font-weight:600;color:var(--muted);margin-bottom:6px">Substrate Texture</div>
+              <div id="dd-substrate"></div>
+            </div>
+            <div>
+              <div style="font-size:12px;font-weight:600;color:var(--muted);margin-bottom:6px">2-Layer Optical Pass</div>
+              <div id="dd-toppass"></div>
+            </div>
+          </div>
+          <div id="tgl-tileable-host"></div>
+        </div>
+
+        <div class="ctrl-group">
           <div class="section-lbl">
             Developer Code &amp; Embed
             <span style="display:flex;gap:6px">
@@ -3466,6 +3760,7 @@ window.WonderExport = (() => {
               <button class="neu-btn sm" id="btn-copy-link">Copy Link</button>
             </span>
           </div>
+          <div id="tgl-reactive-host" style="margin-bottom:10px"></div>
           <div class="code-tabs" id="code-tabs">
             <button class="neu-btn sm active" data-ctab="json">JSON</button>
             <button class="neu-btn sm" data-ctab="css">CSS Vars</button>
@@ -3565,8 +3860,24 @@ window.WonderExport = (() => {
       <span class="wcag-pill">White text ${wMin.toFixed(1)}:1 <span class="wcag-tag ${wg === 'Fail' ? 'fail' : ''}">${wg}</span></span>
       <span class="wcag-pill">Dark text ${dMin.toFixed(1)}:1 <span class="wcag-tag ${dg === 'Fail' ? 'fail' : ''}">${dg}</span></span>
       <span class="wcag-pill">Center ${Math.round(state.params.cx)}% × ${Math.round(state.params.cy)}%</span>
+      ${wMin < 4.5 ? `<button type="button" class="neu-btn sm" data-autotune="white">Auto-Fix White Text</button>` : ''}
+      ${dMin < 4.5 ? `<button type="button" class="neu-btn sm" data-autotune="dark">Auto-Fix Dark Text</button>` : ''}
     `;
   }
+  $('#wcag-row').onclick = e => {
+    const btn = e.target.closest('[data-autotune]');
+    if (!btn) return;
+    const targetDark = btn.dataset.autotune === 'white';
+    state.stops.forEach(st => {
+      const [h, s] = NeuUI.hexToHsl(st.color);
+      let l = NeuUI.hexToHsl(st.color)[2];
+      l = targetDark ? Math.min(26, Math.max(5, l * 0.48)) : Math.max(76, Math.min(96, l + (94 - l) * 0.65));
+      st.color = NeuUI.hslToHex(h, Math.min(88, s), l);
+    });
+    renderStopDots();
+    syncUI(true);
+    toast(targetDark ? 'Tuned stops for crisp white text (AA+)' : 'Tuned stops for crisp dark text (AA+)');
+  };
 
   function renderVisualizeMockup() {
     const layer = $('#vis-layer');
@@ -3597,11 +3908,17 @@ window.WonderExport = (() => {
     }
     if (tab === 'embed') {
       const cfg = JSON.stringify({ style: state.style, colors: stops.map(s => s.color), stops, params: state.params });
-      return `<canvas id="wonder-bg" style="position:fixed;inset:0;width:100%;height:100%;z-index:-1"></canvas>\n<script src="assets/wonder-engine.js"><\/script>\n<script>WonderEngine.mount(document.getElementById('wonder-bg'), () => (${cfg}));<\/script>`;
+      const reactive = state.params.reactiveEmbed !== false
+        ? `\nconst st = ${cfg};\naddEventListener('pointermove', e => { st.params.cx = 44 + (e.clientX / innerWidth) * 12; st.params.cy = 44 + (e.clientY / innerHeight) * 12; }, { passive: true });\nWonderEngine.mount(document.getElementById('wonder-bg'), () => st);`
+        : `\nWonderEngine.mount(document.getElementById('wonder-bg'), () => (${cfg}));`;
+      return `<canvas id="wonder-bg" style="position:fixed;inset:0;width:100%;height:100%;z-index:-1"></canvas>\n<script src="assets/wonder-engine.js"><\/script>\n<script>${reactive.trim()}<\/script>`;
     }
     if (tab === 'react') {
       const cfg = JSON.stringify({ style: state.style, colors: stops.map(s => s.color), stops, params: state.params }, null, 2);
-      return `import { useEffect, useRef } from 'react';\n\nexport function WonderBackground() {\n  const ref = useRef(null);\n  useEffect(() => {\n    const ctrl = window.WonderEngine?.mount(ref.current, () => (${cfg}));\n    return () => ctrl?.destroy();\n  }, []);\n  return <canvas ref={ref} className="fixed inset-0 -z-10 h-full w-full" />;\n}`;
+      const reactiveHook = state.params.reactiveEmbed !== false
+        ? `\n    const onMove = (e) => { st.params.cx = 44 + (e.clientX / window.innerWidth) * 12; st.params.cy = 44 + (e.clientY / window.innerHeight) * 12; };\n    window.addEventListener('pointermove', onMove, { passive: true });\n    return () => { window.removeEventListener('pointermove', onMove); ctrl?.destroy(); };`
+        : `\n    return () => ctrl?.destroy();`;
+      return `import { useEffect, useRef } from 'react';\n\nexport function WonderBackground() {\n  const ref = useRef(null);\n  useEffect(() => {\n    const st = ${cfg};\n    const ctrl = window.WonderEngine?.mount(ref.current, () => st);${reactiveHook}\n  }, []);\n  return <canvas ref={ref} className="fixed inset-0 -z-10 h-full w-full" />;\n}`;
     }
     return JSON.stringify({
       name: state.name,
@@ -3742,6 +4059,28 @@ window.WonderExport = (() => {
     state.params.dither = v;
     syncUI(true);
   });
+  const ddSubstrate = NeuUI.createDropdown($('#dd-substrate'), [
+    ['none', 'None (Clean)'],
+    ['paper', 'Cotton Paper'],
+    ['dust', '35mm Film Dust'],
+    ['frost', 'Frosted Glass'],
+    ['brushed', 'Brushed Metal']
+  ], state.params.substrate || 'none', v => { state.params.substrate = v; syncUI(true); }, 'Substrate texture');
+  const ddTopPass = NeuUI.createDropdown($('#dd-toppass'), [
+    ['none', 'None (Single Pass)'],
+    ['fluted', 'Fluted Glass'],
+    ['crt', 'CRT Scanlines'],
+    ['ripples', 'Water Ripples'],
+    ['foggy', 'Foggy Window']
+  ], state.params.topPass || 'none', v => { state.params.topPass = v; syncUI(true); }, '2-Layer Optical Top Pass');
+  const tglTileable = NeuUI.createToggle($('#tgl-tileable-host'), 'Tileable 1:1 Seamless', !!state.params.tileable, v => {
+    state.params.tileable = v;
+    syncUI(true);
+  });
+  const tglReactive = NeuUI.createToggle($('#tgl-reactive-host'), 'Mouse Parallax Reactive Embed', state.params.reactiveEmbed !== false, v => {
+    state.params.reactiveEmbed = v;
+    syncUI(false);
+  });
 
   const SLIDER_DEFS = [
     ['bias', 'Ramp Bias', -0.45, 0.45, 0.02, ''],
@@ -3755,7 +4094,9 @@ window.WonderExport = (() => {
     ['angle', 'Angle', 0, 360, 1, '°'],
     ['density', 'Detail / Density', 0.4, 2.4, 0.05, ''],
     ['exposure', 'Exposure', 0.5, 1.6, 0.05, ''],
-    ['vignette', 'Vignette', 0, 0.9, 0.05, '']
+    ['vignette', 'Vignette', 0, 0.9, 0.05, ''],
+    ['aberration', 'Chromatic Aberration', 0, 1.0, 0.05, ''],
+    ['halation', 'Halation / Bloom', 0, 1.0, 0.05, '']
   ];
   const sliders = {};
   SLIDER_DEFS.forEach(([k, label, min, max, step, suffix]) => {
@@ -3811,6 +4152,10 @@ window.WonderExport = (() => {
     ddFps.setValue(String(state.params.fps ?? 30));
     tglSeamless.setChecked(state.params.seamlessLoop !== false);
     tglDither.setChecked(state.params.dither !== false);
+    ddSubstrate.setValue(state.params.substrate || 'none');
+    ddTopPass.setValue(state.params.topPass || 'none');
+    tglTileable.setChecked(!!state.params.tileable);
+    tglReactive.setChecked(state.params.reactiveEmbed !== false);
 
     document.documentElement.style.setProperty('--amb-1', `${state.colors[1] || state.colors[0]}33`);
     document.documentElement.style.setProperty('--amb-2', `${state.colors[state.colors.length - 1]}2b`);

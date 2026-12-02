@@ -6,7 +6,8 @@ window.SpecialEngine = (() => {
 precision highp float;
 uniform vec2 R, U_CENTER;
 uniform float T, S, U_SCALE, U_INT, U_WARP, U_GRAIN, U_ANG, U_DENS, U_EXP, U_VIG, U_BIAS, U_SHARP, U_DITHER;
-uniform int U_BLEND;
+uniform float U_CA, U_HALATION, U_TILE;
+uniform int U_BLEND, U_SUBSTRATE, U_TOP_PASS;
 uniform vec3 U_COLS[8];
 uniform float U_POS[8];
 
@@ -14,15 +15,34 @@ float hash(vec2 p) { return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.545312
 float noise(vec2 p) {
   vec2 i = floor(p), f = fract(p);
   f = f * f * (3.0 - 2.0 * f);
+  if (U_TILE > 0.5) {
+    float per = 6.0 * max(1.0, floor(U_SCALE * 2.0 + 0.5));
+    vec2 i0 = mod(i, per), i1 = mod(i + vec2(1.0), per);
+    return mix(mix(hash(i0), hash(vec2(i1.x, i0.y)), f.x), mix(hash(vec2(i0.x, i1.y)), hash(i1), f.x), f.y);
+  }
   return mix(mix(hash(i), hash(i + vec2(1.0, 0.0)), f.x), mix(hash(i + vec2(0.0, 1.0)), hash(i + vec2(1.0, 1.0)), f.x), f.y);
 }
 float fbm(vec2 p) {
   float v = 0.0, a = 0.5;
-  mat2 rot = mat2(0.8, 0.6, -0.6, 0.8);
-  for (int i = 0; i < 4; i++) { v += a * noise(p); p = rot * p * 2.02 + vec2(7.3, 4.1); a *= 0.5; }
+  mat2 rot = mat2(0.7986, 0.6018, -0.6018, 0.7986);
+  for (int i = 0; i < 4; i++) { v += a * noise(p); p = rot * p * 2.03 + vec2(7.3, 4.1); a *= 0.5; }
   return v;
 }
+vec2 curl(vec2 p, float t) {
+  float e = 0.04;
+  float n1 = fbm(p + vec2(0.0, e) + t * 0.07), n2 = fbm(p - vec2(0.0, e) + t * 0.07);
+  float n3 = fbm(p + vec2(e, 0.0) - t * 0.06), n4 = fbm(p - vec2(e, 0.0) - t * 0.06);
+  return vec2(n1 - n2, -(n3 - n4)) / (2.0 * e);
+}
 vec2 rot2(vec2 p, float a) { float c = cos(a), s = sin(a); return mat2(c, -s, s, c) * p; }
+vec3 acesFilm(vec3 x) { float a = 2.51, b = 0.03, c = 2.43, d = 0.59, e = 0.14; return clamp((x * (a * x + b)) / (x * (c * x + d) + e), 0.0, 1.0); }
+float roughSpec(vec3 N, vec3 L, vec2 q, float basePow) {
+  float rMap = noise(q * 8.5 + 3.1);
+  float pwr = mix(basePow * 0.35, basePow * 1.45, rMap);
+  float spec = pow(max(dot(reflect(-L, N), vec3(0.0, 0.0, 1.0)), 0.0), pwr);
+  float wrap = max(0.0, (dot(N, L) + 0.35) / 1.35);
+  return wrap * 0.58 + spec * mix(0.28, 0.78, rMap);
+}
 float cbrtApprox(float x) { return x >= 0.0 ? pow(max(x, 1e-6), 0.3333333) : -pow(max(-x, 1e-6), 0.3333333); }
 vec3 srgbToOklab(vec3 c) {
   vec3 lin = pow(max(c, vec3(0.0)), vec3(2.2));
@@ -64,10 +84,22 @@ vec3 iridescenceColor(float x) { return 0.5 + 0.5 * cos(6.28318 * (x + vec3(0.0,
 
 void main() {
   vec2 rawU = gl_FragCoord.xy / R;
-  vec2 p = (gl_FragCoord.xy - U_CENTER * R) / R.y;
+  if (U_TOP_PASS == 1) {
+    rawU.x += (fract(rawU.x * 38.0 * U_DENS) - 0.5) * 0.018;
+  } else if (U_TOP_PASS == 2) {
+    vec2 dc = rawU - 0.5;
+    rawU = 0.5 + dc * (1.0 + 0.08 * dot(dc, dc));
+  } else if (U_TOP_PASS == 3) {
+    float w1 = sin(length(rawU - U_CENTER) * 32.0 * U_DENS - T * 2.2);
+    rawU += normalize(rawU - U_CENTER + 0.0001) * w1 * 0.009;
+  } else if (U_TOP_PASS == 4) {
+    rawU += (vec2(noise(rawU * 26.0), noise(rawU * 26.0 + 9.2)) - 0.5) * 0.014;
+  }
+  vec2 p = (rawU * R - U_CENTER * R) / R.y;
+  if (U_TILE > 0.5) p = mod(rawU, 1.0) - 0.5;
   vec2 rp = rot2(p, U_ANG);
   vec2 seedOff = vec2(mod(S * 0.73, 37.0), mod(S * 0.37, 29.0));
-  vec2 q = rp * U_SCALE + seedOff;
+  vec2 q = rp * U_SCALE + (U_TILE > 0.5 ? vec2(0.0) : seedOff);
   float t = T, v = 0.0;
   vec3 col = vec3(0.0);
   bool customCol = false;
@@ -76,10 +108,38 @@ void main() {
 
   const FS_TAIL = `
   if (!customCol) col = pal(v);
+  if (U_CA > 0.001) {
+    float rDist = length(rawU - U_CENTER);
+    float caShift = U_CA * 0.045 * rDist;
+    if (!customCol) {
+      col.r = pal(clamp(v + caShift, 0.0, 1.0)).r;
+      col.b = pal(clamp(v - caShift, 0.0, 1.0)).b;
+    } else {
+      col.r = clamp(col.r + caShift * 0.55, 0.0, 1.0);
+      col.b = clamp(col.b - caShift * 0.35, 0.0, 1.0);
+    }
+  }
   col *= U_EXP;
-  float vig = 1.0 - U_VIG * 0.6 * dot(rawU - U_CENTER, rawU - U_CENTER) * 2.2;
-  col *= clamp(vig, 0.2, 1.0);
-  float grain = (hash(gl_FragCoord.xy + fract(t) * 31.0) - 0.5) * (0.015 + U_GRAIN * 0.28);
+  float lumPre = dot(col, vec3(0.2126, 0.7152, 0.0722));
+  if (U_HALATION > 0.001) {
+    col += vec3(1.0, 0.78, 0.56) * (smoothstep(0.55, 1.15, lumPre) * U_HALATION * 0.38);
+  }
+  col = mix(col, acesFilm(col * 1.18), 0.38);
+  float hiDesat = smoothstep(0.75, 1.05, dot(col, vec3(0.299, 0.587, 0.114)));
+  col = mix(col, vec3(1.0, 0.98, 0.94), hiDesat * 0.16);
+  float vig = clamp(1.0 - U_VIG * 0.6 * dot(rawU - U_CENTER, rawU - U_CENTER) * 2.1, 0.22, 1.0);
+  col *= vig * mix(vec3(0.88, 0.93, 1.06), vec3(1.0), vig);
+  if (U_TOP_PASS == 1) col += vec3(0.18) * pow(abs(sin(rawU.x * 38.0 * U_DENS * 3.14159)), 10.0);
+  else if (U_TOP_PASS == 2) col *= (0.86 + 0.14 * sin(gl_FragCoord.y * 1.6 + T * 4.0)) * (0.92 + 0.08 * sin(gl_FragCoord.x * 2.1));
+  else if (U_TOP_PASS == 3) col += U_COLS[7] * pow(max(0.0, sin(length(rawU - U_CENTER) * 32.0 * U_DENS - T * 2.2)), 8.0) * 0.14;
+  else if (U_TOP_PASS == 4) col = mix(col, vec3(0.84, 0.89, 0.94), 0.14);
+  if (U_SUBSTRATE == 1) col += ((noise(gl_FragCoord.xy * 0.35) * 0.6 + noise(gl_FragCoord.xy * 1.1) * 0.4) - 0.5) * 0.055;
+  else if (U_SUBSTRATE == 2) col += step(0.9965, hash(floor(gl_FragCoord.xy * 0.5) + floor(T * 4.0))) * 0.22 + step(0.994, hash(vec2(floor(gl_FragCoord.x * 0.25), floor(T * 3.0)))) * 0.12;
+  else if (U_SUBSTRATE == 3) col = mix(col, col + (noise(gl_FragCoord.xy * 0.6) - 0.5) * 0.08, 0.7);
+  else if (U_SUBSTRATE == 4) col += (noise(vec2(gl_FragCoord.x * 0.08, gl_FragCoord.y * 1.4)) - 0.5) * 0.065;
+  float lum = dot(col, vec3(0.2126, 0.7152, 0.0722));
+  float grainMask = 0.28 + 3.2 * lum * (1.0 - lum);
+  float grain = (hash(gl_FragCoord.xy + fract(t) * 31.0) - 0.5) * (0.015 + U_GRAIN * 0.28) * grainMask;
   gl_FragColor = vec4(clamp(col + grain, 0.0, 1.0), 1.0);
 }
 `;
@@ -109,12 +169,13 @@ void main() {
       customCol = true;
     `,
     'marbled-paper': `
-      vec2 mp = q * 1.3;
+      vec2 mp = q * 1.3 + curl(q * 0.9, t) * (0.35 * U_WARP);
       float r = length(mp - vec2(0.2 * sin(t * 0.15), 0.15 * cos(t * 0.12)));
-      mp.x += sin(mp.y * (5.5 * U_DENS) + t * 0.2) * 0.28 * U_WARP;
-      mp.y += cos(mp.x * (4.2 * U_DENS) - t * 0.16) * 0.22 * U_WARP;
+      mp.x += sin(mp.y * (5.5 * U_DENS) + t * 0.2) * 0.24 * U_WARP;
+      mp.y += cos(mp.x * (4.2 * U_DENS) - t * 0.16) * 0.20 * U_WARP;
       float veins = sin((length(mp) * 7.5 + fbm(mp * 2.2) * 5.0 * U_WARP) - t * 0.25);
-      v = clamp((0.5 + 0.5 * veins) * U_INT + 0.1 * sin(r * 8.0), 0.0, 1.0);
+      float paperTooth = (noise(gl_FragCoord.xy * 0.45) - 0.5) * 0.04;
+      v = clamp((0.5 + 0.5 * veins) * U_INT + 0.1 * sin(r * 8.0) + paperTooth, 0.0, 1.0);
     `,
     'crt-scanlines': `
       vec2 cuv = rawU * 2.0 - 1.0;
@@ -137,7 +198,7 @@ void main() {
       float hx = fbm((w + e) + vec2(noise((w + e) * 2.5 + t * 0.08), noise((w + e) * 2.5)) * (1.5 * U_WARP));
       float hy = fbm((w + e.yx) + vec2(noise((w + e.yx) * 2.5), noise((w + e.yx) * 2.5)) * (1.5 * U_WARP));
       vec3 N = normalize(vec3(h0 - hx, h0 - hy, 0.14));
-      float nap = pow(1.0 - abs(dot(N, L)), 2.2) * 0.65 + max(dot(N, L), 0.0) * 0.5;
+      float nap = pow(1.0 - abs(dot(N, L)), 2.2) * 0.55 + roughSpec(N, L, w, 16.0) * 0.58;
       v = clamp((nap * U_INT + h0 * 0.22), 0.0, 1.0);
     `,
     'damaged-film': `
@@ -194,9 +255,8 @@ void main() {
       float hx = noise((w + e) + noise((w + e) * 1.5 + t * 0.14) * (1.25 * U_WARP));
       float hy = noise((w + e.yx) + noise((w + e.yx) * 1.5 + t * 0.14) * (1.25 * U_WARP));
       vec3 N = normalize(vec3(h0 - hx, h0 - hy, 0.15));
-      float spec = pow(max(dot(reflect(-L, N), vec3(0.0, 0.0, 1.0)), 0.0), 28.0);
       float env = 0.5 + 0.5 * sin(N.x * 8.5 + N.y * 6.0 + 1.5);
-      v = clamp(pow(env, 1.25) * U_INT + spec * 0.55, 0.0, 1.0);
+      v = clamp(pow(env, 1.25) * 0.68 * U_INT + roughSpec(N, L, w, 28.0) * 0.58, 0.0, 1.0);
     `
   };
 
@@ -301,12 +361,25 @@ void main() {
         }
       }
       for (const pt of pts) {
-        ctx.globalAlpha = Math.min(0.95, 0.35 * intensity + (1 / pt.fz) * 0.45);
-        ctx.fillStyle = pt.col;
-        ctx.beginPath();
-        if (p.mode === 'confetti') ctx.rect(pt.sx - pt.sz * 0.5, pt.sy - pt.sz * 0.5, pt.sz, pt.sz * 0.65);
-        else ctx.arc(pt.sx, pt.sy, pt.sz, 0, Math.PI * 2);
-        ctx.fill();
+        const dof = Math.abs(pt.fz - 2.1); // 0 = sharp mid-plane, >0.8 = soft bokeh foreground/bg
+        if (p.mode === 'confetti') {
+          ctx.globalAlpha = Math.min(0.95, 0.35 * intensity + (1 / pt.fz) * 0.45);
+          ctx.fillStyle = pt.col;
+          ctx.fillRect(pt.sx - pt.sz * 0.5, pt.sy - pt.sz * 0.5, pt.sz, pt.sz * 0.65);
+        } else if (dof > 0.65) {
+          const blurRad = pt.sz * (1.15 + dof * 0.45);
+          const g = ctx.createRadialGradient(pt.sx, pt.sy, 0, pt.sx, pt.sy, blurRad);
+          g.addColorStop(0, pt.col);
+          g.addColorStop(0.55, pt.col);
+          g.addColorStop(1, 'rgba(0,0,0,0)');
+          ctx.globalAlpha = Math.max(0.14, 0.52 - dof * 0.2) * intensity;
+          ctx.fillStyle = g;
+          ctx.beginPath(); ctx.arc(pt.sx, pt.sy, blurRad, 0, Math.PI * 2); ctx.fill();
+        } else {
+          ctx.globalAlpha = Math.min(0.95, 0.35 * intensity + (1 / pt.fz) * 0.45);
+          ctx.fillStyle = pt.col;
+          ctx.beginPath(); ctx.arc(pt.sx, pt.sy, pt.sz, 0, Math.PI * 2); ctx.fill();
+        }
       }
       ctx.globalAlpha = 1;
       return;
@@ -377,31 +450,33 @@ void main() {
     if (st === 'pressed-flowers') {
       ctx.fillStyle = stops[0].color; ctx.fillRect(0, 0, w, h);
       const rand = mulberry32(seed * 131 + 7);
-      const count = Math.max(5, Math.round(9 * detail));
+      const count = Math.max(6, Math.round(10 * detail));
       for (let f = 0; f < count; f++) {
+        const plane = f < count * 0.3 ? 0 : (f > count * 0.78 ? 2 : 1); // 0=bg soft, 1=mid crisp, 2=fg large
         const fx = w * (0.12 + rand() * 0.76), fy = h * (0.12 + rand() * 0.76);
-        const rad = Math.min(w, h) * (0.07 + rand() * 0.11) * Number(p.scale ?? 1);
+        const rad = Math.min(w, h) * (plane === 2 ? 0.13 : (plane === 0 ? 0.065 : 0.09)) * (0.85 + rand() * 0.35) * Number(p.scale ?? 1);
         const pet = 5 + Math.floor(rand() * 4);
         const rot = rand() * Math.PI * 2 + Math.sin(t * 0.25 + f) * 0.08;
-        // Stem
         ctx.strokeStyle = stops[1]?.color || '#4a6b48';
-        ctx.lineWidth = Math.max(1.5, rad * 0.06);
+        ctx.globalAlpha = plane === 0 ? 0.35 : (plane === 2 ? 0.52 : 0.85);
+        ctx.lineWidth = Math.max(1.5, rad * (0.05 + rand() * 0.03));
         ctx.beginPath(); ctx.moveTo(fx, fy);
         ctx.quadraticCurveTo(fx + (rand() - 0.5) * rad, fy + rad * 1.2, fx + (rand() - 0.5) * rad * 0.7, fy + rad * 2.2);
         ctx.stroke();
-        // Translucent pressed petals
         ctx.save(); ctx.translate(fx, fy); ctx.rotate(rot);
+        if (plane !== 1 && ctx.filter !== undefined) ctx.filter = plane === 0 ? 'blur(2.5px)' : 'blur(1.8px)';
         for (let k = 0; k < pet; k++) {
-          ctx.rotate((Math.PI * 2) / pet);
-          ctx.globalAlpha = 0.72;
+          ctx.rotate((Math.PI * 2) / pet + (rand() - 0.5) * 0.08);
+          ctx.globalAlpha = plane === 0 ? 0.42 : (plane === 2 ? 0.58 : 0.76);
           ctx.fillStyle = stops[2 + (f % Math.max(1, stops.length - 2))]?.color || stops[stops.length - 1].color;
           ctx.beginPath();
-          ctx.ellipse(rad * 0.55, 0, rad * 0.52, rad * 0.26, 0, 0, Math.PI * 2);
+          ctx.ellipse(rad * 0.55, 0, rad * (0.48 + rand() * 0.08), rad * (0.23 + rand() * 0.05), 0, 0, Math.PI * 2);
           ctx.fill();
         }
-        ctx.globalAlpha = 0.95;
+        ctx.globalAlpha = plane === 1 ? 0.95 : 0.65;
         ctx.fillStyle = stops[stops.length - 1].color;
         ctx.beginPath(); ctx.arc(0, 0, rad * 0.18, 0, Math.PI * 2); ctx.fill();
+        if (ctx.filter !== undefined) ctx.filter = 'none';
         ctx.restore();
       }
       ctx.globalAlpha = 1;
@@ -416,18 +491,19 @@ void main() {
       const rand = mulberry32(seed * 53 + 19);
       for (let c = -1; c < cols; c++) {
         for (let row = -1; row < rows; row++) {
-          const jx = (rand() - 0.5) * r * 0.18 * warp, jy = (rand() - 0.5) * r * 0.18 * warp;
+          const jx = (rand() - 0.5) * r * 0.22 * warp, jy = (rand() - 0.5) * r * 0.22 * warp;
           const x = c * dx + jx;
           const y = row * dy + (c % 2 ? dy * 0.5 : 0) + jy;
           const distCenter = Math.hypot(x / w - cx0, y / h - cy0);
           const v = Math.max(0, Math.min(1, (1 - distCenter * 0.9 + 0.15 * Math.sin(c * 0.5 + row * 0.4 + t * 0.4)) * intensity));
           ctx.fillStyle = rgbCss(lerpStops(stops, v * 0.72, bias, sharp));
           ctx.strokeStyle = rgbCss(lerpStops(stops, Math.min(1, v * 1.15 + 0.15), bias, sharp));
-          ctx.lineWidth = Math.max(1.5, r * 0.14);
+          ctx.lineWidth = Math.max(1.3, r * (0.11 + rand() * 0.06));
           ctx.beginPath();
           for (let k = 0; k < 6; k++) {
-            const a = (k * Math.PI) / 3;
-            const px = x + Math.cos(a) * r * 0.9, py = y + Math.sin(a) * r * 0.9;
+            const a = (k * Math.PI) / 3 + (rand() - 0.5) * 0.05;
+            const rk = r * (0.86 + rand() * 0.08);
+            const px = x + Math.cos(a) * rk, py = y + Math.sin(a) * rk;
             k === 0 ? ctx.moveTo(px, py) : ctx.lineTo(px, py);
           }
           ctx.closePath(); ctx.fill(); ctx.stroke();
@@ -457,7 +533,7 @@ void main() {
       gl.attachShader(prog, vs); gl.attachShader(prog, fs); gl.linkProgram(prog);
       const loc = gl.getAttribLocation(prog, 'a_pos');
       const U = {};
-      ['R', 'U_CENTER', 'T', 'S', 'U_COLS[0]', 'U_POS[0]', 'U_SCALE', 'U_INT', 'U_WARP', 'U_GRAIN', 'U_ANG', 'U_DENS', 'U_EXP', 'U_VIG', 'U_BIAS', 'U_SHARP', 'U_DITHER', 'U_BLEND']
+      ['R', 'U_CENTER', 'T', 'S', 'U_COLS[0]', 'U_POS[0]', 'U_SCALE', 'U_INT', 'U_WARP', 'U_GRAIN', 'U_ANG', 'U_DENS', 'U_EXP', 'U_VIG', 'U_BIAS', 'U_SHARP', 'U_DITHER', 'U_BLEND', 'U_CA', 'U_HALATION', 'U_TILE', 'U_SUBSTRATE', 'U_TOP_PASS']
         .forEach(n => { U[n] = gl.getUniformLocation(prog, n); });
       const entry = { prog, loc, U };
       progs.set(slug, entry);
@@ -465,6 +541,8 @@ void main() {
     }
 
     const BLEND_MAP = { oklab: 0, oklch: 1, linear: 2, srgb: 3 };
+    const SUB_MAP = { none: 0, paper: 1, dust: 2, frost: 3, brushed: 4 };
+    const TOP_MAP = { none: 0, fluted: 1, crt: 2, ripples: 3, foggy: 4 };
     return (state, t) => {
       const { prog, loc, U } = getProg(state.style);
       const p = state.params || {}, stops = getStops(state), last = stops[stops.length - 1];
@@ -493,6 +571,11 @@ void main() {
       gl.uniform1f(U.U_SHARP, Number(p.sharpness ?? 1.0));
       gl.uniform1f(U.U_DITHER, p.dither === false ? 0.0 : 1.0);
       gl.uniform1i(U.U_BLEND, BLEND_MAP[(p.blend || 'oklab').toLowerCase()] ?? 0);
+      gl.uniform1f(U.U_CA, Number(p.aberration ?? 0.22));
+      gl.uniform1f(U.U_HALATION, Number(p.halation ?? 0.3));
+      gl.uniform1f(U.U_TILE, p.tileable ? 1.0 : 0.0);
+      gl.uniform1i(U.U_SUBSTRATE, SUB_MAP[p.substrate || 'none'] ?? 0);
+      gl.uniform1i(U.U_TOP_PASS, TOP_MAP[p.topPass || 'none'] ?? 0);
       gl.drawArrays(gl.TRIANGLES, 0, 3);
     };
   }
@@ -642,9 +725,25 @@ void main() {
       return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}"><g font-family="ui-monospace,Menlo,monospace" font-weight="700" font-size="${Math.round(cell * 0.85)}" text-anchor="middle" dominant-baseline="central">${els}</g></svg>`;
     }
 
-    const pngData = snapDataURL(state, w, h, 'image/png', t);
+    // Pure-vector layered mesh & optical blur SVG (zero embedded raster PNG)
+    const ang = ((Number(p.angle ?? 35)) * Math.PI) / 180;
+    const cx0 = Number(p.cx ?? 50), cy0 = Number(p.cy ?? 50);
+    const scale = Number(p.scale ?? 1.0), grain = Number(p.grain ?? 0.08);
+    const x1 = (50 - Math.cos(ang) * 50).toFixed(1), y1 = (50 - Math.sin(ang) * 50).toFixed(1);
+    const x2 = (50 + Math.cos(ang) * 50).toFixed(1), y2 = (50 + Math.sin(ang) * 50).toFixed(1);
     const stopTags = stops.map(s => `<stop offset="${s.pos}%" stop-color="${s.color}"/>`).join('');
-    return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}"><defs><linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">${stopTags}</linearGradient></defs><rect width="${w}" height="${h}" fill="url(#bg)"/><image width="${w}" height="${h}" href="${pngData}"/></svg>`;
+    let radDefs = '', blobs = '';
+    stops.forEach((s, i) => {
+      const a = seed * 1.9 + i * 2.15 + t * 0.16;
+      const bx = Math.max(8, Math.min(92, cx0 + Math.cos(a) * (24 + warp * 14)));
+      const by = Math.max(8, Math.min(92, cy0 + Math.sin(a * 1.25) * (22 + warp * 14)));
+      radDefs += `<radialGradient id="rg${i}" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="${s.color}" stop-opacity="0.88"/><stop offset="100%" stop-color="${s.color}" stop-opacity="0"/></radialGradient>`;
+      blobs += `<ellipse cx="${(w * bx / 100).toFixed(1)}" cy="${(h * by / 100).toFixed(1)}" rx="${(w * (0.28 + 0.12 * scale)).toFixed(1)}" ry="${(h * (0.28 + 0.12 * scale)).toFixed(1)}" fill="url(#rg${i})"/>`;
+    });
+    const blurSd = Math.round(Math.min(w, h) * 0.06);
+    const grainDef = grain > 0.01 ? `<filter id="fg"><feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>` : '';
+    const grainRect = grain > 0.01 ? `<rect width="${w}" height="${h}" filter="url(#fg)" opacity="${Math.min(0.22, grain * 0.45).toFixed(2)}" style="mix-blend-mode:overlay"/>` : '';
+    return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}"><defs><linearGradient id="bg" x1="${x1}%" y1="${y1}%" x2="${x2}%" y2="${y2}%">${stopTags}</linearGradient>${radDefs}<filter id="mb" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="${blurSd}"/></filter>${grainDef}</defs><rect width="${w}" height="${h}" fill="url(#bg)"/><g filter="url(#mb)">${blobs}</g>${grainRect}</svg>`;
   }
 
   return { isCanvas2DStyle, getStops, lerpStops, loopTime, mount, renderFrameToCanvas, snapDataURL, generateSVG };

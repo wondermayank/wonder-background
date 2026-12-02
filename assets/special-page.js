@@ -43,6 +43,7 @@
     params: {
       blend: 'oklab', exposure: 1.05, vignette: 0.2, bias: 0, sharpness: 1.0,
       cx: 50, cy: 50, dither: true, seamlessLoop: true, duration: 4, fps: 30,
+      aberration: 0.22, halation: 0.3, substrate: 'none', topPass: 'none', tileable: false, reactiveEmbed: true,
       ...first.params
     },
     size: '1920x1080',
@@ -264,6 +265,25 @@
         </div>
 
         <div class="ctrl-group">
+          <div class="section-lbl">Optical Post-Processing &amp; Layer Stack</div>
+          <div class="slider-grid" style="margin-bottom:12px">
+            <div id="sl-host-aberration"></div>
+            <div id="sl-host-halation"></div>
+          </div>
+          <div class="slider-grid" style="margin-bottom:12px">
+            <div>
+              <div style="font-size:12px;font-weight:600;color:var(--muted);margin-bottom:6px">Substrate Texture</div>
+              <div id="dd-substrate"></div>
+            </div>
+            <div>
+              <div style="font-size:12px;font-weight:600;color:var(--muted);margin-bottom:6px">2-Layer Optical Pass</div>
+              <div id="dd-toppass"></div>
+            </div>
+          </div>
+          <div id="tgl-tileable-host"></div>
+        </div>
+
+        <div class="ctrl-group">
           <div class="section-lbl">
             Download &amp; Copy Code
             <span style="display:flex;gap:6px">
@@ -271,6 +291,7 @@
               <button class="neu-btn sm" id="btn-copy-link">Copy Link</button>
             </span>
           </div>
+          <div id="tgl-reactive-host" style="margin-bottom:10px"></div>
           <div class="code-tabs">
             <button class="neu-btn sm active" data-ctab="svg">SVG Code</button>
             <button class="neu-btn sm" data-ctab="json">JSON</button>
@@ -388,6 +409,26 @@
   const tglDither = NeuUI.createToggle($('#tgl-dither-host'), 'Ordered Dither', state.params.dither !== false, v => {
     state.params.dither = v; syncUI(true);
   });
+  const ddSubstrate = NeuUI.createDropdown($('#dd-substrate'), [
+    ['none', 'None (Clean)'],
+    ['paper', 'Cotton Paper'],
+    ['dust', '35mm Film Dust'],
+    ['frost', 'Frosted Glass'],
+    ['brushed', 'Brushed Metal']
+  ], state.params.substrate || 'none', v => { state.params.substrate = v; syncUI(true); }, 'Substrate texture');
+  const ddTopPass = NeuUI.createDropdown($('#dd-toppass'), [
+    ['none', 'None (Single Pass)'],
+    ['fluted', 'Fluted Glass'],
+    ['crt', 'CRT Scanlines'],
+    ['ripples', 'Water Ripples'],
+    ['foggy', 'Foggy Window']
+  ], state.params.topPass || 'none', v => { state.params.topPass = v; syncUI(true); }, '2-Layer Optical Top Pass');
+  const tglTileable = NeuUI.createToggle($('#tgl-tileable-host'), 'Tileable 1:1 Seamless', !!state.params.tileable, v => {
+    state.params.tileable = v; syncUI(true);
+  });
+  const tglReactive = NeuUI.createToggle($('#tgl-reactive-host'), 'Mouse Parallax Reactive Embed', state.params.reactiveEmbed !== false, v => {
+    state.params.reactiveEmbed = v; syncUI(false);
+  });
 
   const SLIDER_DEFS = [
     ['bias', 'Ramp Bias', -0.45, 0.45, 0.02, ''],
@@ -401,7 +442,9 @@
     ['angle', 'Angle', 0, 360, 1, '°'],
     ['detail', styleMeta.paramLabel || 'Detail', 0.4, 2.2, 0.05, ''],
     ['exposure', 'Exposure', 0.5, 1.6, 0.05, ''],
-    ['vignette', 'Vignette', 0, 0.9, 0.05, '']
+    ['vignette', 'Vignette', 0, 0.9, 0.05, ''],
+    ['aberration', 'Chromatic Aberration', 0, 1.0, 0.05, ''],
+    ['halation', 'Halation / Bloom', 0, 1.0, 0.05, '']
   ];
   const sliders = {};
   SLIDER_DEFS.forEach(([k, label, min, max, step, suffix]) => {
@@ -430,8 +473,23 @@
       <span class="wcag-pill">White text ${w.toFixed(1)}:1 <span class="wcag-tag ${wg === 'Fail' ? 'fail' : ''}">${wg}</span></span>
       <span class="wcag-pill">Dark text ${d.toFixed(1)}:1 <span class="wcag-tag ${dg === 'Fail' ? 'fail' : ''}">${dg}</span></span>
       <span class="wcag-pill">Center ${Math.round(state.params.cx)}% × ${Math.round(state.params.cy)}%</span>
+      ${w < 4.5 ? `<button type="button" class="neu-btn sm" data-autotune="white">Auto-Fix White Text</button>` : ''}
+      ${d < 4.5 ? `<button type="button" class="neu-btn sm" data-autotune="dark">Auto-Fix Dark Text</button>` : ''}
     `;
   }
+  $('#wcag-row').onclick = e => {
+    const btn = e.target.closest('[data-autotune]');
+    if (!btn) return;
+    const targetDark = btn.dataset.autotune === 'white';
+    state.stops.forEach(st => {
+      const [h, s, curL] = NeuUI.hexToHsl(st.color);
+      const l = targetDark ? Math.min(26, Math.max(5, curL * 0.48)) : Math.max(76, Math.min(96, curL + (94 - curL) * 0.65));
+      st.color = NeuUI.hslToHex(h, Math.min(88, s), l);
+    });
+    renderStopDots();
+    syncUI(true);
+    toast(targetDark ? 'Tuned stops for crisp white text (AA+)' : 'Tuned stops for crisp dark text (AA+)');
+  };
 
   function renderVis() {
     const layer = $('#vis-layer'); layer.hidden = state.stageMode !== 'visualize';
@@ -447,8 +505,20 @@
     const stopCss = stops.map(s => `${s.color} ${s.pos}%`).join(', ');
     if (tab === 'svg') return SpecialEngine.generateSVG(state, Math.min(w, 800), Math.min(h, 600), live.getTime()).slice(0, 1200) + (SpecialEngine.isCanvas2DStyle(slug) ? '' : '\n<!-- Full-res SVG exported via SVG button -->');
     if (tab === 'css') return `:root {\n${stops.map((s, i) => `  --bg-c${i + 1}: ${s.color};`).join('\n')}\n  --bg-gradient: linear-gradient(${state.params.angle}deg, ${stopCss});\n}`;
-    if (tab === 'embed') return `<canvas id="bg" style="position:fixed;inset:0;width:100%;height:100%;z-index:-1"></canvas>\n<script src="assets/special-engines.js"><\/script>\n<script>SpecialEngine.mount(document.getElementById('bg'), () => (${JSON.stringify({ style: slug, colors: stops.map(s => s.color), stops, params: state.params })}));<\/script>`;
-    if (tab === 'react') return `import { useEffect, useRef } from 'react';\nexport function Backdrop() {\n  const ref = useRef(null);\n  useEffect(() => {\n    const c = window.SpecialEngine?.mount(ref.current, () => (${JSON.stringify({ style: slug, stops, params: state.params })}));\n    return () => c?.destroy();\n  }, []);\n  return <canvas ref={ref} className="fixed inset-0 -z-10 h-full w-full" />;\n}`;
+    if (tab === 'embed') {
+      const cfg = JSON.stringify({ style: slug, colors: stops.map(s => s.color), stops, params: state.params });
+      const reactive = state.params.reactiveEmbed !== false
+        ? `const st = ${cfg};\naddEventListener('pointermove', e => { st.params.cx = 44 + (e.clientX / innerWidth) * 12; st.params.cy = 44 + (e.clientY / innerHeight) * 12; }, { passive: true });\nSpecialEngine.mount(document.getElementById('bg'), () => st);`
+        : `SpecialEngine.mount(document.getElementById('bg'), () => (${cfg}));`;
+      return `<canvas id="bg" style="position:fixed;inset:0;width:100%;height:100%;z-index:-1"></canvas>\n<script src="assets/special-engines.js"><\/script>\n<script>${reactive}<\/script>`;
+    }
+    if (tab === 'react') {
+      const cfg = JSON.stringify({ style: slug, stops, params: state.params });
+      const reactiveHook = state.params.reactiveEmbed !== false
+        ? `\n    const onMove = (e) => { st.params.cx = 44 + (e.clientX / window.innerWidth) * 12; st.params.cy = 44 + (e.clientY / window.innerHeight) * 12; };\n    window.addEventListener('pointermove', onMove, { passive: true });\n    return () => { window.removeEventListener('pointermove', onMove); c?.destroy(); };`
+        : `\n    return () => c?.destroy();`;
+      return `import { useEffect, useRef } from 'react';\nexport function Backdrop() {\n  const ref = useRef(null);\n  useEffect(() => {\n    const st = ${cfg};\n    const c = window.SpecialEngine?.mount(ref.current, () => st);${reactiveHook}\n  }, []);\n  return <canvas ref={ref} className="fixed inset-0 -z-10 h-full w-full" />;\n}`;
+    }
     return JSON.stringify({ name: state.name, style: slug, size: { width: w, height: h }, colors: stops.map(s => s.color), stops, params: state.params }, null, 2);
   }
 
@@ -548,6 +618,10 @@
     ddFps.setValue(String(state.params.fps ?? 30));
     tglSeamless.setChecked(state.params.seamlessLoop !== false);
     tglDither.setChecked(state.params.dither !== false);
+    ddSubstrate.setValue(state.params.substrate || 'none');
+    ddTopPass.setValue(state.params.topPass || 'none');
+    tglTileable.setChecked(!!state.params.tileable);
+    tglReactive.setChecked(state.params.reactiveEmbed !== false);
     document.documentElement.style.setProperty('--amb-1', `${state.colors[1] || state.colors[0]}33`);
     document.documentElement.style.setProperty('--amb-2', `${state.colors[state.colors.length - 1]}2b`);
     $('#code-preview').textContent = buildCode(state.codeTab);

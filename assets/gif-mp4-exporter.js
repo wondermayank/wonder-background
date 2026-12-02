@@ -276,21 +276,148 @@ window.WonderExport = (() => {
     downloadBlob(blob, `${safeName(state.style)}-${safeName(state.name)}-${w}x${h}.gif`);
   }
 
+  // Pure-JS ISO-BMFF H.264 MP4 Muxer for WebCodecs VideoEncoder
+  function buildMP4Box(type, ...chunks) {
+    let bodyLen = 0;
+    for (const c of chunks) bodyLen += c.byteLength;
+    const out = new Uint8Array(8 + bodyLen);
+    const dv = new DataView(out.buffer);
+    dv.setUint32(0, 8 + bodyLen);
+    for (let i = 0; i < 4; i++) out[4 + i] = type.charCodeAt(i);
+    let off = 8;
+    for (const c of chunks) {
+      out.set(c instanceof Uint8Array ? c : new Uint8Array(c), off);
+      off += c.byteLength;
+    }
+    return out;
+  }
+  function u32(n) { const b = new Uint8Array(4); new DataView(b.buffer).setUint32(0, n >>> 0); return b; }
+  function u16(n) { const b = new Uint8Array(2); new DataView(b.buffer).setUint16(0, n & 0xffff); return b; }
+  function u8(...vals) { return new Uint8Array(vals); }
+  function asciiBytes(s) { return Uint8Array.from(s, c => c.charCodeAt(0)); }
+
+  function muxH264ToMP4(chunks, avcC, width, height, fps) {
+    const timescale = 90000;
+    const sampleDur = Math.round(timescale / fps);
+    const totalDur = chunks.length * sampleDur;
+    let mdatSize = 0;
+    for (const ch of chunks) mdatSize += ch.data.byteLength;
+
+    const ftyp = buildMP4Box('ftyp', asciiBytes('isom'), u32(512), asciiBytes('isomiso2avc1mp41'));
+
+    const mdatHeader = new Uint8Array(8);
+    new DataView(mdatHeader.buffer).setUint32(0, 8 + mdatSize);
+    mdatHeader.set(asciiBytes('mdat'), 4);
+
+    // Precompute mdat sample offsets (ftyp + 8-byte mdatHeader)
+    let curOff = ftyp.byteLength + 8;
+    const stszEntries = new Uint8Array(chunks.length * 4);
+    const stszDv = new DataView(stszEntries.buffer);
+    const stcoEntries = new Uint8Array(chunks.length * 4);
+    const stcoDv = new DataView(stcoEntries.buffer);
+    const syncSamples = [];
+    chunks.forEach((ch, idx) => {
+      stszDv.setUint32(idx * 4, ch.data.byteLength);
+      stcoDv.setUint32(idx * 4, curOff);
+      curOff += ch.data.byteLength;
+      if (ch.isKey) syncSamples.push(idx + 1);
+    });
+
+    const mvhd = buildMP4Box('mvhd',
+      u32(0), u32(0), u32(0), u32(timescale), u32(totalDur),
+      u32(0x00010000), u16(0x0100), new Uint8Array(10),
+      u32(0x00010000), u32(0), u32(0), u32(0), u32(0x00010000), u32(0), u32(0), u32(0), u32(0x40000000),
+      new Uint8Array(24), u32(2)
+    );
+    const tkhd = buildMP4Box('tkhd',
+      u32(3), u32(0), u32(0), u32(1), u32(0), u32(totalDur),
+      new Uint8Array(8), u16(0), u16(0), u16(0), u16(0),
+      u32(0x00010000), u32(0), u32(0), u32(0), u32(0x00010000), u32(0), u32(0), u32(0), u32(0x40000000),
+      u32(width << 16), u32(height << 16)
+    );
+    const mdhd = buildMP4Box('mdhd', u32(0), u32(0), u32(0), u32(timescale), u32(totalDur), u16(0x55c4), u16(0));
+    const hdlr = buildMP4Box('hdlr', u32(0), u32(0), asciiBytes('vide'), new Uint8Array(12), asciiBytes('VideoHandler\0'));
+    const vmhd = buildMP4Box('vmhd', u32(1), u16(0), u16(0), u16(0), u16(0));
+    const dref = buildMP4Box('dref', u32(0), u32(1), buildMP4Box('url ', u32(1)));
+    const dinf = buildMP4Box('dinf', dref);
+    const avcCBox = buildMP4Box('avcC', avcC);
+    const avc1 = buildMP4Box('avc1',
+      new Uint8Array(6), u16(1), new Uint8Array(16),
+      u16(width), u16(height), u32(0x00480000), u32(0x00480000), u32(0), u16(1),
+      new Uint8Array(32), u16(0x0018), u16(0xffff), avcCBox
+    );
+    const stsd = buildMP4Box('stsd', u32(0), u32(1), avc1);
+    const stts = buildMP4Box('stts', u32(0), u32(1), u32(chunks.length), u32(sampleDur));
+    const stssBuf = new Uint8Array(syncSamples.length * 4);
+    const stssDv = new DataView(stssBuf.buffer);
+    syncSamples.forEach((s, i) => stssDv.setUint32(i * 4, s));
+    const stss = buildMP4Box('stss', u32(0), u32(syncSamples.length), stssBuf);
+    const stsc = buildMP4Box('stsc', u32(0), u32(1), u32(1), u32(1), u32(1));
+    const stsz = buildMP4Box('stsz', u32(0), u32(0), u32(chunks.length), stszEntries);
+    const stco = buildMP4Box('stco', u32(0), u32(chunks.length), stcoEntries);
+    const stbl = buildMP4Box('stbl', stsd, stts, stss, stsc, stsz, stco);
+    const minf = buildMP4Box('minf', vmhd, dinf, stbl);
+    const mdia = buildMP4Box('mdia', mdhd, hdlr, minf);
+    const trak = buildMP4Box('trak', tkhd, mdia);
+    const moov = buildMP4Box('moov', mvhd, trak);
+
+    const parts = [ftyp, mdatHeader, ...chunks.map(c => c.data), moov];
+    return new Blob(parts, { type: 'video/mp4' });
+  }
+
+  async function tryWebCodecsH264(cv, state, w, h, durationSec, fps, seamless, startTime, speed, onProgress) {
+    if (typeof VideoEncoder !== 'function' || typeof VideoFrame !== 'function') return null;
+    const codecs = ['avc1.4d002a', 'avc1.42001f', 'avc1.42E01E'];
+    let chosen = null;
+    for (const codec of codecs) {
+      try {
+        const sup = await VideoEncoder.isConfigSupported({ codec, width: w, height: h, bitrate: 4500000, framerate: fps, avc: { format: 'avc' } });
+        if (sup && sup.supported) { chosen = codec; break; }
+      } catch {}
+    }
+    if (!chosen) return null;
+
+    const encoded = [];
+    let avcC = null;
+    let encErr = null;
+    const encoder = new VideoEncoder({
+      output(chunk, meta) {
+        if (!avcC && meta?.decoderConfig?.description) {
+          avcC = new Uint8Array(meta.decoderConfig.description);
+        }
+        const buf = new Uint8Array(chunk.byteLength);
+        chunk.copyTo(buf);
+        encoded.push({ data: buf, isKey: chunk.type === 'key' });
+      },
+      error(e) { encErr = e; }
+    });
+
+    encoder.configure({ codec: chosen, width: w, height: h, bitrate: 4500000, framerate: fps, avc: { format: 'avc' } });
+    const totalFrames = Math.min(180, Math.max(24, Math.round(durationSec * fps)));
+    const frameUs = Math.round(1000000 / fps);
+    for (let i = 0; i < totalFrames; i++) {
+      if (encErr) throw encErr;
+      const phase = i / totalFrames;
+      const t = seamless ? WonderEngine.loopTime(phase, startTime, speed) : startTime + phase * durationSec * speed;
+      WonderEngine.renderFrameToCanvas(cv, state, t);
+      const vf = new VideoFrame(cv, { timestamp: i * frameUs, duration: frameUs });
+      encoder.encode(vf, { keyFrame: i % Math.round(fps) === 0 });
+      vf.close();
+      if (onProgress && i % 3 === 0) onProgress(Math.min(95, Math.round(((i + 1) / totalFrames) * 95)));
+      if (i % 6 === 0) await new Promise(r => setTimeout(r, 0));
+    }
+    await encoder.flush();
+    encoder.close();
+    if (encErr || !avcC || encoded.length === 0) return null;
+    if (onProgress) onProgress(100);
+    return { blob: muxH264ToMP4(encoded, avcC, w, h, fps), ext: 'mp4', width: w, height: h };
+  }
+
   async function exportMP4(state, targetW, targetH, onProgress, startTime = 3.5, opts = {}) {
     const maxEdge = 1280;
     const ratio = Math.min(1, maxEdge / Math.max(targetW, targetH));
     const w = Math.max(64, Math.round((targetW * ratio) / 2) * 2);
     const h = Math.max(64, Math.round((targetH * ratio) / 2) * 2);
-
-    const candidates = [
-      ['video/mp4', 'mp4'],
-      ['video/webm;codecs=vp9', 'webm'],
-      ['video/webm', 'webm']
-    ].filter(([m]) => window.MediaRecorder && MediaRecorder.isTypeSupported(m));
-
-    if (candidates.length === 0) {
-      throw new Error('Video recording is not supported in this browser.');
-    }
 
     const cv = document.createElement('canvas');
     cv.width = w;
@@ -303,63 +430,83 @@ window.WonderExport = (() => {
     const seamless = opts.seamless !== undefined ? opts.seamless : (state.params?.seamlessLoop !== false);
     const speed = Math.max(0.25, Number(state.params?.speed ?? 1.0));
 
-    function tryRecord(mime, ext) {
-      return new Promise((resolve, reject) => {
-        const stream = cv.captureStream(fps);
-        const track = stream.getVideoTracks()[0];
-        let rec;
-        try {
-          rec = new MediaRecorder(stream, { mimeType: mime });
-        } catch (e) {
-          stream.getTracks().forEach(t => t.stop());
-          return reject(e);
-        }
-        const chunks = [];
-        let stopped = false;
-        const t0 = performance.now();
-
-        rec.ondataavailable = e => { if (e.data && e.data.size > 0) chunks.push(e.data); };
-        rec.onerror = err => {
-          stopped = true;
-          stream.getTracks().forEach(t => t.stop());
-          reject(err);
-        };
-        rec.onstop = () => {
-          stream.getTracks().forEach(t => t.stop());
-          const blob = new Blob(chunks, { type: mime });
-          if (blob.size < 128) return reject(new Error('Empty recording for ' + mime));
-          resolve({ blob, ext, width: w, height: h });
-        };
-
-        const initT = seamless ? WonderEngine.loopTime(0, startTime, speed) : startTime;
-        WonderEngine.renderFrameToCanvas(cv, state, initT);
-        if (track && track.requestFrame) track.requestFrame();
-        ext === 'webm' ? rec.start(250) : rec.start();
-
-        function step() {
-          if (stopped) return;
-          const elapsed = (performance.now() - t0) / 1000;
-          const phase = Math.min(1, elapsed / durationSec);
-          const t = seamless
-            ? WonderEngine.loopTime(phase, startTime, speed)
-            : startTime + elapsed * speed;
-          WonderEngine.renderFrameToCanvas(cv, state, t);
-          if (track && track.requestFrame) track.requestFrame();
-          if (onProgress) onProgress(Math.min(99, Math.round(phase * 100)));
-          if (elapsed >= durationSec) {
-            stopped = true;
-            if (onProgress) onProgress(100);
-            setTimeout(() => { if (rec.state !== 'inactive') rec.stop(); }, 80);
-          } else {
-            requestAnimationFrame(() => setTimeout(step, 25));
-          }
-        }
-        requestAnimationFrame(step);
-      });
-    }
-
-    let lastErr = null;
     try {
+      // 1. Try native H.264 MP4 via WebCodecs + ISO-BMFF muxer first
+      try {
+        const wcRes = await tryWebCodecsH264(cv, state, w, h, durationSec, fps, seamless, startTime, speed, onProgress);
+        if (wcRes) {
+          downloadBlob(wcRes.blob, `${safeName(state.style)}-${safeName(state.name)}-${w}x${h}.mp4`);
+          return { ext: 'mp4', width: w, height: h };
+        }
+      } catch {}
+
+      // 2. Fallback to MediaRecorder
+      const candidates = [
+        ['video/mp4', 'mp4'],
+        ['video/webm;codecs=vp9', 'webm'],
+        ['video/webm', 'webm']
+      ].filter(([m]) => window.MediaRecorder && MediaRecorder.isTypeSupported(m));
+
+      if (candidates.length === 0) {
+        throw new Error('Video recording is not supported in this browser.');
+      }
+
+      function tryRecord(mime, ext) {
+        return new Promise((resolve, reject) => {
+          const stream = cv.captureStream(fps);
+          const track = stream.getVideoTracks()[0];
+          let rec;
+          try {
+            rec = new MediaRecorder(stream, { mimeType: mime });
+          } catch (e) {
+            stream.getTracks().forEach(t => t.stop());
+            return reject(e);
+          }
+          const chunks = [];
+          let stopped = false;
+          const t0 = performance.now();
+
+          rec.ondataavailable = e => { if (e.data && e.data.size > 0) chunks.push(e.data); };
+          rec.onerror = err => {
+            stopped = true;
+            stream.getTracks().forEach(t => t.stop());
+            reject(err);
+          };
+          rec.onstop = () => {
+            stream.getTracks().forEach(t => t.stop());
+            const blob = new Blob(chunks, { type: mime });
+            if (blob.size < 128) return reject(new Error('Empty recording for ' + mime));
+            resolve({ blob, ext, width: w, height: h });
+          };
+
+          const initT = seamless ? WonderEngine.loopTime(0, startTime, speed) : startTime;
+          WonderEngine.renderFrameToCanvas(cv, state, initT);
+          if (track && track.requestFrame) track.requestFrame();
+          ext === 'webm' ? rec.start(250) : rec.start();
+
+          function step() {
+            if (stopped) return;
+            const elapsed = (performance.now() - t0) / 1000;
+            const phase = Math.min(1, elapsed / durationSec);
+            const t = seamless
+              ? WonderEngine.loopTime(phase, startTime, speed)
+              : startTime + elapsed * speed;
+            WonderEngine.renderFrameToCanvas(cv, state, t);
+            if (track && track.requestFrame) track.requestFrame();
+            if (onProgress) onProgress(Math.min(99, Math.round(phase * 100)));
+            if (elapsed >= durationSec) {
+              stopped = true;
+              if (onProgress) onProgress(100);
+              setTimeout(() => { if (rec.state !== 'inactive') rec.stop(); }, 80);
+            } else {
+              requestAnimationFrame(() => setTimeout(step, 25));
+            }
+          }
+          requestAnimationFrame(step);
+        });
+      }
+
+      let lastErr = null;
       for (const [mime, ext] of candidates) {
         try {
           const res = await tryRecord(mime, ext);
