@@ -23,7 +23,7 @@
 </section>
 
 <section class="w">
-  <h2>Eight <em>collections</em></h2>
+  <h2>Nineteen <em>collections</em></h2>
   <div class="g" id="cols"></div>
 </section>
 
@@ -37,8 +37,8 @@
 </section>
 </main>
 <script>
-const L=BG.items().filter((o,i)=>i%6===0);
-document.getElementById('cols').innerHTML=L.map(o=>`<a class="card" href="gallery.html#${o.k}"><img alt="${BG.T[o.k]} wallpaper" src="${BG.snap(o,480,270,'image/jpeg')}"><div class="rw"><b>${BG.T[o.k]}</b><span>6 free</span></div></a>`).join('');
+const L=BG.T.map((n,k)=>BG.items(k)[0]);
+document.getElementById('cols').innerHTML=L.map(o=>`<a class="card" href="gallery.html#${o.k}"><img alt="${BG.T[o.k]} wallpaper" src="${BG.snap(o,480,270,'image/jpeg')}"><div class="rw"><b>${BG.T[o.k]}</b><span>50 wallpapers</span></div></a>`).join('');
 </script>
 </body>
 </html>

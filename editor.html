@@ -28,7 +28,7 @@
 </section>
 </main>
 <script>
-const q=s=>document.querySelector(s),o=BG.parse(location.hash)||BG.items()[0],r=BG.mount(q('#cv'),o);
+const q=s=>document.querySelector(s),o=BG.parse(location.hash)||BG.items(0)[0],r=BG.mount(q('#cv'),o);
 if(!r)q('#err').hidden=false;
 q('#t').innerHTML=BG.T.map((n,i)=>`<button class="ch" data-k="${i}">${n}</button>`).join('');
 q('#c').innerHTML=o.c.map((c,i)=>`<input type="color" value="${c}" data-i="${i}" aria-label="Color ${i+1}">`).join('');

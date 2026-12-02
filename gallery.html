@@ -12,18 +12,31 @@
 <main>
 <section class="w">
   <h2>Wallpaper <em>gallery</em></h2>
+  <p id="n" style="margin-bottom:16px"></p>
   <div class="chips" id="f" style="margin-bottom:24px"></div>
   <div class="g" id="g"></div>
 </section>
+<section class="w">
+  <h2>Styles that need <em>images</em></h2>
+  <p style="max-width:70ch;margin-bottom:20px">These looks (photo, AI-art and ASCII styles) cannot be drawn from pure code. Start from these open-source tools, or feed them your own images.</p>
+  <div class="f3">
+    <a class="card" href="https://github.com/pkrovi17/Dithering"><b>Dithershop</b><p>Turns images into dithered, ASCII, halftone and contour visuals. Use it for Nocturne, ASCII and Halftone styles.</p></a>
+    <a class="card" href="https://github.com/legenki/divix"><b>Divix</b><p>Image and video dithering studio with ASCII, halftone and Bayer dither, plus PNG and MP4 export.</p></a>
+    <a class="card" href="https://github.com/enonforetsam/fluid"><b>Fluid</b><p>MIT-licensed WebGL studio for wallpapers, with halftone, ASCII and dither surface modes.</p></a>
+    <a class="card" href="https://github.com/AndreFrelicot/paper-shaders-android"><b>Paper Shaders</b><p>Shader list including liquid-metal, gem-smoke, halftone and warp, useful as a reference for glassy 3D looks.</p></a>
+  </div>
+</section>
 </main>
 <script>
-const L=BG.items(),g=document.getElementById('g'),f=document.getElementById('f');
-f.innerHTML=['All',...BG.T].map((n,i)=>`<button class="ch" data-k="${i-1}">${n}</button>`).join('');
-g.innerHTML=L.map((o,i)=>`<figure class="card" data-k="${o.k}"><img loading="lazy" alt="${o.n} wallpaper" src="${BG.snap(o,480,270,'image/jpeg')}"><div class="rw"><b>${o.n}</b><span style="display:flex;gap:8px"><button class="ib" data-d="${i}">4K</button><a class="ib" href="editor.html#${BG.hash(o)}">Edit</a></span></div></figure>`).join('');
-function show(k){[...f.children].forEach(b=>b.classList.toggle('on',+b.dataset.k===k));[...g.children].forEach(c=>c.hidden=k>=0&&+c.dataset.k!==k)}
-f.onclick=e=>{const b=e.target.closest('.ch');if(b){const k=+b.dataset.k;show(k);history.replaceState(0,'',k<0?'#':'#'+k)}};
+const g=document.getElementById('g'),f=document.getElementById('f'),n=document.getElementById('n');let L=[],cur=-1,tk=0;
+f.innerHTML=BG.T.map((t,i)=>`<button class="ch" data-k="${i}">${t}</button>`).join('');
+function show(k){cur=k;const my=++tk;L=BG.items(k);[...f.children].forEach(b=>b.classList.toggle('on',+b.dataset.k===k));
+n.textContent=BG.T[k]+': '+L.length+' wallpapers'+(BG.D3.includes(k)?', 3D lit surface':'');
+g.innerHTML=L.map((o,i)=>`<figure class="card"><img alt="${o.n} wallpaper"><div class="rw"><b>${o.n}</b><span style="display:flex;gap:8px"><button class="ib" data-d="${i}">4K</button><a class="ib" href="editor.html#${BG.hash(o)}">Edit</a></span></div></figure>`).join('');
+const im=g.querySelectorAll('img');let i=0;(function step(){if(my!==tk)return;for(let j=0;j<6&&i<L.length;j++,i++)im[i].src=BG.snap(L[i],480,270,'image/jpeg');if(i<L.length)setTimeout(step,0)})()}
+f.onclick=e=>{const b=e.target.closest('.ch');if(b){show(+b.dataset.k);history.replaceState(0,'','#'+b.dataset.k)}};
 g.onclick=e=>{const b=e.target.closest('[data-d]');if(b){const o=L[b.dataset.d];BG.dl(o,3840,2160,o.n)}};
-show(location.hash.length>1&&!isNaN(location.hash.slice(1))?+location.hash.slice(1):-1);
+show(location.hash.length>1&&!isNaN(location.hash.slice(1))?Math.min(+location.hash.slice(1),BG.T.length-1):0);
 </script>
 </body>
 </html>
