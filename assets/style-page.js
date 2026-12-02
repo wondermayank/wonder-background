@@ -81,6 +81,7 @@
       topPass: 'none',
       tileable: false,
       reactiveEmbed: true,
+      scrollEmbed: false,
       ...firstPreset.params
     },
     size: '1920x1080',
@@ -429,7 +430,10 @@
               <button class="neu-btn sm" id="btn-copy-link">Copy Link</button>
             </span>
           </div>
-          <div id="tgl-reactive-host" style="margin-bottom:10px"></div>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px">
+            <div id="tgl-reactive-host"></div>
+            <div id="tgl-scroll-host"></div>
+          </div>
           <div class="code-tabs" id="code-tabs">
             <button class="neu-btn sm active" data-ctab="json">JSON</button>
             <button class="neu-btn sm" data-ctab="css">CSS Vars</button>
@@ -577,17 +581,15 @@
     }
     if (tab === 'embed') {
       const cfg = JSON.stringify({ style: state.style, colors: stops.map(s => s.color), stops, params: state.params });
-      const reactive = state.params.reactiveEmbed !== false
-        ? `\nconst st = ${cfg};\naddEventListener('pointermove', e => { st.params.cx = 44 + (e.clientX / innerWidth) * 12; st.params.cy = 44 + (e.clientY / innerHeight) * 12; }, { passive: true });\nWonderEngine.mount(document.getElementById('wonder-bg'), () => st);`
-        : `\nWonderEngine.mount(document.getElementById('wonder-bg'), () => (${cfg}));`;
-      return `<canvas id="wonder-bg" style="position:fixed;inset:0;width:100%;height:100%;z-index:-1"></canvas>\n<script src="assets/wonder-engine.js"><\/script>\n<script>${reactive.trim()}<\/script>`;
+      return window.WonderAddons
+        ? WonderAddons.buildEmbedReactiveCode(false, cfg, state.params.reactiveEmbed !== false, !!state.params.scrollEmbed)
+        : `<canvas id="wonder-bg" style="position:fixed;inset:0;width:100%;height:100%;z-index:-1"></canvas>`;
     }
     if (tab === 'react') {
       const cfg = JSON.stringify({ style: state.style, colors: stops.map(s => s.color), stops, params: state.params }, null, 2);
-      const reactiveHook = state.params.reactiveEmbed !== false
-        ? `\n    const onMove = (e) => { st.params.cx = 44 + (e.clientX / window.innerWidth) * 12; st.params.cy = 44 + (e.clientY / window.innerHeight) * 12; };\n    window.addEventListener('pointermove', onMove, { passive: true });\n    return () => { window.removeEventListener('pointermove', onMove); ctrl?.destroy(); };`
-        : `\n    return () => ctrl?.destroy();`;
-      return `import { useEffect, useRef } from 'react';\n\nexport function WonderBackground() {\n  const ref = useRef(null);\n  useEffect(() => {\n    const st = ${cfg};\n    const ctrl = window.WonderEngine?.mount(ref.current, () => st);${reactiveHook}\n  }, []);\n  return <canvas ref={ref} className="fixed inset-0 -z-10 h-full w-full" />;\n}`;
+      return window.WonderAddons
+        ? WonderAddons.buildReactReactiveCode(false, cfg, state.params.reactiveEmbed !== false, !!state.params.scrollEmbed)
+        : `export function WonderBackground() { return null; }`;
     }
     return JSON.stringify({
       name: state.name,
@@ -746,8 +748,12 @@
     state.params.tileable = v;
     syncUI(true);
   });
-  const tglReactive = NeuUI.createToggle($('#tgl-reactive-host'), 'Mouse Parallax Reactive Embed', state.params.reactiveEmbed !== false, v => {
+  const tglReactive = NeuUI.createToggle($('#tgl-reactive-host'), 'Mouse Parallax', state.params.reactiveEmbed !== false, v => {
     state.params.reactiveEmbed = v;
+    syncUI(false);
+  });
+  const tglScroll = NeuUI.createToggle($('#tgl-scroll-host'), 'Scroll-Driven', !!state.params.scrollEmbed, v => {
+    state.params.scrollEmbed = v;
     syncUI(false);
   });
 
@@ -781,6 +787,9 @@
   // Mount live canvas renderer
   const stageCanvas = $('#stage-canvas');
   const live = WonderEngine.mount(stageCanvas, () => state);
+  if (window.WonderAddons) {
+    WonderAddons.mountStudioExtras({ state, live, engine: WonderEngine, toast, renderStopDots, syncUI, getDims: getExportDims });
+  }
 
   function syncUI(recordHistory = false) {
     state.colors = WonderEngine.getStops(state).map(s => s.color);
@@ -825,6 +834,7 @@
     ddTopPass.setValue(state.params.topPass || 'none');
     tglTileable.setChecked(!!state.params.tileable);
     tglReactive.setChecked(state.params.reactiveEmbed !== false);
+    tglScroll.setChecked(!!state.params.scrollEmbed);
 
     document.documentElement.style.setProperty('--amb-1', `${state.colors[1] || state.colors[0]}33`);
     document.documentElement.style.setProperty('--amb-2', `${state.colors[state.colors.length - 1]}2b`);

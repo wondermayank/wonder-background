@@ -688,5 +688,1580 @@
       "exposure": 1.05,
       "vignette": 0.2
     }
+  },
+  {
+    "id": "iridescent-shades-16",
+    "name": "Opal Echo",
+    "style": "iridescent-shades",
+    "colors": [
+      "#090f2f",
+      "#167088",
+      "#43ea92",
+      "#d9f8ce"
+    ],
+    "stops": [
+      {
+        "color": "#090f2f",
+        "pos": 0
+      },
+      {
+        "color": "#167088",
+        "pos": 33
+      },
+      {
+        "color": "#43ea92",
+        "pos": 67
+      },
+      {
+        "color": "#d9f8ce",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub webgradients",
+    "tags": [
+      "signature",
+      "dark"
+    ],
+    "params": {
+      "seed": 379,
+      "speed": 0.59,
+      "scale": 1.11,
+      "intensity": 0.95,
+      "warp": 0.97,
+      "grain": 0.06,
+      "angle": 225,
+      "detail": 0.8,
+      "mode": "slats"
+    }
+  },
+  {
+    "id": "iridescent-shades-17",
+    "name": "Jade Tide",
+    "style": "iridescent-shades",
+    "colors": [
+      "#180a33",
+      "#5c178c",
+      "#d847eb",
+      "#f9d2f2"
+    ],
+    "stops": [
+      {
+        "color": "#180a33",
+        "pos": 0
+      },
+      {
+        "color": "#5c178c",
+        "pos": 33
+      },
+      {
+        "color": "#d847eb",
+        "pos": 67
+      },
+      {
+        "color": "#f9d2f2",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub nice-color-palettes",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 398,
+      "speed": 0.73,
+      "scale": 1.23,
+      "intensity": 1.05,
+      "warp": 1.11,
+      "grain": 0.06,
+      "angle": 252,
+      "detail": 0.95,
+      "mode": "film"
+    }
+  },
+  {
+    "id": "iridescent-shades-18",
+    "name": "Plum Haze",
+    "style": "iridescent-shades",
+    "colors": [
+      "#2f0b38",
+      "#4c1891",
+      "#4c4deb",
+      "#d7e6f9"
+    ],
+    "stops": [
+      {
+        "color": "#2f0b38",
+        "pos": 0
+      },
+      {
+        "color": "#4c1891",
+        "pos": 33
+      },
+      {
+        "color": "#4c4deb",
+        "pos": 67
+      },
+      {
+        "color": "#d7e6f9",
+        "pos": 100
+      }
+    ],
+    "source": "Wonder Studio Curated",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 417,
+      "speed": 0.87,
+      "scale": 1.35,
+      "intensity": 1.15,
+      "warp": 1.25,
+      "grain": 0.06,
+      "angle": 279,
+      "detail": 1.1,
+      "mode": "prism"
+    }
+  },
+  {
+    "id": "iridescent-shades-19",
+    "name": "Tangerine Weave",
+    "style": "iridescent-shades",
+    "colors": [
+      "#22071a",
+      "#951830",
+      "#ec8f51",
+      "#fafadb"
+    ],
+    "stops": [
+      {
+        "color": "#22071a",
+        "pos": 0
+      },
+      {
+        "color": "#951830",
+        "pos": 33
+      },
+      {
+        "color": "#ec8f51",
+        "pos": 67
+      },
+      {
+        "color": "#fafadb",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub chromotome",
+    "tags": [
+      "github",
+      "dark"
+    ],
+    "params": {
+      "seed": 436,
+      "speed": 1.01,
+      "scale": 0.75,
+      "intensity": 1.25,
+      "warp": 0.55,
+      "grain": 0.06,
+      "angle": 306,
+      "detail": 1.25,
+      "mode": "slats"
+    }
+  },
+  {
+    "id": "iridescent-shades-20",
+    "name": "Indigo Vortex",
+    "style": "iridescent-shades",
+    "colors": [
+      "#27070e",
+      "#9a1987",
+      "#9355ec",
+      "#e0e8fb"
+    ],
+    "stops": [
+      {
+        "color": "#27070e",
+        "pos": 0
+      },
+      {
+        "color": "#9a1987",
+        "pos": 33
+      },
+      {
+        "color": "#9355ec",
+        "pos": 67
+      },
+      {
+        "color": "#e0e8fb",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub uiGradients",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 455,
+      "speed": 1.15,
+      "scale": 0.87,
+      "intensity": 1.35,
+      "warp": 0.69,
+      "grain": 0.06,
+      "angle": 333,
+      "detail": 1.4,
+      "mode": "film"
+    }
+  },
+  {
+    "id": "iridescent-shades-21",
+    "name": "Aurora Grain",
+    "style": "iridescent-shades",
+    "colors": [
+      "#2b1108",
+      "#9e5f1a",
+      "#edd25a",
+      "#eef5b7"
+    ],
+    "stops": [
+      {
+        "color": "#2b1108",
+        "pos": 0
+      },
+      {
+        "color": "#9e5f1a",
+        "pos": 33
+      },
+      {
+        "color": "#edd25a",
+        "pos": 67
+      },
+      {
+        "color": "#eef5b7",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub webgradients",
+    "tags": [
+      "signature",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 474,
+      "speed": 1.29,
+      "scale": 0.99,
+      "intensity": 0.95,
+      "warp": 0.83,
+      "grain": 0.06,
+      "angle": 0,
+      "detail": 0.8,
+      "mode": "prism"
+    }
+  },
+  {
+    "id": "iridescent-shades-22",
+    "name": "Cinder Current",
+    "style": "iridescent-shades",
+    "colors": [
+      "#2f2609",
+      "#a24c1a",
+      "#ed5e69",
+      "#f6bcda"
+    ],
+    "stops": [
+      {
+        "color": "#2f2609",
+        "pos": 0
+      },
+      {
+        "color": "#a24c1a",
+        "pos": 33
+      },
+      {
+        "color": "#ed5e69",
+        "pos": 67
+      },
+      {
+        "color": "#f6bcda",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub nice-color-palettes",
+    "tags": [
+      "github",
+      "dark"
+    ],
+    "params": {
+      "seed": 493,
+      "speed": 0.45,
+      "scale": 1.11,
+      "intensity": 1.05,
+      "warp": 0.97,
+      "grain": 0.06,
+      "angle": 27,
+      "detail": 0.95,
+      "mode": "slats"
+    }
+  },
+  {
+    "id": "iridescent-shades-23",
+    "name": "Pearl Ember",
+    "style": "iridescent-shades",
+    "colors": [
+      "#2a330a",
+      "#3ea71b",
+      "#63ee91",
+      "#c0f6f2"
+    ],
+    "stops": [
+      {
+        "color": "#2a330a",
+        "pos": 0
+      },
+      {
+        "color": "#3ea71b",
+        "pos": 33
+      },
+      {
+        "color": "#63ee91",
+        "pos": 67
+      },
+      {
+        "color": "#c0f6f2",
+        "pos": 100
+      }
+    ],
+    "source": "Wonder Studio Curated",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 512,
+      "speed": 0.59,
+      "scale": 1.23,
+      "intensity": 1.15,
+      "warp": 1.11,
+      "grain": 0.06,
+      "angle": 54,
+      "detail": 1.1,
+      "mode": "film"
+    }
+  },
+  {
+    "id": "iridescent-shades-24",
+    "name": "Beryl Folio",
+    "style": "iridescent-shades",
+    "colors": [
+      "#17380b",
+      "#a0ab1c",
+      "#ee9668",
+      "#f7c5d8"
+    ],
+    "stops": [
+      {
+        "color": "#17380b",
+        "pos": 0
+      },
+      {
+        "color": "#a0ab1c",
+        "pos": 33
+      },
+      {
+        "color": "#ee9668",
+        "pos": 67
+      },
+      {
+        "color": "#f7c5d8",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub chromotome",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 531,
+      "speed": 0.73,
+      "scale": 1.35,
+      "intensity": 1.25,
+      "warp": 1.25,
+      "grain": 0.06,
+      "angle": 81,
+      "detail": 1.25,
+      "mode": "prism"
+    }
+  },
+  {
+    "id": "iridescent-shades-25",
+    "name": "Coral Shard",
+    "style": "iridescent-shades",
+    "colors": [
+      "#07220c",
+      "#147b43",
+      "#35e9bc",
+      "#c9f6f8"
+    ],
+    "stops": [
+      {
+        "color": "#07220c",
+        "pos": 0
+      },
+      {
+        "color": "#147b43",
+        "pos": 33
+      },
+      {
+        "color": "#35e9bc",
+        "pos": 67
+      },
+      {
+        "color": "#c9f6f8",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub uiGradients",
+    "tags": [
+      "github",
+      "dark"
+    ],
+    "params": {
+      "seed": 550,
+      "speed": 0.87,
+      "scale": 0.75,
+      "intensity": 1.35,
+      "warp": 0.55,
+      "grain": 0.06,
+      "angle": 108,
+      "detail": 1.4,
+      "mode": "slats"
+    }
+  },
+  {
+    "id": "iridescent-shades-26",
+    "name": "Quartz Scan",
+    "style": "iridescent-shades",
+    "colors": [
+      "#07271d",
+      "#157f34",
+      "#52e93a",
+      "#e6f8ce"
+    ],
+    "stops": [
+      {
+        "color": "#07271d",
+        "pos": 0
+      },
+      {
+        "color": "#157f34",
+        "pos": 33
+      },
+      {
+        "color": "#52e93a",
+        "pos": 67
+      },
+      {
+        "color": "#e6f8ce",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub webgradients",
+    "tags": [
+      "signature",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 569,
+      "speed": 1.01,
+      "scale": 0.87,
+      "intensity": 0.95,
+      "warp": 0.69,
+      "grain": 0.06,
+      "angle": 135,
+      "detail": 0.8,
+      "mode": "film"
+    }
+  },
+  {
+    "id": "iridescent-shades-27",
+    "name": "Onyx Ripple",
+    "style": "iridescent-shades",
+    "colors": [
+      "#08252b",
+      "#153984",
+      "#6c3eea",
+      "#f3d2f9"
+    ],
+    "stops": [
+      {
+        "color": "#08252b",
+        "pos": 0
+      },
+      {
+        "color": "#153984",
+        "pos": 33
+      },
+      {
+        "color": "#6c3eea",
+        "pos": 67
+      },
+      {
+        "color": "#f3d2f9",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub nice-color-palettes",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 588,
+      "speed": 1.15,
+      "scale": 0.99,
+      "intensity": 1.05,
+      "warp": 0.83,
+      "grain": 0.06,
+      "angle": 162,
+      "detail": 0.95,
+      "mode": "prism"
+    }
+  },
+  {
+    "id": "iridescent-shades-28",
+    "name": "Celadon Silk",
+    "style": "iridescent-shades",
+    "colors": [
+      "#09162f",
+      "#168788",
+      "#43ea71",
+      "#e7f9d7"
+    ],
+    "stops": [
+      {
+        "color": "#09162f",
+        "pos": 0
+      },
+      {
+        "color": "#168788",
+        "pos": 33
+      },
+      {
+        "color": "#43ea71",
+        "pos": 67
+      },
+      {
+        "color": "#e7f9d7",
+        "pos": 100
+      }
+    ],
+    "source": "Wonder Studio Curated",
+    "tags": [
+      "github",
+      "dark"
+    ],
+    "params": {
+      "seed": 607,
+      "speed": 1.29,
+      "scale": 1.11,
+      "intensity": 1.15,
+      "warp": 0.97,
+      "grain": 0.06,
+      "angle": 189,
+      "detail": 1.1,
+      "mode": "slats"
+    }
+  },
+  {
+    "id": "iridescent-shades-29",
+    "name": "Rosewood Dawn",
+    "style": "iridescent-shades",
+    "colors": [
+      "#0f0a33",
+      "#45178c",
+      "#b747eb",
+      "#f9dbfa"
+    ],
+    "stops": [
+      {
+        "color": "#0f0a33",
+        "pos": 0
+      },
+      {
+        "color": "#45178c",
+        "pos": 33
+      },
+      {
+        "color": "#b747eb",
+        "pos": 67
+      },
+      {
+        "color": "#f9dbfa",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub chromotome",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 626,
+      "speed": 0.45,
+      "scale": 1.23,
+      "intensity": 1.25,
+      "warp": 1.11,
+      "grain": 0.06,
+      "angle": 216,
+      "detail": 1.25,
+      "mode": "film"
+    }
+  },
+  {
+    "id": "iridescent-shades-30",
+    "name": "Cobalt Drift",
+    "style": "iridescent-shades",
+    "colors": [
+      "#260b38",
+      "#341891",
+      "#4c6deb",
+      "#e0f1fb"
+    ],
+    "stops": [
+      {
+        "color": "#260b38",
+        "pos": 0
+      },
+      {
+        "color": "#341891",
+        "pos": 33
+      },
+      {
+        "color": "#4c6deb",
+        "pos": 67
+      },
+      {
+        "color": "#e0f1fb",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub uiGradients",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 645,
+      "speed": 0.59,
+      "scale": 1.35,
+      "intensity": 1.35,
+      "warp": 1.25,
+      "grain": 0.06,
+      "angle": 243,
+      "detail": 1.4,
+      "mode": "prism"
+    }
+  },
+  {
+    "id": "iridescent-shades-31",
+    "name": "Graphite Veil",
+    "style": "iridescent-shades",
+    "colors": [
+      "#22071f",
+      "#951849",
+      "#ec7051",
+      "#f5e8b7"
+    ],
+    "stops": [
+      {
+        "color": "#22071f",
+        "pos": 0
+      },
+      {
+        "color": "#951849",
+        "pos": 33
+      },
+      {
+        "color": "#ec7051",
+        "pos": 67
+      },
+      {
+        "color": "#f5e8b7",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub webgradients",
+    "tags": [
+      "signature",
+      "dark"
+    ],
+    "params": {
+      "seed": 664,
+      "speed": 0.73,
+      "scale": 0.75,
+      "intensity": 0.95,
+      "warp": 0.55,
+      "grain": 0.06,
+      "angle": 270,
+      "detail": 0.8,
+      "mode": "slats"
+    }
+  },
+  {
+    "id": "iridescent-shades-32",
+    "name": "Marigold Horizon",
+    "style": "iridescent-shades",
+    "colors": [
+      "#270714",
+      "#92199a",
+      "#7555ec",
+      "#bcdaf6"
+    ],
+    "stops": [
+      {
+        "color": "#270714",
+        "pos": 0
+      },
+      {
+        "color": "#92199a",
+        "pos": 33
+      },
+      {
+        "color": "#7555ec",
+        "pos": 67
+      },
+      {
+        "color": "#bcdaf6",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub nice-color-palettes",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 683,
+      "speed": 0.87,
+      "scale": 0.87,
+      "intensity": 1.05,
+      "warp": 0.69,
+      "grain": 0.06,
+      "angle": 297,
+      "detail": 0.95,
+      "mode": "film"
+    }
+  },
+  {
+    "id": "iridescent-shades-33",
+    "name": "Amethyst Mirage",
+    "style": "iridescent-shades",
+    "colors": [
+      "#2b0a08",
+      "#9e441a",
+      "#edb45a",
+      "#f6f2c0"
+    ],
+    "stops": [
+      {
+        "color": "#2b0a08",
+        "pos": 0
+      },
+      {
+        "color": "#9e441a",
+        "pos": 33
+      },
+      {
+        "color": "#edb45a",
+        "pos": 67
+      },
+      {
+        "color": "#f6f2c0",
+        "pos": 100
+      }
+    ],
+    "source": "Wonder Studio Curated",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 702,
+      "speed": 1.01,
+      "scale": 0.99,
+      "intensity": 1.15,
+      "warp": 0.83,
+      "grain": 0.06,
+      "angle": 324,
+      "detail": 1.1,
+      "mode": "prism"
+    }
+  },
+  {
+    "id": "iridescent-shades-34",
+    "name": "Teal Gleam",
+    "style": "iridescent-shades",
+    "colors": [
+      "#2f1e09",
+      "#a2311a",
+      "#ed5e86",
+      "#f7c5e9"
+    ],
+    "stops": [
+      {
+        "color": "#2f1e09",
+        "pos": 0
+      },
+      {
+        "color": "#a2311a",
+        "pos": 33
+      },
+      {
+        "color": "#ed5e86",
+        "pos": 67
+      },
+      {
+        "color": "#f7c5e9",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub chromotome",
+    "tags": [
+      "github",
+      "dark"
+    ],
+    "params": {
+      "seed": 721,
+      "speed": 1.15,
+      "scale": 1.11,
+      "intensity": 1.25,
+      "warp": 0.97,
+      "grain": 0.06,
+      "angle": 351,
+      "detail": 1.25,
+      "mode": "slats"
+    }
+  },
+  {
+    "id": "iridescent-shades-35",
+    "name": "Solar Rift",
+    "style": "iridescent-shades",
+    "colors": [
+      "#32330a",
+      "#5aa71b",
+      "#63ee75",
+      "#c9f8eb"
+    ],
+    "stops": [
+      {
+        "color": "#32330a",
+        "pos": 0
+      },
+      {
+        "color": "#5aa71b",
+        "pos": 33
+      },
+      {
+        "color": "#63ee75",
+        "pos": 67
+      },
+      {
+        "color": "#c9f8eb",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub uiGradients",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 740,
+      "speed": 1.29,
+      "scale": 1.23,
+      "intensity": 1.35,
+      "warp": 1.11,
+      "grain": 0.06,
+      "angle": 18,
+      "detail": 1.4,
+      "mode": "film"
+    }
+  },
+  {
+    "id": "iridescent-shades-36",
+    "name": "Velvet Spark",
+    "style": "iridescent-shades",
+    "colors": [
+      "#20380b",
+      "#ab991c",
+      "#ee7b68",
+      "#f8cee7"
+    ],
+    "stops": [
+      {
+        "color": "#20380b",
+        "pos": 0
+      },
+      {
+        "color": "#ab991c",
+        "pos": 33
+      },
+      {
+        "color": "#ee7b68",
+        "pos": 67
+      },
+      {
+        "color": "#f8cee7",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub webgradients",
+    "tags": [
+      "signature",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 759,
+      "speed": 0.45,
+      "scale": 1.35,
+      "intensity": 0.95,
+      "warp": 1.25,
+      "grain": 0.06,
+      "angle": 45,
+      "detail": 0.8,
+      "mode": "prism"
+    }
+  },
+  {
+    "id": "iridescent-shades-37",
+    "name": "Cobalt Cascade",
+    "style": "iridescent-shades",
+    "colors": [
+      "#072207",
+      "#147b2e",
+      "#35e998",
+      "#d2f9f3"
+    ],
+    "stops": [
+      {
+        "color": "#072207",
+        "pos": 0
+      },
+      {
+        "color": "#147b2e",
+        "pos": 33
+      },
+      {
+        "color": "#35e998",
+        "pos": 67
+      },
+      {
+        "color": "#d2f9f3",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub nice-color-palettes",
+    "tags": [
+      "github",
+      "dark"
+    ],
+    "params": {
+      "seed": 778,
+      "speed": 0.59,
+      "scale": 0.75,
+      "intensity": 1.05,
+      "warp": 0.55,
+      "grain": 0.06,
+      "angle": 72,
+      "detail": 0.95,
+      "mode": "slats"
+    }
+  },
+  {
+    "id": "iridescent-shades-38",
+    "name": "Amber Loom",
+    "style": "iridescent-shades",
+    "colors": [
+      "#072716",
+      "#157f1f",
+      "#76e93a",
+      "#f2f9d7"
+    ],
+    "stops": [
+      {
+        "color": "#072716",
+        "pos": 0
+      },
+      {
+        "color": "#157f1f",
+        "pos": 33
+      },
+      {
+        "color": "#76e93a",
+        "pos": 67
+      },
+      {
+        "color": "#f2f9d7",
+        "pos": 100
+      }
+    ],
+    "source": "Wonder Studio Curated",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 797,
+      "speed": 0.73,
+      "scale": 0.87,
+      "intensity": 1.15,
+      "warp": 0.69,
+      "grain": 0.06,
+      "angle": 99,
+      "detail": 1.1,
+      "mode": "film"
+    }
+  },
+  {
+    "id": "iridescent-shades-39",
+    "name": "Obsidian Halo",
+    "style": "iridescent-shades",
+    "colors": [
+      "#082b2a",
+      "#154f84",
+      "#4a3eea",
+      "#efdbfa"
+    ],
+    "stops": [
+      {
+        "color": "#082b2a",
+        "pos": 0
+      },
+      {
+        "color": "#154f84",
+        "pos": 33
+      },
+      {
+        "color": "#4a3eea",
+        "pos": 67
+      },
+      {
+        "color": "#efdbfa",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub chromotome",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 816,
+      "speed": 0.87,
+      "scale": 0.99,
+      "intensity": 1.25,
+      "warp": 0.83,
+      "grain": 0.06,
+      "angle": 126,
+      "detail": 1.25,
+      "mode": "prism"
+    }
+  },
+  {
+    "id": "iridescent-shades-40",
+    "name": "Nocturnal Satin",
+    "style": "iridescent-shades",
+    "colors": [
+      "#091e2f",
+      "#168872",
+      "#43ea4f",
+      "#f1fbe0"
+    ],
+    "stops": [
+      {
+        "color": "#091e2f",
+        "pos": 0
+      },
+      {
+        "color": "#168872",
+        "pos": 33
+      },
+      {
+        "color": "#43ea4f",
+        "pos": 67
+      },
+      {
+        "color": "#f1fbe0",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub uiGradients",
+    "tags": [
+      "github",
+      "dark"
+    ],
+    "params": {
+      "seed": 835,
+      "speed": 1.01,
+      "scale": 1.11,
+      "intensity": 1.35,
+      "warp": 0.97,
+      "grain": 0.06,
+      "angle": 153,
+      "detail": 1.4,
+      "mode": "slats"
+    }
+  },
+  {
+    "id": "iridescent-shades-41",
+    "name": "Crimson Mist",
+    "style": "iridescent-shades",
+    "colors": [
+      "#0a0d33",
+      "#2d178c",
+      "#9647eb",
+      "#e7b7f5"
+    ],
+    "stops": [
+      {
+        "color": "#0a0d33",
+        "pos": 0
+      },
+      {
+        "color": "#2d178c",
+        "pos": 33
+      },
+      {
+        "color": "#9647eb",
+        "pos": 67
+      },
+      {
+        "color": "#e7b7f5",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub webgradients",
+    "tags": [
+      "signature",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 854,
+      "speed": 1.15,
+      "scale": 1.23,
+      "intensity": 0.95,
+      "warp": 1.11,
+      "grain": 0.06,
+      "angle": 180,
+      "detail": 0.8,
+      "mode": "film"
+    }
+  },
+  {
+    "id": "iridescent-shades-42",
+    "name": "Viridian Crest",
+    "style": "iridescent-shades",
+    "colors": [
+      "#1d0b38",
+      "#1b1891",
+      "#4c8deb",
+      "#bcedf6"
+    ],
+    "stops": [
+      {
+        "color": "#1d0b38",
+        "pos": 0
+      },
+      {
+        "color": "#1b1891",
+        "pos": 33
+      },
+      {
+        "color": "#4c8deb",
+        "pos": 67
+      },
+      {
+        "color": "#bcedf6",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub nice-color-palettes",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 873,
+      "speed": 1.29,
+      "scale": 1.35,
+      "intensity": 1.05,
+      "warp": 1.25,
+      "grain": 0.06,
+      "angle": 207,
+      "detail": 0.95,
+      "mode": "prism"
+    }
+  },
+  {
+    "id": "iridescent-shades-43",
+    "name": "Saffron Bath",
+    "style": "iridescent-shades",
+    "colors": [
+      "#1f0722",
+      "#951862",
+      "#ec5151",
+      "#f6e0c0"
+    ],
+    "stops": [
+      {
+        "color": "#1f0722",
+        "pos": 0
+      },
+      {
+        "color": "#951862",
+        "pos": 33
+      },
+      {
+        "color": "#ec5151",
+        "pos": 67
+      },
+      {
+        "color": "#f6e0c0",
+        "pos": 100
+      }
+    ],
+    "source": "Wonder Studio Curated",
+    "tags": [
+      "github",
+      "dark"
+    ],
+    "params": {
+      "seed": 892,
+      "speed": 0.45,
+      "scale": 0.75,
+      "intensity": 1.15,
+      "warp": 0.55,
+      "grain": 0.06,
+      "angle": 234,
+      "detail": 1.1,
+      "mode": "slats"
+    }
+  },
+  {
+    "id": "iridescent-shades-44",
+    "name": "Ultraviolet Flare",
+    "style": "iridescent-shades",
+    "colors": [
+      "#27071b",
+      "#78199a",
+      "#5655ec",
+      "#c5e9f7"
+    ],
+    "stops": [
+      {
+        "color": "#27071b",
+        "pos": 0
+      },
+      {
+        "color": "#78199a",
+        "pos": 33
+      },
+      {
+        "color": "#5655ec",
+        "pos": 67
+      },
+      {
+        "color": "#c5e9f7",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub chromotome",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 911,
+      "speed": 0.59,
+      "scale": 0.87,
+      "intensity": 1.25,
+      "warp": 0.69,
+      "grain": 0.06,
+      "angle": 261,
+      "detail": 1.25,
+      "mode": "film"
+    }
+  },
+  {
+    "id": "iridescent-shades-45",
+    "name": "Champagne Honey",
+    "style": "iridescent-shades",
+    "colors": [
+      "#2b080d",
+      "#9e2a1a",
+      "#ed975a",
+      "#f8eac9"
+    ],
+    "stops": [
+      {
+        "color": "#2b080d",
+        "pos": 0
+      },
+      {
+        "color": "#9e2a1a",
+        "pos": 33
+      },
+      {
+        "color": "#ed975a",
+        "pos": 67
+      },
+      {
+        "color": "#f8eac9",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub uiGradients",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 930,
+      "speed": 0.73,
+      "scale": 0.99,
+      "intensity": 1.35,
+      "warp": 0.83,
+      "grain": 0.06,
+      "angle": 288,
+      "detail": 1.4,
+      "mode": "prism"
+    }
+  },
+  {
+    "id": "iridescent-shades-46",
+    "name": "Copper Dusk",
+    "style": "iridescent-shades",
+    "colors": [
+      "#2f1609",
+      "#a21a1f",
+      "#ed5ea2",
+      "#f8cef5"
+    ],
+    "stops": [
+      {
+        "color": "#2f1609",
+        "pos": 0
+      },
+      {
+        "color": "#a21a1f",
+        "pos": 33
+      },
+      {
+        "color": "#ed5ea2",
+        "pos": 67
+      },
+      {
+        "color": "#f8cef5",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub webgradients",
+    "tags": [
+      "signature",
+      "dark"
+    ],
+    "params": {
+      "seed": 949,
+      "speed": 0.87,
+      "scale": 1.11,
+      "intensity": 0.95,
+      "warp": 0.97,
+      "grain": 0.06,
+      "angle": 315,
+      "detail": 0.8,
+      "mode": "slats"
+    }
+  },
+  {
+    "id": "iridescent-shades-47",
+    "name": "Sapphire Glow",
+    "style": "iridescent-shades",
+    "colors": [
+      "#332c0a",
+      "#76a71b",
+      "#6cee63",
+      "#d2f9e6"
+    ],
+    "stops": [
+      {
+        "color": "#332c0a",
+        "pos": 0
+      },
+      {
+        "color": "#76a71b",
+        "pos": 33
+      },
+      {
+        "color": "#6cee63",
+        "pos": 67
+      },
+      {
+        "color": "#d2f9e6",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub nice-color-palettes",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 968,
+      "speed": 1.01,
+      "scale": 1.23,
+      "intensity": 1.05,
+      "warp": 1.11,
+      "grain": 0.06,
+      "angle": 342,
+      "detail": 0.95,
+      "mode": "film"
+    }
+  },
+  {
+    "id": "iridescent-shades-48",
+    "name": "Glacier Pulse",
+    "style": "iridescent-shades",
+    "colors": [
+      "#29380b",
+      "#ab7d1c",
+      "#ee686f",
+      "#f9d7f2"
+    ],
+    "stops": [
+      {
+        "color": "#29380b",
+        "pos": 0
+      },
+      {
+        "color": "#ab7d1c",
+        "pos": 33
+      },
+      {
+        "color": "#ee686f",
+        "pos": 67
+      },
+      {
+        "color": "#f9d7f2",
+        "pos": 100
+      }
+    ],
+    "source": "Wonder Studio Curated",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 987,
+      "speed": 1.15,
+      "scale": 1.35,
+      "intensity": 1.15,
+      "warp": 1.25,
+      "grain": 0.06,
+      "angle": 9,
+      "detail": 1.1,
+      "mode": "prism"
+    }
+  },
+  {
+    "id": "iridescent-shades-49",
+    "name": "Monsoon Bloom",
+    "style": "iridescent-shades",
+    "colors": [
+      "#0c2207",
+      "#147b1a",
+      "#35e974",
+      "#dbfaef"
+    ],
+    "stops": [
+      {
+        "color": "#0c2207",
+        "pos": 0
+      },
+      {
+        "color": "#147b1a",
+        "pos": 33
+      },
+      {
+        "color": "#35e974",
+        "pos": 67
+      },
+      {
+        "color": "#dbfaef",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub chromotome",
+    "tags": [
+      "github",
+      "dark"
+    ],
+    "params": {
+      "seed": 1006,
+      "speed": 1.29,
+      "scale": 0.75,
+      "intensity": 1.25,
+      "warp": 0.55,
+      "grain": 0.06,
+      "angle": 36,
+      "detail": 1.25,
+      "mode": "slats"
+    }
+  },
+  {
+    "id": "iridescent-shades-50",
+    "name": "Sienna Prism",
+    "style": "iridescent-shades",
+    "colors": [
+      "#072710",
+      "#207f15",
+      "#99e93a",
+      "#fafbe0"
+    ],
+    "stops": [
+      {
+        "color": "#072710",
+        "pos": 0
+      },
+      {
+        "color": "#207f15",
+        "pos": 33
+      },
+      {
+        "color": "#99e93a",
+        "pos": 67
+      },
+      {
+        "color": "#fafbe0",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub uiGradients",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 1025,
+      "speed": 0.45,
+      "scale": 0.87,
+      "intensity": 1.35,
+      "warp": 0.69,
+      "grain": 0.06,
+      "angle": 63,
+      "detail": 1.4,
+      "mode": "film"
+    }
   }
 ]

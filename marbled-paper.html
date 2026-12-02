@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Marbled Paper — Custom Neumorphic Background Studio | Wonder Backgrounds</title>
-<meta name="description" content="Traditional Ebru and Japanese Suminagashi marbling baths with concentric ink swirls and raked feather veins. Edit live with a custom neumorphic colour picker, 15 presets, and download as SVG, PNG (4K), JSON, GIF, or MP4.">
+<meta name="description" content="Traditional Ebru and Japanese Suminagashi marbling baths with concentric ink swirls and raked feather veins. Edit live with a custom neumorphic colour picker, 50 presets, and download as SVG, PNG (4K), JSON, GIF, or MP4.">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="https://background.wondermayank.in/marbled-paper.html">
 <meta name="theme-color" content="#5b46f6">
@@ -17,16 +17,16 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Wonder Backgrounds">
 <meta property="og:title" content="Marbled Paper — Custom Neumorphic Background Studio | Wonder Backgrounds">
-<meta property="og:description" content="Traditional Ebru and Japanese Suminagashi marbling baths with concentric ink swirls and raked feather veins. Edit live with a custom neumorphic colour picker, 15 presets, and download as SVG, PNG (4K), JSON, GIF, or MP4.">
+<meta property="og:description" content="Traditional Ebru and Japanese Suminagashi marbling baths with concentric ink swirls and raked feather veins. Edit live with a custom neumorphic colour picker, 50 presets, and download as SVG, PNG (4K), JSON, GIF, or MP4.">
 <meta property="og:url" content="https://background.wondermayank.in/marbled-paper.html">
 <meta property="og:image" content="https://background.wondermayank.in/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Marbled Paper — Custom Neumorphic Background Studio | Wonder Backgrounds">
-<meta name="twitter:description" content="Traditional Ebru and Japanese Suminagashi marbling baths with concentric ink swirls and raked feather veins. Edit live with a custom neumorphic colour picker, 15 presets, and download as SVG, PNG (4K), JSON, GIF, or MP4.">
+<meta name="twitter:description" content="Traditional Ebru and Japanese Suminagashi marbling baths with concentric ink swirls and raked feather veins. Edit live with a custom neumorphic colour picker, 50 presets, and download as SVG, PNG (4K), JSON, GIF, or MP4.">
 <meta name="twitter:image" content="https://background.wondermayank.in/og-image.png">
-<script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebApplication","name":"Marbled Paper Studio","url":"https://background.wondermayank.in/marbled-paper.html","description":"Traditional Ebru and Japanese Suminagashi marbling baths with concentric ink swirls and raked feather veins. Edit live with a custom neumorphic colour picker, 15 presets, and download as SVG, PNG (4K), JSON, GIF, or MP4.","applicationCategory":"DesignApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Wonder Backgrounds","url":"https://background.wondermayank.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://background.wondermayank.in/"},{"@type":"ListItem","position":2,"name":"Marbled Paper","item":"https://background.wondermayank.in/marbled-paper.html"}]},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the Marbled Paper background generator?","acceptedAnswer":{"@type":"Answer","text":"Traditional Ebru and Japanese Suminagashi marbling baths with concentric ink swirls and raked feather veins. Includes 15 curated presets, custom neumorphic HSV colour picker, multi-stop blending, and instant SVG, PNG, JSON, GIF, and MP4 downloads."}}]}]</script>
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebApplication","name":"Marbled Paper Studio","url":"https://background.wondermayank.in/marbled-paper.html","description":"Traditional Ebru and Japanese Suminagashi marbling baths with concentric ink swirls and raked feather veins. Edit live with a custom neumorphic colour picker, 50 presets, and download as SVG, PNG (4K), JSON, GIF, or MP4.","applicationCategory":"DesignApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Wonder Backgrounds","url":"https://background.wondermayank.in"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://background.wondermayank.in/"},{"@type":"ListItem","position":2,"name":"Marbled Paper","item":"https://background.wondermayank.in/marbled-paper.html"}]},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the Marbled Paper background generator?","acceptedAnswer":{"@type":"Answer","text":"Traditional Ebru and Japanese Suminagashi marbling baths with concentric ink swirls and raked feather veins. Includes 50 curated presets, custom neumorphic HSV colour picker, multi-stop blending, and instant SVG, PNG, JSON, GIF, and MP4 downloads."}}]}]</script>
 <script>try{document.documentElement.dataset.theme=localStorage.getItem('theme')||'light'}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1280,16 +1280,84 @@ html, body { overflow-x: hidden; max-width: 100%; }
 
 
 
+/* Instant Designer Row, Poster Maker, Audio-Reactive & Favorites Drawer */
+.designer-row {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 8px;
+}
+@media (max-width: 520px) {
+  .designer-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+.poster-bar {
+  margin-top: 12px;
+  padding: 14px;
+  border-radius: var(--r-md);
+  background: var(--surface);
+  box-shadow: var(--sh-in);
+  border: 1px solid var(--neu-border);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.poster-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+.vis-poster {
+  width: 100%;
+  height: 100%;
+  padding: 8%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+  pointer-events: none;
+}
+.vis-poster h2 {
+  font-size: clamp(20px, 4vw, 38px);
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+  text-shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
+}
+.vis-poster p {
+  font-size: clamp(12px, 1.8vw, 16px);
+  opacity: 0.88;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+.brand-kit-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin-top: 10px;
+}
+.audio-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin-top: 12px;
+}
+.neu-btn.rec-on {
+  background: linear-gradient(135deg, #f43f5e, #fb923c);
+  color: #ffffff;
+  border-color: transparent;
+}
+
 </style>
 </head>
 <body>
 <div id="app"></div>
 <script data-src="preset/special-15.js">
-window.WONDER_SPECIAL_15=[{"slug":"thermal-gradient","name":"Thermal Gradient","category":"Infrared & Optics","engine":"webgl","description":"FLIR-inspired infrared thermal camera plumes with glowing isotherm contour bands and heat-map color ramps.","paramLabel":"Contours","modes":[["ironbow","FLIR Ironbow"],["rainbow","Infrared Rainbow"],["arctic","Arctic Thermal"],["lava","Magma Heat"]],"defaults":{"scale":1.1,"intensity":1.25,"warp":1.1,"grain":0.08,"speed":0.9,"angle":25,"detail":1.2,"mode":"ironbow"},"presetCount":15,"previewColors":["#080226","#680c8c","#e8364f","#ffae19"]},{"slug":"3d-particles","name":"3D Particles","category":"3D & Depth","engine":"particles3d","description":"Real-time 3D perspective particle field with orbital camera depth, glowing bokeh orbs, and optional constellation links.","paramLabel":"Particle Density","modes":[["bokeh","Glowing Bokeh Orbs"],["constellation","Constellation Network"],["galaxy","Spiral Galaxy Dust"],["confetti","Crisp 3D Shards"]],"defaults":{"scale":1,"intensity":1.2,"warp":0.8,"grain":0,"speed":0.85,"angle":30,"detail":1.2,"mode":"bokeh"},"presetCount":15,"previewColors":["#050414","#2a146b","#8b5cf6","#38bdf8"]},{"slug":"fluted-glass","name":"Fluted Glass","category":"Infrared & Optics","engine":"webgl","description":"Architectural reeded glass lens refraction streaking luminous background shapes with crisp specular rib edges.","paramLabel":"Glass Ribs","modes":[["vertical","Vertical Reeded"],["diagonal","Diagonal Fluted"],["cross","Cross-Grid Reeded"]],"defaults":{"scale":1,"intensity":1.2,"warp":0.95,"grain":0.06,"speed":0.7,"angle":8,"detail":1.15,"mode":"vertical"},"presetCount":15,"previewColors":["#0b0614","#5c164e","#e0476a","#ffd29c"]},{"slug":"persian-rugs","name":"Persian Rugs","category":"Craft & Textile","engine":"persian","description":"Procedural 8-fold radial Oriental carpet medallions, geometric guard borders, and fine woven warp-and-weft texture.","paramLabel":"Medallion Complexity","modes":[["medallion","Royal Medallion"],["herati","Herati Diamond Lattice"],["kilim","Geometric Kilim"]],"defaults":{"scale":1,"intensity":1.1,"warp":0.7,"grain":0.14,"speed":0.35,"angle":0,"detail":1.2,"mode":"medallion"},"presetCount":15,"previewColors":["#24070a","#7f1d1d","#d97706","#f5e6c8"]},{"slug":"ascii-pixels","name":"ASCII & Pixels","category":"Retro & Digital","engine":"asciipixels","description":"Hybrid generative studio fusing quantized retro pixel mosaic blocks with glowing procedural ASCII typography.","paramLabel":"Grid Density","modes":[["hybrid","Hybrid ASCII + Pixels"],["blocks","Shade Blocks ░▒▓█"],["matrix","Cyber Terminal 01"],["dots","Pixel Dots ·•○●"]],"defaults":{"scale":1.05,"intensity":1.15,"warp":0.9,"grain":0,"speed":0.95,"angle":15,"detail":1,"mode":"hybrid"},"presetCount":15,"previewColors":["#030d07","#0b4a24","#22c55e","#dcfce7"]},{"slug":"marbled-paper","name":"Marbled Paper","category":"Craft & Textile","engine":"webgl","description":"Traditional Ebru and Japanese Suminagashi marbling baths with concentric ink swirls and raked feather veins.","paramLabel":"Comb Veins","modes":[["ebru","Turkish Ebru Comb"],["suminagashi","Suminagashi Rings"],["stone","Vein Marble"]],"defaults":{"scale":1.15,"intensity":1.1,"warp":1.35,"grain":0.12,"speed":0.65,"angle":35,"detail":1.3,"mode":"ebru"},"presetCount":15,"previewColors":["#16121e","#1d4ed8","#d97706","#f5ead6"]},{"slug":"crt-scanlines","name":"CRT Scanlines","category":"Retro & Digital","engine":"webgl","description":"Curved analog CRT phosphor mask with RGB aperture-grille subpixels, rolling sync bar, and warm tube bloom.","paramLabel":"Scanline Pitch","modes":[["aperture","RGB Aperture Grille"],["phosphor","Green/Amber Phosphor"],["vhs","VHS Tracking Glitch"]],"defaults":{"scale":1,"intensity":1.25,"warp":0.85,"grain":0.14,"speed":1,"angle":0,"detail":1.2,"mode":"aperture"},"presetCount":15,"previewColors":["#050212","#4c1d95","#ec4899","#38bdf8"]},{"slug":"crushed-velvet","name":"Crushed Velvet","category":"Craft & Textile","engine":"webgl","description":"Rich anisotropic 3D crushed-velvet fabric normals with directional nap sheen and deep jewel-toned folds.","paramLabel":"Nap Crinkle","modes":[["crushed","Crushed Plush"],["drape","Draped Silk Velvet"],["suede","Soft Micro-Suede"]],"defaults":{"scale":1.15,"intensity":1.2,"warp":1.25,"grain":0.14,"speed":0.55,"angle":40,"detail":1.3,"mode":"crushed"},"presetCount":15,"previewColors":["#121013","#2b0b39","#6c1d45","#c56b66"]},{"slug":"pressed-flowers","name":"Pressed Flowers","category":"Botanical & Natural","engine":"flowers","description":"Procedural botanical herbarium arrangement of translucent pressed blossoms, stems, and leaves on textured parchment.","paramLabel":"Blossom Count","modes":[["herbarium","Herbarium Parchment"],["darkpress","Midnight Botanical"],["meadow","Wildflower Scatter"]],"defaults":{"scale":1,"intensity":1.05,"warp":0.7,"grain":0.12,"speed":0.3,"angle":12,"detail":1.15,"mode":"herbarium"},"presetCount":15,"previewColors":["#f6f0e4","#4a6b48","#d96b86","#f3b856"]},{"slug":"damaged-film","name":"Damaged Film","category":"Retro & Digital","engine":"webgl","description":"35mm analog celluloid film distress featuring warm light leaks, vertical scratches, dust specks, and silver-halide grain.","paramLabel":"Scratch & Wear","modes":[["kodak","35mm Light Leak"],["sepia","Silent Era Sepia"],["bleach","Bleach Bypass"]],"defaults":{"scale":1,"intensity":1.2,"warp":0.9,"grain":0.34,"speed":1.1,"angle":90,"detail":1.25,"mode":"kodak"},"presetCount":15,"previewColors":["#120806","#6b1a0c","#ea580c","#fde68a"]},{"slug":"water-ripples","name":"Water Ripples","category":"Botanical & Natural","engine":"webgl","description":"Multi-source interfering water wave physics generating luminous refracted caustics and specular pool ripples.","paramLabel":"Wave Frequency","modes":[["caustics","Pool Caustics"],["rain","Raindrop Interference"],["deep","Deep Abyss Ripple"]],"defaults":{"scale":1.05,"intensity":1.25,"warp":1,"grain":0.04,"speed":0.9,"angle":0,"detail":1.2,"mode":"caustics"},"presetCount":15,"previewColors":["#021826","#0369a1","#38bdf8","#e0f2fe"]},{"slug":"wasp-nest","name":"Wasp Nest","category":"Botanical & Natural","engine":"waspnest","description":"Organic Voronoi-perturbed hexagonal paper-wasp & honeycomb architecture with fibrous cell rims and warm amber depth.","paramLabel":"Cell Size","modes":[["papernest","Fibrous Paper Nest"],["honeycomb","Golden Honeycomb"],["obsidianhex","Obsidian Cyber Hex"]],"defaults":{"scale":1,"intensity":1.15,"warp":0.65,"grain":0.14,"speed":0.45,"angle":15,"detail":1,"mode":"papernest"},"presetCount":15,"previewColors":["#2b2218","#6b563c","#c4a47c","#f3e6d4"]},{"slug":"iridescent-shades","name":"Iridescent Shades","category":"Infrared & Optics","engine":"webgl","description":"Architectural venetian shade slats catching soap-bubble thin-film rainbow interference and soft diffused sunlight.","paramLabel":"Shade Slats","modes":[["slats","Venetian Rainbow Slats"],["film","Soap Film Curtains"],["prism","Prism Louvers"]],"defaults":{"scale":1,"intensity":1.25,"warp":0.85,"grain":0.06,"speed":0.75,"angle":18,"detail":1.25,"mode":"slats"},"presetCount":15,"previewColors":["#140d26","#4f46e5","#f472b6","#fef9c3"]},{"slug":"foggy-window","name":"Foggy Window","category":"Botanical & Natural","engine":"webgl","description":"Steamy condensation window pane blurring warm city bokeh lights behind frosted mist and trickling water droplets.","paramLabel":"Droplet Density","modes":[["rainpane","Rainy Condensation"],["frost","Winter Frost Mist"],["citybokeh","Warm City Bokeh"]],"defaults":{"scale":1,"intensity":1.2,"warp":0.9,"grain":0.16,"speed":0.65,"angle":0,"detail":1.25,"mode":"rainpane"},"presetCount":15,"previewColors":["#263238","#455a64","#78909c","#cfd8dc"]},{"slug":"liquid-metal","name":"Liquid Metal","category":"3D & Depth","engine":"webgl","description":"Molten mercury metaballs and 3D fluid chrome ripples reflecting crisp high-contrast studio light sweeps.","paramLabel":"Chrome Ripple","modes":[["mercury","Molten Mercury"],["chrome","Studio Chrome"],["gold","Liquid 24K Gold"]],"defaults":{"scale":1.05,"intensity":1.35,"warp":1.1,"grain":0.04,"speed":0.85,"angle":120,"detail":1.2,"mode":"mercury"},"presetCount":15,"previewColors":["#07090e","#283244","#8d9db6","#f8fafc"]}];
+window.WONDER_SPECIAL_15=[{"slug":"thermal-gradient","name":"Thermal Gradient","category":"Infrared & Optics","engine":"webgl","description":"FLIR-inspired infrared thermal camera plumes with glowing isotherm contour bands and heat-map color ramps.","paramLabel":"Contours","modes":[["ironbow","FLIR Ironbow"],["rainbow","Infrared Rainbow"],["arctic","Arctic Thermal"],["lava","Magma Heat"]],"defaults":{"scale":1.1,"intensity":1.25,"warp":1.1,"grain":0.08,"speed":0.9,"angle":25,"detail":1.2,"mode":"ironbow"},"presetCount":50,"previewColors":["#080226","#680c8c","#e8364f","#ffae19"]},{"slug":"3d-particles","name":"3D Particles","category":"3D & Depth","engine":"particles3d","description":"Real-time 3D perspective particle field with orbital camera depth, glowing bokeh orbs, and optional constellation links.","paramLabel":"Particle Density","modes":[["bokeh","Glowing Bokeh Orbs"],["constellation","Constellation Network"],["galaxy","Spiral Galaxy Dust"],["confetti","Crisp 3D Shards"]],"defaults":{"scale":1,"intensity":1.2,"warp":0.8,"grain":0,"speed":0.85,"angle":30,"detail":1.2,"mode":"bokeh"},"presetCount":50,"previewColors":["#050414","#2a146b","#8b5cf6","#38bdf8"]},{"slug":"fluted-glass","name":"Fluted Glass","category":"Infrared & Optics","engine":"webgl","description":"Architectural reeded glass lens refraction streaking luminous background shapes with crisp specular rib edges.","paramLabel":"Glass Ribs","modes":[["vertical","Vertical Reeded"],["diagonal","Diagonal Fluted"],["cross","Cross-Grid Reeded"]],"defaults":{"scale":1,"intensity":1.2,"warp":0.95,"grain":0.06,"speed":0.7,"angle":8,"detail":1.15,"mode":"vertical"},"presetCount":50,"previewColors":["#0b0614","#5c164e","#e0476a","#ffd29c"]},{"slug":"persian-rugs","name":"Persian Rugs","category":"Craft & Textile","engine":"persian","description":"Procedural 8-fold radial Oriental carpet medallions, geometric guard borders, and fine woven warp-and-weft texture.","paramLabel":"Medallion Complexity","modes":[["medallion","Royal Medallion"],["herati","Herati Diamond Lattice"],["kilim","Geometric Kilim"]],"defaults":{"scale":1,"intensity":1.1,"warp":0.7,"grain":0.14,"speed":0.35,"angle":0,"detail":1.2,"mode":"medallion"},"presetCount":50,"previewColors":["#24070a","#7f1d1d","#d97706","#f5e6c8"]},{"slug":"ascii-pixels","name":"ASCII & Pixels","category":"Retro & Digital","engine":"asciipixels","description":"Hybrid generative studio fusing quantized retro pixel mosaic blocks with glowing procedural ASCII typography.","paramLabel":"Grid Density","modes":[["hybrid","Hybrid ASCII + Pixels"],["blocks","Shade Blocks ░▒▓█"],["matrix","Cyber Terminal 01"],["dots","Pixel Dots ·•○●"]],"defaults":{"scale":1.05,"intensity":1.15,"warp":0.9,"grain":0,"speed":0.95,"angle":15,"detail":1,"mode":"hybrid"},"presetCount":50,"previewColors":["#030d07","#0b4a24","#22c55e","#dcfce7"]},{"slug":"marbled-paper","name":"Marbled Paper","category":"Craft & Textile","engine":"webgl","description":"Traditional Ebru and Japanese Suminagashi marbling baths with concentric ink swirls and raked feather veins.","paramLabel":"Comb Veins","modes":[["ebru","Turkish Ebru Comb"],["suminagashi","Suminagashi Rings"],["stone","Vein Marble"]],"defaults":{"scale":1.15,"intensity":1.1,"warp":1.35,"grain":0.12,"speed":0.65,"angle":35,"detail":1.3,"mode":"ebru"},"presetCount":50,"previewColors":["#16121e","#1d4ed8","#d97706","#f5ead6"]},{"slug":"crt-scanlines","name":"CRT Scanlines","category":"Retro & Digital","engine":"webgl","description":"Curved analog CRT phosphor mask with RGB aperture-grille subpixels, rolling sync bar, and warm tube bloom.","paramLabel":"Scanline Pitch","modes":[["aperture","RGB Aperture Grille"],["phosphor","Green/Amber Phosphor"],["vhs","VHS Tracking Glitch"]],"defaults":{"scale":1,"intensity":1.25,"warp":0.85,"grain":0.14,"speed":1,"angle":0,"detail":1.2,"mode":"aperture"},"presetCount":50,"previewColors":["#050212","#4c1d95","#ec4899","#38bdf8"]},{"slug":"crushed-velvet","name":"Crushed Velvet","category":"Craft & Textile","engine":"webgl","description":"Rich anisotropic 3D crushed-velvet fabric normals with directional nap sheen and deep jewel-toned folds.","paramLabel":"Nap Crinkle","modes":[["crushed","Crushed Plush"],["drape","Draped Silk Velvet"],["suede","Soft Micro-Suede"]],"defaults":{"scale":1.15,"intensity":1.2,"warp":1.25,"grain":0.14,"speed":0.55,"angle":40,"detail":1.3,"mode":"crushed"},"presetCount":50,"previewColors":["#121013","#2b0b39","#6c1d45","#c56b66"]},{"slug":"pressed-flowers","name":"Pressed Flowers","category":"Botanical & Natural","engine":"flowers","description":"Procedural botanical herbarium arrangement of translucent pressed blossoms, stems, and leaves on textured parchment.","paramLabel":"Blossom Count","modes":[["herbarium","Herbarium Parchment"],["darkpress","Midnight Botanical"],["meadow","Wildflower Scatter"]],"defaults":{"scale":1,"intensity":1.05,"warp":0.7,"grain":0.12,"speed":0.3,"angle":12,"detail":1.15,"mode":"herbarium"},"presetCount":50,"previewColors":["#f6f0e4","#4a6b48","#d96b86","#f3b856"]},{"slug":"damaged-film","name":"Damaged Film","category":"Retro & Digital","engine":"webgl","description":"35mm analog celluloid film distress featuring warm light leaks, vertical scratches, dust specks, and silver-halide grain.","paramLabel":"Scratch & Wear","modes":[["kodak","35mm Light Leak"],["sepia","Silent Era Sepia"],["bleach","Bleach Bypass"]],"defaults":{"scale":1,"intensity":1.2,"warp":0.9,"grain":0.34,"speed":1.1,"angle":90,"detail":1.25,"mode":"kodak"},"presetCount":50,"previewColors":["#120806","#6b1a0c","#ea580c","#fde68a"]},{"slug":"water-ripples","name":"Water Ripples","category":"Botanical & Natural","engine":"webgl","description":"Multi-source interfering water wave physics generating luminous refracted caustics and specular pool ripples.","paramLabel":"Wave Frequency","modes":[["caustics","Pool Caustics"],["rain","Raindrop Interference"],["deep","Deep Abyss Ripple"]],"defaults":{"scale":1.05,"intensity":1.25,"warp":1,"grain":0.04,"speed":0.9,"angle":0,"detail":1.2,"mode":"caustics"},"presetCount":50,"previewColors":["#021826","#0369a1","#38bdf8","#e0f2fe"]},{"slug":"wasp-nest","name":"Wasp Nest","category":"Botanical & Natural","engine":"waspnest","description":"Organic Voronoi-perturbed hexagonal paper-wasp & honeycomb architecture with fibrous cell rims and warm amber depth.","paramLabel":"Cell Size","modes":[["papernest","Fibrous Paper Nest"],["honeycomb","Golden Honeycomb"],["obsidianhex","Obsidian Cyber Hex"]],"defaults":{"scale":1,"intensity":1.15,"warp":0.65,"grain":0.14,"speed":0.45,"angle":15,"detail":1,"mode":"papernest"},"presetCount":50,"previewColors":["#2b2218","#6b563c","#c4a47c","#f3e6d4"]},{"slug":"iridescent-shades","name":"Iridescent Shades","category":"Infrared & Optics","engine":"webgl","description":"Architectural venetian shade slats catching soap-bubble thin-film rainbow interference and soft diffused sunlight.","paramLabel":"Shade Slats","modes":[["slats","Venetian Rainbow Slats"],["film","Soap Film Curtains"],["prism","Prism Louvers"]],"defaults":{"scale":1,"intensity":1.25,"warp":0.85,"grain":0.06,"speed":0.75,"angle":18,"detail":1.25,"mode":"slats"},"presetCount":50,"previewColors":["#140d26","#4f46e5","#f472b6","#fef9c3"]},{"slug":"foggy-window","name":"Foggy Window","category":"Botanical & Natural","engine":"webgl","description":"Steamy condensation window pane blurring warm city bokeh lights behind frosted mist and trickling water droplets.","paramLabel":"Droplet Density","modes":[["rainpane","Rainy Condensation"],["frost","Winter Frost Mist"],["citybokeh","Warm City Bokeh"]],"defaults":{"scale":1,"intensity":1.2,"warp":0.9,"grain":0.16,"speed":0.65,"angle":0,"detail":1.25,"mode":"rainpane"},"presetCount":50,"previewColors":["#263238","#455a64","#78909c","#cfd8dc"]},{"slug":"liquid-metal","name":"Liquid Metal","category":"3D & Depth","engine":"webgl","description":"Molten mercury metaballs and 3D fluid chrome ripples reflecting crisp high-contrast studio light sweeps.","paramLabel":"Chrome Ripple","modes":[["mercury","Molten Mercury"],["chrome","Studio Chrome"],["gold","Liquid 24K Gold"]],"defaults":{"scale":1.05,"intensity":1.35,"warp":1.1,"grain":0.04,"speed":0.85,"angle":120,"detail":1.2,"mode":"mercury"},"presetCount":50,"previewColors":["#07090e","#283244","#8d9db6","#f8fafc"]}];
 
 </script>
 <script data-src="preset/marbled-paper.js">
-window.WONDER_PRESETS=window.WONDER_PRESETS||{};window.WONDER_PRESETS["marbled-paper"]=[{"id":"marbled-paper-01","name":"Florentine Gold","style":"marbled-paper","colors":["#16121e","#1d4ed8","#d97706","#f5ead6"],"stops":[{"color":"#16121e","pos":0},{"color":"#1d4ed8","pos":33},{"color":"#d97706","pos":67},{"color":"#f5ead6","pos":100}],"source":"Ebru Archive","tags":["signature"],"params":{"seed":14,"speed":0.65,"scale":1.15,"intensity":1.1,"warp":1.35,"grain":0.12,"angle":35,"detail":1.3,"mode":"ebru","exposure":1.05,"vignette":0.2}},{"id":"marbled-paper-02","name":"Indigo Suminagashi","style":"marbled-paper","colors":["#091326","#3b5b8c","#94b3d4","#f4f1ea"],"stops":[{"color":"#091326","pos":0},{"color":"#3b5b8c","pos":33},{"color":"#94b3d4","pos":67},{"color":"#f4f1ea","pos":100}],"source":"Suminagashi Ink","tags":["signature"],"params":{"seed":55,"speed":0.65,"scale":1.15,"intensity":1.1,"warp":1.35,"grain":0.12,"angle":35,"detail":1.3,"mode":"ebru","exposure":1.05,"vignette":0.2}},{"id":"marbled-paper-03","name":"Rose Carrara","style":"marbled-paper","colors":["#290f18","#9d174d","#f9a8d4","#fdf6f0"],"stops":[{"color":"#290f18","pos":0},{"color":"#9d174d","pos":33},{"color":"#f9a8d4","pos":67},{"color":"#fdf6f0","pos":100}],"source":"Bookbinder Paper","tags":["signature"],"params":{"seed":96,"speed":0.65,"scale":1.15,"intensity":1.1,"warp":1.35,"grain":0.12,"angle":35,"detail":1.3,"mode":"ebru","exposure":1.05,"vignette":0.2}},{"id":"marbled-paper-04","name":"Malachite Ink","style":"marbled-paper","colors":["#041f18","#047857","#6ee7b7","#f3f4eb"],"stops":[{"color":"#041f18","pos":0},{"color":"#047857","pos":33},{"color":"#6ee7b7","pos":67},{"color":"#f3f4eb","pos":100}],"source":"Mineral Vein","tags":["signature"],"params":{"seed":137,"speed":0.65,"scale":1.15,"intensity":1.1,"warp":1.35,"grain":0.12,"angle":35,"detail":1.3,"mode":"ebru","exposure":1.05,"vignette":0.2}},{"id":"marbled-paper-05","name":"Ochre & Charcoal","style":"marbled-paper","colors":["#141210","#57534e","#d97706","#f7efe2"],"stops":[{"color":"#141210","pos":0},{"color":"#57534e","pos":33},{"color":"#d97706","pos":67},{"color":"#f7efe2","pos":100}],"source":"Italian Marbling","tags":["signature"],"params":{"seed":178,"speed":0.65,"scale":1.15,"intensity":1.1,"warp":1.35,"grain":0.12,"angle":35,"detail":1.3,"mode":"ebru","exposure":1.05,"vignette":0.2}},{"id":"marbled-paper-06","name":"Cc 239","style":"marbled-paper","colors":["#281623","#ce0841","#78e0e3","#e0eff0"],"stops":[{"color":"#281623","pos":0},{"color":"#ce0841","pos":33},{"color":"#78e0e3","pos":67},{"color":"#e0eff0","pos":100}],"source":"Chromotome · colourscafe (GitHub)","tags":["github"],"params":{"seed":458,"speed":0.63,"scale":1.15,"intensity":1.22,"warp":1.13,"grain":0.12,"angle":357,"detail":1.26,"mode":"stone","exposure":1.05,"vignette":0.2}},{"id":"marbled-paper-07","name":"Present Correct","style":"marbled-paper","colors":["#2e0a33","#d63800","#6ce176","#f9e894"],"stops":[{"color":"#2e0a33","pos":0},{"color":"#d63800","pos":33},{"color":"#6ce176","pos":67},{"color":"#f9e894","pos":100}],"source":"Chromotome · roygbivs (GitHub)","tags":["github"],"params":{"seed":459,"speed":0.6,"scale":1.17,"intensity":1.13,"warp":1.31,"grain":0.12,"angle":24,"detail":1.26,"mode":"ebru","exposure":1.05,"vignette":0.2}},{"id":"marbled-paper-08","name":"Farhan","style":"marbled-paper","colors":["#23003d","#580086","#ac00f5","#ed94f9"],"stops":[{"color":"#23003d","pos":0},{"color":"#580086","pos":33},{"color":"#ac00f5","pos":67},{"color":"#ed94f9","pos":100}],"source":"uiGradients (GitHub)","tags":["github"],"params":{"seed":858,"speed":0.58,"scale":1.15,"intensity":1.2,"warp":1.38,"grain":0.12,"angle":7,"detail":1.33,"mode":"suminagashi","exposure":1.05,"vignette":0.2}},{"id":"marbled-paper-09","name":"Under Blue Green","style":"marbled-paper","colors":["#031939","#004066","#00f592","#d9f797"],"stops":[{"color":"#031939","pos":0},{"color":"#004066","pos":33},{"color":"#00f592","pos":67},{"color":"#d9f797","pos":100}],"source":"uiGradients (GitHub)","tags":["github"],"params":{"seed":506,"speed":0.57,"scale":1.16,"intensity":1.11,"warp":1.31,"grain":0.12,"angle":30,"detail":1.38,"mode":"stone","exposure":1.05,"vignette":0.2}},{"id":"marbled-paper-10","name":"Mystic","style":"marbled-paper","colors":["#181c25","#2f52a7","#789ee3","#ffffff"],"stops":[{"color":"#181c25","pos":0},{"color":"#2f52a7","pos":33},{"color":"#789ee3","pos":67},{"color":"#ffffff","pos":100}],"source":"uiGradients (GitHub)","tags":["github"],"params":{"seed":456,"speed":0.57,"scale":1.11,"intensity":1.14,"warp":1.26,"grain":0.12,"angle":51,"detail":1.24,"mode":"ebru","exposure":1.05,"vignette":0.2}},{"id":"marbled-paper-11","name":"Solid Stone","style":"marbled-paper","colors":["#13202b","#1c4565","#2a83cb","#b7bfd7"],"stops":[{"color":"#13202b","pos":0},{"color":"#1c4565","pos":33},{"color":"#2a83cb","pos":67},{"color":"#b7bfd7","pos":100}],"source":"WebGradients (GitHub)","tags":["github"],"params":{"seed":691,"speed":0.66,"scale":1.36,"intensity":1,"warp":1.21,"grain":0.12,"angle":1,"detail":1.29,"mode":"suminagashi","exposure":1.05,"vignette":0.2}},{"id":"marbled-paper-12","name":"Mars Party","style":"marbled-paper","colors":["#240439","#5424b3","#4362d9","#ea9cf2"],"stops":[{"color":"#240439","pos":0},{"color":"#5424b3","pos":33},{"color":"#4362d9","pos":67},{"color":"#ea9cf2","pos":100}],"source":"WebGradients (GitHub)","tags":["github"],"params":{"seed":451,"speed":0.7,"scale":1.3,"intensity":1.16,"warp":1.51,"grain":0.12,"angle":12,"detail":1.16,"mode":"stone","exposure":1.05,"vignette":0.2}},{"id":"marbled-paper-13","name":"Titanium","style":"marbled-paper","colors":["#141929","#214474","#44b2d9","#c5c6c9"],"stops":[{"color":"#141929","pos":0},{"color":"#214474","pos":33},{"color":"#44b2d9","pos":67},{"color":"#c5c6c9","pos":100}],"source":"uiGradients (GitHub)","tags":["github"],"params":{"seed":561,"speed":0.67,"scale":1.29,"intensity":1.22,"warp":1.44,"grain":0.12,"angle":65,"detail":1.3,"mode":"ebru","exposure":1.05,"vignette":0.2}},{"id":"marbled-paper-14","name":"Portrait","style":"marbled-paper","colors":["#191f25","#2f7aa7","#78cee3","#ffffff"],"stops":[{"color":"#191f25","pos":0},{"color":"#2f7aa7","pos":33},{"color":"#78cee3","pos":67},{"color":"#ffffff","pos":100}],"source":"uiGradients (GitHub)","tags":["github"],"params":{"seed":866,"speed":0.67,"scale":1.32,"intensity":1.05,"warp":1.6,"grain":0.12,"angle":43,"detail":1.23,"mode":"suminagashi","exposure":1.05,"vignette":0.2}},{"id":"marbled-paper-15","name":"Royal Blue","style":"marbled-paper","colors":["#141829","#1b385e","#412acb","#bdc9d1"],"stops":[{"color":"#141829","pos":0},{"color":"#1b385e","pos":33},{"color":"#412acb","pos":67},{"color":"#bdc9d1","pos":100}],"source":"uiGradients (GitHub)","tags":["github"],"params":{"seed":315,"speed":0.78,"scale":1.02,"intensity":1.26,"warp":1.37,"grain":0.12,"angle":9,"detail":1.44,"mode":"stone","exposure":1.05,"vignette":0.2}}];
+window.WONDER_PRESETS=window.WONDER_PRESETS||{};window.WONDER_PRESETS["marbled-paper"]=[{"id":"marbled-paper-01","name":"Florentine Gold","style":"marbled-paper","colors":["#16121e","#1d4ed8","#d97706","#f5ead6"],"stops":[{"color":"#16121e","pos":0},{"color":"#1d4ed8","pos":33},{"color":"#d97706","pos":67},{"color":"#f5ead6","pos":100}],"source":"Ebru Archive","tags":["signature"],"params":{"seed":14,"speed":0.65,"scale":1.15,"intensity":1.1,"warp":1.35,"grain":0.12,"angle":35,"detail":1.3,"mode":"ebru","exposure":1.05,"vignette":0.2}},{"id":"marbled-paper-02","name":"Indigo Suminagashi","style":"marbled-paper","colors":["#091326","#3b5b8c","#94b3d4","#f4f1ea"],"stops":[{"color":"#091326","pos":0},{"color":"#3b5b8c","pos":33},{"color":"#94b3d4","pos":67},{"color":"#f4f1ea","pos":100}],"source":"Suminagashi Ink","tags":["signature"],"params":{"seed":55,"speed":0.65,"scale":1.15,"intensity":1.1,"warp":1.35,"grain":0.12,"angle":35,"detail":1.3,"mode":"ebru","exposure":1.05,"vignette":0.2}},{"id":"marbled-paper-03","name":"Rose Carrara","style":"marbled-paper","colors":["#290f18","#9d174d","#f9a8d4","#fdf6f0"],"stops":[{"color":"#290f18","pos":0},{"color":"#9d174d","pos":33},{"color":"#f9a8d4","pos":67},{"color":"#fdf6f0","pos":100}],"source":"Bookbinder Paper","tags":["signature"],"params":{"seed":96,"speed":0.65,"scale":1.15,"intensity":1.1,"warp":1.35,"grain":0.12,"angle":35,"detail":1.3,"mode":"ebru","exposure":1.05,"vignette":0.2}},{"id":"marbled-paper-04","name":"Malachite Ink","style":"marbled-paper","colors":["#041f18","#047857","#6ee7b7","#f3f4eb"],"stops":[{"color":"#041f18","pos":0},{"color":"#047857","pos":33},{"color":"#6ee7b7","pos":67},{"color":"#f3f4eb","pos":100}],"source":"Mineral Vein","tags":["signature"],"params":{"seed":137,"speed":0.65,"scale":1.15,"intensity":1.1,"warp":1.35,"grain":0.12,"angle":35,"detail":1.3,"mode":"ebru","exposure":1.05,"vignette":0.2}},{"id":"marbled-paper-05","name":"Ochre & Charcoal","style":"marbled-paper","colors":["#141210","#57534e","#d97706","#f7efe2"],"stops":[{"color":"#141210","pos":0},{"color":"#57534e","pos":33},{"color":"#d97706","pos":67},{"color":"#f7efe2","pos":100}],"source":"Italian Marbling","tags":["signature"],"params":{"seed":178,"speed":0.65,"scale":1.15,"intensity":1.1,"warp":1.35,"grain":0.12,"angle":35,"detail":1.3,"mode":"ebru","exposure":1.05,"vignette":0.2}},{"id":"marbled-paper-06","name":"Cc 239","style":"marbled-paper","colors":["#281623","#ce0841","#78e0e3","#e0eff0"],"stops":[{"color":"#281623","pos":0},{"color":"#ce0841","pos":33},{"color":"#78e0e3","pos":67},{"color":"#e0eff0","pos":100}],"source":"Chromotome · colourscafe (GitHub)","tags":["github"],"params":{"seed":458,"speed":0.63,"scale":1.15,"intensity":1.22,"warp":1.13,"grain":0.12,"angle":357,"detail":1.26,"mode":"stone","exposure":1.05,"vignette":0.2}},{"id":"marbled-paper-07","name":"Present Correct","style":"marbled-paper","colors":["#2e0a33","#d63800","#6ce176","#f9e894"],"stops":[{"color":"#2e0a33","pos":0},{"color":"#d63800","pos":33},{"color":"#6ce176","pos":67},{"color":"#f9e894","pos":100}],"source":"Chromotome · roygbivs (GitHub)","tags":["github"],"params":{"seed":459,"speed":0.6,"scale":1.17,"intensity":1.13,"warp":1.31,"grain":0.12,"angle":24,"detail":1.26,"mode":"ebru","exposure":1.05,"vignette":0.2}},{"id":"marbled-paper-08","name":"Farhan","style":"marbled-paper","colors":["#23003d","#580086","#ac00f5","#ed94f9"],"stops":[{"color":"#23003d","pos":0},{"color":"#580086","pos":33},{"color":"#ac00f5","pos":67},{"color":"#ed94f9","pos":100}],"source":"uiGradients (GitHub)","tags":["github"],"params":{"seed":858,"speed":0.58,"scale":1.15,"intensity":1.2,"warp":1.38,"grain":0.12,"angle":7,"detail":1.33,"mode":"suminagashi","exposure":1.05,"vignette":0.2}},{"id":"marbled-paper-09","name":"Under Blue Green","style":"marbled-paper","colors":["#031939","#004066","#00f592","#d9f797"],"stops":[{"color":"#031939","pos":0},{"color":"#004066","pos":33},{"color":"#00f592","pos":67},{"color":"#d9f797","pos":100}],"source":"uiGradients (GitHub)","tags":["github"],"params":{"seed":506,"speed":0.57,"scale":1.16,"intensity":1.11,"warp":1.31,"grain":0.12,"angle":30,"detail":1.38,"mode":"stone","exposure":1.05,"vignette":0.2}},{"id":"marbled-paper-10","name":"Mystic","style":"marbled-paper","colors":["#181c25","#2f52a7","#789ee3","#ffffff"],"stops":[{"color":"#181c25","pos":0},{"color":"#2f52a7","pos":33},{"color":"#789ee3","pos":67},{"color":"#ffffff","pos":100}],"source":"uiGradients (GitHub)","tags":["github"],"params":{"seed":456,"speed":0.57,"scale":1.11,"intensity":1.14,"warp":1.26,"grain":0.12,"angle":51,"detail":1.24,"mode":"ebru","exposure":1.05,"vignette":0.2}},{"id":"marbled-paper-11","name":"Solid Stone","style":"marbled-paper","colors":["#13202b","#1c4565","#2a83cb","#b7bfd7"],"stops":[{"color":"#13202b","pos":0},{"color":"#1c4565","pos":33},{"color":"#2a83cb","pos":67},{"color":"#b7bfd7","pos":100}],"source":"WebGradients (GitHub)","tags":["github"],"params":{"seed":691,"speed":0.66,"scale":1.36,"intensity":1,"warp":1.21,"grain":0.12,"angle":1,"detail":1.29,"mode":"suminagashi","exposure":1.05,"vignette":0.2}},{"id":"marbled-paper-12","name":"Mars Party","style":"marbled-paper","colors":["#240439","#5424b3","#4362d9","#ea9cf2"],"stops":[{"color":"#240439","pos":0},{"color":"#5424b3","pos":33},{"color":"#4362d9","pos":67},{"color":"#ea9cf2","pos":100}],"source":"WebGradients (GitHub)","tags":["github"],"params":{"seed":451,"speed":0.7,"scale":1.3,"intensity":1.16,"warp":1.51,"grain":0.12,"angle":12,"detail":1.16,"mode":"stone","exposure":1.05,"vignette":0.2}},{"id":"marbled-paper-13","name":"Titanium","style":"marbled-paper","colors":["#141929","#214474","#44b2d9","#c5c6c9"],"stops":[{"color":"#141929","pos":0},{"color":"#214474","pos":33},{"color":"#44b2d9","pos":67},{"color":"#c5c6c9","pos":100}],"source":"uiGradients (GitHub)","tags":["github"],"params":{"seed":561,"speed":0.67,"scale":1.29,"intensity":1.22,"warp":1.44,"grain":0.12,"angle":65,"detail":1.3,"mode":"ebru","exposure":1.05,"vignette":0.2}},{"id":"marbled-paper-14","name":"Portrait","style":"marbled-paper","colors":["#191f25","#2f7aa7","#78cee3","#ffffff"],"stops":[{"color":"#191f25","pos":0},{"color":"#2f7aa7","pos":33},{"color":"#78cee3","pos":67},{"color":"#ffffff","pos":100}],"source":"uiGradients (GitHub)","tags":["github"],"params":{"seed":866,"speed":0.67,"scale":1.32,"intensity":1.05,"warp":1.6,"grain":0.12,"angle":43,"detail":1.23,"mode":"suminagashi","exposure":1.05,"vignette":0.2}},{"id":"marbled-paper-15","name":"Royal Blue","style":"marbled-paper","colors":["#141829","#1b385e","#412acb","#bdc9d1"],"stops":[{"color":"#141829","pos":0},{"color":"#1b385e","pos":33},{"color":"#412acb","pos":67},{"color":"#bdc9d1","pos":100}],"source":"uiGradients (GitHub)","tags":["github"],"params":{"seed":315,"speed":0.78,"scale":1.02,"intensity":1.26,"warp":1.37,"grain":0.12,"angle":9,"detail":1.44,"mode":"stone","exposure":1.05,"vignette":0.2}},{"id":"marbled-paper-16","name":"Cobalt Drift","style":"marbled-paper","colors":["#29092f","#2c1688","#439dea","#cef8ed"],"stops":[{"color":"#29092f","pos":0},{"color":"#2c1688","pos":33},{"color":"#439dea","pos":67},{"color":"#cef8ed","pos":100}],"source":"GitHub chromotome","tags":["signature","dark"],"params":{"seed":330,"speed":0.59,"scale":1.11,"intensity":0.95,"warp":0.97,"grain":0.12,"angle":120,"detail":0.8,"mode":"ebru"}},{"id":"marbled-paper-17","name":"Graphite Veil","style":"marbled-paper","colors":["#330a26","#8c1749","#eb475d","#f9d8d2"],"stops":[{"color":"#330a26","pos":0},{"color":"#8c1749","pos":33},{"color":"#eb475d","pos":67},{"color":"#f9d8d2","pos":100}],"source":"GitHub uiGradients","tags":["github","vibrant"],"params":{"seed":349,"speed":0.73,"scale":1.23,"intensity":1.05,"warp":1.11,"grain":0.12,"angle":147,"detail":0.95,"mode":"suminagashi"}},{"id":"marbled-paper-18","name":"Marigold Horizon","style":"marbled-paper","colors":["#380b14","#91185e","#e74ceb","#e9d7f9"],"stops":[{"color":"#380b14","pos":0},{"color":"#91185e","pos":33},{"color":"#e74ceb","pos":67},{"color":"#e9d7f9","pos":100}],"source":"GitHub webgradients","tags":["github","vibrant"],"params":{"seed":368,"speed":0.87,"scale":1.35,"intensity":1.15,"warp":1.25,"grain":0.12,"angle":174,"detail":1.1,"mode":"stone"}},{"id":"marbled-paper-19","name":"Amethyst Mirage","style":"marbled-paper","colors":["#220e07","#957c18","#b0ec51","#dcfadb"],"stops":[{"color":"#220e07","pos":0},{"color":"#957c18","pos":33},{"color":"#b0ec51","pos":67},{"color":"#dcfadb","pos":100}],"source":"GitHub nice-color-palettes","tags":["github","dark"],"params":{"seed":387,"speed":1.01,"scale":0.75,"intensity":1.25,"warp":0.55,"grain":0.12,"angle":201,"detail":1.25,"mode":"ebru"}},{"id":"marbled-paper-20","name":"Teal Gleam","style":"marbled-paper","colors":["#271f07","#9a2919","#ec55b1","#f1e0fb"],"stops":[{"color":"#271f07","pos":0},{"color":"#9a2919","pos":33},{"color":"#ec55b1","pos":67},{"color":"#f1e0fb","pos":100}],"source":"Wonder Studio Curated","tags":["github","vibrant"],"params":{"seed":406,"speed":1.15,"scale":0.87,"intensity":1.35,"warp":0.69,"grain":0.12,"angle":228,"detail":1.4,"mode":"suminagashi"}},{"id":"marbled-paper-21","name":"Solar Rift","style":"marbled-paper","colors":["#222b08","#5b9e1a","#77ed5a","#b7f5bd"],"stops":[{"color":"#222b08","pos":0},{"color":"#5b9e1a","pos":33},{"color":"#77ed5a","pos":67},{"color":"#b7f5bd","pos":100}],"source":"GitHub chromotome","tags":["signature","vibrant"],"params":{"seed":425,"speed":1.29,"scale":0.99,"intensity":0.95,"warp":0.83,"grain":0.12,"angle":255,"detail":0.8,"mode":"stone"}},{"id":"marbled-paper-22","name":"Velvet Spark","style":"marbled-paper","colors":["#132f09","#73a21a","#ede05e","#f6d7bc"],"stops":[{"color":"#132f09","pos":0},{"color":"#73a21a","pos":33},{"color":"#ede05e","pos":67},{"color":"#f6d7bc","pos":100}],"source":"GitHub uiGradients","tags":["github","dark"],"params":{"seed":444,"speed":0.45,"scale":1.11,"intensity":1.05,"warp":0.97,"grain":0.12,"angle":282,"detail":0.95,"mode":"ebru"}},{"id":"marbled-paper-23","name":"Cobalt Cascade","style":"marbled-paper","colors":["#0a3313","#1ba781","#63c2ee","#c0c5f6"],"stops":[{"color":"#0a3313","pos":0},{"color":"#1ba781","pos":33},{"color":"#63c2ee","pos":67},{"color":"#c0c5f6","pos":100}],"source":"GitHub webgradients","tags":["github","vibrant"],"params":{"seed":463,"speed":0.59,"scale":1.23,"intensity":1.15,"warp":1.11,"grain":0.12,"angle":309,"detail":1.1,"mode":"suminagashi"}},{"id":"marbled-paper-24","name":"Amber Loom","style":"marbled-paper","colors":["#0b382a","#1cab24","#c2ee68","#f7e2c5"],"stops":[{"color":"#0b382a","pos":0},{"color":"#1cab24","pos":33},{"color":"#c2ee68","pos":67},{"color":"#f7e2c5","pos":100}],"source":"GitHub nice-color-palettes","tags":["github","vibrant"],"params":{"seed":482,"speed":0.73,"scale":1.35,"intensity":1.25,"warp":1.25,"grain":0.12,"angle":336,"detail":1.25,"mode":"stone"}},{"id":"marbled-paper-25","name":"Obsidian Halo","style":"marbled-paper","colors":["#071d22","#144e7b","#3565e9","#cac9f8"],"stops":[{"color":"#071d22","pos":0},{"color":"#144e7b","pos":33},{"color":"#3565e9","pos":67},{"color":"#cac9f8","pos":100}],"source":"Wonder Studio Curated","tags":["github","dark"],"params":{"seed":501,"speed":0.87,"scale":0.75,"intensity":1.35,"warp":0.55,"grain":0.12,"angle":3,"detail":1.4,"mode":"ebru"}},{"id":"marbled-paper-26","name":"Nocturnal Satin","style":"marbled-paper","colors":["#071227","#15617f","#3ae9cd","#cef8df"],"stops":[{"color":"#071227","pos":0},{"color":"#15617f","pos":33},{"color":"#3ae9cd","pos":67},{"color":"#cef8df","pos":100}],"source":"GitHub chromotome","tags":["signature","vibrant"],"params":{"seed":520,"speed":1.01,"scale":0.87,"intensity":0.95,"warp":0.69,"grain":0.12,"angle":30,"detail":0.8,"mode":"suminagashi"}},{"id":"marbled-paper-27","name":"Crimson Mist","style":"marbled-paper","colors":["#0d082b","#5e1584","#ea3ebf","#f9d2d8"],"stops":[{"color":"#0d082b","pos":0},{"color":"#5e1584","pos":33},{"color":"#ea3ebf","pos":67},{"color":"#f9d2d8","pos":100}],"source":"GitHub uiGradients","tags":["github","vibrant"],"params":{"seed":539,"speed":1.15,"scale":0.99,"intensity":1.05,"warp":0.83,"grain":0.12,"angle":57,"detail":0.95,"mode":"stone"}},{"id":"marbled-paper-28","name":"Viridian Crest","style":"marbled-paper","colors":["#21092f","#161788","#43bfea","#d7f9e9"],"stops":[{"color":"#21092f","pos":0},{"color":"#161788","pos":33},{"color":"#43bfea","pos":67},{"color":"#d7f9e9","pos":100}],"source":"GitHub webgradients","tags":["github","dark"],"params":{"seed":558,"speed":1.29,"scale":1.11,"intensity":1.15,"warp":0.97,"grain":0.12,"angle":84,"detail":1.1,"mode":"ebru"}},{"id":"marbled-paper-29","name":"Saffron Bath","style":"marbled-paper","colors":["#330a2f","#8c1760","#eb477e","#fadbdc"],"stops":[{"color":"#330a2f","pos":0},{"color":"#8c1760","pos":33},{"color":"#eb477e","pos":67},{"color":"#fadbdc","pos":100}],"source":"GitHub nice-color-palettes","tags":["github","vibrant"],"params":{"seed":577,"speed":0.45,"scale":1.23,"intensity":1.25,"warp":1.11,"grain":0.12,"angle":111,"detail":1.25,"mode":"suminagashi"}},{"id":"marbled-paper-30","name":"Ultraviolet Flare","style":"marbled-paper","colors":["#380b1d","#911877","#c74ceb","#e9e0fb"],"stops":[{"color":"#380b1d","pos":0},{"color":"#911877","pos":33},{"color":"#c74ceb","pos":67},{"color":"#e9e0fb","pos":100}],"source":"Wonder Studio Curated","tags":["github","vibrant"],"params":{"seed":596,"speed":0.59,"scale":1.35,"intensity":1.35,"warp":1.25,"grain":0.12,"angle":138,"detail":1.4,"mode":"stone"}},{"id":"marbled-paper-31","name":"Champagne Honey","style":"marbled-paper","colors":["#220907","#956318","#cfec51","#c5f5b7"],"stops":[{"color":"#220907","pos":0},{"color":"#956318","pos":33},{"color":"#cfec51","pos":67},{"color":"#c5f5b7","pos":100}],"source":"GitHub chromotome","tags":["signature","dark"],"params":{"seed":615,"speed":0.73,"scale":0.75,"intensity":0.95,"warp":0.55,"grain":0.12,"angle":165,"detail":0.8,"mode":"ebru"}},{"id":"marbled-paper-32","name":"Copper Dusk","style":"marbled-paper","colors":["#271907","#9a1923","#ec55cf","#d6bcf6"],"stops":[{"color":"#271907","pos":0},{"color":"#9a1923","pos":33},{"color":"#ec55cf","pos":67},{"color":"#d6bcf6","pos":100}],"source":"GitHub uiGradients","tags":["github","vibrant"],"params":{"seed":634,"speed":0.87,"scale":0.87,"intensity":1.05,"warp":0.69,"grain":0.12,"angle":192,"detail":0.95,"mode":"suminagashi"}},{"id":"marbled-paper-33","name":"Sapphire Glow","style":"marbled-paper","colors":["#292b08","#759e1a","#95ed5a","#c6f6c0"],"stops":[{"color":"#292b08","pos":0},{"color":"#759e1a","pos":33},{"color":"#95ed5a","pos":67},{"color":"#c6f6c0","pos":100}],"source":"GitHub webgradients","tags":["github","vibrant"],"params":{"seed":653,"speed":1.01,"scale":0.99,"intensity":1.15,"warp":0.83,"grain":0.12,"angle":219,"detail":1.1,"mode":"stone"}},{"id":"marbled-paper-34","name":"Glacier Pulse","style":"marbled-paper","colors":["#1b2f09","#8ea21a","#edc35e","#f7d2c5"],"stops":[{"color":"#1b2f09","pos":0},{"color":"#8ea21a","pos":33},{"color":"#edc35e","pos":67},{"color":"#f7d2c5","pos":100}],"source":"GitHub nice-color-palettes","tags":["github","dark"],"params":{"seed":672,"speed":1.15,"scale":1.11,"intensity":1.25,"warp":0.97,"grain":0.12,"angle":246,"detail":1.25,"mode":"ebru"}},{"id":"marbled-paper-35","name":"Monsoon Bloom","style":"marbled-paper","colors":["#0a330a","#1ba765","#63ddee","#c9d7f8"],"stops":[{"color":"#0a330a","pos":0},{"color":"#1ba765","pos":33},{"color":"#63ddee","pos":67},{"color":"#c9d7f8","pos":100}],"source":"Wonder Studio Curated","tags":["github","vibrant"],"params":{"seed":691,"speed":1.29,"scale":1.23,"intensity":1.35,"warp":1.11,"grain":0.12,"angle":273,"detail":1.4,"mode":"suminagashi"}},{"id":"marbled-paper-36","name":"Sienna Prism","style":"marbled-paper","colors":["#0b3821","#30ab1c","#ddee68","#f8dece"],"stops":[{"color":"#0b3821","pos":0},{"color":"#30ab1c","pos":33},{"color":"#ddee68","pos":67},{"color":"#f8dece","pos":100}],"source":"GitHub chromotome","tags":["signature","vibrant"],"params":{"seed":710,"speed":0.45,"scale":1.35,"intensity":0.95,"warp":1.25,"grain":0.12,"angle":300,"detail":0.8,"mode":"stone"}},{"id":"marbled-paper-37","name":"Opal Echo","style":"marbled-paper","colors":["#072222","#14627b","#3589e9","#d2d9f9"],"stops":[{"color":"#072222","pos":0},{"color":"#14627b","pos":33},{"color":"#3589e9","pos":67},{"color":"#d2d9f9","pos":100}],"source":"GitHub uiGradients","tags":["github","dark"],"params":{"seed":729,"speed":0.59,"scale":0.75,"intensity":1.05,"warp":0.55,"grain":0.12,"angle":327,"detail":0.95,"mode":"ebru"}},{"id":"marbled-paper-38","name":"Jade Tide","style":"marbled-paper","colors":["#071827","#15767f","#3ae9aa","#d7f9de"],"stops":[{"color":"#071827","pos":0},{"color":"#15767f","pos":33},{"color":"#3ae9aa","pos":67},{"color":"#d7f9de","pos":100}],"source":"GitHub webgradients","tags":["github","vibrant"],"params":{"seed":748,"speed":0.73,"scale":0.87,"intensity":1.15,"warp":0.69,"grain":0.12,"angle":354,"detail":1.1,"mode":"suminagashi"}},{"id":"marbled-paper-39","name":"Plum Haze","style":"marbled-paper","colors":["#080a2b","#481584","#ea3ee1","#fadbe6"],"stops":[{"color":"#080a2b","pos":0},{"color":"#481584","pos":33},{"color":"#ea3ee1","pos":67},{"color":"#fadbe6","pos":100}],"source":"GitHub nice-color-palettes","tags":["github","vibrant"],"params":{"seed":767,"speed":0.87,"scale":0.99,"intensity":1.25,"warp":0.83,"grain":0.12,"angle":21,"detail":1.25,"mode":"stone"}},{"id":"marbled-paper-40","name":"Tangerine Weave","style":"marbled-paper","colors":["#1a092f","#162e88","#43e0ea","#e0fbe8"],"stops":[{"color":"#1a092f","pos":0},{"color":"#162e88","pos":33},{"color":"#43e0ea","pos":67},{"color":"#e0fbe8","pos":100}],"source":"Wonder Studio Curated","tags":["github","dark"],"params":{"seed":786,"speed":1.01,"scale":1.11,"intensity":1.35,"warp":0.97,"grain":0.12,"angle":48,"detail":1.4,"mode":"ebru"}},{"id":"marbled-paper-41","name":"Indigo Vortex","style":"marbled-paper","colors":["#300a33","#8c1778","#eb479e","#f5b7c6"],"stops":[{"color":"#300a33","pos":0},{"color":"#8c1778","pos":33},{"color":"#eb479e","pos":67},{"color":"#f5b7c6","pos":100}],"source":"GitHub chromotome","tags":["signature","vibrant"],"params":{"seed":805,"speed":1.15,"scale":1.23,"intensity":0.95,"warp":1.11,"grain":0.12,"angle":75,"detail":0.8,"mode":"suminagashi"}},{"id":"marbled-paper-42","name":"Aurora Grain","style":"marbled-paper","colors":["#380b26","#91188f","#a74ceb","#c4bcf6"],"stops":[{"color":"#380b26","pos":0},{"color":"#91188f","pos":33},{"color":"#a74ceb","pos":67},{"color":"#c4bcf6","pos":100}],"source":"GitHub uiGradients","tags":["github","vibrant"],"params":{"seed":824,"speed":1.29,"scale":1.35,"intensity":1.05,"warp":1.25,"grain":0.12,"angle":102,"detail":0.95,"mode":"stone"}},{"id":"marbled-paper-43","name":"Cinder Current","style":"marbled-paper","colors":["#22070a","#954a18","#ece951","#d8f6c0"],"stops":[{"color":"#22070a","pos":0},{"color":"#954a18","pos":33},{"color":"#ece951","pos":67},{"color":"#d8f6c0","pos":100}],"source":"GitHub webgradients","tags":["github","dark"],"params":{"seed":843,"speed":0.45,"scale":0.75,"intensity":1.15,"warp":0.55,"grain":0.12,"angle":129,"detail":1.1,"mode":"ebru"}},{"id":"marbled-paper-44","name":"Pearl Ember","style":"marbled-paper","colors":["#271307","#9a193c","#eb55ec","#d2c5f7"],"stops":[{"color":"#271307","pos":0},{"color":"#9a193c","pos":33},{"color":"#eb55ec","pos":67},{"color":"#d2c5f7","pos":100}],"source":"GitHub nice-color-palettes","tags":["github","vibrant"],"params":{"seed":862,"speed":0.59,"scale":0.87,"intensity":1.25,"warp":0.69,"grain":0.12,"angle":156,"detail":1.25,"mode":"suminagashi"}},{"id":"marbled-paper-45","name":"Beryl Folio","style":"marbled-paper","colors":["#2b2608","#909e1a","#b2ed5a","#d7f8c9"],"stops":[{"color":"#2b2608","pos":0},{"color":"#909e1a","pos":33},{"color":"#b2ed5a","pos":67},{"color":"#d7f8c9","pos":100}],"source":"Wonder Studio Curated","tags":["github","vibrant"],"params":{"seed":881,"speed":0.73,"scale":0.99,"intensity":1.35,"warp":0.83,"grain":0.12,"angle":183,"detail":1.4,"mode":"stone"}},{"id":"marbled-paper-46","name":"Coral Shard","style":"marbled-paper","colors":["#222f09","#a29b1a","#eda75e","#f8d1ce"],"stops":[{"color":"#222f09","pos":0},{"color":"#a29b1a","pos":33},{"color":"#eda75e","pos":67},{"color":"#f8d1ce","pos":100}],"source":"GitHub chromotome","tags":["signature","dark"],"params":{"seed":900,"speed":0.87,"scale":1.11,"intensity":0.95,"warp":0.97,"grain":0.12,"angle":210,"detail":0.8,"mode":"ebru"}},{"id":"marbled-paper-47","name":"Quartz Scan","style":"marbled-paper","colors":["#11330a","#1ba749","#63eee2","#d2e5f9"],"stops":[{"color":"#11330a","pos":0},{"color":"#1ba749","pos":33},{"color":"#63eee2","pos":67},{"color":"#d2e5f9","pos":100}],"source":"GitHub uiGradients","tags":["github","vibrant"],"params":{"seed":919,"speed":1.01,"scale":1.23,"intensity":1.05,"warp":1.11,"grain":0.12,"angle":237,"detail":0.95,"mode":"suminagashi"}},{"id":"marbled-paper-48","name":"Onyx Ripple","style":"marbled-paper","colors":["#0b3818","#4dab1c","#eee468","#f9ddd7"],"stops":[{"color":"#0b3818","pos":0},{"color":"#4dab1c","pos":33},{"color":"#eee468","pos":67},{"color":"#f9ddd7","pos":100}],"source":"GitHub webgradients","tags":["github","vibrant"],"params":{"seed":938,"speed":1.15,"scale":1.35,"intensity":1.15,"warp":1.25,"grain":0.12,"angle":264,"detail":1.1,"mode":"stone"}},{"id":"marbled-paper-49","name":"Celadon Silk","style":"marbled-paper","colors":["#07221c","#14777b","#35ade9","#dbe7fa"],"stops":[{"color":"#07221c","pos":0},{"color":"#14777b","pos":33},{"color":"#35ade9","pos":67},{"color":"#dbe7fa","pos":100}],"source":"GitHub nice-color-palettes","tags":["github","dark"],"params":{"seed":957,"speed":1.29,"scale":0.75,"intensity":1.25,"warp":0.55,"grain":0.12,"angle":291,"detail":1.25,"mode":"ebru"}},{"id":"marbled-paper-50","name":"Rosewood Dawn","style":"marbled-paper","colors":["#071e27","#157f73","#3ae987","#e0fbe0"],"stops":[{"color":"#071e27","pos":0},{"color":"#157f73","pos":33},{"color":"#3ae987","pos":67},{"color":"#e0fbe0","pos":100}],"source":"Wonder Studio Curated","tags":["github","vibrant"],"params":{"seed":976,"speed":0.45,"scale":0.87,"intensity":1.35,"warp":0.69,"grain":0.12,"angle":318,"detail":1.4,"mode":"suminagashi"}}];
 
 </script>
 <script data-src="assets/neu-ui.js">
@@ -2940,14 +3008,671 @@ window.WonderExport = (() => {
     }
   }
 
+  function copyPNG(state, width, height, time = 4.2) {
+    return new Promise((resolve, reject) => {
+      if (!navigator.clipboard || !window.ClipboardItem) {
+        return reject(new Error('Clipboard image copy is not supported in this browser context.'));
+      }
+      const cv = document.createElement('canvas');
+      cv.width = width;
+      cv.height = height;
+      WonderEngine.renderFrameToCanvas(cv, state, time);
+      cv.toBlob(async blob => {
+        if (!blob) return reject(new Error('Failed to encode PNG for clipboard'));
+        try {
+          await navigator.clipboard.write([new ClipboardItem({ 'image/png': blob })]);
+          resolve();
+        } catch (err) {
+          reject(err);
+        }
+      }, 'image/png');
+    });
+  }
+
+  async function copySVG(state, width, height, time = 4.2) {
+    const svgText = WonderEngine.generateSVG(state, width, height, time);
+    await navigator.clipboard.writeText(svgText);
+    return svgText.length;
+  }
+
+  // Pure-JS STORE ZIP Archive Builder (zero external dependencies)
+  const CRC_TABLE = (() => {
+    const t = new Uint32Array(256);
+    for (let i = 0; i < 256; i++) {
+      let c = i;
+      for (let k = 0; k < 8; k++) c = (c & 1) ? (0xedb88320 ^ (c >>> 1)) : (c >>> 1);
+      t[i] = c >>> 0;
+    }
+    return t;
+  })();
+  function crc32(bytes) {
+    let c = 0xffffffff;
+    for (let i = 0; i < bytes.length; i++) c = CRC_TABLE[(c ^ bytes[i]) & 0xff] ^ (c >>> 8);
+    return (c ^ 0xffffffff) >>> 0;
+  }
+  function buildZipBlob(files) {
+    const enc = new TextEncoder();
+    const locals = [];
+    const centrals = [];
+    let offset = 0;
+    for (const f of files) {
+      const nameBytes = enc.encode(f.name);
+      const data = f.data instanceof Uint8Array ? f.data : new Uint8Array(f.data);
+      const crc = crc32(data);
+
+      const lh = new Uint8Array(30 + nameBytes.length);
+      const ldv = new DataView(lh.buffer);
+      ldv.setUint32(0, 0x04034b50, true);
+      ldv.setUint16(4, 20, true);
+      ldv.setUint16(8, 0, true);
+      ldv.setUint32(14, crc, true);
+      ldv.setUint32(18, data.length, true);
+      ldv.setUint32(22, data.length, true);
+      ldv.setUint16(26, nameBytes.length, true);
+      lh.set(nameBytes, 30);
+      locals.push(lh, data);
+
+      const ch = new Uint8Array(46 + nameBytes.length);
+      const cdv = new DataView(ch.buffer);
+      cdv.setUint32(0, 0x02014b50, true);
+      cdv.setUint16(4, 20, true);
+      cdv.setUint16(6, 20, true);
+      cdv.setUint32(16, crc, true);
+      cdv.setUint32(20, data.length, true);
+      cdv.setUint32(24, data.length, true);
+      cdv.setUint16(28, nameBytes.length, true);
+      cdv.setUint32(42, offset, true);
+      ch.set(nameBytes, 46);
+      centrals.push(ch);
+
+      offset += lh.length + data.length;
+    }
+    let cdSize = 0;
+    for (const c of centrals) cdSize += c.length;
+    const eocd = new Uint8Array(22);
+    const edv = new DataView(eocd.buffer);
+    edv.setUint32(0, 0x06054b50, true);
+    edv.setUint16(8, files.length, true);
+    edv.setUint16(10, files.length, true);
+    edv.setUint32(12, cdSize, true);
+    edv.setUint32(16, offset, true);
+    return new Blob([...locals, ...centrals, eocd], { type: 'application/zip' });
+  }
+
+  function renderPNGBytes(state, w, h, time) {
+    return new Promise((resolve, reject) => {
+      const cv = document.createElement('canvas');
+      cv.width = w; cv.height = h;
+      WonderEngine.renderFrameToCanvas(cv, state, time);
+      cv.toBlob(async b => {
+        if (!b) return reject(new Error(`Failed rendering ${w}x${h}`));
+        resolve(new Uint8Array(await b.arrayBuffer()));
+      }, 'image/png', 0.94);
+    });
+  }
+
+  async function exportZIPPack(state, time = 4.2, onProgress) {
+    const enc = new TextEncoder();
+    const specs = [
+      ['desktop-4k-3840x2160.png', 3840, 2160],
+      ['iphone-1170x2532.png', 1170, 2532],
+      ['square-1080x1080.png', 1080, 1080],
+      ['og-banner-1200x630.png', 1200, 630]
+    ];
+    const files = [];
+    for (let i = 0; i < specs.length; i++) {
+      const [name, w, h] = specs[i];
+      if (onProgress) onProgress(Math.round(((i + 0.5) / 5) * 90));
+      files.push({ name, data: await renderPNGBytes(state, w, h, time) });
+    }
+    const stops = WonderEngine.getStops(state);
+    files.push({ name: 'vector.svg', data: enc.encode(WonderEngine.generateSVG(state, 1920, 1080, time)) });
+    files.push({
+      name: 'preset.json',
+      data: enc.encode(JSON.stringify({
+        name: state.name || state.style,
+        style: state.style,
+        colors: stops.map(s => s.color),
+        stops,
+        params: state.params,
+        generator: 'Wonder Backgrounds'
+      }, null, 2))
+    });
+    if (onProgress) onProgress(100);
+    const zipBlob = buildZipBlob(files);
+    downloadBlob(zipBlob, `${safeName(state.style)}-${safeName(state.name)}-pack.zip`);
+  }
+
+  function exportPaletteCard(state, time = 4.2) {
+    return new Promise((resolve, reject) => {
+      const W = 1200, H = 900;
+      const cv = document.createElement('canvas');
+      cv.width = W; cv.height = H;
+      const ctx = cv.getContext('2d');
+      ctx.fillStyle = '#e8edf5';
+      ctx.fillRect(0, 0, W, H);
+
+      const art = document.createElement('canvas');
+      art.width = 1080; art.height = 560;
+      WonderEngine.renderFrameToCanvas(art, state, time);
+
+      // Rounded shadow card + artwork
+      ctx.save();
+      ctx.shadowColor = 'rgba(130, 145, 175, 0.45)';
+      ctx.shadowBlur = 32;
+      ctx.shadowOffsetY = 14;
+      ctx.fillStyle = '#eef2f9';
+      ctx.beginPath();
+      ctx.roundRect(60, 56, 1080, 560, 32);
+      ctx.fill();
+      ctx.restore();
+
+      ctx.save();
+      ctx.beginPath();
+      ctx.roundRect(60, 56, 1080, 560, 32);
+      ctx.clip();
+      ctx.drawImage(art, 60, 56, 1080, 560);
+      ctx.restore();
+
+      // Title & metadata
+      ctx.fillStyle = '#1d2233';
+      ctx.font = '700 40px Inter, system-ui, sans-serif';
+      ctx.fillText(state.name || state.style, 64, 686);
+      ctx.fillStyle = '#5c6685';
+      ctx.font = '600 22px Inter, system-ui, sans-serif';
+      ctx.fillText(`Wonder Backgrounds · ${state.style}`, 64, 722);
+
+      // Swatches row
+      const stops = WonderEngine.getStops(state);
+      const swGap = Math.min(180, Math.floor(1080 / stops.length));
+      stops.forEach((s, i) => {
+        const sx = 64 + i * swGap;
+        ctx.save();
+        ctx.shadowColor = 'rgba(130, 145, 175, 0.45)';
+        ctx.shadowBlur = 14;
+        ctx.shadowOffsetY = 6;
+        ctx.fillStyle = s.color;
+        ctx.beginPath();
+        ctx.arc(sx + 32, 796, 30, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.lineWidth = 4;
+        ctx.strokeStyle = '#ffffff';
+        ctx.stroke();
+        ctx.restore();
+
+        ctx.fillStyle = '#1d2233';
+        ctx.font = '700 18px ui-monospace, Menlo, monospace';
+        ctx.fillText(s.color.toUpperCase(), sx + 74, 802);
+      });
+
+      cv.toBlob(blob => {
+        if (!blob) return reject(new Error('Palette card export failed'));
+        downloadBlob(blob, `${safeName(state.style)}-${safeName(state.name)}-palette-card.png`);
+        resolve();
+      }, 'image/png', 0.96);
+    });
+  }
+
+  function exportPosterPNG(state, width, height, time = 4.2, poster = {}) {
+    return new Promise((resolve, reject) => {
+      const cv = document.createElement('canvas');
+      cv.width = width; cv.height = height;
+      WonderEngine.renderFrameToCanvas(cv, state, time);
+      const ctx = cv.getContext('2d');
+      const title = (poster.title || state.name || 'Wonder Backgrounds').trim();
+      const sub = (poster.subtitle || '').trim();
+      const align = poster.align || 'center';
+      const weight = poster.weight || '800';
+      const color = poster.color || '#ffffff';
+
+      const padX = Math.round(width * 0.08);
+      const x = align === 'left' ? padX : (align === 'right' ? width - padX : width / 2);
+      const titleSize = Math.round(Math.min(width, height) * 0.082);
+      const subSize = Math.round(titleSize * 0.36);
+
+      ctx.save();
+      ctx.textAlign = align;
+      ctx.textBaseline = 'middle';
+      ctx.fillStyle = color;
+      ctx.shadowColor = color.toLowerCase() === '#ffffff' ? 'rgba(0,0,0,0.45)' : 'rgba(255,255,255,0.45)';
+      ctx.shadowBlur = Math.round(titleSize * 0.25);
+      ctx.font = `${weight} ${titleSize}px Inter, system-ui, sans-serif`;
+      const yBase = sub ? height * 0.45 : height * 0.5;
+      ctx.fillText(title, x, yBase, width - padX * 2);
+
+      if (sub) {
+        ctx.font = `500 ${subSize}px Inter, system-ui, sans-serif`;
+        ctx.globalAlpha = 0.88;
+        ctx.fillText(sub, x, yBase + titleSize * 0.95, width - padX * 2);
+      }
+      ctx.restore();
+
+      cv.toBlob(blob => {
+        if (!blob) return reject(new Error('Poster PNG export failed'));
+        downloadBlob(blob, `${safeName(state.style)}-${safeName(state.name)}-poster-${width}x${height}.png`);
+        resolve();
+      }, 'image/png', 0.96);
+    });
+  }
+
   return {
     exportJSON,
     exportBatchJSON,
     exportPNG,
     exportSVG,
     exportGIF,
-    exportMP4
+    exportMP4,
+    copyPNG,
+    copySVG,
+    exportZIPPack,
+    exportPaletteCard,
+    exportPosterPNG
   };
+})();
+
+</script>
+<script data-src="assets/studio-addons.js">
+/* Wonder Backgrounds — Shared Studio Addons: Copy PNG/SVG, ZIP Pack, Palette Card, Poster Maker, Brand Kit, Global Favorites & Audio-Reactive */
+window.WonderAddons = (() => {
+  const FAV_KEY = 'wb_favorites';
+  const BRAND_KEY = 'wb_brand_kit';
+
+  function getFavorites() {
+    try { return JSON.parse(localStorage.getItem(FAV_KEY) || '[]'); } catch { return []; }
+  }
+  function saveFavorites(list) {
+    localStorage.setItem(FAV_KEY, JSON.stringify(list.slice(0, 80)));
+  }
+  function isFavorite(id) {
+    return getFavorites().some(x => x.id === id);
+  }
+  function toggleFavorite(item) {
+    const list = getFavorites();
+    const idx = list.findIndex(x => x.id === item.id);
+    let added = false;
+    if (idx >= 0) list.splice(idx, 1);
+    else { list.unshift({ ...item, savedAt: Date.now() }); added = true; }
+    saveFavorites(list);
+    return added;
+  }
+
+  function getBrandKit() {
+    try {
+      const c = JSON.parse(localStorage.getItem(BRAND_KEY) || 'null');
+      return Array.isArray(c) && c.length >= 2 ? c : null;
+    } catch { return null; }
+  }
+  function saveBrandKit(colors) {
+    localStorage.setItem(BRAND_KEY, JSON.stringify((colors || []).slice(0, 8)));
+  }
+
+  function buildEmbedReactiveCode(isSpecial, cfg, reactiveMouse, scrollDriven) {
+    const engName = isSpecial ? 'SpecialEngine' : 'WonderEngine';
+    const scriptSrc = isSpecial ? 'assets/special-engines.js' : 'assets/wonder-engine.js';
+    const canvasId = isSpecial ? 'bg' : 'wonder-bg';
+    const lines = [`const st = ${cfg};`];
+    if (reactiveMouse) {
+      lines.push(`addEventListener('pointermove', e => { st.params.cx = 44 + (e.clientX / innerWidth) * 12; st.params.cy = 44 + (e.clientY / innerHeight) * 12; }, { passive: true });`);
+    }
+    if (scrollDriven) {
+      lines.push(`addEventListener('scroll', () => { const p = scrollY / Math.max(1, document.documentElement.scrollHeight - innerHeight); st.params.angle = Math.round((p * 180) % 360); st.params.warp = 0.6 + p * 0.9; }, { passive: true });`);
+    }
+    lines.push(`${engName}.mount(document.getElementById('${canvasId}'), () => st);`);
+    return `<canvas id="${canvasId}" style="position:fixed;inset:0;width:100%;height:100%;z-index:-1"></canvas>\n<script src="${scriptSrc}"><\/script>\n<script>\n${lines.join('\n')}\n<\/script>`;
+  }
+
+  function buildReactReactiveCode(isSpecial, cfg, reactiveMouse, scrollDriven) {
+    const engName = isSpecial ? 'SpecialEngine' : 'WonderEngine';
+    const fnName = isSpecial ? 'Backdrop' : 'WonderBackground';
+    const hooks = [];
+    const cleanups = [`ctrl?.destroy()`];
+    if (reactiveMouse) {
+      hooks.push(`    const onMove = (e) => { st.params.cx = 44 + (e.clientX / window.innerWidth) * 12; st.params.cy = 44 + (e.clientY / window.innerHeight) * 12; };\n    window.addEventListener('pointermove', onMove, { passive: true });`);
+      cleanups.unshift(`window.removeEventListener('pointermove', onMove)`);
+    }
+    if (scrollDriven) {
+      hooks.push(`    const onScroll = () => { const p = window.scrollY / Math.max(1, document.documentElement.scrollHeight - window.innerHeight); st.params.angle = Math.round((p * 180) % 360); st.params.warp = 0.6 + p * 0.9; };\n    window.addEventListener('scroll', onScroll, { passive: true });`);
+      cleanups.unshift(`window.removeEventListener('scroll', onScroll)`);
+    }
+    return `import { useEffect, useRef } from 'react';\n\nexport function ${fnName}() {\n  const ref = useRef(null);\n  useEffect(() => {\n    const st = ${cfg};\n    const ctrl = window.${engName}?.mount(ref.current, () => st);\n${hooks.join('\n')}\n    return () => { ${cleanups.join('; ')}; };\n  }, []);\n  return <canvas ref={ref} className="fixed inset-0 -z-10 h-full w-full" />;\n}`;
+  }
+
+  function mountStudioExtras({ state, live, engine, toast, renderStopDots, syncUI, getDims }) {
+    const $ = s => document.querySelector(s);
+
+    // 1. Instant Designer Row (Copy PNG, Copy SVG, Palette Card, ZIP Pack)
+    const expBox = $('.export-box');
+    const progBox = $('#export-progress');
+    if (expBox && progBox) {
+      const row = document.createElement('div');
+      row.className = 'designer-row';
+      row.innerHTML = `
+        <button type="button" class="neu-btn sm" id="btn-copy-png">Copy PNG</button>
+        <button type="button" class="neu-btn sm" id="btn-copy-svg">Copy SVG</button>
+        <button type="button" class="neu-btn sm" id="btn-palette-card">Palette Card</button>
+        <button type="button" class="neu-btn sm primary" id="btn-zip-pack">ZIP Pack</button>
+      `;
+      expBox.insertBefore(row, progBox);
+
+      $('#btn-copy-png').onclick = async () => {
+        const [w, h] = getDims();
+        try {
+          await WonderExport.copyPNG(state, Math.min(w, 1920), Math.min(h, 1920), live.getTime());
+          toast('Copied PNG image to clipboard');
+        } catch (err) { toast(err.message || 'Clipboard copy blocked'); }
+      };
+      $('#btn-copy-svg').onclick = async () => {
+        const [w, h] = getDims();
+        try {
+          await WonderExport.copySVG(state, w, h, live.getTime());
+          toast('Copied pure-vector SVG code');
+        } catch (err) { toast(err.message || 'SVG copy failed'); }
+      };
+      $('#btn-palette-card').onclick = async () => {
+        await WonderExport.exportPaletteCard(state, live.getTime());
+        toast('Downloaded Branded Palette Card PNG');
+      };
+      $('#btn-zip-pack').onclick = async () => {
+        const pFill = $('#export-fill'), pTxt = $('#export-status');
+        progBox.hidden = false; pFill.style.width = '8%'; pTxt.textContent = 'Bundling ZIP Pack...';
+        try {
+          await WonderExport.exportZIPPack(state, live.getTime(), pct => {
+            pFill.style.width = `${pct}%`;
+            pTxt.textContent = `Bundling 4K + iPhone + Square + OG + SVG... ${pct}%`;
+          });
+          toast('Downloaded Multi-Size ZIP Pack');
+        } finally {
+          setTimeout(() => { progBox.hidden = true; pFill.style.width = '0%'; }, 800);
+        }
+      };
+    }
+
+    // 2. Poster Maker in Visualize Mode
+    state.poster = state.poster || {
+      title: state.name || 'Wonder Backgrounds',
+      subtitle: 'Crafted in Neumorphic WebGL Studio',
+      align: 'center',
+      weight: '800',
+      color: '#ffffff'
+    };
+    const devPills = $('#vis-device-pills');
+    const stageWell = $('.stage-well');
+    let posterBar = null;
+    if (devPills && stageWell) {
+      const pBtn = document.createElement('button');
+      pBtn.type = 'button';
+      pBtn.className = 'neu-btn';
+      pBtn.dataset.dev = 'poster';
+      pBtn.textContent = 'Poster';
+      devPills.appendChild(pBtn);
+      pBtn.onclick = () => {
+        state.mockupType = 'poster';
+        devPills.querySelectorAll('[data-dev]').forEach(x => x.classList.toggle('active', x === pBtn));
+        renderPosterUI();
+      };
+
+      posterBar = document.createElement('div');
+      posterBar.id = 'poster-bar';
+      posterBar.className = 'poster-bar';
+      posterBar.hidden = true;
+      posterBar.innerHTML = `
+        <div class="section-lbl" style="margin:0">Poster &amp; Social Card Typography</div>
+        <div class="poster-row">
+          <input class="neu-input" id="post-title" type="text" placeholder="Headline..." value="${state.poster.title}" style="flex:1;min-width:150px">
+          <input class="neu-input" id="post-sub" type="text" placeholder="Subtitle..." value="${state.poster.subtitle}" style="flex:1;min-width:150px">
+        </div>
+        <div class="poster-row">
+          <button type="button" class="neu-btn sm active" data-palign="center">Center</button>
+          <button type="button" class="neu-btn sm" data-palign="left">Left</button>
+          <button type="button" class="neu-btn sm" data-palign="right">Right</button>
+          <button type="button" class="neu-btn sm active" data-pcol="#ffffff">White Text</button>
+          <button type="button" class="neu-btn sm" data-pcol="#12141c">Dark Text</button>
+          <button type="button" class="neu-btn sm primary" id="btn-export-poster" style="margin-left:auto">Export Poster PNG</button>
+        </div>
+      `;
+      stageWell.after(posterBar);
+
+      $('#post-title').oninput = e => { state.poster.title = e.target.value; renderPosterOverlay(); };
+      $('#post-sub').oninput = e => { state.poster.subtitle = e.target.value; renderPosterOverlay(); };
+      posterBar.querySelectorAll('[data-palign]').forEach(b => b.onclick = () => {
+        state.poster.align = b.dataset.palign;
+        posterBar.querySelectorAll('[data-palign]').forEach(x => x.classList.toggle('active', x === b));
+        renderPosterOverlay();
+      });
+      posterBar.querySelectorAll('[data-pcol]').forEach(b => b.onclick = () => {
+        state.poster.color = b.dataset.pcol;
+        posterBar.querySelectorAll('[data-pcol]').forEach(x => x.classList.toggle('active', x === b));
+        renderPosterOverlay();
+      });
+      $('#btn-export-poster').onclick = async () => {
+        const [w, h] = getDims();
+        await WonderExport.exportPosterPNG(state, w, h, live.getTime(), state.poster);
+        toast(`Exported Poster PNG (${w}×${h})`);
+      };
+    }
+
+    function renderPosterOverlay() {
+      const layer = $('#vis-layer');
+      if (!layer || state.stageMode !== 'visualize' || state.mockupType !== 'poster') return;
+      layer.hidden = false;
+      const al = state.poster.align || 'center';
+      layer.innerHTML = `<div class="vis-poster" style="text-align:${al};align-items:${al === 'left' ? 'flex-start' : (al === 'right' ? 'flex-end' : 'center')};color:${state.poster.color}"><h2>${state.poster.title || state.name}</h2>${state.poster.subtitle ? `<p>${state.poster.subtitle}</p>` : ''}</div>`;
+    }
+    function renderPosterUI() {
+      if (!posterBar) return;
+      const show = state.stageMode === 'visualize' && state.mockupType === 'poster';
+      posterBar.hidden = !show;
+      if (show) renderPosterOverlay();
+    }
+
+    // Hook into stage-mode & device clicks cleanly
+    document.addEventListener('click', e => {
+      if (e.target.closest('[data-smode],[data-dev]')) setTimeout(renderPosterUI, 0);
+    });
+
+    // 3. Brand Kit & Global Favorites Bar
+    const heroNav = $('.style-hero .nav-row');
+    if (heroNav) {
+      const favId = `${state.style}:${state.name}`;
+      const favBtn = document.createElement('button');
+      favBtn.type = 'button';
+      favBtn.className = 'neu-btn';
+      favBtn.id = 'btn-fav';
+      const syncFavBtn = () => {
+        const id = state.selectedId || `${state.style}:${state.name}`;
+        const on = isFavorite(id);
+        favBtn.textContent = on ? '★ Favorited' : '☆ Favorite';
+        favBtn.classList.toggle('active', on);
+      };
+      syncFavBtn();
+      favBtn.onclick = () => {
+        const cols = engine.getStops(state).map(s => s.color);
+        const item = {
+          id: state.selectedId || `${state.style}:${state.name}`,
+          name: state.name,
+          style: state.style,
+          colors: cols,
+          stops: state.stops.map(s => ({ ...s })),
+          params: { ...state.params }
+        };
+        const added = toggleFavorite(item);
+        syncFavBtn();
+        toast(added ? 'Added to Global Favorites' : 'Removed from Global Favorites');
+      };
+
+      const saveBk = document.createElement('button');
+      saveBk.type = 'button'; saveBk.className = 'neu-btn sm'; saveBk.id = 'btn-save-brand';
+      saveBk.textContent = 'Save Brand Kit';
+      saveBk.onclick = () => {
+        const cols = engine.getStops(state).map(s => s.color);
+        saveBrandKit(cols);
+        toast(`Saved ${cols.length} Brand Kit colors across all 69 styles`);
+      };
+
+      const applyBk = document.createElement('button');
+      applyBk.type = 'button'; applyBk.className = 'neu-btn sm'; applyBk.id = 'btn-apply-brand';
+      applyBk.textContent = 'Apply Brand Kit';
+      applyBk.onclick = () => {
+        const cols = getBrandKit();
+        if (!cols) return toast('No Brand Kit saved yet — click Save Brand Kit first');
+        state.stops = cols.map((color, i) => ({ color, pos: Math.round((i / (cols.length - 1)) * 100) }));
+        state.selectedStop = 0;
+        state.name = `${state.style} Brand Kit`;
+        state.selectedId = '';
+        renderStopDots();
+        syncUI(true);
+        toast('Applied Brand Kit palette');
+      };
+
+      heroNav.append(favBtn, saveBk, applyBk);
+    }
+
+    // 4. Audio-Reactive Mode (Web Audio API AnalyserNode)
+    const tileHost = $('#tgl-tileable-host');
+    if (tileHost) {
+      const aRow = document.createElement('div');
+      aRow.className = 'audio-row';
+      aRow.innerHTML = `
+        <button type="button" class="neu-btn sm" id="btn-audio-mic">Audio Mic</button>
+        <button type="button" class="neu-btn sm" id="btn-audio-file">Audio File</button>
+        <input type="file" id="audio-file-in" accept="audio/*" hidden>
+      `;
+      tileHost.after(aRow);
+
+      let actx = null, analyser = null, micStream = null, audioEl = null, rafA = 0, baseVals = null;
+      function stopAudio() {
+        cancelAnimationFrame(rafA); rafA = 0;
+        if (micStream) { micStream.getTracks().forEach(t => t.stop()); micStream = null; }
+        if (audioEl) { audioEl.pause(); audioEl = null; }
+        if (actx) { actx.close().catch(() => {}); actx = null; }
+        if (baseVals) {
+          state.params.intensity = baseVals.intensity;
+          state.params.warp = baseVals.warp;
+          state.params.halation = baseVals.halation;
+          baseVals = null;
+        }
+        $('#btn-audio-mic')?.classList.remove('rec-on');
+        $('#btn-audio-file')?.classList.remove('rec-on');
+      }
+      function startAnalyserLoop(btn) {
+        btn.classList.add('rec-on');
+        baseVals = {
+          intensity: Number(state.params.intensity ?? 1.15),
+          warp: Number(state.params.warp ?? 0.9),
+          halation: Number(state.params.halation ?? 0.35)
+        };
+        const bins = new Uint8Array(analyser.frequencyBinCount);
+        function tick() {
+          analyser.getByteFrequencyData(bins);
+          let bass = 0, mid = 0;
+          for (let i = 0; i < 8; i++) bass += bins[i];
+          for (let i = 8; i < 24; i++) mid += bins[i];
+          const bNorm = bass / (8 * 255), mNorm = mid / (16 * 255);
+          state.params.intensity = Number((baseVals.intensity + bNorm * 0.65).toFixed(2));
+          state.params.warp = Number((baseVals.warp + mNorm * 0.75).toFixed(2));
+          state.params.halation = Number(Math.min(1, baseVals.halation + bNorm * 0.5).toFixed(2));
+          rafA = requestAnimationFrame(tick);
+        }
+        rafA = requestAnimationFrame(tick);
+      }
+
+      $('#btn-audio-mic').onclick = async () => {
+        if (rafA) { stopAudio(); return toast('Audio-Reactive stopped'); }
+        try {
+          micStream = await navigator.mediaDevices.getUserMedia({ audio: true });
+          actx = new AudioContext();
+          const src = actx.createMediaStreamSource(micStream);
+          analyser = actx.createAnalyser(); analyser.fftSize = 128;
+          src.connect(analyser);
+          startAnalyserLoop($('#btn-audio-mic'));
+          toast('Live Microphone Audio-Reactive ON');
+        } catch { toast('Microphone permission denied or unavailable'); }
+      };
+      $('#btn-audio-file').onclick = () => {
+        if (rafA) { stopAudio(); return toast('Audio-Reactive stopped'); }
+        $('#audio-file-in').click();
+      };
+      $('#audio-file-in').onchange = async e => {
+        const f = e.target.files[0]; if (!f) return;
+        stopAudio();
+        try {
+          actx = new AudioContext();
+          audioEl = new Audio(URL.createObjectURL(f));
+          audioEl.loop = true;
+          const src = actx.createMediaElementSource(audioEl);
+          analyser = actx.createAnalyser(); analyser.fftSize = 128;
+          src.connect(analyser); analyser.connect(actx.destination);
+          await audioEl.play();
+          startAnalyserLoop($('#btn-audio-file'));
+          toast(`Playing "${f.name}" (Audio-Reactive ON)`);
+        } catch { toast('Could not play audio file'); }
+        e.target.value = '';
+      };
+    }
+
+    return { renderPosterUI };
+  }
+
+  function mountHubExtras(toast) {
+    const nav = document.querySelector('.neu-header .nav-row');
+    if (!nav) return;
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'neu-btn';
+    btn.id = 'btn-hub-favs';
+    btn.textContent = '★ Favorites & Brand Kit';
+    nav.insertBefore(btn, document.querySelector('#theme-btn'));
+
+    const modal = document.createElement('div');
+    modal.className = 'neu-modal';
+    modal.id = 'favs-modal';
+    modal.hidden = true;
+    modal.innerHTML = `
+      <div class="neu-modal-card">
+        <div class="modal-head">
+          <h3>Global Favorites &amp; Brand Kit</h3>
+          <button type="button" class="neu-btn icon" id="close-favs" aria-label="Close">
+            <svg viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></svg>
+          </button>
+        </div>
+        <div id="favs-brand-sec" style="margin-bottom:18px"></div>
+        <div class="section-lbl" style="margin-bottom:10px">Starred Presets Across All 69 Styles <button type="button" class="neu-btn sm primary" id="btn-export-favs">Export Favorites JSON</button></div>
+        <div class="style-links-grid" id="favs-grid"></div>
+      </div>
+    `;
+    document.body.appendChild(modal);
+
+    const SPECIAL_SLUGS = new Set([
+      'thermal-gradient','3d-particles','fluted-glass','persian-rugs','ascii-pixels',
+      'marbled-paper','crt-scanlines','crushed-velvet','pressed-flowers','damaged-film',
+      'water-ripples','wasp-nest','iridescent-shades','foggy-window','liquid-metal'
+    ]);
+
+    function renderDrawer() {
+      const bk = getBrandKit();
+      document.querySelector('#favs-brand-sec').innerHTML = `
+        <div class="section-lbl" style="margin-bottom:8px">Saved Brand Kit</div>
+        ${bk ? `<div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">${bk.map(c => `<span class="wcag-pill"><i style="width:16px;height:16px;border-radius:50%;background:${c};display:inline-block"></i>${c.toUpperCase()}</span>`).join('')}</div>` : '<p style="font-size:13px;color:var(--muted)">No Brand Kit saved yet. Open any studio and click "Save Brand Kit".</p>'}
+      `;
+      const favs = getFavorites();
+      document.querySelector('#favs-grid').innerHTML = favs.length ? favs.map(f => {
+        const href = SPECIAL_SLUGS.has(f.style) ? `${f.style}.html` : `styles/${f.style}.html`;
+        return `<a class="style-link-tile" href="${href}"><span class="tile-swatch" style="background:linear-gradient(135deg,${f.colors.join(',')})"></span><span><b>${f.name}</b><small>${f.style}</small></span></a>`;
+      }).join('') : '<p style="font-size:13px;color:var(--muted)">No favorites yet. Click "☆ Favorite" inside any of the 69 studios.</p>';
+    }
+
+    btn.onclick = () => { renderDrawer(); modal.hidden = false; };
+    document.querySelector('#close-favs').onclick = () => { modal.hidden = true; };
+    modal.onclick = e => { if (e.target === modal) modal.hidden = true; };
+    document.querySelector('#btn-export-favs').onclick = () => {
+      const favs = getFavorites();
+      const blob = new Blob([JSON.stringify({ favorites: favs, brandKit: getBrandKit() }, null, 2)], { type: 'application/json' });
+      const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'wonder-backgrounds-favorites.json'; a.click();
+      if (toast) toast(`Exported ${favs.length} favorites`);
+    };
+  }
+
+  return { getFavorites, toggleFavorite, getBrandKit, saveBrandKit, buildEmbedReactiveCode, buildReactReactiveCode, mountStudioExtras, mountHubExtras };
 })();
 
 </script>
@@ -2997,7 +3722,7 @@ window.WonderExport = (() => {
     params: {
       blend: 'oklab', exposure: 1.05, vignette: 0.2, bias: 0, sharpness: 1.0,
       cx: 50, cy: 50, dither: true, seamlessLoop: true, duration: 4, fps: 30,
-      aberration: 0.22, halation: 0.3, substrate: 'none', topPass: 'none', tileable: false, reactiveEmbed: true,
+      aberration: 0.22, halation: 0.3, substrate: 'none', topPass: 'none', tileable: false, reactiveEmbed: true, scrollEmbed: false,
       ...first.params
     },
     size: '1920x1080',
@@ -3245,7 +3970,10 @@ window.WonderExport = (() => {
               <button class="neu-btn sm" id="btn-copy-link">Copy Link</button>
             </span>
           </div>
-          <div id="tgl-reactive-host" style="margin-bottom:10px"></div>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px">
+            <div id="tgl-reactive-host"></div>
+            <div id="tgl-scroll-host"></div>
+          </div>
           <div class="code-tabs">
             <button class="neu-btn sm active" data-ctab="svg">SVG Code</button>
             <button class="neu-btn sm" data-ctab="json">JSON</button>
@@ -3265,7 +3993,7 @@ window.WonderExport = (() => {
           <p style="font-size:13.5px;color:var(--muted)">Curated &amp; GitHub-sourced palettes. Click any card to edit, or download SVG / PNG / JSON directly.</p>
         </div>
         <div class="filter-bar">
-          <input class="neu-input search-input" type="search" id="preset-search" placeholder="Search 15 presets...">
+          <input class="neu-input search-input" type="search" id="preset-search" placeholder="Search 50 presets...">
           <button class="neu-btn sm active" data-filter="all">All</button>
           <button class="neu-btn sm" data-filter="signature">Signature</button>
           <button class="neu-btn sm" data-filter="github">GitHub</button>
@@ -3380,8 +4108,11 @@ window.WonderExport = (() => {
   const tglTileable = NeuUI.createToggle($('#tgl-tileable-host'), 'Tileable 1:1 Seamless', !!state.params.tileable, v => {
     state.params.tileable = v; syncUI(true);
   });
-  const tglReactive = NeuUI.createToggle($('#tgl-reactive-host'), 'Mouse Parallax Reactive Embed', state.params.reactiveEmbed !== false, v => {
+  const tglReactive = NeuUI.createToggle($('#tgl-reactive-host'), 'Mouse Parallax', state.params.reactiveEmbed !== false, v => {
     state.params.reactiveEmbed = v; syncUI(false);
+  });
+  const tglScroll = NeuUI.createToggle($('#tgl-scroll-host'), 'Scroll-Driven', !!state.params.scrollEmbed, v => {
+    state.params.scrollEmbed = v; syncUI(false);
   });
 
   const SLIDER_DEFS = [
@@ -3461,17 +4192,15 @@ window.WonderExport = (() => {
     if (tab === 'css') return `:root {\n${stops.map((s, i) => `  --bg-c${i + 1}: ${s.color};`).join('\n')}\n  --bg-gradient: linear-gradient(${state.params.angle}deg, ${stopCss});\n}`;
     if (tab === 'embed') {
       const cfg = JSON.stringify({ style: slug, colors: stops.map(s => s.color), stops, params: state.params });
-      const reactive = state.params.reactiveEmbed !== false
-        ? `const st = ${cfg};\naddEventListener('pointermove', e => { st.params.cx = 44 + (e.clientX / innerWidth) * 12; st.params.cy = 44 + (e.clientY / innerHeight) * 12; }, { passive: true });\nSpecialEngine.mount(document.getElementById('bg'), () => st);`
-        : `SpecialEngine.mount(document.getElementById('bg'), () => (${cfg}));`;
-      return `<canvas id="bg" style="position:fixed;inset:0;width:100%;height:100%;z-index:-1"></canvas>\n<script src="assets/special-engines.js"><\/script>\n<script>${reactive}<\/script>`;
+      return window.WonderAddons
+        ? WonderAddons.buildEmbedReactiveCode(true, cfg, state.params.reactiveEmbed !== false, !!state.params.scrollEmbed)
+        : `<canvas id="bg" style="position:fixed;inset:0;width:100%;height:100%;z-index:-1"></canvas>`;
     }
     if (tab === 'react') {
       const cfg = JSON.stringify({ style: slug, stops, params: state.params });
-      const reactiveHook = state.params.reactiveEmbed !== false
-        ? `\n    const onMove = (e) => { st.params.cx = 44 + (e.clientX / window.innerWidth) * 12; st.params.cy = 44 + (e.clientY / window.innerHeight) * 12; };\n    window.addEventListener('pointermove', onMove, { passive: true });\n    return () => { window.removeEventListener('pointermove', onMove); c?.destroy(); };`
-        : `\n    return () => c?.destroy();`;
-      return `import { useEffect, useRef } from 'react';\nexport function Backdrop() {\n  const ref = useRef(null);\n  useEffect(() => {\n    const st = ${cfg};\n    const c = window.SpecialEngine?.mount(ref.current, () => st);${reactiveHook}\n  }, []);\n  return <canvas ref={ref} className="fixed inset-0 -z-10 h-full w-full" />;\n}`;
+      return window.WonderAddons
+        ? WonderAddons.buildReactReactiveCode(true, cfg, state.params.reactiveEmbed !== false, !!state.params.scrollEmbed)
+        : `export function Backdrop() { return null; }`;
     }
     return JSON.stringify({ name: state.name, style: slug, size: { width: w, height: h }, colors: stops.map(s => s.color), stops, params: state.params }, null, 2);
   }
@@ -3538,6 +4267,9 @@ window.WonderExport = (() => {
 
   const stageCanvas = $('#stage-canvas');
   const live = SpecialEngine.mount(stageCanvas, () => state);
+  if (window.WonderAddons) {
+    WonderAddons.mountStudioExtras({ state, live, engine: SpecialEngine, toast, renderStopDots, syncUI, getDims: getExportDims });
+  }
 
   function syncUI(record = false) {
     state.colors = SpecialEngine.getStops(state).map(s => s.color);
@@ -3576,6 +4308,7 @@ window.WonderExport = (() => {
     ddTopPass.setValue(state.params.topPass || 'none');
     tglTileable.setChecked(!!state.params.tileable);
     tglReactive.setChecked(state.params.reactiveEmbed !== false);
+    tglScroll.setChecked(!!state.params.scrollEmbed);
     document.documentElement.style.setProperty('--amb-1', `${state.colors[1] || state.colors[0]}33`);
     document.documentElement.style.setProperty('--amb-2', `${state.colors[state.colors.length - 1]}2b`);
     $('#code-preview').textContent = buildCode(state.codeTab);
@@ -3782,5 +4515,6 @@ window.WonderExport = (() => {
 })();
 
 </script>
+<script data-src="pwa-sw">if('serviceWorker'in navigator&&location.protocol.startsWith('http')){navigator.serviceWorker.register('./sw.js').catch(()=>{});}</script>
 </body>
 </html>

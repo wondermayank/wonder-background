@@ -7,14 +7,19 @@
 <meta name="description" content="Make beautiful gradients from one or two colours. Pick a harmony rule, drag the dots, add grain, then download as PNG, SVG or WebP. Free.">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="https://background.wondermayank.in/gradient-maker.html">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32x32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="favicon-16x16.png" sizes="16x16" type="image/png">
+<link rel="shortcut icon" href="favicon.ico">
+<link rel="apple-touch-icon" href="apple-touch-icon.png" sizes="180x180">
+<link rel="manifest" href="site.webmanifest">
 <meta name="theme-color" content="#573AFC">
-<meta property="og:type" content="website"><meta property="og:site_name" content="wonder-gradient"><meta property="og:title" content="wonder-gradient: free gradient maker"><meta property="og:description" content="Pick one or two colours, choose a design rule and download your gradient as PNG, SVG or WebP."><meta property="og:url" content="https://background.wondermayank.in/gradient-maker.html">
-<meta name="twitter:card" content="summary"><meta name="twitter:title" content="wonder-gradient: free gradient maker"><meta name="twitter:description" content="Pick one or two colours, choose a design rule and download your gradient as PNG, SVG or WebP.">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"wonder-gradient","url":"https://background.wondermayank.in/gradient-maker.html","description":"Free gradient maker with colour harmony rules, draggable colour dots, grain and PNG, SVG and WebP downloads.","applicationCategory":"DesignApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"WonderMayank","url":"https://wondermayank.in"}}</script>
+<meta property="og:type" content="website"><meta property="og:site_name" content="wonder-gradient"><meta property="og:title" content="wonder-gradient: free gradient maker"><meta property="og:description" content="Pick one or two colours, choose a design rule and download your gradient as PNG, SVG or WebP."><meta property="og:url" content="https://background.wondermayank.in/gradient-maker.html"><meta property="og:image" content="https://background.wondermayank.in/og-image.png">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="wonder-gradient: free gradient maker"><meta name="twitter:description" content="Pick one or two colours, choose a design rule and download your gradient as PNG, SVG or WebP."><meta name="twitter:image" content="https://background.wondermayank.in/og-image.png">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebApplication","name":"wonder-gradient","url":"https://background.wondermayank.in/gradient-maker.html","description":"Free gradient maker with colour harmony rules, draggable colour dots, grain and PNG, SVG and WebP downloads.","applicationCategory":"DesignApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"WonderMayank","url":"https://wondermayank.in"}},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I make a colour gradient with Wonder Gradient Maker?","acceptedAnswer":{"@type":"Answer","text":"Pick one base colour and a harmony rule (or two custom colours), drag stop dots along the ramp, choose Linear, Radial, or Conic shape, add optional grain, and export as PNG, WebP, SVG, CSS, Tailwind, or JSON."}}]}]</script>
 <script>try{document.documentElement.dataset.theme=localStorage.getItem('theme')||'light'}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <style>
 /* Thunder clay tokens */
 :root{color-scheme:light;--canvas:#F4F1FC;--canvas-deep:#ECE6FB;--surface:#FAF8FE;--ink:#2B2640;--body-c:#5C5575;--muted:#8B84A0;--primary:#573AFC;--primary-active:#4527E0;--primary-soft:#E4DEFF;--on-primary:#fff;--clay-light:rgba(255,255,255,.9);--clay-dark:rgba(120,108,180,.5);--radius-card:28px;--radius-lg:24px;--radius-md:20px;--radius-pill:999px;--font:'Inter',system-ui,-apple-system,"Segoe UI",sans-serif;
@@ -50,14 +55,14 @@ svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-l
 .well{margin-top:16px;padding:14px 18px;background:var(--canvas-deep);border-radius:var(--radius-md);box-shadow:var(--e-pressed);overflow-x:auto}
 code{font:400 12px/1.6 ui-monospace,Menlo,Consolas,monospace;color:var(--ink);white-space:pre-wrap;overflow-wrap:anywhere}
 .col{display:flex;align-items:center;gap:8px;min-height:48px;padding:6px 18px 6px 6px;background:var(--canvas-deep);border-radius:var(--radius-pill);box-shadow:var(--e-pressed)}
-.cb{width:36px;height:36px;padding:0;flex:none;border:3px solid var(--surface);border-radius:50%;box-shadow:var(--e-sm);cursor:pointer;transition:transform .2s}.cb:active{transform:scale(.92)}
-.pop{position:fixed;z-index:400;width:288px;padding:16px;background:var(--surface);border-radius:var(--radius-card);box-shadow:var(--e-lg)}
-.sv{position:relative;height:176px;border-radius:var(--radius-md);background-color:hsl(var(--h,250) 100% 50%);background-image:linear-gradient(to top,#000,transparent),linear-gradient(to right,#fff,transparent);box-shadow:var(--e-pressed);touch-action:none;cursor:crosshair}
-.hue{position:relative;height:20px;margin:20px 12px;border-radius:var(--radius-pill);background:linear-gradient(90deg,#f00,#ff0,#0f0,#0ff,#00f,#f0f,#f00);box-shadow:var(--e-pressed);touch-action:none;cursor:pointer}
-.sv i,.hue i{position:absolute;width:24px;height:24px;margin:-12px 0 0 -12px;border:4px solid #fff;border-radius:50%;box-shadow:0 2px 8px rgba(0,0,0,.35);pointer-events:none}.hue i{top:50%}
-.pv{width:32px;height:32px;flex:none;border-radius:50%;box-shadow:var(--e-sm)}
+.cb{width:40px;height:40px;padding:0;flex:none;border:3px solid var(--surface);border-radius:50%;box-shadow:var(--e-sm);cursor:pointer;transition:transform .2s}.cb:active{transform:scale(.92)}
+.pop{position:fixed;z-index:400;width:344px;padding:18px;background:var(--surface);border-radius:var(--radius-card);box-shadow:var(--e-lg)}
+.sv{position:relative;height:205px;border-radius:var(--radius-md);background-color:hsl(var(--h,250) 100% 50%);background-image:linear-gradient(to top,#000,transparent),linear-gradient(to right,#fff,transparent);box-shadow:var(--e-pressed);touch-action:none;cursor:crosshair}
+.hue{position:relative;height:22px;margin:20px 10px;border-radius:var(--radius-pill);background:linear-gradient(90deg,#f00,#ff0,#0f0,#0ff,#00f,#f0f,#f00);box-shadow:var(--e-pressed);touch-action:none;cursor:pointer}
+.sv i,.hue i{position:absolute;width:26px;height:26px;margin:-13px 0 0 -13px;border:4px solid #fff;border-radius:50%;box-shadow:0 2px 8px rgba(0,0,0,.35);pointer-events:none}.hue i{top:50%}
+.pv{width:38px;height:38px;flex:none;border-radius:50%;box-shadow:var(--e-sm)}
 .pr{justify-content:space-between;flex-wrap:nowrap}.ib{width:44px;padding:0}
-#psw{margin-top:16px;gap:8px}#psw .cb{width:36px;height:36px}
+#psw{margin-top:16px;gap:10px}#psw .cb{width:38px;height:38px}
 @media(max-width:600px){.pop{left:0!important;right:0;top:auto!important;bottom:0;width:auto;border-radius:var(--radius-card) var(--radius-card) 0 0;padding-bottom:calc(16px + env(safe-area-inset-bottom,0px))}}
 .hex{width:84px;border:0;background:none;font:600 14px var(--font);color:var(--ink);text-transform:uppercase}
 input[type=range]{width:100%;height:44px;accent-color:var(--primary)}
@@ -102,15 +107,13 @@ select{max-width:100%}.brand{min-width:0}.lbl,.bd,.pt{overflow-wrap:anywhere}
 ::-webkit-scrollbar{width:10px;height:10px}::-webkit-scrollbar-thumb{background:var(--muted);border:3px solid transparent;border-radius:99px;background-clip:content-box}
 ::selection{background:var(--primary-soft);color:var(--ink)}input{caret-color:var(--primary)}button{-webkit-tap-highlight-color:transparent}
 input[type=number]{-moz-appearance:textfield;appearance:textfield}input[type=number]::-webkit-inner-spin-button,input[type=number]::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
-input[type=range]{-webkit-appearance:none;appearance:none;background:none}
-input[type=range]::-webkit-slider-runnable-track{height:12px;border-radius:var(--radius-pill);background:linear-gradient(90deg,var(--primary) var(--p,0%),var(--canvas-deep) var(--p,0%));box-shadow:var(--e-pressed)}
-input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;box-sizing:border-box;width:28px;height:28px;margin-top:-8px;border:4px solid var(--surface);border-radius:50%;background:var(--primary);box-shadow:var(--e-sm)}
-input[type=range]::-moz-range-track{height:12px;border-radius:var(--radius-pill);background:var(--canvas-deep);box-shadow:var(--e-pressed)}
-input[type=range]::-moz-range-progress{height:12px;border-radius:var(--radius-pill);background:var(--primary)}
-input[type=range]::-moz-range-thumb{box-sizing:border-box;width:28px;height:28px;border:4px solid var(--surface);border-radius:50%;background:var(--primary);box-shadow:var(--e-sm)}
-.chk input{-webkit-appearance:none;appearance:none;position:relative;flex:none;width:48px;height:28px;border-radius:var(--radius-pill);background:var(--canvas-deep);box-shadow:var(--e-pressed);cursor:pointer;transition:background .2s}
-.chk input::after{content:"";position:absolute;top:4px;left:4px;width:20px;height:20px;border-radius:50%;background:var(--surface);box-shadow:var(--e-sm);transition:transform .2s,background .2s}
-.chk input:checked{background:var(--primary-soft)}.chk input:checked::after{transform:translateX(20px);background:var(--primary)}
+.nsl{position:relative;height:16px;margin:14px 0 6px;border-radius:var(--radius-pill);background:var(--canvas-deep);box-shadow:var(--e-pressed);cursor:pointer;touch-action:none}
+.nsl-f{position:absolute;left:0;top:0;bottom:0;border-radius:var(--radius-pill);background:var(--primary);pointer-events:none}
+.nsl-k{position:absolute;top:50%;width:28px;height:28px;margin:-14px 0 0 -14px;border:4px solid var(--surface);border-radius:50%;background:var(--primary);box-shadow:var(--e-sm);pointer-events:none}
+.tgl{display:inline-flex;align-items:center;gap:12px;margin-top:18px;padding:8px 16px 8px 8px;border:0;border-radius:var(--radius-pill);background:var(--surface);box-shadow:var(--e-sm);color:var(--ink);font:600 14px var(--font);cursor:pointer}
+.tgl-t{position:relative;flex:none;width:48px;height:28px;border-radius:var(--radius-pill);background:var(--canvas-deep);box-shadow:var(--e-pressed);transition:background .2s}
+.tgl-t::after{content:"";position:absolute;top:4px;left:4px;width:20px;height:20px;border-radius:50%;background:var(--surface);box-shadow:var(--e-sm);transition:transform .2s,background .2s}
+.tgl.on .tgl-t{background:var(--primary-soft)}.tgl.on .tgl-t::after{transform:translateX(20px);background:var(--primary)}
 .dd{position:relative}.dt{width:100%;justify-content:space-between;text-align:left}.dt svg{flex:none;transition:transform .2s}.dd.open .dt svg{transform:rotate(180deg)}
 .dm{position:absolute;z-index:60;left:0;right:0;top:calc(100% + 10px);max-height:320px;overflow:auto;padding:8px;background:var(--surface);border-radius:var(--radius-lg);box-shadow:var(--e-lg)}
 .op{width:100%;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border:0;border-radius:var(--radius-md);background:none;color:var(--body-c);font:400 13px var(--font);text-align:left;cursor:pointer}
@@ -131,9 +134,9 @@ footer a{color:var(--primary);font-weight:600;text-decoration:none}footer a:hove
 </head>
 <body>
 <div class="wrap">
-<header class="top">
- <h1 class="brand"><span class="logo"><img src="/favicon.svg" alt="" width="44" height="44"><svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span>wonder-gradient</h1>
- <div class="row" style="flex-wrap:nowrap"><button class="btn ib" id="help" aria-label="Colour guide: how design rules work" aria-haspopup="dialog">?</button><button class="btn ib" id="th" aria-label="Switch light or dark theme"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button></div>
+<header class="top" style="flex-wrap:wrap;gap:12px">
+ <a href="index.html" class="brand" style="text-decoration:none"><span class="logo"><img src="favicon.svg" alt="" width="44" height="44"><svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span>wonder-gradient</a>
+ <div class="row" style="flex-wrap:wrap"><a class="btn" href="index.html" style="text-decoration:none">All 69 Studios</a><a class="btn" href="gallery.html" style="text-decoration:none">Gallery</a><a class="btn" href="editor.html" style="text-decoration:none">Universal Editor</a><button class="btn ib" id="help" aria-label="Colour guide: how design rules work" aria-haspopup="dialog">?</button><button class="btn ib" id="th" aria-label="Switch light or dark theme"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button></div>
 </header>
 <main class="grid">
  <section class="card" aria-label="Preview">
@@ -173,12 +176,12 @@ footer a{color:var(--primary);font-weight:600;text-decoration:none}footer a:hove
     <div class="col"><button class="cb" data-k="b" aria-label="Open second colour picker" aria-haspopup="dialog"></button><input class="hex" data-k="b" maxlength="7" aria-label="Second colour hex"></div>
    </div>
   </div>
-  <label class="row chk" id="sm"><input type="checkbox" id="smooth" checked>Smooth middle colour, never grey</label>
+  <div id="sm"><button type="button" class="tgl on" id="smooth" role="switch" aria-checked="true"><span class="tgl-t"></span><span>Smooth middle colour, never grey</span></button></div>
   </div>
   <div class="grp"><h2>2. Shape</h2><p>Radial and conic gradients show a white handle on the preview. Drag it to move the centre.</p><div class="row fill"><button class="btn" data-type="linear">Linear</button><button class="btn" data-type="radial">Radial</button><button class="btn" data-type="conic">Conic</button></div>
-  <div id="angw"><div class="lbl">Angle <span id="av"></span></div><input type="range" id="ang" min="0" max="360" aria-label="Angle"></div>
+  <div id="angw"><div class="lbl">Angle <span id="av"></span></div><div class="nsl" id="ang" tabindex="0" role="slider" aria-label="Angle" aria-valuemin="0" aria-valuemax="360"><div class="nsl-f"></div><div class="nsl-k"></div></div></div>
   </div>
-  <div class="grp"><h2>3. Add texture</h2><p>Grain adds a soft film look and smooths colour banding.</p><div class="lbl" style="margin-top:8px">Grain <span id="gv"></span></div><input type="range" id="grain" min="0" max="100" value="0" aria-label="Grain"></div>
+  <div class="grp"><h2>3. Add texture</h2><p>Grain adds a soft film look and smooths colour banding.</p><div class="lbl" style="margin-top:8px">Grain <span id="gv"></span></div><div class="nsl" id="grain" tabindex="0" role="slider" aria-label="Grain" aria-valuemin="0" aria-valuemax="100"><div class="nsl-f"></div><div class="nsl-k"></div></div></div>
   <div class="grp"><h2>Quick ideas</h2><p>Try a preset, shuffle the colours, or build from a photo.</p>
   <div class="row" id="pre"></div>
   <div class="row fill" style="margin-top:14px"><button class="btn pri" id="rnd">Surprise me · Space</button><button class="btn" id="phb">Palette from photo</button><input type="file" id="ph" accept="image/*" hidden></div></div>
@@ -230,7 +233,7 @@ d.onpointerdown=e=>{S.sel=i;d.setPointerCapture(e.pointerId);d.onpointermove=v=>
 d.onkeydown=e=>{if(e.key=='ArrowLeft'||e.key=='ArrowRight'){s.p=Math.max(0,Math.min(100,s.p+(e.key=='ArrowLeft'?-2:2)));S.sel=i;paint();e.preventDefault()}};b.append(d)});const gh=document.createElement('i');gh.className='ghost';gh.hidden=true;gh.textContent='+';b.append(gh)}
 function paint(){const g=css(),[w,h]=S.size.split('x');$('#prev').style.setProperty('--ar',w/h);$('#prev').style.background=g;$('#bar').style.background='linear-gradient(90deg,'+stopStr()+')';
 $$('.dot').forEach((d,i)=>{const s=S.stops[i];d.style.left=s.p+'%';d.style.background=s.c;d.dataset.p=s.p+'%';d.classList.toggle('sel',i==S.sel)});
-$('#code').textContent='background: '+g+';';$('#ang').value=S.angle;$('#av').textContent=S.angle+'°';sync('stop',S.stops[S.sel].c);extras()}
+$('#code').textContent='background: '+g+';';setSl($('#ang'),S.angle,360);$('#av').textContent=S.angle+'°';sync('stop',S.stops[S.sel].c);extras()}
 function sync(k,v){$$('[data-k="'+k+'"]').forEach(i=>{if(i.tagName=='BUTTON')i.style.background=v;else if(document.activeElement!==i)i.value=v.toUpperCase()})}
 function ui(){$$('[data-mode]').forEach(b=>b.classList.toggle('on',b.dataset.mode==S.mode));$$('[data-rule]').forEach(b=>b.classList.toggle('on',b.dataset.rule==S.rule));$$('[data-type]').forEach(b=>b.classList.toggle('on',b.dataset.type==S.type));
 $('#hm').hidden=S.mode!='h';$('#tw').hidden=S.mode!='t';$('#sm').hidden=!(S.mode=='t'||S.rule=='comp');$('#angw').hidden=S.type=='radial';['base','a','b'].forEach(k=>sync(k,S[k]))}
@@ -239,9 +242,11 @@ $('#rules').innerHTML=G.map(([t,ks])=>`<div class="rg"><div class="lbl">${t}</di
 $('#pre').innerHTML=P.map(p=>`<button class="sw" data-pre="${p}" aria-label="Preset ${p}" style="background:linear-gradient(135deg,${p})"></button>`).join('');
 document.addEventListener('click',e=>{const t=e.target.closest('[data-mode],[data-rule],[data-type],[data-pre]');if(!t)return;const d=t.dataset;if(d.mode)S.mode=d.mode;if(d.rule)S.rule=d.rule;if(d.type)S.type=d.type;if(d.pre){[S.a,S.b]=d.pre.split(',');S.mode='t'}ui();d.type?paint():build()});
 document.addEventListener('input',e=>{const t=e.target,k=t.dataset.k;if(!k)return;let v=t.value.trim();if(/^[0-9a-f]{6}$/i.test(v))v='#'+v;if(!/^#[0-9a-f]{6}$/i.test(v))return;v=v.toLowerCase();if(k=='stop'){S.stops[S.sel].c=v;paint();return}S[k]=v;ui();build()});
-$('#ang').oninput=e=>{S.angle=+e.target.value;paint()};
-$('#smooth').onchange=e=>{S.smooth=e.target.checked;build()};
-$('#size').onchange=e=>{S.size=e.target.value;paint()};
+function setSl(el,v,mx){const p=v/mx*100;el.querySelector('.nsl-f').style.width=p+'%';el.querySelector('.nsl-k').style.left=p+'%';el.setAttribute('aria-valuenow',v)}
+function bindSl(el,mx,fn){const go=e=>{const r=el.getBoundingClientRect();fn(Math.round(Math.max(0,Math.min(1,(e.clientX-r.left)/r.width))*mx))};el.onpointerdown=e=>{el.setPointerCapture(e.pointerId);go(e);el.onpointermove=go;el.onpointerup=()=>{el.onpointermove=null}};el.onkeydown=e=>{const d=e.key=='ArrowRight'||e.key=='ArrowUp'?2:e.key=='ArrowLeft'||e.key=='ArrowDown'?-2:0;if(!d)return;e.preventDefault();fn(Math.max(0,Math.min(mx,+(el.getAttribute('aria-valuenow')||0)+d)))}}
+bindSl($('#ang'),360,v=>{S.angle=v;paint()});
+$('#smooth').onclick=()=>{S.smooth=!S.smooth;$('#smooth').classList.toggle('on',S.smooth);$('#smooth').setAttribute('aria-checked',S.smooth);build()};
+const sizeEl=$('#size');if(sizeEl)sizeEl.onchange=e=>{S.size=e.target.value;paint()};
 $('#swap').onclick=()=>{[S.a,S.b]=[S.b,S.a];ui();build()};
 $('#rnd').onclick=()=>{const r=()=>hex(Math.random()*360,70+Math.random()*25,45+Math.random()*15);S.base=r();S.a=r();S.b=r();ui();build()};
 $('#th').onclick=()=>{const t=document.documentElement.dataset.theme=='dark'?'light':'dark';document.documentElement.dataset.theme=t;try{localStorage.setItem('theme',t)}catch(e){}};
@@ -268,7 +273,7 @@ function pkPaint(c){c=c||fromHsv(K.h,K.s,K.v);sv.style.setProperty('--h',K.h);$(
 function apply(c){c=pkPaint(c);if(K.k=='stop'){S.stops[S.sel].c=c;paint()}else{S[K.k]=c;ui();build()}}
 function setHex(c){[K.h,K.s,K.v]=hsv(c);apply(c)}
 function closePk(){pop.hidden=true}
-function openPk(b){K.k=b.dataset.k;K.b=b;[K.h,K.s,K.v]=hsv(K.k=='stop'?S.stops[S.sel].c:S[K.k]);pop.hidden=false;if(innerWidth<=600)pop.style.left=pop.style.top='';else{const r=b.getBoundingClientRect(),h=pop.offsetHeight;let t=r.bottom+10;if(t+h>innerHeight-8)t=Math.max(8,r.top-h-10);pop.style.left=Math.max(8,Math.min(r.left,innerWidth-296))+'px';pop.style.top=t+'px'}pkPaint();sv.focus({preventScroll:true})}
+function openPk(b){K.k=b.dataset.k;K.b=b;[K.h,K.s,K.v]=hsv(K.k=='stop'?S.stops[S.sel].c:S[K.k]);pop.hidden=false;if(innerWidth<=600)pop.style.left=pop.style.top='';else{const r=b.getBoundingClientRect(),h=pop.offsetHeight;let t=r.bottom+10;if(t+h>innerHeight-8)t=Math.max(8,r.top-h-10);pop.style.left=Math.max(8,Math.min(r.left,innerWidth-356))+'px';pop.style.top=t+'px'}pkPaint();sv.focus({preventScroll:true})}
 function drag(el,fn){el.onpointerdown=e=>{el.setPointerCapture(e.pointerId);fn(e);el.onpointermove=fn;el.onpointerup=()=>{el.onpointermove=null}}}
 drag(sv,e=>{const r=sv.getBoundingClientRect();K.s=cl((e.clientX-r.left)/r.width)*100;K.v=100-cl((e.clientY-r.top)/r.height)*100;apply()});
 drag(hue,e=>{const r=hue.getBoundingClientRect();K.h=cl((e.clientX-r.left)/r.width)*360;apply()});
@@ -287,12 +292,12 @@ const lum=c=>{const[r,g,b]=[1,3,5].map(i=>{const v=parseInt(c.substr(i,2),16)/25
 const cr=(a,b)=>(Math.max(a,b)+.05)/(Math.min(a,b)+.05);
 function contrast(){const L=S.stops.map(s=>lum(s.c)),dk=lum('#16132b'),w=Math.min(...L.map(l=>cr(1,l))),d=Math.min(...L.map(l=>cr(dk,l))),r=x=>x>=7?'AAA':x>=4.5?'AA':x>=3?'large text only':'fails';
 $$('[data-g]').forEach(t=>t.style.color=w>=d?'#fff':'#16132b');$('#cc').innerHTML=`<span class="bd">White text ${w.toFixed(1)}:1 ${r(w)}</span><span class="bd">Dark text ${d.toFixed(1)}:1 ${r(d)}</span>`}
-function extras(){$('#prev').style.setProperty('--g',S.grain/100*.7);const c=$('#ctr');c.hidden=S.type=='linear';c.style.left=S.cx+'%';c.style.top=S.cy+'%';$('#gv').textContent=S.grain+'%';$$('[data-g]').forEach(t=>t.style.background=css());$$('input[type=range]').forEach(r=>r.style.setProperty('--p',(r.value-r.min)/(r.max-r.min)*100+'%'));$('#rm').disabled=S.stops.length<3;$('#add').disabled=S.stops.length>=8;$('#cnt').textContent='Dot '+(S.sel+1)+' of '+S.stops.length+' · '+S.stops[S.sel].p+'%';contrast()}
+function extras(){$('#prev').style.setProperty('--g',S.grain/100*.7);const c=$('#ctr');c.hidden=S.type=='linear';c.style.left=S.cx+'%';c.style.top=S.cy+'%';$('#gv').textContent=S.grain+'%';setSl($('#grain'),S.grain,100);$$('[data-g]').forEach(t=>t.style.background=css());$('#rm').disabled=S.stops.length<3;$('#add').disabled=S.stops.length>=8;$('#cnt').textContent='Dot '+(S.sel+1)+' of '+S.stops.length+' · '+S.stops[S.sel].p+'%';contrast()}
 function at(p){const t=sorted();if(p<=t[0].p)return t[0].c;if(p>=t[t.length-1].p)return t[t.length-1].c;let a,b;for(let i=0;i<t.length-1;i++)if(p>=t[i].p&&p<=t[i+1].p){a=t[i];b=t[i+1]}const f=b.p==a.p?0:(p-a.p)/(b.p-a.p);return'#'+[1,3,5].map(i=>Math.round(parseInt(a.c.substr(i,2),16)*(1-f)+parseInt(b.c.substr(i,2),16)*f).toString(16).padStart(2,'0')).join('')}
 $('#bar').addEventListener('click',e=>{if(e.target!==e.currentTarget)return;if(S.stops.length>=8)return toast('Up to 8 dots');const r=e.currentTarget.getBoundingClientRect(),p=Math.round((e.clientX-r.left)/r.width*100);S.stops.push({c:at(p),p});S.sel=S.stops.length-1;dots();paint()});
 $('#rm').onclick=()=>{if(S.stops.length<3)return toast('Keep at least two dots');S.stops.splice(S.sel,1);S.sel=Math.max(0,S.sel-1);dots();paint()};
 $('#rev').onclick=()=>{S.stops.forEach(s=>s.p=100-s.p);paint()};
-$('#grain').oninput=e=>{S.grain=+e.target.value;paint()};
+bindSl($('#grain'),100,v=>{S.grain=v;paint()});
 drag($('#ctr'),e=>{const r=$('#prev').getBoundingClientRect();S.cx=Math.round(cl((e.clientX-r.left)/r.width)*100);S.cy=Math.round(cl((e.clientY-r.top)/r.height)*100);paint()});
 const n6=v=>Math.max(16,Math.min(6000,Math.round(+v)||1080));
 function setSize(){const v=$('#size').value;$('#cust').hidden=v!='custom';S.size=v=='custom'?n6($('#cw').value)+'x'+n6($('#ch').value):v;paint()}

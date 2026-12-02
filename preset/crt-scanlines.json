@@ -688,5 +688,1580 @@
       "exposure": 1.05,
       "vignette": 0.2
     }
+  },
+  {
+    "id": "crt-scanlines-16",
+    "name": "Amethyst Pulse",
+    "style": "crt-scanlines",
+    "colors": [
+      "#2f091a",
+      "#7e1688",
+      "#6043ea",
+      "#cee5f8"
+    ],
+    "stops": [
+      {
+        "color": "#2f091a",
+        "pos": 0
+      },
+      {
+        "color": "#7e1688",
+        "pos": 33
+      },
+      {
+        "color": "#6043ea",
+        "pos": 67
+      },
+      {
+        "color": "#cee5f8",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub uiGradients",
+    "tags": [
+      "signature",
+      "dark"
+    ],
+    "params": {
+      "seed": 337,
+      "speed": 0.59,
+      "scale": 1.11,
+      "intensity": 0.95,
+      "warp": 0.97,
+      "grain": 0.14,
+      "angle": 135,
+      "detail": 0.8,
+      "mode": "aperture"
+    }
+  },
+  {
+    "id": "crt-scanlines-17",
+    "name": "Teal Bloom",
+    "style": "crt-scanlines",
+    "colors": [
+      "#330b0a",
+      "#8c3917",
+      "#eba747",
+      "#f9f4d2"
+    ],
+    "stops": [
+      {
+        "color": "#330b0a",
+        "pos": 0
+      },
+      {
+        "color": "#8c3917",
+        "pos": 33
+      },
+      {
+        "color": "#eba747",
+        "pos": 67
+      },
+      {
+        "color": "#f9f4d2",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub webgradients",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 356,
+      "speed": 0.73,
+      "scale": 1.23,
+      "intensity": 1.05,
+      "warp": 1.11,
+      "grain": 0.14,
+      "angle": 162,
+      "detail": 0.95,
+      "mode": "phosphor"
+    }
+  },
+  {
+    "id": "crt-scanlines-18",
+    "name": "Solar Prism",
+    "style": "crt-scanlines",
+    "colors": [
+      "#38220b",
+      "#912818",
+      "#eb4c7d",
+      "#f9d7f1"
+    ],
+    "stops": [
+      {
+        "color": "#38220b",
+        "pos": 0
+      },
+      {
+        "color": "#912818",
+        "pos": 33
+      },
+      {
+        "color": "#eb4c7d",
+        "pos": 67
+      },
+      {
+        "color": "#f9d7f1",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub nice-color-palettes",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 375,
+      "speed": 0.87,
+      "scale": 1.35,
+      "intensity": 1.15,
+      "warp": 1.25,
+      "grain": 0.14,
+      "angle": 189,
+      "detail": 1.1,
+      "mode": "vhs"
+    }
+  },
+  {
+    "id": "crt-scanlines-19",
+    "name": "Velvet Echo",
+    "style": "crt-scanlines",
+    "colors": [
+      "#222207",
+      "#559518",
+      "#51ec60",
+      "#dbfaf0"
+    ],
+    "stops": [
+      {
+        "color": "#222207",
+        "pos": 0
+      },
+      {
+        "color": "#559518",
+        "pos": 33
+      },
+      {
+        "color": "#51ec60",
+        "pos": 67
+      },
+      {
+        "color": "#dbfaf0",
+        "pos": 100
+      }
+    ],
+    "source": "Wonder Studio Curated",
+    "tags": [
+      "github",
+      "dark"
+    ],
+    "params": {
+      "seed": 394,
+      "speed": 1.01,
+      "scale": 0.75,
+      "intensity": 1.25,
+      "warp": 0.55,
+      "grain": 0.14,
+      "angle": 216,
+      "detail": 1.25,
+      "mode": "aperture"
+    }
+  },
+  {
+    "id": "crt-scanlines-20",
+    "name": "Cobalt Tide",
+    "style": "crt-scanlines",
+    "colors": [
+      "#172707",
+      "#9a8519",
+      "#ec6655",
+      "#fbe0f1"
+    ],
+    "stops": [
+      {
+        "color": "#172707",
+        "pos": 0
+      },
+      {
+        "color": "#9a8519",
+        "pos": 33
+      },
+      {
+        "color": "#ec6655",
+        "pos": 67
+      },
+      {
+        "color": "#fbe0f1",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub chromotome",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 413,
+      "speed": 1.15,
+      "scale": 0.87,
+      "intensity": 1.35,
+      "warp": 0.69,
+      "grain": 0.14,
+      "angle": 243,
+      "detail": 1.4,
+      "mode": "phosphor"
+    }
+  },
+  {
+    "id": "crt-scanlines-21",
+    "name": "Amber Haze",
+    "style": "crt-scanlines",
+    "colors": [
+      "#092b08",
+      "#1a9e37",
+      "#5aeda6",
+      "#b7f5e9"
+    ],
+    "stops": [
+      {
+        "color": "#092b08",
+        "pos": 0
+      },
+      {
+        "color": "#1a9e37",
+        "pos": 33
+      },
+      {
+        "color": "#5aeda6",
+        "pos": 67
+      },
+      {
+        "color": "#b7f5e9",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub uiGradients",
+    "tags": [
+      "signature",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 432,
+      "speed": 1.29,
+      "scale": 0.99,
+      "intensity": 0.95,
+      "warp": 0.83,
+      "grain": 0.14,
+      "angle": 270,
+      "detail": 0.8,
+      "mode": "vhs"
+    }
+  },
+  {
+    "id": "crt-scanlines-22",
+    "name": "Obsidian Weave",
+    "style": "crt-scanlines",
+    "colors": [
+      "#092f1a",
+      "#1aa223",
+      "#94ed5e",
+      "#ebf6bc"
+    ],
+    "stops": [
+      {
+        "color": "#092f1a",
+        "pos": 0
+      },
+      {
+        "color": "#1aa223",
+        "pos": 33
+      },
+      {
+        "color": "#94ed5e",
+        "pos": 67
+      },
+      {
+        "color": "#ebf6bc",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub webgradients",
+    "tags": [
+      "github",
+      "dark"
+    ],
+    "params": {
+      "seed": 451,
+      "speed": 0.45,
+      "scale": 1.11,
+      "intensity": 1.05,
+      "warp": 0.97,
+      "grain": 0.14,
+      "angle": 297,
+      "detail": 0.95,
+      "mode": "aperture"
+    }
+  },
+  {
+    "id": "crt-scanlines-23",
+    "name": "Nocturnal Vortex",
+    "style": "crt-scanlines",
+    "colors": [
+      "#0a3331",
+      "#1b68a7",
+      "#6863ee",
+      "#e2c0f6"
+    ],
+    "stops": [
+      {
+        "color": "#0a3331",
+        "pos": 0
+      },
+      {
+        "color": "#1b68a7",
+        "pos": 33
+      },
+      {
+        "color": "#6863ee",
+        "pos": 67
+      },
+      {
+        "color": "#e2c0f6",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub nice-color-palettes",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 470,
+      "speed": 0.59,
+      "scale": 1.23,
+      "intensity": 1.15,
+      "warp": 1.11,
+      "grain": 0.14,
+      "angle": 324,
+      "detail": 1.1,
+      "mode": "phosphor"
+    }
+  },
+  {
+    "id": "crt-scanlines-24",
+    "name": "Crimson Grain",
+    "style": "crt-scanlines",
+    "colors": [
+      "#0b2538",
+      "#1cab8b",
+      "#68ee6d",
+      "#e8f7c5"
+    ],
+    "stops": [
+      {
+        "color": "#0b2538",
+        "pos": 0
+      },
+      {
+        "color": "#1cab8b",
+        "pos": 33
+      },
+      {
+        "color": "#68ee6d",
+        "pos": 67
+      },
+      {
+        "color": "#e8f7c5",
+        "pos": 100
+      }
+    ],
+    "source": "Wonder Studio Curated",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 489,
+      "speed": 0.73,
+      "scale": 1.35,
+      "intensity": 1.25,
+      "warp": 1.25,
+      "grain": 0.14,
+      "angle": 351,
+      "detail": 1.25,
+      "mode": "vhs"
+    }
+  },
+  {
+    "id": "crt-scanlines-25",
+    "name": "Viridian Current",
+    "style": "crt-scanlines",
+    "colors": [
+      "#070922",
+      "#24147b",
+      "#8635e9",
+      "#ecc9f8"
+    ],
+    "stops": [
+      {
+        "color": "#070922",
+        "pos": 0
+      },
+      {
+        "color": "#24147b",
+        "pos": 33
+      },
+      {
+        "color": "#8635e9",
+        "pos": 67
+      },
+      {
+        "color": "#ecc9f8",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub chromotome",
+    "tags": [
+      "github",
+      "dark"
+    ],
+    "params": {
+      "seed": 508,
+      "speed": 0.87,
+      "scale": 0.75,
+      "intensity": 1.35,
+      "warp": 0.55,
+      "grain": 0.14,
+      "angle": 18,
+      "detail": 1.4,
+      "mode": "aperture"
+    }
+  },
+  {
+    "id": "crt-scanlines-26",
+    "name": "Saffron Ember",
+    "style": "crt-scanlines",
+    "colors": [
+      "#130727",
+      "#15157f",
+      "#3a87e9",
+      "#cef3f8"
+    ],
+    "stops": [
+      {
+        "color": "#130727",
+        "pos": 0
+      },
+      {
+        "color": "#15157f",
+        "pos": 33
+      },
+      {
+        "color": "#3a87e9",
+        "pos": 67
+      },
+      {
+        "color": "#cef3f8",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub uiGradients",
+    "tags": [
+      "signature",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 527,
+      "speed": 1.01,
+      "scale": 0.87,
+      "intensity": 0.95,
+      "warp": 0.69,
+      "grain": 0.14,
+      "angle": 45,
+      "detail": 0.8,
+      "mode": "phosphor"
+    }
+  },
+  {
+    "id": "crt-scanlines-27",
+    "name": "Ultraviolet Folio",
+    "style": "crt-scanlines",
+    "colors": [
+      "#26082b",
+      "#84155a",
+      "#ea3e44",
+      "#f9e8d2"
+    ],
+    "stops": [
+      {
+        "color": "#26082b",
+        "pos": 0
+      },
+      {
+        "color": "#84155a",
+        "pos": 33
+      },
+      {
+        "color": "#ea3e44",
+        "pos": 67
+      },
+      {
+        "color": "#f9e8d2",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub webgradients",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 546,
+      "speed": 1.15,
+      "scale": 0.99,
+      "intensity": 1.05,
+      "warp": 0.83,
+      "grain": 0.14,
+      "angle": 72,
+      "detail": 0.95,
+      "mode": "vhs"
+    }
+  },
+  {
+    "id": "crt-scanlines-28",
+    "name": "Champagne Shard",
+    "style": "crt-scanlines",
+    "colors": [
+      "#2f0922",
+      "#671688",
+      "#4347ea",
+      "#d7f1f9"
+    ],
+    "stops": [
+      {
+        "color": "#2f0922",
+        "pos": 0
+      },
+      {
+        "color": "#671688",
+        "pos": 33
+      },
+      {
+        "color": "#4347ea",
+        "pos": 67
+      },
+      {
+        "color": "#d7f1f9",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub nice-color-palettes",
+    "tags": [
+      "github",
+      "dark"
+    ],
+    "params": {
+      "seed": 565,
+      "speed": 1.29,
+      "scale": 1.11,
+      "intensity": 1.15,
+      "warp": 0.97,
+      "grain": 0.14,
+      "angle": 99,
+      "detail": 1.1,
+      "mode": "aperture"
+    }
+  },
+  {
+    "id": "crt-scanlines-29",
+    "name": "Copper Scan",
+    "style": "crt-scanlines",
+    "colors": [
+      "#330a11",
+      "#8c2117",
+      "#eb8647",
+      "#faf0db"
+    ],
+    "stops": [
+      {
+        "color": "#330a11",
+        "pos": 0
+      },
+      {
+        "color": "#8c2117",
+        "pos": 33
+      },
+      {
+        "color": "#eb8647",
+        "pos": 67
+      },
+      {
+        "color": "#faf0db",
+        "pos": 100
+      }
+    ],
+    "source": "Wonder Studio Curated",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 584,
+      "speed": 0.45,
+      "scale": 1.23,
+      "intensity": 1.25,
+      "warp": 1.11,
+      "grain": 0.14,
+      "angle": 126,
+      "detail": 1.25,
+      "mode": "phosphor"
+    }
+  },
+  {
+    "id": "crt-scanlines-30",
+    "name": "Sapphire Ripple",
+    "style": "crt-scanlines",
+    "colors": [
+      "#38190b",
+      "#911820",
+      "#eb4c9d",
+      "#fbe0f9"
+    ],
+    "stops": [
+      {
+        "color": "#38190b",
+        "pos": 0
+      },
+      {
+        "color": "#911820",
+        "pos": 33
+      },
+      {
+        "color": "#eb4c9d",
+        "pos": 67
+      },
+      {
+        "color": "#fbe0f9",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub chromotome",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 603,
+      "speed": 0.59,
+      "scale": 1.35,
+      "intensity": 1.35,
+      "warp": 1.25,
+      "grain": 0.14,
+      "angle": 153,
+      "detail": 1.4,
+      "mode": "vhs"
+    }
+  },
+  {
+    "id": "crt-scanlines-31",
+    "name": "Glacier Silk",
+    "style": "crt-scanlines",
+    "colors": [
+      "#221d07",
+      "#6e9518",
+      "#60ec51",
+      "#b7f5d5"
+    ],
+    "stops": [
+      {
+        "color": "#221d07",
+        "pos": 0
+      },
+      {
+        "color": "#6e9518",
+        "pos": 33
+      },
+      {
+        "color": "#60ec51",
+        "pos": 67
+      },
+      {
+        "color": "#b7f5d5",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub uiGradients",
+    "tags": [
+      "signature",
+      "dark"
+    ],
+    "params": {
+      "seed": 622,
+      "speed": 0.73,
+      "scale": 0.75,
+      "intensity": 0.95,
+      "warp": 0.55,
+      "grain": 0.14,
+      "angle": 180,
+      "detail": 0.8,
+      "mode": "aperture"
+    }
+  },
+  {
+    "id": "crt-scanlines-32",
+    "name": "Monsoon Dawn",
+    "style": "crt-scanlines",
+    "colors": [
+      "#1e2707",
+      "#9a6b19",
+      "#ec5563",
+      "#f6bcec"
+    ],
+    "stops": [
+      {
+        "color": "#1e2707",
+        "pos": 0
+      },
+      {
+        "color": "#9a6b19",
+        "pos": 33
+      },
+      {
+        "color": "#ec5563",
+        "pos": 67
+      },
+      {
+        "color": "#f6bcec",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub webgradients",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 641,
+      "speed": 0.87,
+      "scale": 0.87,
+      "intensity": 1.05,
+      "warp": 0.69,
+      "grain": 0.14,
+      "angle": 207,
+      "detail": 0.95,
+      "mode": "phosphor"
+    }
+  },
+  {
+    "id": "crt-scanlines-33",
+    "name": "Sienna Drift",
+    "style": "crt-scanlines",
+    "colors": [
+      "#102b08",
+      "#1a9e1d",
+      "#5aed88",
+      "#c0f6e1"
+    ],
+    "stops": [
+      {
+        "color": "#102b08",
+        "pos": 0
+      },
+      {
+        "color": "#1a9e1d",
+        "pos": 33
+      },
+      {
+        "color": "#5aed88",
+        "pos": 67
+      },
+      {
+        "color": "#c0f6e1",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub nice-color-palettes",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 660,
+      "speed": 1.01,
+      "scale": 0.99,
+      "intensity": 1.15,
+      "warp": 0.83,
+      "grain": 0.14,
+      "angle": 234,
+      "detail": 1.1,
+      "mode": "vhs"
+    }
+  },
+  {
+    "id": "crt-scanlines-34",
+    "name": "Opal Veil",
+    "style": "crt-scanlines",
+    "colors": [
+      "#092f13",
+      "#2da21a",
+      "#b0ed5e",
+      "#f7f6c5"
+    ],
+    "stops": [
+      {
+        "color": "#092f13",
+        "pos": 0
+      },
+      {
+        "color": "#2da21a",
+        "pos": 33
+      },
+      {
+        "color": "#b0ed5e",
+        "pos": 67
+      },
+      {
+        "color": "#f7f6c5",
+        "pos": 100
+      }
+    ],
+    "source": "Wonder Studio Curated",
+    "tags": [
+      "github",
+      "dark"
+    ],
+    "params": {
+      "seed": 679,
+      "speed": 1.15,
+      "scale": 1.11,
+      "intensity": 1.25,
+      "warp": 0.97,
+      "grain": 0.14,
+      "angle": 261,
+      "detail": 1.25,
+      "mode": "aperture"
+    }
+  },
+  {
+    "id": "crt-scanlines-35",
+    "name": "Jade Horizon",
+    "style": "crt-scanlines",
+    "colors": [
+      "#0a3328",
+      "#1b84a7",
+      "#637aee",
+      "#ddc9f8"
+    ],
+    "stops": [
+      {
+        "color": "#0a3328",
+        "pos": 0
+      },
+      {
+        "color": "#1b84a7",
+        "pos": 33
+      },
+      {
+        "color": "#637aee",
+        "pos": 67
+      },
+      {
+        "color": "#ddc9f8",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub chromotome",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 698,
+      "speed": 1.29,
+      "scale": 1.23,
+      "intensity": 1.35,
+      "warp": 1.11,
+      "grain": 0.14,
+      "angle": 288,
+      "detail": 1.4,
+      "mode": "phosphor"
+    }
+  },
+  {
+    "id": "crt-scanlines-36",
+    "name": "Plum Mirage",
+    "style": "crt-scanlines",
+    "colors": [
+      "#0b2e38",
+      "#1cab6e",
+      "#7dee68",
+      "#f4f8ce"
+    ],
+    "stops": [
+      {
+        "color": "#0b2e38",
+        "pos": 0
+      },
+      {
+        "color": "#1cab6e",
+        "pos": 33
+      },
+      {
+        "color": "#7dee68",
+        "pos": 67
+      },
+      {
+        "color": "#f4f8ce",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub uiGradients",
+    "tags": [
+      "signature",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 717,
+      "speed": 0.45,
+      "scale": 1.35,
+      "intensity": 0.95,
+      "warp": 1.25,
+      "grain": 0.14,
+      "angle": 315,
+      "detail": 0.8,
+      "mode": "vhs"
+    }
+  },
+  {
+    "id": "crt-scanlines-37",
+    "name": "Tangerine Gleam",
+    "style": "crt-scanlines",
+    "colors": [
+      "#070f22",
+      "#14187b",
+      "#6235e9",
+      "#e7d2f9"
+    ],
+    "stops": [
+      {
+        "color": "#070f22",
+        "pos": 0
+      },
+      {
+        "color": "#14187b",
+        "pos": 33
+      },
+      {
+        "color": "#6235e9",
+        "pos": 67
+      },
+      {
+        "color": "#e7d2f9",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub webgradients",
+    "tags": [
+      "github",
+      "dark"
+    ],
+    "params": {
+      "seed": 736,
+      "speed": 0.59,
+      "scale": 0.75,
+      "intensity": 1.05,
+      "warp": 0.55,
+      "grain": 0.14,
+      "angle": 342,
+      "detail": 0.95,
+      "mode": "aperture"
+    }
+  },
+  {
+    "id": "crt-scanlines-38",
+    "name": "Indigo Rift",
+    "style": "crt-scanlines",
+    "colors": [
+      "#0d0727",
+      "#152a7f",
+      "#3aaae9",
+      "#d7f9f7"
+    ],
+    "stops": [
+      {
+        "color": "#0d0727",
+        "pos": 0
+      },
+      {
+        "color": "#152a7f",
+        "pos": 33
+      },
+      {
+        "color": "#3aaae9",
+        "pos": 67
+      },
+      {
+        "color": "#d7f9f7",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub nice-color-palettes",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 755,
+      "speed": 0.73,
+      "scale": 0.87,
+      "intensity": 1.15,
+      "warp": 0.69,
+      "grain": 0.14,
+      "angle": 9,
+      "detail": 1.1,
+      "mode": "phosphor"
+    }
+  },
+  {
+    "id": "crt-scanlines-39",
+    "name": "Aurora Spark",
+    "style": "crt-scanlines",
+    "colors": [
+      "#1f082b",
+      "#841570",
+      "#ea3e66",
+      "#fae6db"
+    ],
+    "stops": [
+      {
+        "color": "#1f082b",
+        "pos": 0
+      },
+      {
+        "color": "#841570",
+        "pos": 33
+      },
+      {
+        "color": "#ea3e66",
+        "pos": 67
+      },
+      {
+        "color": "#fae6db",
+        "pos": 100
+      }
+    ],
+    "source": "Wonder Studio Curated",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 774,
+      "speed": 0.87,
+      "scale": 0.99,
+      "intensity": 1.25,
+      "warp": 0.83,
+      "grain": 0.14,
+      "angle": 36,
+      "detail": 1.25,
+      "mode": "vhs"
+    }
+  },
+  {
+    "id": "crt-scanlines-40",
+    "name": "Cinder Cascade",
+    "style": "crt-scanlines",
+    "colors": [
+      "#2f0929",
+      "#501688",
+      "#4368ea",
+      "#e0fafb"
+    ],
+    "stops": [
+      {
+        "color": "#2f0929",
+        "pos": 0
+      },
+      {
+        "color": "#501688",
+        "pos": 33
+      },
+      {
+        "color": "#4368ea",
+        "pos": 67
+      },
+      {
+        "color": "#e0fafb",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub chromotome",
+    "tags": [
+      "github",
+      "dark"
+    ],
+    "params": {
+      "seed": 793,
+      "speed": 1.01,
+      "scale": 1.11,
+      "intensity": 1.35,
+      "warp": 0.97,
+      "grain": 0.14,
+      "angle": 63,
+      "detail": 1.4,
+      "mode": "aperture"
+    }
+  },
+  {
+    "id": "crt-scanlines-41",
+    "name": "Pearl Loom",
+    "style": "crt-scanlines",
+    "colors": [
+      "#330a19",
+      "#8c1724",
+      "#eb6547",
+      "#f5d5b7"
+    ],
+    "stops": [
+      {
+        "color": "#330a19",
+        "pos": 0
+      },
+      {
+        "color": "#8c1724",
+        "pos": 33
+      },
+      {
+        "color": "#eb6547",
+        "pos": 67
+      },
+      {
+        "color": "#f5d5b7",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub uiGradients",
+    "tags": [
+      "signature",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 812,
+      "speed": 1.15,
+      "scale": 1.23,
+      "intensity": 0.95,
+      "warp": 1.11,
+      "grain": 0.14,
+      "angle": 90,
+      "detail": 0.8,
+      "mode": "phosphor"
+    }
+  },
+  {
+    "id": "crt-scanlines-42",
+    "name": "Beryl Halo",
+    "style": "crt-scanlines",
+    "colors": [
+      "#38100b",
+      "#911838",
+      "#eb4cbd",
+      "#edbcf6"
+    ],
+    "stops": [
+      {
+        "color": "#38100b",
+        "pos": 0
+      },
+      {
+        "color": "#911838",
+        "pos": 33
+      },
+      {
+        "color": "#eb4cbd",
+        "pos": 67
+      },
+      {
+        "color": "#edbcf6",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub webgradients",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 831,
+      "speed": 1.29,
+      "scale": 1.35,
+      "intensity": 1.05,
+      "warp": 1.25,
+      "grain": 0.14,
+      "angle": 117,
+      "detail": 0.95,
+      "mode": "vhs"
+    }
+  },
+  {
+    "id": "crt-scanlines-43",
+    "name": "Coral Satin",
+    "style": "crt-scanlines",
+    "colors": [
+      "#221707",
+      "#879518",
+      "#7fec51",
+      "#c0f6d0"
+    ],
+    "stops": [
+      {
+        "color": "#221707",
+        "pos": 0
+      },
+      {
+        "color": "#879518",
+        "pos": 33
+      },
+      {
+        "color": "#7fec51",
+        "pos": 67
+      },
+      {
+        "color": "#c0f6d0",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub nice-color-palettes",
+    "tags": [
+      "github",
+      "dark"
+    ],
+    "params": {
+      "seed": 850,
+      "speed": 0.45,
+      "scale": 0.75,
+      "intensity": 1.15,
+      "warp": 0.55,
+      "grain": 0.14,
+      "angle": 144,
+      "detail": 1.1,
+      "mode": "aperture"
+    }
+  },
+  {
+    "id": "crt-scanlines-44",
+    "name": "Quartz Mist",
+    "style": "crt-scanlines",
+    "colors": [
+      "#242707",
+      "#9a5219",
+      "#ec5581",
+      "#f6c5f7"
+    ],
+    "stops": [
+      {
+        "color": "#242707",
+        "pos": 0
+      },
+      {
+        "color": "#9a5219",
+        "pos": 33
+      },
+      {
+        "color": "#ec5581",
+        "pos": 67
+      },
+      {
+        "color": "#f6c5f7",
+        "pos": 100
+      }
+    ],
+    "source": "Wonder Studio Curated",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 869,
+      "speed": 0.59,
+      "scale": 0.87,
+      "intensity": 1.25,
+      "warp": 0.69,
+      "grain": 0.14,
+      "angle": 171,
+      "detail": 1.25,
+      "mode": "phosphor"
+    }
+  },
+  {
+    "id": "crt-scanlines-45",
+    "name": "Onyx Crest",
+    "style": "crt-scanlines",
+    "colors": [
+      "#172b08",
+      "#319e1a",
+      "#5aed6b",
+      "#c9f8dc"
+    ],
+    "stops": [
+      {
+        "color": "#172b08",
+        "pos": 0
+      },
+      {
+        "color": "#319e1a",
+        "pos": 33
+      },
+      {
+        "color": "#5aed6b",
+        "pos": 67
+      },
+      {
+        "color": "#c9f8dc",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub chromotome",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 888,
+      "speed": 0.73,
+      "scale": 0.99,
+      "intensity": 1.35,
+      "warp": 0.83,
+      "grain": 0.14,
+      "angle": 198,
+      "detail": 1.4,
+      "mode": "vhs"
+    }
+  },
+  {
+    "id": "crt-scanlines-46",
+    "name": "Celadon Bath",
+    "style": "crt-scanlines",
+    "colors": [
+      "#092f0b",
+      "#48a21a",
+      "#cded5e",
+      "#f8efce"
+    ],
+    "stops": [
+      {
+        "color": "#092f0b",
+        "pos": 0
+      },
+      {
+        "color": "#48a21a",
+        "pos": 33
+      },
+      {
+        "color": "#cded5e",
+        "pos": 67
+      },
+      {
+        "color": "#f8efce",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub uiGradients",
+    "tags": [
+      "signature",
+      "dark"
+    ],
+    "params": {
+      "seed": 907,
+      "speed": 0.87,
+      "scale": 1.11,
+      "intensity": 0.95,
+      "warp": 0.97,
+      "grain": 0.14,
+      "angle": 225,
+      "detail": 0.8,
+      "mode": "aperture"
+    }
+  },
+  {
+    "id": "crt-scanlines-47",
+    "name": "Rosewood Flare",
+    "style": "crt-scanlines",
+    "colors": [
+      "#0a3320",
+      "#1ba0a7",
+      "#6396ee",
+      "#dbd2f9"
+    ],
+    "stops": [
+      {
+        "color": "#0a3320",
+        "pos": 0
+      },
+      {
+        "color": "#1ba0a7",
+        "pos": 33
+      },
+      {
+        "color": "#6396ee",
+        "pos": 67
+      },
+      {
+        "color": "#dbd2f9",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub webgradients",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 926,
+      "speed": 1.01,
+      "scale": 1.23,
+      "intensity": 1.05,
+      "warp": 1.11,
+      "grain": 0.14,
+      "angle": 252,
+      "detail": 0.95,
+      "mode": "phosphor"
+    }
+  },
+  {
+    "id": "crt-scanlines-48",
+    "name": "Cobalt Honey",
+    "style": "crt-scanlines",
+    "colors": [
+      "#0b3738",
+      "#1cab52",
+      "#98ee68",
+      "#f9f6d7"
+    ],
+    "stops": [
+      {
+        "color": "#0b3738",
+        "pos": 0
+      },
+      {
+        "color": "#1cab52",
+        "pos": 33
+      },
+      {
+        "color": "#98ee68",
+        "pos": 67
+      },
+      {
+        "color": "#f9f6d7",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub nice-color-palettes",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 945,
+      "speed": 1.15,
+      "scale": 1.35,
+      "intensity": 1.15,
+      "warp": 1.25,
+      "grain": 0.14,
+      "angle": 279,
+      "detail": 1.1,
+      "mode": "vhs"
+    }
+  },
+  {
+    "id": "crt-scanlines-49",
+    "name": "Graphite Dusk",
+    "style": "crt-scanlines",
+    "colors": [
+      "#071422",
+      "#142d7b",
+      "#3e35e9",
+      "#e6dbfa"
+    ],
+    "stops": [
+      {
+        "color": "#071422",
+        "pos": 0
+      },
+      {
+        "color": "#142d7b",
+        "pos": 33
+      },
+      {
+        "color": "#3e35e9",
+        "pos": 67
+      },
+      {
+        "color": "#e6dbfa",
+        "pos": 100
+      }
+    ],
+    "source": "Wonder Studio Curated",
+    "tags": [
+      "github",
+      "dark"
+    ],
+    "params": {
+      "seed": 964,
+      "speed": 1.29,
+      "scale": 0.75,
+      "intensity": 1.25,
+      "warp": 0.55,
+      "grain": 0.14,
+      "angle": 306,
+      "detail": 1.25,
+      "mode": "aperture"
+    }
+  },
+  {
+    "id": "crt-scanlines-50",
+    "name": "Marigold Glow",
+    "style": "crt-scanlines",
+    "colors": [
+      "#070827",
+      "#153f7f",
+      "#3acde9",
+      "#e0fbf3"
+    ],
+    "stops": [
+      {
+        "color": "#070827",
+        "pos": 0
+      },
+      {
+        "color": "#153f7f",
+        "pos": 33
+      },
+      {
+        "color": "#3acde9",
+        "pos": 67
+      },
+      {
+        "color": "#e0fbf3",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub chromotome",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 983,
+      "speed": 0.45,
+      "scale": 0.87,
+      "intensity": 1.35,
+      "warp": 0.69,
+      "grain": 0.14,
+      "angle": 333,
+      "detail": 1.4,
+      "mode": "phosphor"
+    }
   }
 ]

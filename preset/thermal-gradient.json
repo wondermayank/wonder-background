@@ -708,5 +708,1580 @@
       "exposure": 1.05,
       "vignette": 0.2
     }
+  },
+  {
+    "id": "thermal-gradient-16",
+    "name": "Sienna Honey",
+    "style": "thermal-gradient",
+    "colors": [
+      "#262f09",
+      "#885b16",
+      "#ea4358",
+      "#f8cef2"
+    ],
+    "stops": [
+      {
+        "color": "#262f09",
+        "pos": 0
+      },
+      {
+        "color": "#885b16",
+        "pos": 33
+      },
+      {
+        "color": "#ea4358",
+        "pos": 67
+      },
+      {
+        "color": "#f8cef2",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub chromotome",
+    "tags": [
+      "signature",
+      "dark"
+    ],
+    "params": {
+      "seed": 295,
+      "speed": 0.59,
+      "scale": 1.11,
+      "intensity": 0.95,
+      "warp": 0.97,
+      "grain": 0.08,
+      "angle": 45,
+      "detail": 0.8,
+      "mode": "lava"
+    }
+  },
+  {
+    "id": "thermal-gradient-17",
+    "name": "Opal Dusk",
+    "style": "thermal-gradient",
+    "colors": [
+      "#15330a",
+      "#188c17",
+      "#47eb76",
+      "#d2f9e8"
+    ],
+    "stops": [
+      {
+        "color": "#15330a",
+        "pos": 0
+      },
+      {
+        "color": "#188c17",
+        "pos": 33
+      },
+      {
+        "color": "#47eb76",
+        "pos": 67
+      },
+      {
+        "color": "#d2f9e8",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub uiGradients",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 314,
+      "speed": 0.73,
+      "scale": 1.23,
+      "intensity": 1.05,
+      "warp": 1.11,
+      "grain": 0.08,
+      "angle": 72,
+      "detail": 0.95,
+      "mode": "ironbow"
+    }
+  },
+  {
+    "id": "thermal-gradient-18",
+    "name": "Jade Glow",
+    "style": "thermal-gradient",
+    "colors": [
+      "#0b3814",
+      "#2c9118",
+      "#adeb4c",
+      "#f9f8d7"
+    ],
+    "stops": [
+      {
+        "color": "#0b3814",
+        "pos": 0
+      },
+      {
+        "color": "#2c9118",
+        "pos": 33
+      },
+      {
+        "color": "#adeb4c",
+        "pos": 67
+      },
+      {
+        "color": "#f9f8d7",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub webgradients",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 333,
+      "speed": 0.87,
+      "scale": 1.35,
+      "intensity": 1.15,
+      "warp": 1.25,
+      "grain": 0.08,
+      "angle": 99,
+      "detail": 1.1,
+      "mode": "rainbow"
+    }
+  },
+  {
+    "id": "thermal-gradient-19",
+    "name": "Plum Pulse",
+    "style": "thermal-gradient",
+    "colors": [
+      "#07221a",
+      "#187a95",
+      "#5170ec",
+      "#e7dbfa"
+    ],
+    "stops": [
+      {
+        "color": "#07221a",
+        "pos": 0
+      },
+      {
+        "color": "#187a95",
+        "pos": 33
+      },
+      {
+        "color": "#5170ec",
+        "pos": 67
+      },
+      {
+        "color": "#e7dbfa",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub nice-color-palettes",
+    "tags": [
+      "github",
+      "dark"
+    ],
+    "params": {
+      "seed": 352,
+      "speed": 1.01,
+      "scale": 0.75,
+      "intensity": 1.25,
+      "warp": 0.55,
+      "grain": 0.08,
+      "angle": 126,
+      "detail": 1.25,
+      "mode": "arctic"
+    }
+  },
+  {
+    "id": "thermal-gradient-20",
+    "name": "Tangerine Bloom",
+    "style": "thermal-gradient",
+    "colors": [
+      "#072127",
+      "#199a5f",
+      "#72ec55",
+      "#f9fbe0"
+    ],
+    "stops": [
+      {
+        "color": "#072127",
+        "pos": 0
+      },
+      {
+        "color": "#199a5f",
+        "pos": 33
+      },
+      {
+        "color": "#72ec55",
+        "pos": 67
+      },
+      {
+        "color": "#f9fbe0",
+        "pos": 100
+      }
+    ],
+    "source": "Wonder Studio Curated",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 371,
+      "speed": 1.15,
+      "scale": 0.87,
+      "intensity": 1.35,
+      "warp": 0.69,
+      "grain": 0.08,
+      "angle": 153,
+      "detail": 1.4,
+      "mode": "lava"
+    }
+  },
+  {
+    "id": "thermal-gradient-21",
+    "name": "Indigo Prism",
+    "style": "thermal-gradient",
+    "colors": [
+      "#08142b",
+      "#1a249e",
+      "#7a5aed",
+      "#d7b7f5"
+    ],
+    "stops": [
+      {
+        "color": "#08142b",
+        "pos": 0
+      },
+      {
+        "color": "#1a249e",
+        "pos": 33
+      },
+      {
+        "color": "#7a5aed",
+        "pos": 67
+      },
+      {
+        "color": "#d7b7f5",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub chromotome",
+    "tags": [
+      "signature",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 390,
+      "speed": 1.29,
+      "scale": 0.99,
+      "intensity": 0.95,
+      "warp": 0.83,
+      "grain": 0.08,
+      "angle": 180,
+      "detail": 0.8,
+      "mode": "ironbow"
+    }
+  },
+  {
+    "id": "thermal-gradient-22",
+    "name": "Aurora Echo",
+    "style": "thermal-gradient",
+    "colors": [
+      "#0f092f",
+      "#1a3aa2",
+      "#5ebfed",
+      "#bcf6ef"
+    ],
+    "stops": [
+      {
+        "color": "#0f092f",
+        "pos": 0
+      },
+      {
+        "color": "#1a3aa2",
+        "pos": 33
+      },
+      {
+        "color": "#5ebfed",
+        "pos": 67
+      },
+      {
+        "color": "#bcf6ef",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub uiGradients",
+    "tags": [
+      "github",
+      "dark"
+    ],
+    "params": {
+      "seed": 409,
+      "speed": 0.45,
+      "scale": 1.11,
+      "intensity": 1.05,
+      "warp": 0.97,
+      "grain": 0.08,
+      "angle": 207,
+      "detail": 0.95,
+      "mode": "rainbow"
+    }
+  },
+  {
+    "id": "thermal-gradient-23",
+    "name": "Cinder Tide",
+    "style": "thermal-gradient",
+    "colors": [
+      "#240a33",
+      "#a71b92",
+      "#ee6388",
+      "#f6d2c0"
+    ],
+    "stops": [
+      {
+        "color": "#240a33",
+        "pos": 0
+      },
+      {
+        "color": "#a71b92",
+        "pos": 33
+      },
+      {
+        "color": "#ee6388",
+        "pos": 67
+      },
+      {
+        "color": "#f6d2c0",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub webgradients",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 428,
+      "speed": 0.59,
+      "scale": 1.23,
+      "intensity": 1.15,
+      "warp": 1.11,
+      "grain": 0.08,
+      "angle": 234,
+      "detail": 1.1,
+      "mode": "arctic"
+    }
+  },
+  {
+    "id": "thermal-gradient-24",
+    "name": "Pearl Haze",
+    "style": "thermal-gradient",
+    "colors": [
+      "#380b32",
+      "#601cab",
+      "#688aee",
+      "#c5f7f7"
+    ],
+    "stops": [
+      {
+        "color": "#380b32",
+        "pos": 0
+      },
+      {
+        "color": "#601cab",
+        "pos": 33
+      },
+      {
+        "color": "#688aee",
+        "pos": 67
+      },
+      {
+        "color": "#c5f7f7",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub nice-color-palettes",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 447,
+      "speed": 0.73,
+      "scale": 1.35,
+      "intensity": 1.25,
+      "warp": 1.25,
+      "grain": 0.08,
+      "angle": 261,
+      "detail": 1.25,
+      "mode": "lava"
+    }
+  },
+  {
+    "id": "thermal-gradient-25",
+    "name": "Beryl Weave",
+    "style": "thermal-gradient",
+    "colors": [
+      "#220712",
+      "#7b1423",
+      "#e95035",
+      "#f8dec9"
+    ],
+    "stops": [
+      {
+        "color": "#220712",
+        "pos": 0
+      },
+      {
+        "color": "#7b1423",
+        "pos": 33
+      },
+      {
+        "color": "#e95035",
+        "pos": 67
+      },
+      {
+        "color": "#f8dec9",
+        "pos": 100
+      }
+    ],
+    "source": "Wonder Studio Curated",
+    "tags": [
+      "github",
+      "dark"
+    ],
+    "params": {
+      "seed": 466,
+      "speed": 0.87,
+      "scale": 0.75,
+      "intensity": 1.35,
+      "warp": 0.55,
+      "grain": 0.08,
+      "angle": 288,
+      "detail": 1.4,
+      "mode": "ironbow"
+    }
+  },
+  {
+    "id": "thermal-gradient-26",
+    "name": "Coral Vortex",
+    "style": "thermal-gradient",
+    "colors": [
+      "#270a07",
+      "#7f1535",
+      "#e93abc",
+      "#f1cef8"
+    ],
+    "stops": [
+      {
+        "color": "#270a07",
+        "pos": 0
+      },
+      {
+        "color": "#7f1535",
+        "pos": 33
+      },
+      {
+        "color": "#e93abc",
+        "pos": 67
+      },
+      {
+        "color": "#f1cef8",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub chromotome",
+    "tags": [
+      "signature",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 485,
+      "speed": 1.01,
+      "scale": 0.87,
+      "intensity": 0.95,
+      "warp": 0.69,
+      "grain": 0.08,
+      "angle": 315,
+      "detail": 0.8,
+      "mode": "rainbow"
+    }
+  },
+  {
+    "id": "thermal-gradient-27",
+    "name": "Quartz Grain",
+    "style": "thermal-gradient",
+    "colors": [
+      "#2b1c08",
+      "#7b8415",
+      "#77ea3e",
+      "#d2f9dc"
+    ],
+    "stops": [
+      {
+        "color": "#2b1c08",
+        "pos": 0
+      },
+      {
+        "color": "#7b8415",
+        "pos": 33
+      },
+      {
+        "color": "#77ea3e",
+        "pos": 67
+      },
+      {
+        "color": "#d2f9dc",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub uiGradients",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 504,
+      "speed": 1.15,
+      "scale": 0.99,
+      "intensity": 1.05,
+      "warp": 0.83,
+      "grain": 0.08,
+      "angle": 342,
+      "detail": 0.95,
+      "mode": "arctic"
+    }
+  },
+  {
+    "id": "thermal-gradient-28",
+    "name": "Onyx Current",
+    "style": "thermal-gradient",
+    "colors": [
+      "#2d2f09",
+      "#884516",
+      "#ea4379",
+      "#f7d7f9"
+    ],
+    "stops": [
+      {
+        "color": "#2d2f09",
+        "pos": 0
+      },
+      {
+        "color": "#884516",
+        "pos": 33
+      },
+      {
+        "color": "#ea4379",
+        "pos": 67
+      },
+      {
+        "color": "#f7d7f9",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub webgradients",
+    "tags": [
+      "github",
+      "dark"
+    ],
+    "params": {
+      "seed": 523,
+      "speed": 1.29,
+      "scale": 1.11,
+      "intensity": 1.15,
+      "warp": 0.97,
+      "grain": 0.08,
+      "angle": 9,
+      "detail": 1.1,
+      "mode": "lava"
+    }
+  },
+  {
+    "id": "thermal-gradient-29",
+    "name": "Celadon Ember",
+    "style": "thermal-gradient",
+    "colors": [
+      "#1d330a",
+      "#308c17",
+      "#47eb55",
+      "#dbfae7"
+    ],
+    "stops": [
+      {
+        "color": "#1d330a",
+        "pos": 0
+      },
+      {
+        "color": "#308c17",
+        "pos": 33
+      },
+      {
+        "color": "#47eb55",
+        "pos": 67
+      },
+      {
+        "color": "#dbfae7",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub nice-color-palettes",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 542,
+      "speed": 0.45,
+      "scale": 1.23,
+      "intensity": 1.25,
+      "warp": 1.11,
+      "grain": 0.08,
+      "angle": 36,
+      "detail": 1.25,
+      "mode": "ironbow"
+    }
+  },
+  {
+    "id": "thermal-gradient-30",
+    "name": "Rosewood Folio",
+    "style": "thermal-gradient",
+    "colors": [
+      "#0b380b",
+      "#449118",
+      "#cdeb4c",
+      "#fbf4e0"
+    ],
+    "stops": [
+      {
+        "color": "#0b380b",
+        "pos": 0
+      },
+      {
+        "color": "#449118",
+        "pos": 33
+      },
+      {
+        "color": "#cdeb4c",
+        "pos": 67
+      },
+      {
+        "color": "#fbf4e0",
+        "pos": 100
+      }
+    ],
+    "source": "Wonder Studio Curated",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 561,
+      "speed": 0.59,
+      "scale": 1.35,
+      "intensity": 1.35,
+      "warp": 1.25,
+      "grain": 0.08,
+      "angle": 63,
+      "detail": 1.4,
+      "mode": "rainbow"
+    }
+  },
+  {
+    "id": "thermal-gradient-31",
+    "name": "Cobalt Shard",
+    "style": "thermal-gradient",
+    "colors": [
+      "#072214",
+      "#189395",
+      "#518fec",
+      "#c3b7f5"
+    ],
+    "stops": [
+      {
+        "color": "#072214",
+        "pos": 0
+      },
+      {
+        "color": "#189395",
+        "pos": 33
+      },
+      {
+        "color": "#518fec",
+        "pos": 67
+      },
+      {
+        "color": "#c3b7f5",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub chromotome",
+    "tags": [
+      "signature",
+      "dark"
+    ],
+    "params": {
+      "seed": 580,
+      "speed": 0.73,
+      "scale": 0.75,
+      "intensity": 0.95,
+      "warp": 0.55,
+      "grain": 0.08,
+      "angle": 90,
+      "detail": 0.8,
+      "mode": "arctic"
+    }
+  },
+  {
+    "id": "thermal-gradient-32",
+    "name": "Graphite Scan",
+    "style": "thermal-gradient",
+    "colors": [
+      "#072726",
+      "#199a45",
+      "#90ec55",
+      "#f6efbc"
+    ],
+    "stops": [
+      {
+        "color": "#072726",
+        "pos": 0
+      },
+      {
+        "color": "#199a45",
+        "pos": 33
+      },
+      {
+        "color": "#90ec55",
+        "pos": 67
+      },
+      {
+        "color": "#f6efbc",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub uiGradients",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 599,
+      "speed": 0.87,
+      "scale": 0.87,
+      "intensity": 1.05,
+      "warp": 0.69,
+      "grain": 0.08,
+      "angle": 117,
+      "detail": 0.95,
+      "mode": "lava"
+    }
+  },
+  {
+    "id": "thermal-gradient-33",
+    "name": "Marigold Ripple",
+    "style": "thermal-gradient",
+    "colors": [
+      "#081b2b",
+      "#1a3e9e",
+      "#5c5aed",
+      "#d1c0f6"
+    ],
+    "stops": [
+      {
+        "color": "#081b2b",
+        "pos": 0
+      },
+      {
+        "color": "#1a3e9e",
+        "pos": 33
+      },
+      {
+        "color": "#5c5aed",
+        "pos": 67
+      },
+      {
+        "color": "#d1c0f6",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub webgradients",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 618,
+      "speed": 1.01,
+      "scale": 0.99,
+      "intensity": 1.15,
+      "warp": 0.83,
+      "grain": 0.08,
+      "angle": 144,
+      "detail": 1.1,
+      "mode": "ironbow"
+    }
+  },
+  {
+    "id": "thermal-gradient-34",
+    "name": "Amethyst Silk",
+    "style": "thermal-gradient",
+    "colors": [
+      "#090b2f",
+      "#1a56a2",
+      "#5edbed",
+      "#c5f7e7"
+    ],
+    "stops": [
+      {
+        "color": "#090b2f",
+        "pos": 0
+      },
+      {
+        "color": "#1a56a2",
+        "pos": 33
+      },
+      {
+        "color": "#5edbed",
+        "pos": 67
+      },
+      {
+        "color": "#c5f7e7",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub nice-color-palettes",
+    "tags": [
+      "github",
+      "dark"
+    ],
+    "params": {
+      "seed": 637,
+      "speed": 1.15,
+      "scale": 1.11,
+      "intensity": 1.25,
+      "warp": 0.97,
+      "grain": 0.08,
+      "angle": 171,
+      "detail": 1.25,
+      "mode": "rainbow"
+    }
+  },
+  {
+    "id": "thermal-gradient-35",
+    "name": "Teal Dawn",
+    "style": "thermal-gradient",
+    "colors": [
+      "#1c0a33",
+      "#9f1ba7",
+      "#ee63a4",
+      "#f8cfc9"
+    ],
+    "stops": [
+      {
+        "color": "#1c0a33",
+        "pos": 0
+      },
+      {
+        "color": "#9f1ba7",
+        "pos": 33
+      },
+      {
+        "color": "#ee63a4",
+        "pos": 67
+      },
+      {
+        "color": "#f8cfc9",
+        "pos": 100
+      }
+    ],
+    "source": "Wonder Studio Curated",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 656,
+      "speed": 1.29,
+      "scale": 1.23,
+      "intensity": 1.35,
+      "warp": 1.11,
+      "grain": 0.08,
+      "angle": 198,
+      "detail": 1.4,
+      "mode": "arctic"
+    }
+  },
+  {
+    "id": "thermal-gradient-36",
+    "name": "Solar Drift",
+    "style": "thermal-gradient",
+    "colors": [
+      "#340b38",
+      "#431cab",
+      "#68a5ee",
+      "#cef8f0"
+    ],
+    "stops": [
+      {
+        "color": "#340b38",
+        "pos": 0
+      },
+      {
+        "color": "#431cab",
+        "pos": 33
+      },
+      {
+        "color": "#68a5ee",
+        "pos": 67
+      },
+      {
+        "color": "#cef8f0",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub chromotome",
+    "tags": [
+      "signature",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 675,
+      "speed": 0.45,
+      "scale": 1.35,
+      "intensity": 0.95,
+      "warp": 1.25,
+      "grain": 0.08,
+      "angle": 225,
+      "detail": 0.8,
+      "mode": "lava"
+    }
+  },
+  {
+    "id": "thermal-gradient-37",
+    "name": "Velvet Veil",
+    "style": "thermal-gradient",
+    "colors": [
+      "#220717",
+      "#7b1437",
+      "#e9353e",
+      "#f9dcd2"
+    ],
+    "stops": [
+      {
+        "color": "#220717",
+        "pos": 0
+      },
+      {
+        "color": "#7b1437",
+        "pos": 33
+      },
+      {
+        "color": "#e9353e",
+        "pos": 67
+      },
+      {
+        "color": "#f9dcd2",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub uiGradients",
+    "tags": [
+      "github",
+      "dark"
+    ],
+    "params": {
+      "seed": 694,
+      "speed": 0.59,
+      "scale": 0.75,
+      "intensity": 1.05,
+      "warp": 0.55,
+      "grain": 0.08,
+      "angle": 252,
+      "detail": 0.95,
+      "mode": "ironbow"
+    }
+  },
+  {
+    "id": "thermal-gradient-38",
+    "name": "Cobalt Horizon",
+    "style": "thermal-gradient",
+    "colors": [
+      "#27070b",
+      "#7f154a",
+      "#e93adf",
+      "#ecd7f9"
+    ],
+    "stops": [
+      {
+        "color": "#27070b",
+        "pos": 0
+      },
+      {
+        "color": "#7f154a",
+        "pos": 33
+      },
+      {
+        "color": "#e93adf",
+        "pos": 67
+      },
+      {
+        "color": "#ecd7f9",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub webgradients",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 713,
+      "speed": 0.73,
+      "scale": 0.87,
+      "intensity": 1.15,
+      "warp": 0.69,
+      "grain": 0.08,
+      "angle": 279,
+      "detail": 1.1,
+      "mode": "rainbow"
+    }
+  },
+  {
+    "id": "thermal-gradient-39",
+    "name": "Amber Mirage",
+    "style": "thermal-gradient",
+    "colors": [
+      "#2b1508",
+      "#847615",
+      "#9aea3e",
+      "#dbfadd"
+    ],
+    "stops": [
+      {
+        "color": "#2b1508",
+        "pos": 0
+      },
+      {
+        "color": "#847615",
+        "pos": 33
+      },
+      {
+        "color": "#9aea3e",
+        "pos": 67
+      },
+      {
+        "color": "#dbfadd",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub nice-color-palettes",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 732,
+      "speed": 0.87,
+      "scale": 0.99,
+      "intensity": 1.25,
+      "warp": 0.83,
+      "grain": 0.08,
+      "angle": 306,
+      "detail": 1.25,
+      "mode": "arctic"
+    }
+  },
+  {
+    "id": "thermal-gradient-40",
+    "name": "Obsidian Gleam",
+    "style": "thermal-gradient",
+    "colors": [
+      "#2f2909",
+      "#882e16",
+      "#ea439b",
+      "#f4e0fb"
+    ],
+    "stops": [
+      {
+        "color": "#2f2909",
+        "pos": 0
+      },
+      {
+        "color": "#882e16",
+        "pos": 33
+      },
+      {
+        "color": "#ea439b",
+        "pos": 67
+      },
+      {
+        "color": "#f4e0fb",
+        "pos": 100
+      }
+    ],
+    "source": "Wonder Studio Curated",
+    "tags": [
+      "github",
+      "dark"
+    ],
+    "params": {
+      "seed": 751,
+      "speed": 1.01,
+      "scale": 1.11,
+      "intensity": 1.35,
+      "warp": 0.97,
+      "grain": 0.08,
+      "angle": 333,
+      "detail": 1.4,
+      "mode": "lava"
+    }
+  },
+  {
+    "id": "thermal-gradient-41",
+    "name": "Nocturnal Rift",
+    "style": "thermal-gradient",
+    "colors": [
+      "#26330a",
+      "#478c17",
+      "#5aeb47",
+      "#b7f5c2"
+    ],
+    "stops": [
+      {
+        "color": "#26330a",
+        "pos": 0
+      },
+      {
+        "color": "#478c17",
+        "pos": 33
+      },
+      {
+        "color": "#5aeb47",
+        "pos": 67
+      },
+      {
+        "color": "#b7f5c2",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub chromotome",
+    "tags": [
+      "signature",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 770,
+      "speed": 1.15,
+      "scale": 1.23,
+      "intensity": 0.95,
+      "warp": 1.11,
+      "grain": 0.08,
+      "angle": 0,
+      "detail": 0.8,
+      "mode": "ironbow"
+    }
+  },
+  {
+    "id": "thermal-gradient-42",
+    "name": "Crimson Spark",
+    "style": "thermal-gradient",
+    "colors": [
+      "#13380b",
+      "#5c9118",
+      "#ebea4c",
+      "#f6dcbc"
+    ],
+    "stops": [
+      {
+        "color": "#13380b",
+        "pos": 0
+      },
+      {
+        "color": "#5c9118",
+        "pos": 33
+      },
+      {
+        "color": "#ebea4c",
+        "pos": 67
+      },
+      {
+        "color": "#f6dcbc",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub uiGradients",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 789,
+      "speed": 1.29,
+      "scale": 1.35,
+      "intensity": 1.05,
+      "warp": 1.25,
+      "grain": 0.08,
+      "angle": 27,
+      "detail": 0.95,
+      "mode": "rainbow"
+    }
+  },
+  {
+    "id": "thermal-gradient-43",
+    "name": "Viridian Cascade",
+    "style": "thermal-gradient",
+    "colors": [
+      "#07220f",
+      "#18957e",
+      "#51aeec",
+      "#c0c1f6"
+    ],
+    "stops": [
+      {
+        "color": "#07220f",
+        "pos": 0
+      },
+      {
+        "color": "#18957e",
+        "pos": 33
+      },
+      {
+        "color": "#51aeec",
+        "pos": 67
+      },
+      {
+        "color": "#c0c1f6",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub webgradients",
+    "tags": [
+      "github",
+      "dark"
+    ],
+    "params": {
+      "seed": 808,
+      "speed": 0.45,
+      "scale": 0.75,
+      "intensity": 1.15,
+      "warp": 0.55,
+      "grain": 0.08,
+      "angle": 54,
+      "detail": 1.1,
+      "mode": "arctic"
+    }
+  },
+  {
+    "id": "thermal-gradient-44",
+    "name": "Saffron Loom",
+    "style": "thermal-gradient",
+    "colors": [
+      "#072720",
+      "#199a2b",
+      "#aeec55",
+      "#f7e7c5"
+    ],
+    "stops": [
+      {
+        "color": "#072720",
+        "pos": 0
+      },
+      {
+        "color": "#199a2b",
+        "pos": 33
+      },
+      {
+        "color": "#aeec55",
+        "pos": 67
+      },
+      {
+        "color": "#f7e7c5",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub nice-color-palettes",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 827,
+      "speed": 0.59,
+      "scale": 0.87,
+      "intensity": 1.25,
+      "warp": 0.69,
+      "grain": 0.08,
+      "angle": 81,
+      "detail": 1.25,
+      "mode": "lava"
+    }
+  },
+  {
+    "id": "thermal-gradient-45",
+    "name": "Ultraviolet Halo",
+    "style": "thermal-gradient",
+    "colors": [
+      "#08222b",
+      "#1a599e",
+      "#5a75ed",
+      "#cec9f8"
+    ],
+    "stops": [
+      {
+        "color": "#08222b",
+        "pos": 0
+      },
+      {
+        "color": "#1a599e",
+        "pos": 33
+      },
+      {
+        "color": "#5a75ed",
+        "pos": 67
+      },
+      {
+        "color": "#cec9f8",
+        "pos": 100
+      }
+    ],
+    "source": "Wonder Studio Curated",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 846,
+      "speed": 0.73,
+      "scale": 0.99,
+      "intensity": 1.35,
+      "warp": 0.83,
+      "grain": 0.08,
+      "angle": 108,
+      "detail": 1.4,
+      "mode": "ironbow"
+    }
+  },
+  {
+    "id": "thermal-gradient-46",
+    "name": "Champagne Satin",
+    "style": "thermal-gradient",
+    "colors": [
+      "#09132f",
+      "#1a71a2",
+      "#5eede2",
+      "#cef8e2"
+    ],
+    "stops": [
+      {
+        "color": "#09132f",
+        "pos": 0
+      },
+      {
+        "color": "#1a71a2",
+        "pos": 33
+      },
+      {
+        "color": "#5eede2",
+        "pos": 67
+      },
+      {
+        "color": "#cef8e2",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub chromotome",
+    "tags": [
+      "signature",
+      "dark"
+    ],
+    "params": {
+      "seed": 865,
+      "speed": 0.87,
+      "scale": 1.11,
+      "intensity": 0.95,
+      "warp": 0.97,
+      "grain": 0.08,
+      "angle": 135,
+      "detail": 0.8,
+      "mode": "rainbow"
+    }
+  },
+  {
+    "id": "thermal-gradient-47",
+    "name": "Copper Mist",
+    "style": "thermal-gradient",
+    "colors": [
+      "#140a33",
+      "#831ba7",
+      "#ee63bf",
+      "#f9d2d5"
+    ],
+    "stops": [
+      {
+        "color": "#140a33",
+        "pos": 0
+      },
+      {
+        "color": "#831ba7",
+        "pos": 33
+      },
+      {
+        "color": "#ee63bf",
+        "pos": 67
+      },
+      {
+        "color": "#f9d2d5",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub uiGradients",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 884,
+      "speed": 1.01,
+      "scale": 1.23,
+      "intensity": 1.05,
+      "warp": 1.11,
+      "grain": 0.08,
+      "angle": 162,
+      "detail": 0.95,
+      "mode": "arctic"
+    }
+  },
+  {
+    "id": "thermal-gradient-48",
+    "name": "Sapphire Crest",
+    "style": "thermal-gradient",
+    "colors": [
+      "#2b0b38",
+      "#271cab",
+      "#68c0ee",
+      "#d7f9ec"
+    ],
+    "stops": [
+      {
+        "color": "#2b0b38",
+        "pos": 0
+      },
+      {
+        "color": "#271cab",
+        "pos": 33
+      },
+      {
+        "color": "#68c0ee",
+        "pos": 67
+      },
+      {
+        "color": "#d7f9ec",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub webgradients",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 903,
+      "speed": 1.15,
+      "scale": 1.35,
+      "intensity": 1.15,
+      "warp": 1.25,
+      "grain": 0.08,
+      "angle": 189,
+      "detail": 1.1,
+      "mode": "lava"
+    }
+  },
+  {
+    "id": "thermal-gradient-49",
+    "name": "Glacier Bath",
+    "style": "thermal-gradient",
+    "colors": [
+      "#22071d",
+      "#7b144c",
+      "#e93562",
+      "#fadcdb"
+    ],
+    "stops": [
+      {
+        "color": "#22071d",
+        "pos": 0
+      },
+      {
+        "color": "#7b144c",
+        "pos": 33
+      },
+      {
+        "color": "#e93562",
+        "pos": 67
+      },
+      {
+        "color": "#fadcdb",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub nice-color-palettes",
+    "tags": [
+      "github",
+      "dark"
+    ],
+    "params": {
+      "seed": 922,
+      "speed": 1.29,
+      "scale": 0.75,
+      "intensity": 1.25,
+      "warp": 0.55,
+      "grain": 0.08,
+      "angle": 216,
+      "detail": 1.25,
+      "mode": "ironbow"
+    }
+  },
+  {
+    "id": "thermal-gradient-50",
+    "name": "Monsoon Flare",
+    "style": "thermal-gradient",
+    "colors": [
+      "#270711",
+      "#7f155f",
+      "#d03ae9",
+      "#ebe0fb"
+    ],
+    "stops": [
+      {
+        "color": "#270711",
+        "pos": 0
+      },
+      {
+        "color": "#7f155f",
+        "pos": 33
+      },
+      {
+        "color": "#d03ae9",
+        "pos": 67
+      },
+      {
+        "color": "#ebe0fb",
+        "pos": 100
+      }
+    ],
+    "source": "Wonder Studio Curated",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 941,
+      "speed": 0.45,
+      "scale": 0.87,
+      "intensity": 1.35,
+      "warp": 0.69,
+      "grain": 0.08,
+      "angle": 243,
+      "detail": 1.4,
+      "mode": "rainbow"
+    }
   }
 ]

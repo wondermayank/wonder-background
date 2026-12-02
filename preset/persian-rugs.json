@@ -688,5 +688,1580 @@
       "exposure": 1.05,
       "vignette": 0.2
     }
+  },
+  {
+    "id": "persian-rugs-16",
+    "name": "Beryl Dawn",
+    "style": "persian-rugs",
+    "colors": [
+      "#09202f",
+      "#16886c",
+      "#43ea47",
+      "#ecf8ce"
+    ],
+    "stops": [
+      {
+        "color": "#09202f",
+        "pos": 0
+      },
+      {
+        "color": "#16886c",
+        "pos": 33
+      },
+      {
+        "color": "#43ea47",
+        "pos": 67
+      },
+      {
+        "color": "#ecf8ce",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub nice-color-palettes",
+    "tags": [
+      "signature",
+      "dark"
+    ],
+    "params": {
+      "seed": 316,
+      "speed": 0.59,
+      "scale": 1.11,
+      "intensity": 0.95,
+      "warp": 0.97,
+      "grain": 0.14,
+      "angle": 90,
+      "detail": 0.8,
+      "mode": "medallion"
+    }
+  },
+  {
+    "id": "persian-rugs-17",
+    "name": "Coral Drift",
+    "style": "persian-rugs",
+    "colors": [
+      "#0a0f33",
+      "#27178c",
+      "#8e47eb",
+      "#eed2f9"
+    ],
+    "stops": [
+      {
+        "color": "#0a0f33",
+        "pos": 0
+      },
+      {
+        "color": "#27178c",
+        "pos": 33
+      },
+      {
+        "color": "#8e47eb",
+        "pos": 67
+      },
+      {
+        "color": "#eed2f9",
+        "pos": 100
+      }
+    ],
+    "source": "Wonder Studio Curated",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 335,
+      "speed": 0.73,
+      "scale": 1.23,
+      "intensity": 1.05,
+      "warp": 1.11,
+      "grain": 0.14,
+      "angle": 117,
+      "detail": 0.95,
+      "mode": "herati"
+    }
+  },
+  {
+    "id": "persian-rugs-18",
+    "name": "Quartz Veil",
+    "style": "persian-rugs",
+    "colors": [
+      "#1b0b38",
+      "#181a91",
+      "#4c95eb",
+      "#d7f6f9"
+    ],
+    "stops": [
+      {
+        "color": "#1b0b38",
+        "pos": 0
+      },
+      {
+        "color": "#181a91",
+        "pos": 33
+      },
+      {
+        "color": "#4c95eb",
+        "pos": 67
+      },
+      {
+        "color": "#d7f6f9",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub chromotome",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 354,
+      "speed": 0.87,
+      "scale": 1.35,
+      "intensity": 1.15,
+      "warp": 1.25,
+      "grain": 0.14,
+      "angle": 144,
+      "detail": 1.1,
+      "mode": "kilim"
+    }
+  },
+  {
+    "id": "persian-rugs-19",
+    "name": "Onyx Horizon",
+    "style": "persian-rugs",
+    "colors": [
+      "#1e0722",
+      "#951868",
+      "#ec5158",
+      "#faecdb"
+    ],
+    "stops": [
+      {
+        "color": "#1e0722",
+        "pos": 0
+      },
+      {
+        "color": "#951868",
+        "pos": 33
+      },
+      {
+        "color": "#ec5158",
+        "pos": 67
+      },
+      {
+        "color": "#faecdb",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub uiGradients",
+    "tags": [
+      "github",
+      "dark"
+    ],
+    "params": {
+      "seed": 373,
+      "speed": 1.01,
+      "scale": 0.75,
+      "intensity": 1.25,
+      "warp": 0.55,
+      "grain": 0.14,
+      "angle": 171,
+      "detail": 1.25,
+      "mode": "medallion"
+    }
+  },
+  {
+    "id": "persian-rugs-20",
+    "name": "Celadon Mirage",
+    "style": "persian-rugs",
+    "colors": [
+      "#27071c",
+      "#72199a",
+      "#555bec",
+      "#e0f5fb"
+    ],
+    "stops": [
+      {
+        "color": "#27071c",
+        "pos": 0
+      },
+      {
+        "color": "#72199a",
+        "pos": 33
+      },
+      {
+        "color": "#555bec",
+        "pos": 67
+      },
+      {
+        "color": "#e0f5fb",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub webgradients",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 392,
+      "speed": 1.15,
+      "scale": 0.87,
+      "intensity": 1.35,
+      "warp": 0.69,
+      "grain": 0.14,
+      "angle": 198,
+      "detail": 1.4,
+      "mode": "herati"
+    }
+  },
+  {
+    "id": "persian-rugs-21",
+    "name": "Rosewood Gleam",
+    "style": "persian-rugs",
+    "colors": [
+      "#2b080f",
+      "#9e231a",
+      "#ed905a",
+      "#f5e0b7"
+    ],
+    "stops": [
+      {
+        "color": "#2b080f",
+        "pos": 0
+      },
+      {
+        "color": "#9e231a",
+        "pos": 33
+      },
+      {
+        "color": "#ed905a",
+        "pos": 67
+      },
+      {
+        "color": "#f5e0b7",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub nice-color-palettes",
+    "tags": [
+      "signature",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 411,
+      "speed": 1.29,
+      "scale": 0.99,
+      "intensity": 0.95,
+      "warp": 0.83,
+      "grain": 0.14,
+      "angle": 225,
+      "detail": 0.8,
+      "mode": "kilim"
+    }
+  },
+  {
+    "id": "persian-rugs-22",
+    "name": "Cobalt Rift",
+    "style": "persian-rugs",
+    "colors": [
+      "#2f1409",
+      "#a21a26",
+      "#ed5ea9",
+      "#f6bcf4"
+    ],
+    "stops": [
+      {
+        "color": "#2f1409",
+        "pos": 0
+      },
+      {
+        "color": "#a21a26",
+        "pos": 33
+      },
+      {
+        "color": "#ed5ea9",
+        "pos": 67
+      },
+      {
+        "color": "#f6bcf4",
+        "pos": 100
+      }
+    ],
+    "source": "Wonder Studio Curated",
+    "tags": [
+      "github",
+      "dark"
+    ],
+    "params": {
+      "seed": 430,
+      "speed": 0.45,
+      "scale": 1.11,
+      "intensity": 1.05,
+      "warp": 0.97,
+      "grain": 0.14,
+      "angle": 252,
+      "detail": 0.95,
+      "mode": "medallion"
+    }
+  },
+  {
+    "id": "persian-rugs-23",
+    "name": "Graphite Spark",
+    "style": "persian-rugs",
+    "colors": [
+      "#332a0a",
+      "#7da71b",
+      "#73ee63",
+      "#c0f6da"
+    ],
+    "stops": [
+      {
+        "color": "#332a0a",
+        "pos": 0
+      },
+      {
+        "color": "#7da71b",
+        "pos": 33
+      },
+      {
+        "color": "#73ee63",
+        "pos": 67
+      },
+      {
+        "color": "#c0f6da",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub chromotome",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 449,
+      "speed": 0.59,
+      "scale": 1.23,
+      "intensity": 1.15,
+      "warp": 1.11,
+      "grain": 0.14,
+      "angle": 279,
+      "detail": 1.1,
+      "mode": "herati"
+    }
+  },
+  {
+    "id": "persian-rugs-24",
+    "name": "Marigold Cascade",
+    "style": "persian-rugs",
+    "colors": [
+      "#2c380b",
+      "#ab751c",
+      "#ee6876",
+      "#f7c5ef"
+    ],
+    "stops": [
+      {
+        "color": "#2c380b",
+        "pos": 0
+      },
+      {
+        "color": "#ab751c",
+        "pos": 33
+      },
+      {
+        "color": "#ee6876",
+        "pos": 67
+      },
+      {
+        "color": "#f7c5ef",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub uiGradients",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 468,
+      "speed": 0.73,
+      "scale": 1.35,
+      "intensity": 1.25,
+      "warp": 1.25,
+      "grain": 0.14,
+      "angle": 306,
+      "detail": 1.25,
+      "mode": "kilim"
+    }
+  },
+  {
+    "id": "persian-rugs-25",
+    "name": "Amethyst Loom",
+    "style": "persian-rugs",
+    "colors": [
+      "#0d2207",
+      "#147b15",
+      "#35e96b",
+      "#c9f8e5"
+    ],
+    "stops": [
+      {
+        "color": "#0d2207",
+        "pos": 0
+      },
+      {
+        "color": "#147b15",
+        "pos": 33
+      },
+      {
+        "color": "#35e96b",
+        "pos": 67
+      },
+      {
+        "color": "#c9f8e5",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub webgradients",
+    "tags": [
+      "github",
+      "dark"
+    ],
+    "params": {
+      "seed": 487,
+      "speed": 0.87,
+      "scale": 0.75,
+      "intensity": 1.35,
+      "warp": 0.55,
+      "grain": 0.14,
+      "angle": 333,
+      "detail": 1.4,
+      "mode": "medallion"
+    }
+  },
+  {
+    "id": "persian-rugs-26",
+    "name": "Teal Halo",
+    "style": "persian-rugs",
+    "colors": [
+      "#07270f",
+      "#257f15",
+      "#a1e93a",
+      "#f8f7ce"
+    ],
+    "stops": [
+      {
+        "color": "#07270f",
+        "pos": 0
+      },
+      {
+        "color": "#257f15",
+        "pos": 33
+      },
+      {
+        "color": "#a1e93a",
+        "pos": 67
+      },
+      {
+        "color": "#f8f7ce",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub nice-color-palettes",
+    "tags": [
+      "signature",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 506,
+      "speed": 1.01,
+      "scale": 0.87,
+      "intensity": 0.95,
+      "warp": 0.69,
+      "grain": 0.14,
+      "angle": 0,
+      "detail": 0.8,
+      "mode": "herati"
+    }
+  },
+  {
+    "id": "persian-rugs-27",
+    "name": "Solar Satin",
+    "style": "persian-rugs",
+    "colors": [
+      "#082b21",
+      "#156a84",
+      "#3e5eea",
+      "#e2d2f9"
+    ],
+    "stops": [
+      {
+        "color": "#082b21",
+        "pos": 0
+      },
+      {
+        "color": "#156a84",
+        "pos": 33
+      },
+      {
+        "color": "#3e5eea",
+        "pos": 67
+      },
+      {
+        "color": "#e2d2f9",
+        "pos": 100
+      }
+    ],
+    "source": "Wonder Studio Curated",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 525,
+      "speed": 1.15,
+      "scale": 0.99,
+      "intensity": 1.05,
+      "warp": 0.83,
+      "grain": 0.14,
+      "angle": 27,
+      "detail": 0.95,
+      "mode": "kilim"
+    }
+  },
+  {
+    "id": "persian-rugs-28",
+    "name": "Velvet Mist",
+    "style": "persian-rugs",
+    "colors": [
+      "#09272f",
+      "#168856",
+      "#60ea43",
+      "#f6f9d7"
+    ],
+    "stops": [
+      {
+        "color": "#09272f",
+        "pos": 0
+      },
+      {
+        "color": "#168856",
+        "pos": 33
+      },
+      {
+        "color": "#60ea43",
+        "pos": 67
+      },
+      {
+        "color": "#f6f9d7",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub chromotome",
+    "tags": [
+      "github",
+      "dark"
+    ],
+    "params": {
+      "seed": 544,
+      "speed": 1.29,
+      "scale": 1.11,
+      "intensity": 1.15,
+      "warp": 0.97,
+      "grain": 0.14,
+      "angle": 54,
+      "detail": 1.1,
+      "mode": "medallion"
+    }
+  },
+  {
+    "id": "persian-rugs-29",
+    "name": "Cobalt Crest",
+    "style": "persian-rugs",
+    "colors": [
+      "#0a1733",
+      "#171e8c",
+      "#6d47eb",
+      "#ebdbfa"
+    ],
+    "stops": [
+      {
+        "color": "#0a1733",
+        "pos": 0
+      },
+      {
+        "color": "#171e8c",
+        "pos": 33
+      },
+      {
+        "color": "#6d47eb",
+        "pos": 67
+      },
+      {
+        "color": "#ebdbfa",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub uiGradients",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 563,
+      "speed": 0.45,
+      "scale": 1.23,
+      "intensity": 1.25,
+      "warp": 1.11,
+      "grain": 0.14,
+      "angle": 81,
+      "detail": 1.25,
+      "mode": "herati"
+    }
+  },
+  {
+    "id": "persian-rugs-30",
+    "name": "Amber Bath",
+    "style": "persian-rugs",
+    "colors": [
+      "#120b38",
+      "#183291",
+      "#4cb5eb",
+      "#e0fbf8"
+    ],
+    "stops": [
+      {
+        "color": "#120b38",
+        "pos": 0
+      },
+      {
+        "color": "#183291",
+        "pos": 33
+      },
+      {
+        "color": "#4cb5eb",
+        "pos": 67
+      },
+      {
+        "color": "#e0fbf8",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub webgradients",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 582,
+      "speed": 0.59,
+      "scale": 1.35,
+      "intensity": 1.35,
+      "warp": 1.25,
+      "grain": 0.14,
+      "angle": 108,
+      "detail": 1.4,
+      "mode": "kilim"
+    }
+  },
+  {
+    "id": "persian-rugs-31",
+    "name": "Obsidian Flare",
+    "style": "persian-rugs",
+    "colors": [
+      "#190722",
+      "#951881",
+      "#ec5177",
+      "#f5ccb7"
+    ],
+    "stops": [
+      {
+        "color": "#190722",
+        "pos": 0
+      },
+      {
+        "color": "#951881",
+        "pos": 33
+      },
+      {
+        "color": "#ec5177",
+        "pos": 67
+      },
+      {
+        "color": "#f5ccb7",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub nice-color-palettes",
+    "tags": [
+      "signature",
+      "dark"
+    ],
+    "params": {
+      "seed": 601,
+      "speed": 0.73,
+      "scale": 0.75,
+      "intensity": 0.95,
+      "warp": 0.55,
+      "grain": 0.14,
+      "angle": 135,
+      "detail": 0.8,
+      "mode": "medallion"
+    }
+  },
+  {
+    "id": "persian-rugs-32",
+    "name": "Nocturnal Honey",
+    "style": "persian-rugs",
+    "colors": [
+      "#270722",
+      "#58199a",
+      "#557aec",
+      "#bcf4f6"
+    ],
+    "stops": [
+      {
+        "color": "#270722",
+        "pos": 0
+      },
+      {
+        "color": "#58199a",
+        "pos": 33
+      },
+      {
+        "color": "#557aec",
+        "pos": 67
+      },
+      {
+        "color": "#bcf4f6",
+        "pos": 100
+      }
+    ],
+    "source": "Wonder Studio Curated",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 620,
+      "speed": 0.87,
+      "scale": 0.87,
+      "intensity": 1.05,
+      "warp": 0.69,
+      "grain": 0.14,
+      "angle": 162,
+      "detail": 0.95,
+      "mode": "herati"
+    }
+  },
+  {
+    "id": "persian-rugs-33",
+    "name": "Crimson Dusk",
+    "style": "persian-rugs",
+    "colors": [
+      "#2b0815",
+      "#9e1a2a",
+      "#ed725a",
+      "#f6d9c0"
+    ],
+    "stops": [
+      {
+        "color": "#2b0815",
+        "pos": 0
+      },
+      {
+        "color": "#9e1a2a",
+        "pos": 33
+      },
+      {
+        "color": "#ed725a",
+        "pos": 67
+      },
+      {
+        "color": "#f6d9c0",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub chromotome",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 639,
+      "speed": 1.01,
+      "scale": 0.99,
+      "intensity": 1.15,
+      "warp": 0.83,
+      "grain": 0.14,
+      "angle": 189,
+      "detail": 1.1,
+      "mode": "kilim"
+    }
+  },
+  {
+    "id": "persian-rugs-34",
+    "name": "Viridian Glow",
+    "style": "persian-rugs",
+    "colors": [
+      "#2f0d09",
+      "#a21a41",
+      "#ed5ec6",
+      "#efc5f7"
+    ],
+    "stops": [
+      {
+        "color": "#2f0d09",
+        "pos": 0
+      },
+      {
+        "color": "#a21a41",
+        "pos": 33
+      },
+      {
+        "color": "#ed5ec6",
+        "pos": 67
+      },
+      {
+        "color": "#efc5f7",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub uiGradients",
+    "tags": [
+      "github",
+      "dark"
+    ],
+    "params": {
+      "seed": 658,
+      "speed": 1.15,
+      "scale": 1.11,
+      "intensity": 1.25,
+      "warp": 0.97,
+      "grain": 0.14,
+      "angle": 216,
+      "detail": 1.25,
+      "mode": "medallion"
+    }
+  },
+  {
+    "id": "persian-rugs-35",
+    "name": "Saffron Pulse",
+    "style": "persian-rugs",
+    "colors": [
+      "#33220a",
+      "#99a71b",
+      "#8fee63",
+      "#c9f8d6"
+    ],
+    "stops": [
+      {
+        "color": "#33220a",
+        "pos": 0
+      },
+      {
+        "color": "#99a71b",
+        "pos": 33
+      },
+      {
+        "color": "#8fee63",
+        "pos": 67
+      },
+      {
+        "color": "#c9f8d6",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub webgradients",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 677,
+      "speed": 1.29,
+      "scale": 1.23,
+      "intensity": 1.35,
+      "warp": 1.11,
+      "grain": 0.14,
+      "angle": 243,
+      "detail": 1.4,
+      "mode": "herati"
+    }
+  },
+  {
+    "id": "persian-rugs-36",
+    "name": "Ultraviolet Bloom",
+    "style": "persian-rugs",
+    "colors": [
+      "#35380b",
+      "#ab591c",
+      "#ee6891",
+      "#f6cef8"
+    ],
+    "stops": [
+      {
+        "color": "#35380b",
+        "pos": 0
+      },
+      {
+        "color": "#ab591c",
+        "pos": 33
+      },
+      {
+        "color": "#ee6891",
+        "pos": 67
+      },
+      {
+        "color": "#f6cef8",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub nice-color-palettes",
+    "tags": [
+      "signature",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 696,
+      "speed": 0.45,
+      "scale": 1.35,
+      "intensity": 0.95,
+      "warp": 1.25,
+      "grain": 0.14,
+      "angle": 270,
+      "detail": 0.8,
+      "mode": "kilim"
+    }
+  },
+  {
+    "id": "persian-rugs-37",
+    "name": "Champagne Prism",
+    "style": "persian-rugs",
+    "colors": [
+      "#132207",
+      "#287b14",
+      "#35e947",
+      "#d2f9e1"
+    ],
+    "stops": [
+      {
+        "color": "#132207",
+        "pos": 0
+      },
+      {
+        "color": "#287b14",
+        "pos": 33
+      },
+      {
+        "color": "#35e947",
+        "pos": 67
+      },
+      {
+        "color": "#d2f9e1",
+        "pos": 100
+      }
+    ],
+    "source": "Wonder Studio Curated",
+    "tags": [
+      "github",
+      "dark"
+    ],
+    "params": {
+      "seed": 715,
+      "speed": 0.59,
+      "scale": 0.75,
+      "intensity": 1.05,
+      "warp": 0.55,
+      "grain": 0.14,
+      "angle": 297,
+      "detail": 0.95,
+      "mode": "medallion"
+    }
+  },
+  {
+    "id": "persian-rugs-38",
+    "name": "Copper Echo",
+    "style": "persian-rugs",
+    "colors": [
+      "#072708",
+      "#3a7f15",
+      "#c5e93a",
+      "#f9f1d7"
+    ],
+    "stops": [
+      {
+        "color": "#072708",
+        "pos": 0
+      },
+      {
+        "color": "#3a7f15",
+        "pos": 33
+      },
+      {
+        "color": "#c5e93a",
+        "pos": 67
+      },
+      {
+        "color": "#f9f1d7",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub chromotome",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 734,
+      "speed": 0.73,
+      "scale": 0.87,
+      "intensity": 1.15,
+      "warp": 0.69,
+      "grain": 0.14,
+      "angle": 324,
+      "detail": 1.1,
+      "mode": "herati"
+    }
+  },
+  {
+    "id": "persian-rugs-39",
+    "name": "Sapphire Tide",
+    "style": "persian-rugs",
+    "colors": [
+      "#082b1a",
+      "#158084",
+      "#3e80ea",
+      "#e1dbfa"
+    ],
+    "stops": [
+      {
+        "color": "#082b1a",
+        "pos": 0
+      },
+      {
+        "color": "#158084",
+        "pos": 33
+      },
+      {
+        "color": "#3e80ea",
+        "pos": 67
+      },
+      {
+        "color": "#e1dbfa",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub uiGradients",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 753,
+      "speed": 0.87,
+      "scale": 0.99,
+      "intensity": 1.25,
+      "warp": 0.83,
+      "grain": 0.14,
+      "angle": 351,
+      "detail": 1.25,
+      "mode": "kilim"
+    }
+  },
+  {
+    "id": "persian-rugs-40",
+    "name": "Glacier Haze",
+    "style": "persian-rugs",
+    "colors": [
+      "#092f2f",
+      "#16883f",
+      "#82ea43",
+      "#fbf8e0"
+    ],
+    "stops": [
+      {
+        "color": "#092f2f",
+        "pos": 0
+      },
+      {
+        "color": "#16883f",
+        "pos": 33
+      },
+      {
+        "color": "#82ea43",
+        "pos": 67
+      },
+      {
+        "color": "#fbf8e0",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub webgradients",
+    "tags": [
+      "github",
+      "dark"
+    ],
+    "params": {
+      "seed": 772,
+      "speed": 1.01,
+      "scale": 1.11,
+      "intensity": 1.35,
+      "warp": 0.97,
+      "grain": 0.14,
+      "angle": 18,
+      "detail": 1.4,
+      "mode": "medallion"
+    }
+  },
+  {
+    "id": "persian-rugs-41",
+    "name": "Monsoon Weave",
+    "style": "persian-rugs",
+    "colors": [
+      "#0a1f33",
+      "#17358c",
+      "#4d47eb",
+      "#cbb7f5"
+    ],
+    "stops": [
+      {
+        "color": "#0a1f33",
+        "pos": 0
+      },
+      {
+        "color": "#17358c",
+        "pos": 33
+      },
+      {
+        "color": "#4d47eb",
+        "pos": 67
+      },
+      {
+        "color": "#cbb7f5",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub nice-color-palettes",
+    "tags": [
+      "signature",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 791,
+      "speed": 1.15,
+      "scale": 1.23,
+      "intensity": 0.95,
+      "warp": 1.11,
+      "grain": 0.14,
+      "angle": 45,
+      "detail": 0.8,
+      "mode": "herati"
+    }
+  },
+  {
+    "id": "persian-rugs-42",
+    "name": "Sienna Vortex",
+    "style": "persian-rugs",
+    "colors": [
+      "#0b0c38",
+      "#184a91",
+      "#4cd5eb",
+      "#bcf6e4"
+    ],
+    "stops": [
+      {
+        "color": "#0b0c38",
+        "pos": 0
+      },
+      {
+        "color": "#184a91",
+        "pos": 33
+      },
+      {
+        "color": "#4cd5eb",
+        "pos": 67
+      },
+      {
+        "color": "#bcf6e4",
+        "pos": 100
+      }
+    ],
+    "source": "Wonder Studio Curated",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 810,
+      "speed": 1.29,
+      "scale": 1.35,
+      "intensity": 1.05,
+      "warp": 1.25,
+      "grain": 0.14,
+      "angle": 72,
+      "detail": 0.95,
+      "mode": "kilim"
+    }
+  },
+  {
+    "id": "persian-rugs-43",
+    "name": "Opal Grain",
+    "style": "persian-rugs",
+    "colors": [
+      "#130722",
+      "#911895",
+      "#ec5196",
+      "#f6c8c0"
+    ],
+    "stops": [
+      {
+        "color": "#130722",
+        "pos": 0
+      },
+      {
+        "color": "#911895",
+        "pos": 33
+      },
+      {
+        "color": "#ec5196",
+        "pos": 67
+      },
+      {
+        "color": "#f6c8c0",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub chromotome",
+    "tags": [
+      "github",
+      "dark"
+    ],
+    "params": {
+      "seed": 829,
+      "speed": 0.45,
+      "scale": 0.75,
+      "intensity": 1.15,
+      "warp": 0.55,
+      "grain": 0.14,
+      "angle": 99,
+      "detail": 1.1,
+      "mode": "medallion"
+    }
+  },
+  {
+    "id": "persian-rugs-44",
+    "name": "Jade Current",
+    "style": "persian-rugs",
+    "colors": [
+      "#240727",
+      "#3e199a",
+      "#5598ec",
+      "#c5f7ee"
+    ],
+    "stops": [
+      {
+        "color": "#240727",
+        "pos": 0
+      },
+      {
+        "color": "#3e199a",
+        "pos": 33
+      },
+      {
+        "color": "#5598ec",
+        "pos": 67
+      },
+      {
+        "color": "#c5f7ee",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub uiGradients",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 848,
+      "speed": 0.59,
+      "scale": 0.87,
+      "intensity": 1.25,
+      "warp": 0.69,
+      "grain": 0.14,
+      "angle": 126,
+      "detail": 1.25,
+      "mode": "herati"
+    }
+  },
+  {
+    "id": "persian-rugs-45",
+    "name": "Plum Ember",
+    "style": "persian-rugs",
+    "colors": [
+      "#2b081c",
+      "#9e1a45",
+      "#ed5a5f",
+      "#f8d5c9"
+    ],
+    "stops": [
+      {
+        "color": "#2b081c",
+        "pos": 0
+      },
+      {
+        "color": "#9e1a45",
+        "pos": 33
+      },
+      {
+        "color": "#ed5a5f",
+        "pos": 67
+      },
+      {
+        "color": "#f8d5c9",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub webgradients",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 867,
+      "speed": 0.73,
+      "scale": 0.99,
+      "intensity": 1.35,
+      "warp": 0.83,
+      "grain": 0.14,
+      "angle": 153,
+      "detail": 1.4,
+      "mode": "kilim"
+    }
+  },
+  {
+    "id": "persian-rugs-46",
+    "name": "Tangerine Folio",
+    "style": "persian-rugs",
+    "colors": [
+      "#2f090d",
+      "#a21a5c",
+      "#ed5ee2",
+      "#e9cef8"
+    ],
+    "stops": [
+      {
+        "color": "#2f090d",
+        "pos": 0
+      },
+      {
+        "color": "#a21a5c",
+        "pos": 33
+      },
+      {
+        "color": "#ed5ee2",
+        "pos": 67
+      },
+      {
+        "color": "#e9cef8",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub nice-color-palettes",
+    "tags": [
+      "signature",
+      "dark"
+    ],
+    "params": {
+      "seed": 886,
+      "speed": 0.87,
+      "scale": 1.11,
+      "intensity": 0.95,
+      "warp": 0.97,
+      "grain": 0.14,
+      "angle": 180,
+      "detail": 0.8,
+      "mode": "medallion"
+    }
+  },
+  {
+    "id": "persian-rugs-47",
+    "name": "Indigo Shard",
+    "style": "persian-rugs",
+    "colors": [
+      "#331a0a",
+      "#a7981b",
+      "#abee63",
+      "#d2f9d5"
+    ],
+    "stops": [
+      {
+        "color": "#331a0a",
+        "pos": 0
+      },
+      {
+        "color": "#a7981b",
+        "pos": 33
+      },
+      {
+        "color": "#abee63",
+        "pos": 67
+      },
+      {
+        "color": "#d2f9d5",
+        "pos": 100
+      }
+    ],
+    "source": "Wonder Studio Curated",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 905,
+      "speed": 1.01,
+      "scale": 1.23,
+      "intensity": 1.05,
+      "warp": 1.11,
+      "grain": 0.14,
+      "angle": 207,
+      "detail": 0.95,
+      "mode": "herati"
+    }
+  },
+  {
+    "id": "persian-rugs-48",
+    "name": "Aurora Scan",
+    "style": "persian-rugs",
+    "colors": [
+      "#38320b",
+      "#ab3c1c",
+      "#ee68ac",
+      "#f1d7f9"
+    ],
+    "stops": [
+      {
+        "color": "#38320b",
+        "pos": 0
+      },
+      {
+        "color": "#ab3c1c",
+        "pos": 33
+      },
+      {
+        "color": "#ee68ac",
+        "pos": 67
+      },
+      {
+        "color": "#f1d7f9",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub chromotome",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 924,
+      "speed": 1.15,
+      "scale": 1.35,
+      "intensity": 1.15,
+      "warp": 1.25,
+      "grain": 0.14,
+      "angle": 234,
+      "detail": 1.1,
+      "mode": "kilim"
+    }
+  },
+  {
+    "id": "persian-rugs-49",
+    "name": "Cinder Ripple",
+    "style": "persian-rugs",
+    "colors": [
+      "#192207",
+      "#3c7b14",
+      "#47e935",
+      "#dbfae1"
+    ],
+    "stops": [
+      {
+        "color": "#192207",
+        "pos": 0
+      },
+      {
+        "color": "#3c7b14",
+        "pos": 33
+      },
+      {
+        "color": "#47e935",
+        "pos": 67
+      },
+      {
+        "color": "#dbfae1",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub uiGradients",
+    "tags": [
+      "github",
+      "dark"
+    ],
+    "params": {
+      "seed": 943,
+      "speed": 1.29,
+      "scale": 0.75,
+      "intensity": 1.25,
+      "warp": 0.55,
+      "grain": 0.14,
+      "angle": 261,
+      "detail": 1.25,
+      "mode": "medallion"
+    }
+  },
+  {
+    "id": "persian-rugs-50",
+    "name": "Pearl Silk",
+    "style": "persian-rugs",
+    "colors": [
+      "#0d2707",
+      "#4f7f15",
+      "#e8e93a",
+      "#fbefe0"
+    ],
+    "stops": [
+      {
+        "color": "#0d2707",
+        "pos": 0
+      },
+      {
+        "color": "#4f7f15",
+        "pos": 33
+      },
+      {
+        "color": "#e8e93a",
+        "pos": 67
+      },
+      {
+        "color": "#fbefe0",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub webgradients",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 962,
+      "speed": 0.45,
+      "scale": 0.87,
+      "intensity": 1.35,
+      "warp": 0.69,
+      "grain": 0.14,
+      "angle": 288,
+      "detail": 1.4,
+      "mode": "herati"
+    }
   }
 ]

@@ -522,12 +522,264 @@ window.WonderExport = (() => {
     }
   }
 
+  function copyPNG(state, width, height, time = 4.2) {
+    return new Promise((resolve, reject) => {
+      if (!navigator.clipboard || !window.ClipboardItem) {
+        return reject(new Error('Clipboard image copy is not supported in this browser context.'));
+      }
+      const cv = document.createElement('canvas');
+      cv.width = width;
+      cv.height = height;
+      WonderEngine.renderFrameToCanvas(cv, state, time);
+      cv.toBlob(async blob => {
+        if (!blob) return reject(new Error('Failed to encode PNG for clipboard'));
+        try {
+          await navigator.clipboard.write([new ClipboardItem({ 'image/png': blob })]);
+          resolve();
+        } catch (err) {
+          reject(err);
+        }
+      }, 'image/png');
+    });
+  }
+
+  async function copySVG(state, width, height, time = 4.2) {
+    const svgText = WonderEngine.generateSVG(state, width, height, time);
+    await navigator.clipboard.writeText(svgText);
+    return svgText.length;
+  }
+
+  // Pure-JS STORE ZIP Archive Builder (zero external dependencies)
+  const CRC_TABLE = (() => {
+    const t = new Uint32Array(256);
+    for (let i = 0; i < 256; i++) {
+      let c = i;
+      for (let k = 0; k < 8; k++) c = (c & 1) ? (0xedb88320 ^ (c >>> 1)) : (c >>> 1);
+      t[i] = c >>> 0;
+    }
+    return t;
+  })();
+  function crc32(bytes) {
+    let c = 0xffffffff;
+    for (let i = 0; i < bytes.length; i++) c = CRC_TABLE[(c ^ bytes[i]) & 0xff] ^ (c >>> 8);
+    return (c ^ 0xffffffff) >>> 0;
+  }
+  function buildZipBlob(files) {
+    const enc = new TextEncoder();
+    const locals = [];
+    const centrals = [];
+    let offset = 0;
+    for (const f of files) {
+      const nameBytes = enc.encode(f.name);
+      const data = f.data instanceof Uint8Array ? f.data : new Uint8Array(f.data);
+      const crc = crc32(data);
+
+      const lh = new Uint8Array(30 + nameBytes.length);
+      const ldv = new DataView(lh.buffer);
+      ldv.setUint32(0, 0x04034b50, true);
+      ldv.setUint16(4, 20, true);
+      ldv.setUint16(8, 0, true);
+      ldv.setUint32(14, crc, true);
+      ldv.setUint32(18, data.length, true);
+      ldv.setUint32(22, data.length, true);
+      ldv.setUint16(26, nameBytes.length, true);
+      lh.set(nameBytes, 30);
+      locals.push(lh, data);
+
+      const ch = new Uint8Array(46 + nameBytes.length);
+      const cdv = new DataView(ch.buffer);
+      cdv.setUint32(0, 0x02014b50, true);
+      cdv.setUint16(4, 20, true);
+      cdv.setUint16(6, 20, true);
+      cdv.setUint32(16, crc, true);
+      cdv.setUint32(20, data.length, true);
+      cdv.setUint32(24, data.length, true);
+      cdv.setUint16(28, nameBytes.length, true);
+      cdv.setUint32(42, offset, true);
+      ch.set(nameBytes, 46);
+      centrals.push(ch);
+
+      offset += lh.length + data.length;
+    }
+    let cdSize = 0;
+    for (const c of centrals) cdSize += c.length;
+    const eocd = new Uint8Array(22);
+    const edv = new DataView(eocd.buffer);
+    edv.setUint32(0, 0x06054b50, true);
+    edv.setUint16(8, files.length, true);
+    edv.setUint16(10, files.length, true);
+    edv.setUint32(12, cdSize, true);
+    edv.setUint32(16, offset, true);
+    return new Blob([...locals, ...centrals, eocd], { type: 'application/zip' });
+  }
+
+  function renderPNGBytes(state, w, h, time) {
+    return new Promise((resolve, reject) => {
+      const cv = document.createElement('canvas');
+      cv.width = w; cv.height = h;
+      WonderEngine.renderFrameToCanvas(cv, state, time);
+      cv.toBlob(async b => {
+        if (!b) return reject(new Error(`Failed rendering ${w}x${h}`));
+        resolve(new Uint8Array(await b.arrayBuffer()));
+      }, 'image/png', 0.94);
+    });
+  }
+
+  async function exportZIPPack(state, time = 4.2, onProgress) {
+    const enc = new TextEncoder();
+    const specs = [
+      ['desktop-4k-3840x2160.png', 3840, 2160],
+      ['iphone-1170x2532.png', 1170, 2532],
+      ['square-1080x1080.png', 1080, 1080],
+      ['og-banner-1200x630.png', 1200, 630]
+    ];
+    const files = [];
+    for (let i = 0; i < specs.length; i++) {
+      const [name, w, h] = specs[i];
+      if (onProgress) onProgress(Math.round(((i + 0.5) / 5) * 90));
+      files.push({ name, data: await renderPNGBytes(state, w, h, time) });
+    }
+    const stops = WonderEngine.getStops(state);
+    files.push({ name: 'vector.svg', data: enc.encode(WonderEngine.generateSVG(state, 1920, 1080, time)) });
+    files.push({
+      name: 'preset.json',
+      data: enc.encode(JSON.stringify({
+        name: state.name || state.style,
+        style: state.style,
+        colors: stops.map(s => s.color),
+        stops,
+        params: state.params,
+        generator: 'Wonder Backgrounds'
+      }, null, 2))
+    });
+    if (onProgress) onProgress(100);
+    const zipBlob = buildZipBlob(files);
+    downloadBlob(zipBlob, `${safeName(state.style)}-${safeName(state.name)}-pack.zip`);
+  }
+
+  function exportPaletteCard(state, time = 4.2) {
+    return new Promise((resolve, reject) => {
+      const W = 1200, H = 900;
+      const cv = document.createElement('canvas');
+      cv.width = W; cv.height = H;
+      const ctx = cv.getContext('2d');
+      ctx.fillStyle = '#e8edf5';
+      ctx.fillRect(0, 0, W, H);
+
+      const art = document.createElement('canvas');
+      art.width = 1080; art.height = 560;
+      WonderEngine.renderFrameToCanvas(art, state, time);
+
+      // Rounded shadow card + artwork
+      ctx.save();
+      ctx.shadowColor = 'rgba(130, 145, 175, 0.45)';
+      ctx.shadowBlur = 32;
+      ctx.shadowOffsetY = 14;
+      ctx.fillStyle = '#eef2f9';
+      ctx.beginPath();
+      ctx.roundRect(60, 56, 1080, 560, 32);
+      ctx.fill();
+      ctx.restore();
+
+      ctx.save();
+      ctx.beginPath();
+      ctx.roundRect(60, 56, 1080, 560, 32);
+      ctx.clip();
+      ctx.drawImage(art, 60, 56, 1080, 560);
+      ctx.restore();
+
+      // Title & metadata
+      ctx.fillStyle = '#1d2233';
+      ctx.font = '700 40px Inter, system-ui, sans-serif';
+      ctx.fillText(state.name || state.style, 64, 686);
+      ctx.fillStyle = '#5c6685';
+      ctx.font = '600 22px Inter, system-ui, sans-serif';
+      ctx.fillText(`Wonder Backgrounds · ${state.style}`, 64, 722);
+
+      // Swatches row
+      const stops = WonderEngine.getStops(state);
+      const swGap = Math.min(180, Math.floor(1080 / stops.length));
+      stops.forEach((s, i) => {
+        const sx = 64 + i * swGap;
+        ctx.save();
+        ctx.shadowColor = 'rgba(130, 145, 175, 0.45)';
+        ctx.shadowBlur = 14;
+        ctx.shadowOffsetY = 6;
+        ctx.fillStyle = s.color;
+        ctx.beginPath();
+        ctx.arc(sx + 32, 796, 30, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.lineWidth = 4;
+        ctx.strokeStyle = '#ffffff';
+        ctx.stroke();
+        ctx.restore();
+
+        ctx.fillStyle = '#1d2233';
+        ctx.font = '700 18px ui-monospace, Menlo, monospace';
+        ctx.fillText(s.color.toUpperCase(), sx + 74, 802);
+      });
+
+      cv.toBlob(blob => {
+        if (!blob) return reject(new Error('Palette card export failed'));
+        downloadBlob(blob, `${safeName(state.style)}-${safeName(state.name)}-palette-card.png`);
+        resolve();
+      }, 'image/png', 0.96);
+    });
+  }
+
+  function exportPosterPNG(state, width, height, time = 4.2, poster = {}) {
+    return new Promise((resolve, reject) => {
+      const cv = document.createElement('canvas');
+      cv.width = width; cv.height = height;
+      WonderEngine.renderFrameToCanvas(cv, state, time);
+      const ctx = cv.getContext('2d');
+      const title = (poster.title || state.name || 'Wonder Backgrounds').trim();
+      const sub = (poster.subtitle || '').trim();
+      const align = poster.align || 'center';
+      const weight = poster.weight || '800';
+      const color = poster.color || '#ffffff';
+
+      const padX = Math.round(width * 0.08);
+      const x = align === 'left' ? padX : (align === 'right' ? width - padX : width / 2);
+      const titleSize = Math.round(Math.min(width, height) * 0.082);
+      const subSize = Math.round(titleSize * 0.36);
+
+      ctx.save();
+      ctx.textAlign = align;
+      ctx.textBaseline = 'middle';
+      ctx.fillStyle = color;
+      ctx.shadowColor = color.toLowerCase() === '#ffffff' ? 'rgba(0,0,0,0.45)' : 'rgba(255,255,255,0.45)';
+      ctx.shadowBlur = Math.round(titleSize * 0.25);
+      ctx.font = `${weight} ${titleSize}px Inter, system-ui, sans-serif`;
+      const yBase = sub ? height * 0.45 : height * 0.5;
+      ctx.fillText(title, x, yBase, width - padX * 2);
+
+      if (sub) {
+        ctx.font = `500 ${subSize}px Inter, system-ui, sans-serif`;
+        ctx.globalAlpha = 0.88;
+        ctx.fillText(sub, x, yBase + titleSize * 0.95, width - padX * 2);
+      }
+      ctx.restore();
+
+      cv.toBlob(blob => {
+        if (!blob) return reject(new Error('Poster PNG export failed'));
+        downloadBlob(blob, `${safeName(state.style)}-${safeName(state.name)}-poster-${width}x${height}.png`);
+        resolve();
+      }, 'image/png', 0.96);
+    });
+  }
+
   return {
     exportJSON,
     exportBatchJSON,
     exportPNG,
     exportSVG,
     exportGIF,
-    exportMP4
+    exportMP4,
+    copyPNG,
+    copySVG,
+    exportZIPPack,
+    exportPaletteCard,
+    exportPosterPNG
   };
 })();

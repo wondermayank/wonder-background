@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Wonder Backgrounds — 69 Interactive Background Studios &amp; 3,195+ Presets</title>
+<title>Wonder Backgrounds — 69 Interactive Background Studios &amp; 3,720+ Presets</title>
 <meta name="description" content="Free browser-based Neumorphism background studio with 69 dedicated style pages (15 bespoke generators + 54 collections), 3,195+ curated presets, and instant 4K PNG, Vector SVG, GIF, MP4 &amp; JSON exports.">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="https://background.wondermayank.in/">
@@ -16,7 +16,7 @@
 <link rel="manifest" href="site.webmanifest">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Wonder Backgrounds">
-<meta property="og:title" content="Wonder Backgrounds — 69 Interactive Background Studios &amp; 3,195+ Presets">
+<meta property="og:title" content="Wonder Backgrounds — 69 Interactive Background Studios &amp; 3,720+ Presets">
 <meta property="og:description" content="Create Thermal gradients, 3D particles, Fluted glass, Persian rugs, Marbled paper, Mesh gradients &amp; 60+ more styles. Export as 4K PNG, Vector SVG, GIF, MP4, or JSON.">
 <meta property="og:url" content="https://background.wondermayank.in/">
 <meta property="og:image" content="https://background.wondermayank.in/og-image.png">
@@ -1286,6 +1286,74 @@ html, body { overflow-x: hidden; max-width: 100%; }
 
 
 
+/* Instant Designer Row, Poster Maker, Audio-Reactive & Favorites Drawer */
+.designer-row {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 8px;
+}
+@media (max-width: 520px) {
+  .designer-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+.poster-bar {
+  margin-top: 12px;
+  padding: 14px;
+  border-radius: var(--r-md);
+  background: var(--surface);
+  box-shadow: var(--sh-in);
+  border: 1px solid var(--neu-border);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.poster-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+.vis-poster {
+  width: 100%;
+  height: 100%;
+  padding: 8%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+  pointer-events: none;
+}
+.vis-poster h2 {
+  font-size: clamp(20px, 4vw, 38px);
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+  text-shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
+}
+.vis-poster p {
+  font-size: clamp(12px, 1.8vw, 16px);
+  opacity: 0.88;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+.brand-kit-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin-top: 10px;
+}
+.audio-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin-top: 12px;
+}
+.neu-btn.rec-on {
+  background: linear-gradient(135deg, #f43f5e, #fb923c);
+  color: #ffffff;
+  border-color: transparent;
+}
+
 </style>
 </head>
 <body>
@@ -1310,7 +1378,7 @@ html, body { overflow-x: hidden; max-width: 100%; }
 <main class="wrap ambient-hero">
   <section class="hub-hero">
     <div>
-      <span class="neu-badge">69 Studios · 3,195+ Presets · Free &amp; No Sign-Up</span>
+      <span class="neu-badge">69 Studios · 3,720+ Presets · Free &amp; No Sign-Up</span>
       <h1>69 <em>background</em> studios, each with its own maker</h1>
       <p>15 bespoke root generators (<code>/{style}.html</code>) + 54 style collections (<code>/styles/{style}.html</code>), custom neumorphic colour pickers, 2–8 multi-stop ramps, device mockups, and instant 4K PNG, SVG, GIF, MP4 &amp; JSON exports.</p>
       <div class="nav-row" style="margin-top:22px">
@@ -1373,7 +1441,7 @@ html, body { overflow-x: hidden; max-width: 100%; }
 
 <footer class="neu-footer">
   <div class="wrap">
-    <span>Wonder Backgrounds · 69 Studios · 3,195+ Presets · <a href="https://background.wondermayank.in/">background.wondermayank.in</a></span>
+    <span>Wonder Backgrounds · 69 Studios · 3,720+ Presets · <a href="https://background.wondermayank.in/">background.wondermayank.in</a></span>
     <span style="display:flex;gap:14px;flex-wrap:wrap">
       <a href="gallery.html">Gallery</a>
       <a href="editor.html">Editor</a>
@@ -1389,7 +1457,7 @@ window.WONDER_CATALOG=[{"id":0,"slug":"edge-glow","name":"Edge Glow","category":
 
 </script>
 <script data-src="preset/special-15.js">
-window.WONDER_SPECIAL_15=[{"slug":"thermal-gradient","name":"Thermal Gradient","category":"Infrared & Optics","engine":"webgl","description":"FLIR-inspired infrared thermal camera plumes with glowing isotherm contour bands and heat-map color ramps.","paramLabel":"Contours","modes":[["ironbow","FLIR Ironbow"],["rainbow","Infrared Rainbow"],["arctic","Arctic Thermal"],["lava","Magma Heat"]],"defaults":{"scale":1.1,"intensity":1.25,"warp":1.1,"grain":0.08,"speed":0.9,"angle":25,"detail":1.2,"mode":"ironbow"},"presetCount":15,"previewColors":["#080226","#680c8c","#e8364f","#ffae19"]},{"slug":"3d-particles","name":"3D Particles","category":"3D & Depth","engine":"particles3d","description":"Real-time 3D perspective particle field with orbital camera depth, glowing bokeh orbs, and optional constellation links.","paramLabel":"Particle Density","modes":[["bokeh","Glowing Bokeh Orbs"],["constellation","Constellation Network"],["galaxy","Spiral Galaxy Dust"],["confetti","Crisp 3D Shards"]],"defaults":{"scale":1,"intensity":1.2,"warp":0.8,"grain":0,"speed":0.85,"angle":30,"detail":1.2,"mode":"bokeh"},"presetCount":15,"previewColors":["#050414","#2a146b","#8b5cf6","#38bdf8"]},{"slug":"fluted-glass","name":"Fluted Glass","category":"Infrared & Optics","engine":"webgl","description":"Architectural reeded glass lens refraction streaking luminous background shapes with crisp specular rib edges.","paramLabel":"Glass Ribs","modes":[["vertical","Vertical Reeded"],["diagonal","Diagonal Fluted"],["cross","Cross-Grid Reeded"]],"defaults":{"scale":1,"intensity":1.2,"warp":0.95,"grain":0.06,"speed":0.7,"angle":8,"detail":1.15,"mode":"vertical"},"presetCount":15,"previewColors":["#0b0614","#5c164e","#e0476a","#ffd29c"]},{"slug":"persian-rugs","name":"Persian Rugs","category":"Craft & Textile","engine":"persian","description":"Procedural 8-fold radial Oriental carpet medallions, geometric guard borders, and fine woven warp-and-weft texture.","paramLabel":"Medallion Complexity","modes":[["medallion","Royal Medallion"],["herati","Herati Diamond Lattice"],["kilim","Geometric Kilim"]],"defaults":{"scale":1,"intensity":1.1,"warp":0.7,"grain":0.14,"speed":0.35,"angle":0,"detail":1.2,"mode":"medallion"},"presetCount":15,"previewColors":["#24070a","#7f1d1d","#d97706","#f5e6c8"]},{"slug":"ascii-pixels","name":"ASCII & Pixels","category":"Retro & Digital","engine":"asciipixels","description":"Hybrid generative studio fusing quantized retro pixel mosaic blocks with glowing procedural ASCII typography.","paramLabel":"Grid Density","modes":[["hybrid","Hybrid ASCII + Pixels"],["blocks","Shade Blocks ░▒▓█"],["matrix","Cyber Terminal 01"],["dots","Pixel Dots ·•○●"]],"defaults":{"scale":1.05,"intensity":1.15,"warp":0.9,"grain":0,"speed":0.95,"angle":15,"detail":1,"mode":"hybrid"},"presetCount":15,"previewColors":["#030d07","#0b4a24","#22c55e","#dcfce7"]},{"slug":"marbled-paper","name":"Marbled Paper","category":"Craft & Textile","engine":"webgl","description":"Traditional Ebru and Japanese Suminagashi marbling baths with concentric ink swirls and raked feather veins.","paramLabel":"Comb Veins","modes":[["ebru","Turkish Ebru Comb"],["suminagashi","Suminagashi Rings"],["stone","Vein Marble"]],"defaults":{"scale":1.15,"intensity":1.1,"warp":1.35,"grain":0.12,"speed":0.65,"angle":35,"detail":1.3,"mode":"ebru"},"presetCount":15,"previewColors":["#16121e","#1d4ed8","#d97706","#f5ead6"]},{"slug":"crt-scanlines","name":"CRT Scanlines","category":"Retro & Digital","engine":"webgl","description":"Curved analog CRT phosphor mask with RGB aperture-grille subpixels, rolling sync bar, and warm tube bloom.","paramLabel":"Scanline Pitch","modes":[["aperture","RGB Aperture Grille"],["phosphor","Green/Amber Phosphor"],["vhs","VHS Tracking Glitch"]],"defaults":{"scale":1,"intensity":1.25,"warp":0.85,"grain":0.14,"speed":1,"angle":0,"detail":1.2,"mode":"aperture"},"presetCount":15,"previewColors":["#050212","#4c1d95","#ec4899","#38bdf8"]},{"slug":"crushed-velvet","name":"Crushed Velvet","category":"Craft & Textile","engine":"webgl","description":"Rich anisotropic 3D crushed-velvet fabric normals with directional nap sheen and deep jewel-toned folds.","paramLabel":"Nap Crinkle","modes":[["crushed","Crushed Plush"],["drape","Draped Silk Velvet"],["suede","Soft Micro-Suede"]],"defaults":{"scale":1.15,"intensity":1.2,"warp":1.25,"grain":0.14,"speed":0.55,"angle":40,"detail":1.3,"mode":"crushed"},"presetCount":15,"previewColors":["#121013","#2b0b39","#6c1d45","#c56b66"]},{"slug":"pressed-flowers","name":"Pressed Flowers","category":"Botanical & Natural","engine":"flowers","description":"Procedural botanical herbarium arrangement of translucent pressed blossoms, stems, and leaves on textured parchment.","paramLabel":"Blossom Count","modes":[["herbarium","Herbarium Parchment"],["darkpress","Midnight Botanical"],["meadow","Wildflower Scatter"]],"defaults":{"scale":1,"intensity":1.05,"warp":0.7,"grain":0.12,"speed":0.3,"angle":12,"detail":1.15,"mode":"herbarium"},"presetCount":15,"previewColors":["#f6f0e4","#4a6b48","#d96b86","#f3b856"]},{"slug":"damaged-film","name":"Damaged Film","category":"Retro & Digital","engine":"webgl","description":"35mm analog celluloid film distress featuring warm light leaks, vertical scratches, dust specks, and silver-halide grain.","paramLabel":"Scratch & Wear","modes":[["kodak","35mm Light Leak"],["sepia","Silent Era Sepia"],["bleach","Bleach Bypass"]],"defaults":{"scale":1,"intensity":1.2,"warp":0.9,"grain":0.34,"speed":1.1,"angle":90,"detail":1.25,"mode":"kodak"},"presetCount":15,"previewColors":["#120806","#6b1a0c","#ea580c","#fde68a"]},{"slug":"water-ripples","name":"Water Ripples","category":"Botanical & Natural","engine":"webgl","description":"Multi-source interfering water wave physics generating luminous refracted caustics and specular pool ripples.","paramLabel":"Wave Frequency","modes":[["caustics","Pool Caustics"],["rain","Raindrop Interference"],["deep","Deep Abyss Ripple"]],"defaults":{"scale":1.05,"intensity":1.25,"warp":1,"grain":0.04,"speed":0.9,"angle":0,"detail":1.2,"mode":"caustics"},"presetCount":15,"previewColors":["#021826","#0369a1","#38bdf8","#e0f2fe"]},{"slug":"wasp-nest","name":"Wasp Nest","category":"Botanical & Natural","engine":"waspnest","description":"Organic Voronoi-perturbed hexagonal paper-wasp & honeycomb architecture with fibrous cell rims and warm amber depth.","paramLabel":"Cell Size","modes":[["papernest","Fibrous Paper Nest"],["honeycomb","Golden Honeycomb"],["obsidianhex","Obsidian Cyber Hex"]],"defaults":{"scale":1,"intensity":1.15,"warp":0.65,"grain":0.14,"speed":0.45,"angle":15,"detail":1,"mode":"papernest"},"presetCount":15,"previewColors":["#2b2218","#6b563c","#c4a47c","#f3e6d4"]},{"slug":"iridescent-shades","name":"Iridescent Shades","category":"Infrared & Optics","engine":"webgl","description":"Architectural venetian shade slats catching soap-bubble thin-film rainbow interference and soft diffused sunlight.","paramLabel":"Shade Slats","modes":[["slats","Venetian Rainbow Slats"],["film","Soap Film Curtains"],["prism","Prism Louvers"]],"defaults":{"scale":1,"intensity":1.25,"warp":0.85,"grain":0.06,"speed":0.75,"angle":18,"detail":1.25,"mode":"slats"},"presetCount":15,"previewColors":["#140d26","#4f46e5","#f472b6","#fef9c3"]},{"slug":"foggy-window","name":"Foggy Window","category":"Botanical & Natural","engine":"webgl","description":"Steamy condensation window pane blurring warm city bokeh lights behind frosted mist and trickling water droplets.","paramLabel":"Droplet Density","modes":[["rainpane","Rainy Condensation"],["frost","Winter Frost Mist"],["citybokeh","Warm City Bokeh"]],"defaults":{"scale":1,"intensity":1.2,"warp":0.9,"grain":0.16,"speed":0.65,"angle":0,"detail":1.25,"mode":"rainpane"},"presetCount":15,"previewColors":["#263238","#455a64","#78909c","#cfd8dc"]},{"slug":"liquid-metal","name":"Liquid Metal","category":"3D & Depth","engine":"webgl","description":"Molten mercury metaballs and 3D fluid chrome ripples reflecting crisp high-contrast studio light sweeps.","paramLabel":"Chrome Ripple","modes":[["mercury","Molten Mercury"],["chrome","Studio Chrome"],["gold","Liquid 24K Gold"]],"defaults":{"scale":1.05,"intensity":1.35,"warp":1.1,"grain":0.04,"speed":0.85,"angle":120,"detail":1.2,"mode":"mercury"},"presetCount":15,"previewColors":["#07090e","#283244","#8d9db6","#f8fafc"]}];
+window.WONDER_SPECIAL_15=[{"slug":"thermal-gradient","name":"Thermal Gradient","category":"Infrared & Optics","engine":"webgl","description":"FLIR-inspired infrared thermal camera plumes with glowing isotherm contour bands and heat-map color ramps.","paramLabel":"Contours","modes":[["ironbow","FLIR Ironbow"],["rainbow","Infrared Rainbow"],["arctic","Arctic Thermal"],["lava","Magma Heat"]],"defaults":{"scale":1.1,"intensity":1.25,"warp":1.1,"grain":0.08,"speed":0.9,"angle":25,"detail":1.2,"mode":"ironbow"},"presetCount":50,"previewColors":["#080226","#680c8c","#e8364f","#ffae19"]},{"slug":"3d-particles","name":"3D Particles","category":"3D & Depth","engine":"particles3d","description":"Real-time 3D perspective particle field with orbital camera depth, glowing bokeh orbs, and optional constellation links.","paramLabel":"Particle Density","modes":[["bokeh","Glowing Bokeh Orbs"],["constellation","Constellation Network"],["galaxy","Spiral Galaxy Dust"],["confetti","Crisp 3D Shards"]],"defaults":{"scale":1,"intensity":1.2,"warp":0.8,"grain":0,"speed":0.85,"angle":30,"detail":1.2,"mode":"bokeh"},"presetCount":50,"previewColors":["#050414","#2a146b","#8b5cf6","#38bdf8"]},{"slug":"fluted-glass","name":"Fluted Glass","category":"Infrared & Optics","engine":"webgl","description":"Architectural reeded glass lens refraction streaking luminous background shapes with crisp specular rib edges.","paramLabel":"Glass Ribs","modes":[["vertical","Vertical Reeded"],["diagonal","Diagonal Fluted"],["cross","Cross-Grid Reeded"]],"defaults":{"scale":1,"intensity":1.2,"warp":0.95,"grain":0.06,"speed":0.7,"angle":8,"detail":1.15,"mode":"vertical"},"presetCount":50,"previewColors":["#0b0614","#5c164e","#e0476a","#ffd29c"]},{"slug":"persian-rugs","name":"Persian Rugs","category":"Craft & Textile","engine":"persian","description":"Procedural 8-fold radial Oriental carpet medallions, geometric guard borders, and fine woven warp-and-weft texture.","paramLabel":"Medallion Complexity","modes":[["medallion","Royal Medallion"],["herati","Herati Diamond Lattice"],["kilim","Geometric Kilim"]],"defaults":{"scale":1,"intensity":1.1,"warp":0.7,"grain":0.14,"speed":0.35,"angle":0,"detail":1.2,"mode":"medallion"},"presetCount":50,"previewColors":["#24070a","#7f1d1d","#d97706","#f5e6c8"]},{"slug":"ascii-pixels","name":"ASCII & Pixels","category":"Retro & Digital","engine":"asciipixels","description":"Hybrid generative studio fusing quantized retro pixel mosaic blocks with glowing procedural ASCII typography.","paramLabel":"Grid Density","modes":[["hybrid","Hybrid ASCII + Pixels"],["blocks","Shade Blocks ░▒▓█"],["matrix","Cyber Terminal 01"],["dots","Pixel Dots ·•○●"]],"defaults":{"scale":1.05,"intensity":1.15,"warp":0.9,"grain":0,"speed":0.95,"angle":15,"detail":1,"mode":"hybrid"},"presetCount":50,"previewColors":["#030d07","#0b4a24","#22c55e","#dcfce7"]},{"slug":"marbled-paper","name":"Marbled Paper","category":"Craft & Textile","engine":"webgl","description":"Traditional Ebru and Japanese Suminagashi marbling baths with concentric ink swirls and raked feather veins.","paramLabel":"Comb Veins","modes":[["ebru","Turkish Ebru Comb"],["suminagashi","Suminagashi Rings"],["stone","Vein Marble"]],"defaults":{"scale":1.15,"intensity":1.1,"warp":1.35,"grain":0.12,"speed":0.65,"angle":35,"detail":1.3,"mode":"ebru"},"presetCount":50,"previewColors":["#16121e","#1d4ed8","#d97706","#f5ead6"]},{"slug":"crt-scanlines","name":"CRT Scanlines","category":"Retro & Digital","engine":"webgl","description":"Curved analog CRT phosphor mask with RGB aperture-grille subpixels, rolling sync bar, and warm tube bloom.","paramLabel":"Scanline Pitch","modes":[["aperture","RGB Aperture Grille"],["phosphor","Green/Amber Phosphor"],["vhs","VHS Tracking Glitch"]],"defaults":{"scale":1,"intensity":1.25,"warp":0.85,"grain":0.14,"speed":1,"angle":0,"detail":1.2,"mode":"aperture"},"presetCount":50,"previewColors":["#050212","#4c1d95","#ec4899","#38bdf8"]},{"slug":"crushed-velvet","name":"Crushed Velvet","category":"Craft & Textile","engine":"webgl","description":"Rich anisotropic 3D crushed-velvet fabric normals with directional nap sheen and deep jewel-toned folds.","paramLabel":"Nap Crinkle","modes":[["crushed","Crushed Plush"],["drape","Draped Silk Velvet"],["suede","Soft Micro-Suede"]],"defaults":{"scale":1.15,"intensity":1.2,"warp":1.25,"grain":0.14,"speed":0.55,"angle":40,"detail":1.3,"mode":"crushed"},"presetCount":50,"previewColors":["#121013","#2b0b39","#6c1d45","#c56b66"]},{"slug":"pressed-flowers","name":"Pressed Flowers","category":"Botanical & Natural","engine":"flowers","description":"Procedural botanical herbarium arrangement of translucent pressed blossoms, stems, and leaves on textured parchment.","paramLabel":"Blossom Count","modes":[["herbarium","Herbarium Parchment"],["darkpress","Midnight Botanical"],["meadow","Wildflower Scatter"]],"defaults":{"scale":1,"intensity":1.05,"warp":0.7,"grain":0.12,"speed":0.3,"angle":12,"detail":1.15,"mode":"herbarium"},"presetCount":50,"previewColors":["#f6f0e4","#4a6b48","#d96b86","#f3b856"]},{"slug":"damaged-film","name":"Damaged Film","category":"Retro & Digital","engine":"webgl","description":"35mm analog celluloid film distress featuring warm light leaks, vertical scratches, dust specks, and silver-halide grain.","paramLabel":"Scratch & Wear","modes":[["kodak","35mm Light Leak"],["sepia","Silent Era Sepia"],["bleach","Bleach Bypass"]],"defaults":{"scale":1,"intensity":1.2,"warp":0.9,"grain":0.34,"speed":1.1,"angle":90,"detail":1.25,"mode":"kodak"},"presetCount":50,"previewColors":["#120806","#6b1a0c","#ea580c","#fde68a"]},{"slug":"water-ripples","name":"Water Ripples","category":"Botanical & Natural","engine":"webgl","description":"Multi-source interfering water wave physics generating luminous refracted caustics and specular pool ripples.","paramLabel":"Wave Frequency","modes":[["caustics","Pool Caustics"],["rain","Raindrop Interference"],["deep","Deep Abyss Ripple"]],"defaults":{"scale":1.05,"intensity":1.25,"warp":1,"grain":0.04,"speed":0.9,"angle":0,"detail":1.2,"mode":"caustics"},"presetCount":50,"previewColors":["#021826","#0369a1","#38bdf8","#e0f2fe"]},{"slug":"wasp-nest","name":"Wasp Nest","category":"Botanical & Natural","engine":"waspnest","description":"Organic Voronoi-perturbed hexagonal paper-wasp & honeycomb architecture with fibrous cell rims and warm amber depth.","paramLabel":"Cell Size","modes":[["papernest","Fibrous Paper Nest"],["honeycomb","Golden Honeycomb"],["obsidianhex","Obsidian Cyber Hex"]],"defaults":{"scale":1,"intensity":1.15,"warp":0.65,"grain":0.14,"speed":0.45,"angle":15,"detail":1,"mode":"papernest"},"presetCount":50,"previewColors":["#2b2218","#6b563c","#c4a47c","#f3e6d4"]},{"slug":"iridescent-shades","name":"Iridescent Shades","category":"Infrared & Optics","engine":"webgl","description":"Architectural venetian shade slats catching soap-bubble thin-film rainbow interference and soft diffused sunlight.","paramLabel":"Shade Slats","modes":[["slats","Venetian Rainbow Slats"],["film","Soap Film Curtains"],["prism","Prism Louvers"]],"defaults":{"scale":1,"intensity":1.25,"warp":0.85,"grain":0.06,"speed":0.75,"angle":18,"detail":1.25,"mode":"slats"},"presetCount":50,"previewColors":["#140d26","#4f46e5","#f472b6","#fef9c3"]},{"slug":"foggy-window","name":"Foggy Window","category":"Botanical & Natural","engine":"webgl","description":"Steamy condensation window pane blurring warm city bokeh lights behind frosted mist and trickling water droplets.","paramLabel":"Droplet Density","modes":[["rainpane","Rainy Condensation"],["frost","Winter Frost Mist"],["citybokeh","Warm City Bokeh"]],"defaults":{"scale":1,"intensity":1.2,"warp":0.9,"grain":0.16,"speed":0.65,"angle":0,"detail":1.25,"mode":"rainpane"},"presetCount":50,"previewColors":["#263238","#455a64","#78909c","#cfd8dc"]},{"slug":"liquid-metal","name":"Liquid Metal","category":"3D & Depth","engine":"webgl","description":"Molten mercury metaballs and 3D fluid chrome ripples reflecting crisp high-contrast studio light sweeps.","paramLabel":"Chrome Ripple","modes":[["mercury","Molten Mercury"],["chrome","Studio Chrome"],["gold","Liquid 24K Gold"]],"defaults":{"scale":1.05,"intensity":1.35,"warp":1.1,"grain":0.04,"speed":0.85,"angle":120,"detail":1.2,"mode":"mercury"},"presetCount":50,"previewColors":["#07090e","#283244","#8d9db6","#f8fafc"]}];
 
 </script>
 <script data-src="assets/wonder-engine.js">
@@ -3274,6 +3342,411 @@ window.WonderEngine = window.SpecialEngine;
 
 </script>
 <script>window.WonderEngine = window._CoreWonderEngine;</script>
+<script data-src="assets/studio-addons.js">
+/* Wonder Backgrounds — Shared Studio Addons: Copy PNG/SVG, ZIP Pack, Palette Card, Poster Maker, Brand Kit, Global Favorites & Audio-Reactive */
+window.WonderAddons = (() => {
+  const FAV_KEY = 'wb_favorites';
+  const BRAND_KEY = 'wb_brand_kit';
+
+  function getFavorites() {
+    try { return JSON.parse(localStorage.getItem(FAV_KEY) || '[]'); } catch { return []; }
+  }
+  function saveFavorites(list) {
+    localStorage.setItem(FAV_KEY, JSON.stringify(list.slice(0, 80)));
+  }
+  function isFavorite(id) {
+    return getFavorites().some(x => x.id === id);
+  }
+  function toggleFavorite(item) {
+    const list = getFavorites();
+    const idx = list.findIndex(x => x.id === item.id);
+    let added = false;
+    if (idx >= 0) list.splice(idx, 1);
+    else { list.unshift({ ...item, savedAt: Date.now() }); added = true; }
+    saveFavorites(list);
+    return added;
+  }
+
+  function getBrandKit() {
+    try {
+      const c = JSON.parse(localStorage.getItem(BRAND_KEY) || 'null');
+      return Array.isArray(c) && c.length >= 2 ? c : null;
+    } catch { return null; }
+  }
+  function saveBrandKit(colors) {
+    localStorage.setItem(BRAND_KEY, JSON.stringify((colors || []).slice(0, 8)));
+  }
+
+  function buildEmbedReactiveCode(isSpecial, cfg, reactiveMouse, scrollDriven) {
+    const engName = isSpecial ? 'SpecialEngine' : 'WonderEngine';
+    const scriptSrc = isSpecial ? 'assets/special-engines.js' : 'assets/wonder-engine.js';
+    const canvasId = isSpecial ? 'bg' : 'wonder-bg';
+    const lines = [`const st = ${cfg};`];
+    if (reactiveMouse) {
+      lines.push(`addEventListener('pointermove', e => { st.params.cx = 44 + (e.clientX / innerWidth) * 12; st.params.cy = 44 + (e.clientY / innerHeight) * 12; }, { passive: true });`);
+    }
+    if (scrollDriven) {
+      lines.push(`addEventListener('scroll', () => { const p = scrollY / Math.max(1, document.documentElement.scrollHeight - innerHeight); st.params.angle = Math.round((p * 180) % 360); st.params.warp = 0.6 + p * 0.9; }, { passive: true });`);
+    }
+    lines.push(`${engName}.mount(document.getElementById('${canvasId}'), () => st);`);
+    return `<canvas id="${canvasId}" style="position:fixed;inset:0;width:100%;height:100%;z-index:-1"></canvas>\n<script src="${scriptSrc}"><\/script>\n<script>\n${lines.join('\n')}\n<\/script>`;
+  }
+
+  function buildReactReactiveCode(isSpecial, cfg, reactiveMouse, scrollDriven) {
+    const engName = isSpecial ? 'SpecialEngine' : 'WonderEngine';
+    const fnName = isSpecial ? 'Backdrop' : 'WonderBackground';
+    const hooks = [];
+    const cleanups = [`ctrl?.destroy()`];
+    if (reactiveMouse) {
+      hooks.push(`    const onMove = (e) => { st.params.cx = 44 + (e.clientX / window.innerWidth) * 12; st.params.cy = 44 + (e.clientY / window.innerHeight) * 12; };\n    window.addEventListener('pointermove', onMove, { passive: true });`);
+      cleanups.unshift(`window.removeEventListener('pointermove', onMove)`);
+    }
+    if (scrollDriven) {
+      hooks.push(`    const onScroll = () => { const p = window.scrollY / Math.max(1, document.documentElement.scrollHeight - window.innerHeight); st.params.angle = Math.round((p * 180) % 360); st.params.warp = 0.6 + p * 0.9; };\n    window.addEventListener('scroll', onScroll, { passive: true });`);
+      cleanups.unshift(`window.removeEventListener('scroll', onScroll)`);
+    }
+    return `import { useEffect, useRef } from 'react';\n\nexport function ${fnName}() {\n  const ref = useRef(null);\n  useEffect(() => {\n    const st = ${cfg};\n    const ctrl = window.${engName}?.mount(ref.current, () => st);\n${hooks.join('\n')}\n    return () => { ${cleanups.join('; ')}; };\n  }, []);\n  return <canvas ref={ref} className="fixed inset-0 -z-10 h-full w-full" />;\n}`;
+  }
+
+  function mountStudioExtras({ state, live, engine, toast, renderStopDots, syncUI, getDims }) {
+    const $ = s => document.querySelector(s);
+
+    // 1. Instant Designer Row (Copy PNG, Copy SVG, Palette Card, ZIP Pack)
+    const expBox = $('.export-box');
+    const progBox = $('#export-progress');
+    if (expBox && progBox) {
+      const row = document.createElement('div');
+      row.className = 'designer-row';
+      row.innerHTML = `
+        <button type="button" class="neu-btn sm" id="btn-copy-png">Copy PNG</button>
+        <button type="button" class="neu-btn sm" id="btn-copy-svg">Copy SVG</button>
+        <button type="button" class="neu-btn sm" id="btn-palette-card">Palette Card</button>
+        <button type="button" class="neu-btn sm primary" id="btn-zip-pack">ZIP Pack</button>
+      `;
+      expBox.insertBefore(row, progBox);
+
+      $('#btn-copy-png').onclick = async () => {
+        const [w, h] = getDims();
+        try {
+          await WonderExport.copyPNG(state, Math.min(w, 1920), Math.min(h, 1920), live.getTime());
+          toast('Copied PNG image to clipboard');
+        } catch (err) { toast(err.message || 'Clipboard copy blocked'); }
+      };
+      $('#btn-copy-svg').onclick = async () => {
+        const [w, h] = getDims();
+        try {
+          await WonderExport.copySVG(state, w, h, live.getTime());
+          toast('Copied pure-vector SVG code');
+        } catch (err) { toast(err.message || 'SVG copy failed'); }
+      };
+      $('#btn-palette-card').onclick = async () => {
+        await WonderExport.exportPaletteCard(state, live.getTime());
+        toast('Downloaded Branded Palette Card PNG');
+      };
+      $('#btn-zip-pack').onclick = async () => {
+        const pFill = $('#export-fill'), pTxt = $('#export-status');
+        progBox.hidden = false; pFill.style.width = '8%'; pTxt.textContent = 'Bundling ZIP Pack...';
+        try {
+          await WonderExport.exportZIPPack(state, live.getTime(), pct => {
+            pFill.style.width = `${pct}%`;
+            pTxt.textContent = `Bundling 4K + iPhone + Square + OG + SVG... ${pct}%`;
+          });
+          toast('Downloaded Multi-Size ZIP Pack');
+        } finally {
+          setTimeout(() => { progBox.hidden = true; pFill.style.width = '0%'; }, 800);
+        }
+      };
+    }
+
+    // 2. Poster Maker in Visualize Mode
+    state.poster = state.poster || {
+      title: state.name || 'Wonder Backgrounds',
+      subtitle: 'Crafted in Neumorphic WebGL Studio',
+      align: 'center',
+      weight: '800',
+      color: '#ffffff'
+    };
+    const devPills = $('#vis-device-pills');
+    const stageWell = $('.stage-well');
+    let posterBar = null;
+    if (devPills && stageWell) {
+      const pBtn = document.createElement('button');
+      pBtn.type = 'button';
+      pBtn.className = 'neu-btn';
+      pBtn.dataset.dev = 'poster';
+      pBtn.textContent = 'Poster';
+      devPills.appendChild(pBtn);
+      pBtn.onclick = () => {
+        state.mockupType = 'poster';
+        devPills.querySelectorAll('[data-dev]').forEach(x => x.classList.toggle('active', x === pBtn));
+        renderPosterUI();
+      };
+
+      posterBar = document.createElement('div');
+      posterBar.id = 'poster-bar';
+      posterBar.className = 'poster-bar';
+      posterBar.hidden = true;
+      posterBar.innerHTML = `
+        <div class="section-lbl" style="margin:0">Poster &amp; Social Card Typography</div>
+        <div class="poster-row">
+          <input class="neu-input" id="post-title" type="text" placeholder="Headline..." value="${state.poster.title}" style="flex:1;min-width:150px">
+          <input class="neu-input" id="post-sub" type="text" placeholder="Subtitle..." value="${state.poster.subtitle}" style="flex:1;min-width:150px">
+        </div>
+        <div class="poster-row">
+          <button type="button" class="neu-btn sm active" data-palign="center">Center</button>
+          <button type="button" class="neu-btn sm" data-palign="left">Left</button>
+          <button type="button" class="neu-btn sm" data-palign="right">Right</button>
+          <button type="button" class="neu-btn sm active" data-pcol="#ffffff">White Text</button>
+          <button type="button" class="neu-btn sm" data-pcol="#12141c">Dark Text</button>
+          <button type="button" class="neu-btn sm primary" id="btn-export-poster" style="margin-left:auto">Export Poster PNG</button>
+        </div>
+      `;
+      stageWell.after(posterBar);
+
+      $('#post-title').oninput = e => { state.poster.title = e.target.value; renderPosterOverlay(); };
+      $('#post-sub').oninput = e => { state.poster.subtitle = e.target.value; renderPosterOverlay(); };
+      posterBar.querySelectorAll('[data-palign]').forEach(b => b.onclick = () => {
+        state.poster.align = b.dataset.palign;
+        posterBar.querySelectorAll('[data-palign]').forEach(x => x.classList.toggle('active', x === b));
+        renderPosterOverlay();
+      });
+      posterBar.querySelectorAll('[data-pcol]').forEach(b => b.onclick = () => {
+        state.poster.color = b.dataset.pcol;
+        posterBar.querySelectorAll('[data-pcol]').forEach(x => x.classList.toggle('active', x === b));
+        renderPosterOverlay();
+      });
+      $('#btn-export-poster').onclick = async () => {
+        const [w, h] = getDims();
+        await WonderExport.exportPosterPNG(state, w, h, live.getTime(), state.poster);
+        toast(`Exported Poster PNG (${w}×${h})`);
+      };
+    }
+
+    function renderPosterOverlay() {
+      const layer = $('#vis-layer');
+      if (!layer || state.stageMode !== 'visualize' || state.mockupType !== 'poster') return;
+      layer.hidden = false;
+      const al = state.poster.align || 'center';
+      layer.innerHTML = `<div class="vis-poster" style="text-align:${al};align-items:${al === 'left' ? 'flex-start' : (al === 'right' ? 'flex-end' : 'center')};color:${state.poster.color}"><h2>${state.poster.title || state.name}</h2>${state.poster.subtitle ? `<p>${state.poster.subtitle}</p>` : ''}</div>`;
+    }
+    function renderPosterUI() {
+      if (!posterBar) return;
+      const show = state.stageMode === 'visualize' && state.mockupType === 'poster';
+      posterBar.hidden = !show;
+      if (show) renderPosterOverlay();
+    }
+
+    // Hook into stage-mode & device clicks cleanly
+    document.addEventListener('click', e => {
+      if (e.target.closest('[data-smode],[data-dev]')) setTimeout(renderPosterUI, 0);
+    });
+
+    // 3. Brand Kit & Global Favorites Bar
+    const heroNav = $('.style-hero .nav-row');
+    if (heroNav) {
+      const favId = `${state.style}:${state.name}`;
+      const favBtn = document.createElement('button');
+      favBtn.type = 'button';
+      favBtn.className = 'neu-btn';
+      favBtn.id = 'btn-fav';
+      const syncFavBtn = () => {
+        const id = state.selectedId || `${state.style}:${state.name}`;
+        const on = isFavorite(id);
+        favBtn.textContent = on ? '★ Favorited' : '☆ Favorite';
+        favBtn.classList.toggle('active', on);
+      };
+      syncFavBtn();
+      favBtn.onclick = () => {
+        const cols = engine.getStops(state).map(s => s.color);
+        const item = {
+          id: state.selectedId || `${state.style}:${state.name}`,
+          name: state.name,
+          style: state.style,
+          colors: cols,
+          stops: state.stops.map(s => ({ ...s })),
+          params: { ...state.params }
+        };
+        const added = toggleFavorite(item);
+        syncFavBtn();
+        toast(added ? 'Added to Global Favorites' : 'Removed from Global Favorites');
+      };
+
+      const saveBk = document.createElement('button');
+      saveBk.type = 'button'; saveBk.className = 'neu-btn sm'; saveBk.id = 'btn-save-brand';
+      saveBk.textContent = 'Save Brand Kit';
+      saveBk.onclick = () => {
+        const cols = engine.getStops(state).map(s => s.color);
+        saveBrandKit(cols);
+        toast(`Saved ${cols.length} Brand Kit colors across all 69 styles`);
+      };
+
+      const applyBk = document.createElement('button');
+      applyBk.type = 'button'; applyBk.className = 'neu-btn sm'; applyBk.id = 'btn-apply-brand';
+      applyBk.textContent = 'Apply Brand Kit';
+      applyBk.onclick = () => {
+        const cols = getBrandKit();
+        if (!cols) return toast('No Brand Kit saved yet — click Save Brand Kit first');
+        state.stops = cols.map((color, i) => ({ color, pos: Math.round((i / (cols.length - 1)) * 100) }));
+        state.selectedStop = 0;
+        state.name = `${state.style} Brand Kit`;
+        state.selectedId = '';
+        renderStopDots();
+        syncUI(true);
+        toast('Applied Brand Kit palette');
+      };
+
+      heroNav.append(favBtn, saveBk, applyBk);
+    }
+
+    // 4. Audio-Reactive Mode (Web Audio API AnalyserNode)
+    const tileHost = $('#tgl-tileable-host');
+    if (tileHost) {
+      const aRow = document.createElement('div');
+      aRow.className = 'audio-row';
+      aRow.innerHTML = `
+        <button type="button" class="neu-btn sm" id="btn-audio-mic">Audio Mic</button>
+        <button type="button" class="neu-btn sm" id="btn-audio-file">Audio File</button>
+        <input type="file" id="audio-file-in" accept="audio/*" hidden>
+      `;
+      tileHost.after(aRow);
+
+      let actx = null, analyser = null, micStream = null, audioEl = null, rafA = 0, baseVals = null;
+      function stopAudio() {
+        cancelAnimationFrame(rafA); rafA = 0;
+        if (micStream) { micStream.getTracks().forEach(t => t.stop()); micStream = null; }
+        if (audioEl) { audioEl.pause(); audioEl = null; }
+        if (actx) { actx.close().catch(() => {}); actx = null; }
+        if (baseVals) {
+          state.params.intensity = baseVals.intensity;
+          state.params.warp = baseVals.warp;
+          state.params.halation = baseVals.halation;
+          baseVals = null;
+        }
+        $('#btn-audio-mic')?.classList.remove('rec-on');
+        $('#btn-audio-file')?.classList.remove('rec-on');
+      }
+      function startAnalyserLoop(btn) {
+        btn.classList.add('rec-on');
+        baseVals = {
+          intensity: Number(state.params.intensity ?? 1.15),
+          warp: Number(state.params.warp ?? 0.9),
+          halation: Number(state.params.halation ?? 0.35)
+        };
+        const bins = new Uint8Array(analyser.frequencyBinCount);
+        function tick() {
+          analyser.getByteFrequencyData(bins);
+          let bass = 0, mid = 0;
+          for (let i = 0; i < 8; i++) bass += bins[i];
+          for (let i = 8; i < 24; i++) mid += bins[i];
+          const bNorm = bass / (8 * 255), mNorm = mid / (16 * 255);
+          state.params.intensity = Number((baseVals.intensity + bNorm * 0.65).toFixed(2));
+          state.params.warp = Number((baseVals.warp + mNorm * 0.75).toFixed(2));
+          state.params.halation = Number(Math.min(1, baseVals.halation + bNorm * 0.5).toFixed(2));
+          rafA = requestAnimationFrame(tick);
+        }
+        rafA = requestAnimationFrame(tick);
+      }
+
+      $('#btn-audio-mic').onclick = async () => {
+        if (rafA) { stopAudio(); return toast('Audio-Reactive stopped'); }
+        try {
+          micStream = await navigator.mediaDevices.getUserMedia({ audio: true });
+          actx = new AudioContext();
+          const src = actx.createMediaStreamSource(micStream);
+          analyser = actx.createAnalyser(); analyser.fftSize = 128;
+          src.connect(analyser);
+          startAnalyserLoop($('#btn-audio-mic'));
+          toast('Live Microphone Audio-Reactive ON');
+        } catch { toast('Microphone permission denied or unavailable'); }
+      };
+      $('#btn-audio-file').onclick = () => {
+        if (rafA) { stopAudio(); return toast('Audio-Reactive stopped'); }
+        $('#audio-file-in').click();
+      };
+      $('#audio-file-in').onchange = async e => {
+        const f = e.target.files[0]; if (!f) return;
+        stopAudio();
+        try {
+          actx = new AudioContext();
+          audioEl = new Audio(URL.createObjectURL(f));
+          audioEl.loop = true;
+          const src = actx.createMediaElementSource(audioEl);
+          analyser = actx.createAnalyser(); analyser.fftSize = 128;
+          src.connect(analyser); analyser.connect(actx.destination);
+          await audioEl.play();
+          startAnalyserLoop($('#btn-audio-file'));
+          toast(`Playing "${f.name}" (Audio-Reactive ON)`);
+        } catch { toast('Could not play audio file'); }
+        e.target.value = '';
+      };
+    }
+
+    return { renderPosterUI };
+  }
+
+  function mountHubExtras(toast) {
+    const nav = document.querySelector('.neu-header .nav-row');
+    if (!nav) return;
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'neu-btn';
+    btn.id = 'btn-hub-favs';
+    btn.textContent = '★ Favorites & Brand Kit';
+    nav.insertBefore(btn, document.querySelector('#theme-btn'));
+
+    const modal = document.createElement('div');
+    modal.className = 'neu-modal';
+    modal.id = 'favs-modal';
+    modal.hidden = true;
+    modal.innerHTML = `
+      <div class="neu-modal-card">
+        <div class="modal-head">
+          <h3>Global Favorites &amp; Brand Kit</h3>
+          <button type="button" class="neu-btn icon" id="close-favs" aria-label="Close">
+            <svg viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></svg>
+          </button>
+        </div>
+        <div id="favs-brand-sec" style="margin-bottom:18px"></div>
+        <div class="section-lbl" style="margin-bottom:10px">Starred Presets Across All 69 Styles <button type="button" class="neu-btn sm primary" id="btn-export-favs">Export Favorites JSON</button></div>
+        <div class="style-links-grid" id="favs-grid"></div>
+      </div>
+    `;
+    document.body.appendChild(modal);
+
+    const SPECIAL_SLUGS = new Set([
+      'thermal-gradient','3d-particles','fluted-glass','persian-rugs','ascii-pixels',
+      'marbled-paper','crt-scanlines','crushed-velvet','pressed-flowers','damaged-film',
+      'water-ripples','wasp-nest','iridescent-shades','foggy-window','liquid-metal'
+    ]);
+
+    function renderDrawer() {
+      const bk = getBrandKit();
+      document.querySelector('#favs-brand-sec').innerHTML = `
+        <div class="section-lbl" style="margin-bottom:8px">Saved Brand Kit</div>
+        ${bk ? `<div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">${bk.map(c => `<span class="wcag-pill"><i style="width:16px;height:16px;border-radius:50%;background:${c};display:inline-block"></i>${c.toUpperCase()}</span>`).join('')}</div>` : '<p style="font-size:13px;color:var(--muted)">No Brand Kit saved yet. Open any studio and click "Save Brand Kit".</p>'}
+      `;
+      const favs = getFavorites();
+      document.querySelector('#favs-grid').innerHTML = favs.length ? favs.map(f => {
+        const href = SPECIAL_SLUGS.has(f.style) ? `${f.style}.html` : `styles/${f.style}.html`;
+        return `<a class="style-link-tile" href="${href}"><span class="tile-swatch" style="background:linear-gradient(135deg,${f.colors.join(',')})"></span><span><b>${f.name}</b><small>${f.style}</small></span></a>`;
+      }).join('') : '<p style="font-size:13px;color:var(--muted)">No favorites yet. Click "☆ Favorite" inside any of the 69 studios.</p>';
+    }
+
+    btn.onclick = () => { renderDrawer(); modal.hidden = false; };
+    document.querySelector('#close-favs').onclick = () => { modal.hidden = true; };
+    modal.onclick = e => { if (e.target === modal) modal.hidden = true; };
+    document.querySelector('#btn-export-favs').onclick = () => {
+      const favs = getFavorites();
+      const blob = new Blob([JSON.stringify({ favorites: favs, brandKit: getBrandKit() }, null, 2)], { type: 'application/json' });
+      const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'wonder-backgrounds-favorites.json'; a.click();
+      if (toast) toast(`Exported ${favs.length} favorites`);
+    };
+  }
+
+  return { getFavorites, toggleFavorite, getBrandKit, saveBrandKit, buildEmbedReactiveCode, buildReactReactiveCode, mountStudioExtras, mountHubExtras };
+})();
+
+</script>
 <script>
 (() => {
   const catalog = window.WONDER_CATALOG || [];
@@ -3400,8 +3873,10 @@ window.WonderEngine = window.SpecialEngine;
     ...catalog.map(s => `<a class="neu-btn sm" href="styles/${s.slug}.html">${s.name}</a>`)
   ].join('');
 
+  if (window.WonderAddons) WonderAddons.mountHubExtras();
   render();
 })();
 </script>
+<script data-src="pwa-sw">if('serviceWorker'in navigator&&location.protocol.startsWith('http')){navigator.serviceWorker.register('./sw.js').catch(()=>{});}</script>
 </body>
 </html>

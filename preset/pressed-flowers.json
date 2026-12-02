@@ -688,5 +688,1580 @@
       "exposure": 1.05,
       "vignette": 0.2
     }
+  },
+  {
+    "id": "pressed-flowers-16",
+    "name": "Obsidian Bloom",
+    "style": "pressed-flowers",
+    "colors": [
+      "#2f2e09",
+      "#883d16",
+      "#ea4384",
+      "#f3cef8"
+    ],
+    "stops": [
+      {
+        "color": "#2f2e09",
+        "pos": 0
+      },
+      {
+        "color": "#883d16",
+        "pos": 33
+      },
+      {
+        "color": "#ea4384",
+        "pos": 67
+      },
+      {
+        "color": "#f3cef8",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub nice-color-palettes",
+    "tags": [
+      "signature",
+      "dark"
+    ],
+    "params": {
+      "seed": 351,
+      "speed": 0.59,
+      "scale": 1.11,
+      "intensity": 0.95,
+      "warp": 0.97,
+      "grain": 0.12,
+      "angle": 165,
+      "detail": 0.8,
+      "mode": "herbarium"
+    }
+  },
+  {
+    "id": "pressed-flowers-17",
+    "name": "Nocturnal Prism",
+    "style": "pressed-flowers",
+    "colors": [
+      "#edf1e9",
+      "#49b81e",
+      "#47eb4a",
+      "#155b28"
+    ],
+    "stops": [
+      {
+        "color": "#edf1e9",
+        "pos": 0
+      },
+      {
+        "color": "#49b81e",
+        "pos": 33
+      },
+      {
+        "color": "#47eb4a",
+        "pos": 67
+      },
+      {
+        "color": "#155b28",
+        "pos": 100
+      }
+    ],
+    "source": "Wonder Studio Curated",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 370,
+      "speed": 0.73,
+      "scale": 1.23,
+      "intensity": 1.05,
+      "warp": 1.11,
+      "grain": 0.12,
+      "angle": 192,
+      "detail": 0.95,
+      "mode": "darkpress"
+    }
+  },
+  {
+    "id": "pressed-flowers-18",
+    "name": "Crimson Echo",
+    "style": "pressed-flowers",
+    "colors": [
+      "#e9f1e9",
+      "#61b81e",
+      "#d7eb4c",
+      "#5b4915"
+    ],
+    "stops": [
+      {
+        "color": "#e9f1e9",
+        "pos": 0
+      },
+      {
+        "color": "#61b81e",
+        "pos": 33
+      },
+      {
+        "color": "#d7eb4c",
+        "pos": 67
+      },
+      {
+        "color": "#5b4915",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub chromotome",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 389,
+      "speed": 0.87,
+      "scale": 1.35,
+      "intensity": 1.15,
+      "warp": 1.25,
+      "grain": 0.12,
+      "angle": 219,
+      "detail": 1.1,
+      "mode": "meadow"
+    }
+  },
+  {
+    "id": "pressed-flowers-19",
+    "name": "Viridian Tide",
+    "style": "pressed-flowers",
+    "colors": [
+      "#072213",
+      "#18958e",
+      "#5199ec",
+      "#dfdbfa"
+    ],
+    "stops": [
+      {
+        "color": "#072213",
+        "pos": 0
+      },
+      {
+        "color": "#18958e",
+        "pos": 33
+      },
+      {
+        "color": "#5199ec",
+        "pos": 67
+      },
+      {
+        "color": "#dfdbfa",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub uiGradients",
+    "tags": [
+      "github",
+      "dark"
+    ],
+    "params": {
+      "seed": 408,
+      "speed": 1.01,
+      "scale": 0.75,
+      "intensity": 1.25,
+      "warp": 0.55,
+      "grain": 0.12,
+      "angle": 246,
+      "detail": 1.25,
+      "mode": "herbarium"
+    }
+  },
+  {
+    "id": "pressed-flowers-20",
+    "name": "Saffron Haze",
+    "style": "pressed-flowers",
+    "colors": [
+      "#e9f1f1",
+      "#1eb848",
+      "#9aec55",
+      "#5b5415"
+    ],
+    "stops": [
+      {
+        "color": "#e9f1f1",
+        "pos": 0
+      },
+      {
+        "color": "#1eb848",
+        "pos": 33
+      },
+      {
+        "color": "#9aec55",
+        "pos": 67
+      },
+      {
+        "color": "#5b5415",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub webgradients",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 427,
+      "speed": 1.15,
+      "scale": 0.87,
+      "intensity": 1.35,
+      "warp": 0.69,
+      "grain": 0.12,
+      "angle": 273,
+      "detail": 1.4,
+      "mode": "darkpress"
+    }
+  },
+  {
+    "id": "pressed-flowers-21",
+    "name": "Ultraviolet Weave",
+    "style": "pressed-flowers",
+    "colors": [
+      "#e9eef1",
+      "#1e53b8",
+      "#5a61ed",
+      "#24155b"
+    ],
+    "stops": [
+      {
+        "color": "#e9eef1",
+        "pos": 0
+      },
+      {
+        "color": "#1e53b8",
+        "pos": 33
+      },
+      {
+        "color": "#5a61ed",
+        "pos": 67
+      },
+      {
+        "color": "#24155b",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub nice-color-palettes",
+    "tags": [
+      "signature",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 446,
+      "speed": 1.29,
+      "scale": 0.99,
+      "intensity": 0.95,
+      "warp": 0.83,
+      "grain": 0.12,
+      "angle": 300,
+      "detail": 0.8,
+      "mode": "meadow"
+    }
+  },
+  {
+    "id": "pressed-flowers-22",
+    "name": "Champagne Vortex",
+    "style": "pressed-flowers",
+    "colors": [
+      "#090d2f",
+      "#1a5fa2",
+      "#5ee5ed",
+      "#bcf6e0"
+    ],
+    "stops": [
+      {
+        "color": "#090d2f",
+        "pos": 0
+      },
+      {
+        "color": "#1a5fa2",
+        "pos": 33
+      },
+      {
+        "color": "#5ee5ed",
+        "pos": 67
+      },
+      {
+        "color": "#bcf6e0",
+        "pos": 100
+      }
+    ],
+    "source": "Wonder Studio Curated",
+    "tags": [
+      "github",
+      "dark"
+    ],
+    "params": {
+      "seed": 465,
+      "speed": 0.45,
+      "scale": 1.11,
+      "intensity": 1.05,
+      "warp": 0.97,
+      "grain": 0.12,
+      "angle": 327,
+      "detail": 0.95,
+      "mode": "herbarium"
+    }
+  },
+  {
+    "id": "pressed-flowers-23",
+    "name": "Copper Grain",
+    "style": "pressed-flowers",
+    "colors": [
+      "#ece9f1",
+      "#a61eb8",
+      "#ee63ad",
+      "#5b1517"
+    ],
+    "stops": [
+      {
+        "color": "#ece9f1",
+        "pos": 0
+      },
+      {
+        "color": "#a61eb8",
+        "pos": 33
+      },
+      {
+        "color": "#ee63ad",
+        "pos": 67
+      },
+      {
+        "color": "#5b1517",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub chromotome",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 484,
+      "speed": 0.59,
+      "scale": 1.23,
+      "intensity": 1.15,
+      "warp": 1.11,
+      "grain": 0.12,
+      "angle": 354,
+      "detail": 1.1,
+      "mode": "darkpress"
+    }
+  },
+  {
+    "id": "pressed-flowers-24",
+    "name": "Sapphire Current",
+    "style": "pressed-flowers",
+    "colors": [
+      "#f0e9f1",
+      "#3e1eb8",
+      "#68aeee",
+      "#155b4f"
+    ],
+    "stops": [
+      {
+        "color": "#f0e9f1",
+        "pos": 0
+      },
+      {
+        "color": "#3e1eb8",
+        "pos": 33
+      },
+      {
+        "color": "#68aeee",
+        "pos": 67
+      },
+      {
+        "color": "#155b4f",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub uiGradients",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 503,
+      "speed": 0.73,
+      "scale": 1.35,
+      "intensity": 1.25,
+      "warp": 1.25,
+      "grain": 0.12,
+      "angle": 21,
+      "detail": 1.25,
+      "mode": "meadow"
+    }
+  },
+  {
+    "id": "pressed-flowers-25",
+    "name": "Glacier Ember",
+    "style": "pressed-flowers",
+    "colors": [
+      "#220719",
+      "#7b143e",
+      "#e9354a",
+      "#f8d1c9"
+    ],
+    "stops": [
+      {
+        "color": "#220719",
+        "pos": 0
+      },
+      {
+        "color": "#7b143e",
+        "pos": 33
+      },
+      {
+        "color": "#e9354a",
+        "pos": 67
+      },
+      {
+        "color": "#f8d1c9",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub webgradients",
+    "tags": [
+      "github",
+      "dark"
+    ],
+    "params": {
+      "seed": 522,
+      "speed": 0.87,
+      "scale": 0.75,
+      "intensity": 1.35,
+      "warp": 0.55,
+      "grain": 0.12,
+      "angle": 48,
+      "detail": 1.4,
+      "mode": "herbarium"
+    }
+  },
+  {
+    "id": "pressed-flowers-26",
+    "name": "Monsoon Folio",
+    "style": "pressed-flowers",
+    "colors": [
+      "#f1e9ea",
+      "#b81e76",
+      "#e83ae9",
+      "#40155b"
+    ],
+    "stops": [
+      {
+        "color": "#f1e9ea",
+        "pos": 0
+      },
+      {
+        "color": "#b81e76",
+        "pos": 33
+      },
+      {
+        "color": "#e83ae9",
+        "pos": 67
+      },
+      {
+        "color": "#40155b",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub nice-color-palettes",
+    "tags": [
+      "signature",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 541,
+      "speed": 1.01,
+      "scale": 0.87,
+      "intensity": 0.95,
+      "warp": 0.69,
+      "grain": 0.12,
+      "angle": 75,
+      "detail": 0.8,
+      "mode": "darkpress"
+    }
+  },
+  {
+    "id": "pressed-flowers-27",
+    "name": "Sienna Shard",
+    "style": "pressed-flowers",
+    "colors": [
+      "#f1ebe9",
+      "#b89b1e",
+      "#a5ea3e",
+      "#1b5b15"
+    ],
+    "stops": [
+      {
+        "color": "#f1ebe9",
+        "pos": 0
+      },
+      {
+        "color": "#b89b1e",
+        "pos": 33
+      },
+      {
+        "color": "#a5ea3e",
+        "pos": 67
+      },
+      {
+        "color": "#1b5b15",
+        "pos": 100
+      }
+    ],
+    "source": "Wonder Studio Curated",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 560,
+      "speed": 1.15,
+      "scale": 0.99,
+      "intensity": 1.05,
+      "warp": 0.83,
+      "grain": 0.12,
+      "angle": 102,
+      "detail": 0.95,
+      "mode": "meadow"
+    }
+  },
+  {
+    "id": "pressed-flowers-28",
+    "name": "Opal Scan",
+    "style": "pressed-flowers",
+    "colors": [
+      "#2f2709",
+      "#882616",
+      "#ea43a6",
+      "#eed7f9"
+    ],
+    "stops": [
+      {
+        "color": "#2f2709",
+        "pos": 0
+      },
+      {
+        "color": "#882616",
+        "pos": 33
+      },
+      {
+        "color": "#ea43a6",
+        "pos": 67
+      },
+      {
+        "color": "#eed7f9",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub chromotome",
+    "tags": [
+      "github",
+      "dark"
+    ],
+    "params": {
+      "seed": 579,
+      "speed": 1.29,
+      "scale": 1.11,
+      "intensity": 1.15,
+      "warp": 0.97,
+      "grain": 0.12,
+      "angle": 129,
+      "detail": 1.1,
+      "mode": "herbarium"
+    }
+  },
+  {
+    "id": "pressed-flowers-29",
+    "name": "Jade Ripple",
+    "style": "pressed-flowers",
+    "colors": [
+      "#eff1e9",
+      "#68b81e",
+      "#65eb47",
+      "#155b1a"
+    ],
+    "stops": [
+      {
+        "color": "#eff1e9",
+        "pos": 0
+      },
+      {
+        "color": "#68b81e",
+        "pos": 33
+      },
+      {
+        "color": "#65eb47",
+        "pos": 67
+      },
+      {
+        "color": "#155b1a",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub uiGradients",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 598,
+      "speed": 0.45,
+      "scale": 1.23,
+      "intensity": 1.25,
+      "warp": 1.11,
+      "grain": 0.12,
+      "angle": 156,
+      "detail": 1.25,
+      "mode": "darkpress"
+    }
+  },
+  {
+    "id": "pressed-flowers-30",
+    "name": "Plum Silk",
+    "style": "pressed-flowers",
+    "colors": [
+      "#ebf1e9",
+      "#80b81e",
+      "#ebdf4c",
+      "#5b3b15"
+    ],
+    "stops": [
+      {
+        "color": "#ebf1e9",
+        "pos": 0
+      },
+      {
+        "color": "#80b81e",
+        "pos": 33
+      },
+      {
+        "color": "#ebdf4c",
+        "pos": 67
+      },
+      {
+        "color": "#5b3b15",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub webgradients",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 617,
+      "speed": 0.59,
+      "scale": 1.35,
+      "intensity": 1.35,
+      "warp": 1.25,
+      "grain": 0.12,
+      "angle": 183,
+      "detail": 1.4,
+      "mode": "meadow"
+    }
+  },
+  {
+    "id": "pressed-flowers-31",
+    "name": "Tangerine Dawn",
+    "style": "pressed-flowers",
+    "colors": [
+      "#07220d",
+      "#189575",
+      "#51b8ec",
+      "#b7bcf5"
+    ],
+    "stops": [
+      {
+        "color": "#07220d",
+        "pos": 0
+      },
+      {
+        "color": "#189575",
+        "pos": 33
+      },
+      {
+        "color": "#51b8ec",
+        "pos": 67
+      },
+      {
+        "color": "#b7bcf5",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub nice-color-palettes",
+    "tags": [
+      "signature",
+      "dark"
+    ],
+    "params": {
+      "seed": 636,
+      "speed": 0.73,
+      "scale": 0.75,
+      "intensity": 0.95,
+      "warp": 0.55,
+      "grain": 0.12,
+      "angle": 210,
+      "detail": 0.8,
+      "mode": "herbarium"
+    }
+  },
+  {
+    "id": "pressed-flowers-32",
+    "name": "Indigo Drift",
+    "style": "pressed-flowers",
+    "colors": [
+      "#e9f1ef",
+      "#1eb82a",
+      "#b9ec55",
+      "#5b4615"
+    ],
+    "stops": [
+      {
+        "color": "#e9f1ef",
+        "pos": 0
+      },
+      {
+        "color": "#1eb82a",
+        "pos": 33
+      },
+      {
+        "color": "#b9ec55",
+        "pos": 67
+      },
+      {
+        "color": "#5b4615",
+        "pos": 100
+      }
+    ],
+    "source": "Wonder Studio Curated",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 655,
+      "speed": 0.87,
+      "scale": 0.87,
+      "intensity": 1.05,
+      "warp": 0.69,
+      "grain": 0.12,
+      "angle": 237,
+      "detail": 0.95,
+      "mode": "darkpress"
+    }
+  },
+  {
+    "id": "pressed-flowers-33",
+    "name": "Aurora Veil",
+    "style": "pressed-flowers",
+    "colors": [
+      "#e9f0f1",
+      "#1e72b8",
+      "#5a7eed",
+      "#16155b"
+    ],
+    "stops": [
+      {
+        "color": "#e9f0f1",
+        "pos": 0
+      },
+      {
+        "color": "#1e72b8",
+        "pos": 33
+      },
+      {
+        "color": "#5a7eed",
+        "pos": 67
+      },
+      {
+        "color": "#16155b",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub chromotome",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 674,
+      "speed": 1.01,
+      "scale": 0.99,
+      "intensity": 1.15,
+      "warp": 0.83,
+      "grain": 0.12,
+      "angle": 264,
+      "detail": 1.1,
+      "mode": "meadow"
+    }
+  },
+  {
+    "id": "pressed-flowers-34",
+    "name": "Cinder Horizon",
+    "style": "pressed-flowers",
+    "colors": [
+      "#09152f",
+      "#1a7aa2",
+      "#5eedd9",
+      "#c5f7da"
+    ],
+    "stops": [
+      {
+        "color": "#09152f",
+        "pos": 0
+      },
+      {
+        "color": "#1a7aa2",
+        "pos": 33
+      },
+      {
+        "color": "#5eedd9",
+        "pos": 67
+      },
+      {
+        "color": "#c5f7da",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub uiGradients",
+    "tags": [
+      "github",
+      "dark"
+    ],
+    "params": {
+      "seed": 693,
+      "speed": 1.15,
+      "scale": 1.11,
+      "intensity": 1.25,
+      "warp": 0.97,
+      "grain": 0.12,
+      "angle": 291,
+      "detail": 1.25,
+      "mode": "herbarium"
+    }
+  },
+  {
+    "id": "pressed-flowers-35",
+    "name": "Pearl Mirage",
+    "style": "pressed-flowers",
+    "colors": [
+      "#eae9f1",
+      "#871eb8",
+      "#ee63c9",
+      "#5b1525"
+    ],
+    "stops": [
+      {
+        "color": "#eae9f1",
+        "pos": 0
+      },
+      {
+        "color": "#871eb8",
+        "pos": 33
+      },
+      {
+        "color": "#ee63c9",
+        "pos": 67
+      },
+      {
+        "color": "#5b1525",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub webgradients",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 712,
+      "speed": 1.29,
+      "scale": 1.23,
+      "intensity": 1.35,
+      "warp": 1.11,
+      "grain": 0.12,
+      "angle": 318,
+      "detail": 1.4,
+      "mode": "darkpress"
+    }
+  },
+  {
+    "id": "pressed-flowers-36",
+    "name": "Beryl Gleam",
+    "style": "pressed-flowers",
+    "colors": [
+      "#eee9f1",
+      "#1f1eb8",
+      "#68c9ee",
+      "#155b41"
+    ],
+    "stops": [
+      {
+        "color": "#eee9f1",
+        "pos": 0
+      },
+      {
+        "color": "#1f1eb8",
+        "pos": 33
+      },
+      {
+        "color": "#68c9ee",
+        "pos": 67
+      },
+      {
+        "color": "#155b41",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub nice-color-palettes",
+    "tags": [
+      "signature",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 731,
+      "speed": 0.45,
+      "scale": 1.35,
+      "intensity": 0.95,
+      "warp": 1.25,
+      "grain": 0.12,
+      "angle": 345,
+      "detail": 0.8,
+      "mode": "meadow"
+    }
+  },
+  {
+    "id": "pressed-flowers-37",
+    "name": "Coral Rift",
+    "style": "pressed-flowers",
+    "colors": [
+      "#22071f",
+      "#7b1453",
+      "#e9356e",
+      "#f9d2d3"
+    ],
+    "stops": [
+      {
+        "color": "#22071f",
+        "pos": 0
+      },
+      {
+        "color": "#7b1453",
+        "pos": 33
+      },
+      {
+        "color": "#e9356e",
+        "pos": 67
+      },
+      {
+        "color": "#f9d2d3",
+        "pos": 100
+      }
+    ],
+    "source": "Wonder Studio Curated",
+    "tags": [
+      "github",
+      "dark"
+    ],
+    "params": {
+      "seed": 750,
+      "speed": 0.59,
+      "scale": 0.75,
+      "intensity": 1.05,
+      "warp": 0.55,
+      "grain": 0.12,
+      "angle": 12,
+      "detail": 0.95,
+      "mode": "herbarium"
+    }
+  },
+  {
+    "id": "pressed-flowers-38",
+    "name": "Quartz Spark",
+    "style": "pressed-flowers",
+    "colors": [
+      "#f1e9ec",
+      "#b81e94",
+      "#c53ae9",
+      "#32155b"
+    ],
+    "stops": [
+      {
+        "color": "#f1e9ec",
+        "pos": 0
+      },
+      {
+        "color": "#b81e94",
+        "pos": 33
+      },
+      {
+        "color": "#c53ae9",
+        "pos": 67
+      },
+      {
+        "color": "#32155b",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub chromotome",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 769,
+      "speed": 0.73,
+      "scale": 0.87,
+      "intensity": 1.15,
+      "warp": 0.69,
+      "grain": 0.12,
+      "angle": 39,
+      "detail": 1.1,
+      "mode": "darkpress"
+    }
+  },
+  {
+    "id": "pressed-flowers-39",
+    "name": "Onyx Cascade",
+    "style": "pressed-flowers",
+    "colors": [
+      "#f1eae9",
+      "#b87d1e",
+      "#c7ea3e",
+      "#295b15"
+    ],
+    "stops": [
+      {
+        "color": "#f1eae9",
+        "pos": 0
+      },
+      {
+        "color": "#b87d1e",
+        "pos": 33
+      },
+      {
+        "color": "#c7ea3e",
+        "pos": 67
+      },
+      {
+        "color": "#295b15",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub uiGradients",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 788,
+      "speed": 0.87,
+      "scale": 0.99,
+      "intensity": 1.25,
+      "warp": 0.83,
+      "grain": 0.12,
+      "angle": 66,
+      "detail": 1.25,
+      "mode": "meadow"
+    }
+  },
+  {
+    "id": "pressed-flowers-40",
+    "name": "Celadon Loom",
+    "style": "pressed-flowers",
+    "colors": [
+      "#2f1f09",
+      "#88161d",
+      "#ea43c7",
+      "#ece0fb"
+    ],
+    "stops": [
+      {
+        "color": "#2f1f09",
+        "pos": 0
+      },
+      {
+        "color": "#88161d",
+        "pos": 33
+      },
+      {
+        "color": "#ea43c7",
+        "pos": 67
+      },
+      {
+        "color": "#ece0fb",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub webgradients",
+    "tags": [
+      "github",
+      "dark"
+    ],
+    "params": {
+      "seed": 807,
+      "speed": 1.01,
+      "scale": 1.11,
+      "intensity": 1.35,
+      "warp": 0.97,
+      "grain": 0.12,
+      "angle": 93,
+      "detail": 1.4,
+      "mode": "herbarium"
+    }
+  },
+  {
+    "id": "pressed-flowers-41",
+    "name": "Rosewood Halo",
+    "style": "pressed-flowers",
+    "colors": [
+      "#f1f1e9",
+      "#86b81e",
+      "#86eb47",
+      "#1e5b15"
+    ],
+    "stops": [
+      {
+        "color": "#f1f1e9",
+        "pos": 0
+      },
+      {
+        "color": "#86b81e",
+        "pos": 33
+      },
+      {
+        "color": "#86eb47",
+        "pos": 67
+      },
+      {
+        "color": "#1e5b15",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub nice-color-palettes",
+    "tags": [
+      "signature",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 826,
+      "speed": 1.15,
+      "scale": 1.23,
+      "intensity": 0.95,
+      "warp": 1.11,
+      "grain": 0.12,
+      "angle": 120,
+      "detail": 0.8,
+      "mode": "darkpress"
+    }
+  },
+  {
+    "id": "pressed-flowers-42",
+    "name": "Cobalt Satin",
+    "style": "pressed-flowers",
+    "colors": [
+      "#edf1e9",
+      "#9fb81e",
+      "#ebbf4c",
+      "#5b2d15"
+    ],
+    "stops": [
+      {
+        "color": "#edf1e9",
+        "pos": 0
+      },
+      {
+        "color": "#9fb81e",
+        "pos": 33
+      },
+      {
+        "color": "#ebbf4c",
+        "pos": 67
+      },
+      {
+        "color": "#5b2d15",
+        "pos": 100
+      }
+    ],
+    "source": "Wonder Studio Curated",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 845,
+      "speed": 1.29,
+      "scale": 1.35,
+      "intensity": 1.05,
+      "warp": 1.25,
+      "grain": 0.12,
+      "angle": 147,
+      "detail": 0.95,
+      "mode": "meadow"
+    }
+  },
+  {
+    "id": "pressed-flowers-43",
+    "name": "Graphite Mist",
+    "style": "pressed-flowers",
+    "colors": [
+      "#072207",
+      "#18955d",
+      "#51d7ec",
+      "#c0cff6"
+    ],
+    "stops": [
+      {
+        "color": "#072207",
+        "pos": 0
+      },
+      {
+        "color": "#18955d",
+        "pos": 33
+      },
+      {
+        "color": "#51d7ec",
+        "pos": 67
+      },
+      {
+        "color": "#c0cff6",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub chromotome",
+    "tags": [
+      "github",
+      "dark"
+    ],
+    "params": {
+      "seed": 864,
+      "speed": 0.45,
+      "scale": 0.75,
+      "intensity": 1.15,
+      "warp": 0.55,
+      "grain": 0.12,
+      "angle": 174,
+      "detail": 1.1,
+      "mode": "herbarium"
+    }
+  },
+  {
+    "id": "pressed-flowers-44",
+    "name": "Marigold Crest",
+    "style": "pressed-flowers",
+    "colors": [
+      "#e9f1ed",
+      "#31b81e",
+      "#d7ec55",
+      "#5b3815"
+    ],
+    "stops": [
+      {
+        "color": "#e9f1ed",
+        "pos": 0
+      },
+      {
+        "color": "#31b81e",
+        "pos": 33
+      },
+      {
+        "color": "#d7ec55",
+        "pos": 67
+      },
+      {
+        "color": "#5b3815",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub uiGradients",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 883,
+      "speed": 0.59,
+      "scale": 0.87,
+      "intensity": 1.25,
+      "warp": 0.69,
+      "grain": 0.12,
+      "angle": 201,
+      "detail": 1.25,
+      "mode": "darkpress"
+    }
+  },
+  {
+    "id": "pressed-flowers-45",
+    "name": "Amethyst Bath",
+    "style": "pressed-flowers",
+    "colors": [
+      "#e9f1f1",
+      "#1e91b8",
+      "#5a9ced",
+      "#15235b"
+    ],
+    "stops": [
+      {
+        "color": "#e9f1f1",
+        "pos": 0
+      },
+      {
+        "color": "#1e91b8",
+        "pos": 33
+      },
+      {
+        "color": "#5a9ced",
+        "pos": 67
+      },
+      {
+        "color": "#15235b",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub webgradients",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 902,
+      "speed": 0.73,
+      "scale": 0.99,
+      "intensity": 1.35,
+      "warp": 0.83,
+      "grain": 0.12,
+      "angle": 228,
+      "detail": 1.4,
+      "mode": "meadow"
+    }
+  },
+  {
+    "id": "pressed-flowers-46",
+    "name": "Teal Flare",
+    "style": "pressed-flowers",
+    "colors": [
+      "#091d2f",
+      "#1a95a2",
+      "#5eedbc",
+      "#cef8d7"
+    ],
+    "stops": [
+      {
+        "color": "#091d2f",
+        "pos": 0
+      },
+      {
+        "color": "#1a95a2",
+        "pos": 33
+      },
+      {
+        "color": "#5eedbc",
+        "pos": 67
+      },
+      {
+        "color": "#cef8d7",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub nice-color-palettes",
+    "tags": [
+      "signature",
+      "dark"
+    ],
+    "params": {
+      "seed": 921,
+      "speed": 0.87,
+      "scale": 1.11,
+      "intensity": 0.95,
+      "warp": 0.97,
+      "grain": 0.12,
+      "angle": 255,
+      "detail": 0.8,
+      "mode": "herbarium"
+    }
+  },
+  {
+    "id": "pressed-flowers-47",
+    "name": "Solar Honey",
+    "style": "pressed-flowers",
+    "colors": [
+      "#e9e9f1",
+      "#681eb8",
+      "#ee63e4",
+      "#5b1533"
+    ],
+    "stops": [
+      {
+        "color": "#e9e9f1",
+        "pos": 0
+      },
+      {
+        "color": "#681eb8",
+        "pos": 33
+      },
+      {
+        "color": "#ee63e4",
+        "pos": 67
+      },
+      {
+        "color": "#5b1533",
+        "pos": 100
+      }
+    ],
+    "source": "Wonder Studio Curated",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 940,
+      "speed": 1.01,
+      "scale": 1.23,
+      "intensity": 1.05,
+      "warp": 1.11,
+      "grain": 0.12,
+      "angle": 282,
+      "detail": 0.95,
+      "mode": "darkpress"
+    }
+  },
+  {
+    "id": "pressed-flowers-48",
+    "name": "Velvet Dusk",
+    "style": "pressed-flowers",
+    "colors": [
+      "#ede9f1",
+      "#1e3cb8",
+      "#68e4ee",
+      "#155b33"
+    ],
+    "stops": [
+      {
+        "color": "#ede9f1",
+        "pos": 0
+      },
+      {
+        "color": "#1e3cb8",
+        "pos": 33
+      },
+      {
+        "color": "#68e4ee",
+        "pos": 67
+      },
+      {
+        "color": "#155b33",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub chromotome",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 959,
+      "speed": 1.15,
+      "scale": 1.35,
+      "intensity": 1.15,
+      "warp": 1.25,
+      "grain": 0.12,
+      "angle": 309,
+      "detail": 1.1,
+      "mode": "meadow"
+    }
+  },
+  {
+    "id": "pressed-flowers-49",
+    "name": "Cobalt Glow",
+    "style": "pressed-flowers",
+    "colors": [
+      "#200722",
+      "#7b1467",
+      "#e93592",
+      "#fadbe2"
+    ],
+    "stops": [
+      {
+        "color": "#200722",
+        "pos": 0
+      },
+      {
+        "color": "#7b1467",
+        "pos": 33
+      },
+      {
+        "color": "#e93592",
+        "pos": 67
+      },
+      {
+        "color": "#fadbe2",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub uiGradients",
+    "tags": [
+      "github",
+      "dark"
+    ],
+    "params": {
+      "seed": 978,
+      "speed": 1.29,
+      "scale": 0.75,
+      "intensity": 1.25,
+      "warp": 0.55,
+      "grain": 0.12,
+      "angle": 336,
+      "detail": 1.25,
+      "mode": "herbarium"
+    }
+  },
+  {
+    "id": "pressed-flowers-50",
+    "name": "Amber Pulse",
+    "style": "pressed-flowers",
+    "colors": [
+      "#f1e9ee",
+      "#b81eb3",
+      "#a13ae9",
+      "#24155b"
+    ],
+    "stops": [
+      {
+        "color": "#f1e9ee",
+        "pos": 0
+      },
+      {
+        "color": "#b81eb3",
+        "pos": 33
+      },
+      {
+        "color": "#a13ae9",
+        "pos": 67
+      },
+      {
+        "color": "#24155b",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub webgradients",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 997,
+      "speed": 0.45,
+      "scale": 0.87,
+      "intensity": 1.35,
+      "warp": 0.69,
+      "grain": 0.12,
+      "angle": 3,
+      "detail": 1.4,
+      "mode": "darkpress"
+    }
   }
 ]

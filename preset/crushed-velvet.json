@@ -688,5 +688,1580 @@
       "exposure": 1.05,
       "vignette": 0.2
     }
+  },
+  {
+    "id": "crushed-velvet-16",
+    "name": "Velvet Veil",
+    "style": "crushed-velvet",
+    "colors": [
+      "#2f1309",
+      "#881641",
+      "#d843ea",
+      "#d4cef8"
+    ],
+    "stops": [
+      {
+        "color": "#2f1309",
+        "pos": 0
+      },
+      {
+        "color": "#881641",
+        "pos": 33
+      },
+      {
+        "color": "#d843ea",
+        "pos": 67
+      },
+      {
+        "color": "#d4cef8",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub webgradients",
+    "tags": [
+      "signature",
+      "dark"
+    ],
+    "params": {
+      "seed": 344,
+      "speed": 0.59,
+      "scale": 1.11,
+      "intensity": 0.95,
+      "warp": 0.97,
+      "grain": 0.14,
+      "angle": 150,
+      "detail": 0.8,
+      "mode": "crushed"
+    }
+  },
+  {
+    "id": "crushed-velvet-17",
+    "name": "Cobalt Horizon",
+    "style": "crushed-velvet",
+    "colors": [
+      "#33290a",
+      "#8c8c17",
+      "#baeb47",
+      "#e2f9d2"
+    ],
+    "stops": [
+      {
+        "color": "#33290a",
+        "pos": 0
+      },
+      {
+        "color": "#8c8c17",
+        "pos": 33
+      },
+      {
+        "color": "#baeb47",
+        "pos": 67
+      },
+      {
+        "color": "#e2f9d2",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub nice-color-palettes",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 363,
+      "speed": 0.73,
+      "scale": 1.23,
+      "intensity": 1.05,
+      "warp": 1.11,
+      "grain": 0.14,
+      "angle": 177,
+      "detail": 0.95,
+      "mode": "drape"
+    }
+  },
+  {
+    "id": "crushed-velvet-18",
+    "name": "Amber Mirage",
+    "style": "crushed-velvet",
+    "colors": [
+      "#2d380b",
+      "#917e18",
+      "#eb8d4c",
+      "#f9d7d8"
+    ],
+    "stops": [
+      {
+        "color": "#2d380b",
+        "pos": 0
+      },
+      {
+        "color": "#917e18",
+        "pos": 33
+      },
+      {
+        "color": "#eb8d4c",
+        "pos": 67
+      },
+      {
+        "color": "#f9d7d8",
+        "pos": 100
+      }
+    ],
+    "source": "Wonder Studio Curated",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 382,
+      "speed": 0.87,
+      "scale": 1.35,
+      "intensity": 1.15,
+      "warp": 1.25,
+      "grain": 0.14,
+      "angle": 204,
+      "detail": 1.1,
+      "mode": "suede"
+    }
+  },
+  {
+    "id": "crushed-velvet-19",
+    "name": "Obsidian Gleam",
+    "style": "crushed-velvet",
+    "colors": [
+      "#0e2207",
+      "#189535",
+      "#51eccf",
+      "#dbeefa"
+    ],
+    "stops": [
+      {
+        "color": "#0e2207",
+        "pos": 0
+      },
+      {
+        "color": "#189535",
+        "pos": 33
+      },
+      {
+        "color": "#51eccf",
+        "pos": 67
+      },
+      {
+        "color": "#dbeefa",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub chromotome",
+    "tags": [
+      "github",
+      "dark"
+    ],
+    "params": {
+      "seed": 401,
+      "speed": 1.01,
+      "scale": 0.75,
+      "intensity": 1.25,
+      "warp": 0.55,
+      "grain": 0.14,
+      "angle": 231,
+      "detail": 1.25,
+      "mode": "crushed"
+    }
+  },
+  {
+    "id": "crushed-velvet-20",
+    "name": "Nocturnal Rift",
+    "style": "crushed-velvet",
+    "colors": [
+      "#07270e",
+      "#529a19",
+      "#ecd255",
+      "#fbe2e0"
+    ],
+    "stops": [
+      {
+        "color": "#07270e",
+        "pos": 0
+      },
+      {
+        "color": "#529a19",
+        "pos": 33
+      },
+      {
+        "color": "#ecd255",
+        "pos": 67
+      },
+      {
+        "color": "#fbe2e0",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub uiGradients",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 420,
+      "speed": 1.15,
+      "scale": 0.87,
+      "intensity": 1.35,
+      "warp": 0.69,
+      "grain": 0.14,
+      "angle": 258,
+      "detail": 1.4,
+      "mode": "drape"
+    }
+  },
+  {
+    "id": "crushed-velvet-21",
+    "name": "Crimson Spark",
+    "style": "crushed-velvet",
+    "colors": [
+      "#082b20",
+      "#1a9e96",
+      "#5acaed",
+      "#b7d5f5"
+    ],
+    "stops": [
+      {
+        "color": "#082b20",
+        "pos": 0
+      },
+      {
+        "color": "#1a9e96",
+        "pos": 33
+      },
+      {
+        "color": "#5acaed",
+        "pos": 67
+      },
+      {
+        "color": "#b7d5f5",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub webgradients",
+    "tags": [
+      "signature",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 439,
+      "speed": 1.29,
+      "scale": 0.99,
+      "intensity": 0.95,
+      "warp": 0.83,
+      "grain": 0.14,
+      "angle": 285,
+      "detail": 0.8,
+      "mode": "suede"
+    }
+  },
+  {
+    "id": "crushed-velvet-22",
+    "name": "Viridian Cascade",
+    "style": "crushed-velvet",
+    "colors": [
+      "#09292f",
+      "#1aa285",
+      "#5eed8f",
+      "#c1f6bc"
+    ],
+    "stops": [
+      {
+        "color": "#09292f",
+        "pos": 0
+      },
+      {
+        "color": "#1aa285",
+        "pos": 33
+      },
+      {
+        "color": "#5eed8f",
+        "pos": 67
+      },
+      {
+        "color": "#c1f6bc",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub nice-color-palettes",
+    "tags": [
+      "github",
+      "dark"
+    ],
+    "params": {
+      "seed": 458,
+      "speed": 0.45,
+      "scale": 1.11,
+      "intensity": 1.05,
+      "warp": 0.97,
+      "grain": 0.14,
+      "angle": 312,
+      "detail": 0.95,
+      "mode": "crushed"
+    }
+  },
+  {
+    "id": "crushed-velvet-23",
+    "name": "Saffron Loom",
+    "style": "crushed-velvet",
+    "colors": [
+      "#0a1833",
+      "#321ba7",
+      "#cb63ee",
+      "#f6c0e4"
+    ],
+    "stops": [
+      {
+        "color": "#0a1833",
+        "pos": 0
+      },
+      {
+        "color": "#321ba7",
+        "pos": 33
+      },
+      {
+        "color": "#cb63ee",
+        "pos": 67
+      },
+      {
+        "color": "#f6c0e4",
+        "pos": 100
+      }
+    ],
+    "source": "Wonder Studio Curated",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 477,
+      "speed": 0.59,
+      "scale": 1.23,
+      "intensity": 1.15,
+      "warp": 1.11,
+      "grain": 0.14,
+      "angle": 339,
+      "detail": 1.1,
+      "mode": "drape"
+    }
+  },
+  {
+    "id": "crushed-velvet-24",
+    "name": "Ultraviolet Halo",
+    "style": "crushed-velvet",
+    "colors": [
+      "#110b38",
+      "#1c65ab",
+      "#68eece",
+      "#c5f7c6"
+    ],
+    "stops": [
+      {
+        "color": "#110b38",
+        "pos": 0
+      },
+      {
+        "color": "#1c65ab",
+        "pos": 33
+      },
+      {
+        "color": "#68eece",
+        "pos": 67
+      },
+      {
+        "color": "#c5f7c6",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub chromotome",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 496,
+      "speed": 0.73,
+      "scale": 1.35,
+      "intensity": 1.25,
+      "warp": 1.25,
+      "grain": 0.14,
+      "angle": 6,
+      "detail": 1.25,
+      "mode": "suede"
+    }
+  },
+  {
+    "id": "crushed-velvet-25",
+    "name": "Champagne Satin",
+    "style": "crushed-velvet",
+    "colors": [
+      "#180722",
+      "#6e147b",
+      "#e935cb",
+      "#f8c9e2"
+    ],
+    "stops": [
+      {
+        "color": "#180722",
+        "pos": 0
+      },
+      {
+        "color": "#6e147b",
+        "pos": 33
+      },
+      {
+        "color": "#e935cb",
+        "pos": 67
+      },
+      {
+        "color": "#f8c9e2",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub uiGradients",
+    "tags": [
+      "github",
+      "dark"
+    ],
+    "params": {
+      "seed": 515,
+      "speed": 0.87,
+      "scale": 0.75,
+      "intensity": 1.35,
+      "warp": 0.55,
+      "grain": 0.14,
+      "angle": 33,
+      "detail": 1.4,
+      "mode": "crushed"
+    }
+  },
+  {
+    "id": "crushed-velvet-26",
+    "name": "Copper Mist",
+    "style": "crushed-velvet",
+    "colors": [
+      "#270723",
+      "#61157f",
+      "#6a3ae9",
+      "#ced5f8"
+    ],
+    "stops": [
+      {
+        "color": "#270723",
+        "pos": 0
+      },
+      {
+        "color": "#61157f",
+        "pos": 33
+      },
+      {
+        "color": "#6a3ae9",
+        "pos": 67
+      },
+      {
+        "color": "#ced5f8",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub webgradients",
+    "tags": [
+      "signature",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 534,
+      "speed": 1.01,
+      "scale": 0.87,
+      "intensity": 0.95,
+      "warp": 0.69,
+      "grain": 0.14,
+      "angle": 60,
+      "detail": 0.8,
+      "mode": "drape"
+    }
+  },
+  {
+    "id": "crushed-velvet-27",
+    "name": "Sapphire Crest",
+    "style": "crushed-velvet",
+    "colors": [
+      "#2b0817",
+      "#842015",
+      "#eab33e",
+      "#eef9d2"
+    ],
+    "stops": [
+      {
+        "color": "#2b0817",
+        "pos": 0
+      },
+      {
+        "color": "#842015",
+        "pos": 33
+      },
+      {
+        "color": "#eab33e",
+        "pos": 67
+      },
+      {
+        "color": "#eef9d2",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub nice-color-palettes",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 553,
+      "speed": 1.15,
+      "scale": 0.99,
+      "intensity": 1.05,
+      "warp": 0.83,
+      "grain": 0.14,
+      "angle": 87,
+      "detail": 0.95,
+      "mode": "suede"
+    }
+  },
+  {
+    "id": "crushed-velvet-28",
+    "name": "Glacier Bath",
+    "style": "crushed-velvet",
+    "colors": [
+      "#2f0c09",
+      "#881658",
+      "#b743ea",
+      "#d7d8f9"
+    ],
+    "stops": [
+      {
+        "color": "#2f0c09",
+        "pos": 0
+      },
+      {
+        "color": "#881658",
+        "pos": 33
+      },
+      {
+        "color": "#b743ea",
+        "pos": 67
+      },
+      {
+        "color": "#d7d8f9",
+        "pos": 100
+      }
+    ],
+    "source": "Wonder Studio Curated",
+    "tags": [
+      "github",
+      "dark"
+    ],
+    "params": {
+      "seed": 572,
+      "speed": 1.29,
+      "scale": 1.11,
+      "intensity": 1.15,
+      "warp": 0.97,
+      "grain": 0.14,
+      "angle": 114,
+      "detail": 1.1,
+      "mode": "crushed"
+    }
+  },
+  {
+    "id": "crushed-velvet-29",
+    "name": "Monsoon Flare",
+    "style": "crushed-velvet",
+    "colors": [
+      "#33210a",
+      "#8c7617",
+      "#daeb47",
+      "#eefadb"
+    ],
+    "stops": [
+      {
+        "color": "#33210a",
+        "pos": 0
+      },
+      {
+        "color": "#8c7617",
+        "pos": 33
+      },
+      {
+        "color": "#daeb47",
+        "pos": 67
+      },
+      {
+        "color": "#eefadb",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub chromotome",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 591,
+      "speed": 0.45,
+      "scale": 1.23,
+      "intensity": 1.25,
+      "warp": 1.11,
+      "grain": 0.14,
+      "angle": 141,
+      "detail": 1.25,
+      "mode": "drape"
+    }
+  },
+  {
+    "id": "crushed-velvet-30",
+    "name": "Sienna Honey",
+    "style": "crushed-velvet",
+    "colors": [
+      "#36380b",
+      "#916618",
+      "#eb6d4c",
+      "#fbe0e6"
+    ],
+    "stops": [
+      {
+        "color": "#36380b",
+        "pos": 0
+      },
+      {
+        "color": "#916618",
+        "pos": 33
+      },
+      {
+        "color": "#eb6d4c",
+        "pos": 67
+      },
+      {
+        "color": "#fbe0e6",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub uiGradients",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 610,
+      "speed": 0.59,
+      "scale": 1.35,
+      "intensity": 1.35,
+      "warp": 1.25,
+      "grain": 0.14,
+      "angle": 168,
+      "detail": 1.4,
+      "mode": "suede"
+    }
+  },
+  {
+    "id": "crushed-velvet-31",
+    "name": "Opal Dusk",
+    "style": "crushed-velvet",
+    "colors": [
+      "#142207",
+      "#18951c",
+      "#51ecb0",
+      "#b7e9f5"
+    ],
+    "stops": [
+      {
+        "color": "#142207",
+        "pos": 0
+      },
+      {
+        "color": "#18951c",
+        "pos": 33
+      },
+      {
+        "color": "#51ecb0",
+        "pos": 67
+      },
+      {
+        "color": "#b7e9f5",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub webgradients",
+    "tags": [
+      "signature",
+      "dark"
+    ],
+    "params": {
+      "seed": 629,
+      "speed": 0.73,
+      "scale": 0.75,
+      "intensity": 0.95,
+      "warp": 0.55,
+      "grain": 0.14,
+      "angle": 195,
+      "detail": 0.8,
+      "mode": "crushed"
+    }
+  },
+  {
+    "id": "crushed-velvet-32",
+    "name": "Jade Glow",
+    "style": "crushed-velvet",
+    "colors": [
+      "#072707",
+      "#6b9a19",
+      "#ecb455",
+      "#f6bcc2"
+    ],
+    "stops": [
+      {
+        "color": "#072707",
+        "pos": 0
+      },
+      {
+        "color": "#6b9a19",
+        "pos": 33
+      },
+      {
+        "color": "#ecb455",
+        "pos": 67
+      },
+      {
+        "color": "#f6bcc2",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub nice-color-palettes",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 648,
+      "speed": 0.87,
+      "scale": 0.87,
+      "intensity": 1.05,
+      "warp": 0.69,
+      "grain": 0.14,
+      "angle": 222,
+      "detail": 0.95,
+      "mode": "drape"
+    }
+  },
+  {
+    "id": "crushed-velvet-33",
+    "name": "Plum Pulse",
+    "style": "crushed-velvet",
+    "colors": [
+      "#082b19",
+      "#1a9e7c",
+      "#5ae8ed",
+      "#c0e5f6"
+    ],
+    "stops": [
+      {
+        "color": "#082b19",
+        "pos": 0
+      },
+      {
+        "color": "#1a9e7c",
+        "pos": 33
+      },
+      {
+        "color": "#5ae8ed",
+        "pos": 67
+      },
+      {
+        "color": "#c0e5f6",
+        "pos": 100
+      }
+    ],
+    "source": "Wonder Studio Curated",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 667,
+      "speed": 1.01,
+      "scale": 0.99,
+      "intensity": 1.15,
+      "warp": 0.83,
+      "grain": 0.14,
+      "angle": 249,
+      "detail": 1.1,
+      "mode": "suede"
+    }
+  },
+  {
+    "id": "crushed-velvet-34",
+    "name": "Tangerine Bloom",
+    "style": "crushed-velvet",
+    "colors": [
+      "#092f2e",
+      "#1aa269",
+      "#5eed73",
+      "#d4f7c5"
+    ],
+    "stops": [
+      {
+        "color": "#092f2e",
+        "pos": 0
+      },
+      {
+        "color": "#1aa269",
+        "pos": 33
+      },
+      {
+        "color": "#5eed73",
+        "pos": 67
+      },
+      {
+        "color": "#d4f7c5",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub chromotome",
+    "tags": [
+      "github",
+      "dark"
+    ],
+    "params": {
+      "seed": 686,
+      "speed": 1.15,
+      "scale": 1.11,
+      "intensity": 1.25,
+      "warp": 0.97,
+      "grain": 0.14,
+      "angle": 276,
+      "detail": 1.25,
+      "mode": "crushed"
+    }
+  },
+  {
+    "id": "crushed-velvet-35",
+    "name": "Indigo Prism",
+    "style": "crushed-velvet",
+    "colors": [
+      "#0a2133",
+      "#1b20a7",
+      "#af63ee",
+      "#f8c9f1"
+    ],
+    "stops": [
+      {
+        "color": "#0a2133",
+        "pos": 0
+      },
+      {
+        "color": "#1b20a7",
+        "pos": 33
+      },
+      {
+        "color": "#af63ee",
+        "pos": 67
+      },
+      {
+        "color": "#f8c9f1",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub uiGradients",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 705,
+      "speed": 1.29,
+      "scale": 1.23,
+      "intensity": 1.35,
+      "warp": 1.11,
+      "grain": 0.14,
+      "angle": 303,
+      "detail": 1.4,
+      "mode": "drape"
+    }
+  },
+  {
+    "id": "crushed-velvet-36",
+    "name": "Aurora Echo",
+    "style": "crushed-velvet",
+    "colors": [
+      "#0b0e38",
+      "#1c81ab",
+      "#68eeb3",
+      "#d5f8ce"
+    ],
+    "stops": [
+      {
+        "color": "#0b0e38",
+        "pos": 0
+      },
+      {
+        "color": "#1c81ab",
+        "pos": 33
+      },
+      {
+        "color": "#68eeb3",
+        "pos": 67
+      },
+      {
+        "color": "#d5f8ce",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub webgradients",
+    "tags": [
+      "signature",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 724,
+      "speed": 0.45,
+      "scale": 1.35,
+      "intensity": 0.95,
+      "warp": 1.25,
+      "grain": 0.14,
+      "angle": 330,
+      "detail": 0.8,
+      "mode": "suede"
+    }
+  },
+  {
+    "id": "crushed-velvet-37",
+    "name": "Cinder Tide",
+    "style": "crushed-velvet",
+    "colors": [
+      "#120722",
+      "#59147b",
+      "#e335e9",
+      "#f9d2ef"
+    ],
+    "stops": [
+      {
+        "color": "#120722",
+        "pos": 0
+      },
+      {
+        "color": "#59147b",
+        "pos": 33
+      },
+      {
+        "color": "#e335e9",
+        "pos": 67
+      },
+      {
+        "color": "#f9d2ef",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub nice-color-palettes",
+    "tags": [
+      "github",
+      "dark"
+    ],
+    "params": {
+      "seed": 743,
+      "speed": 0.59,
+      "scale": 0.75,
+      "intensity": 1.05,
+      "warp": 0.55,
+      "grain": 0.14,
+      "angle": 357,
+      "detail": 0.95,
+      "mode": "crushed"
+    }
+  },
+  {
+    "id": "crushed-velvet-38",
+    "name": "Pearl Haze",
+    "style": "crushed-velvet",
+    "colors": [
+      "#230727",
+      "#4c157f",
+      "#473ae9",
+      "#d7e3f9"
+    ],
+    "stops": [
+      {
+        "color": "#230727",
+        "pos": 0
+      },
+      {
+        "color": "#4c157f",
+        "pos": 33
+      },
+      {
+        "color": "#473ae9",
+        "pos": 67
+      },
+      {
+        "color": "#d7e3f9",
+        "pos": 100
+      }
+    ],
+    "source": "Wonder Studio Curated",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 762,
+      "speed": 0.73,
+      "scale": 0.87,
+      "intensity": 1.15,
+      "warp": 0.69,
+      "grain": 0.14,
+      "angle": 24,
+      "detail": 1.1,
+      "mode": "drape"
+    }
+  },
+  {
+    "id": "crushed-velvet-39",
+    "name": "Beryl Weave",
+    "style": "crushed-velvet",
+    "colors": [
+      "#2b081e",
+      "#841521",
+      "#ea913e",
+      "#f8fadb"
+    ],
+    "stops": [
+      {
+        "color": "#2b081e",
+        "pos": 0
+      },
+      {
+        "color": "#841521",
+        "pos": 33
+      },
+      {
+        "color": "#ea913e",
+        "pos": 67
+      },
+      {
+        "color": "#f8fadb",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub chromotome",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 781,
+      "speed": 0.87,
+      "scale": 0.99,
+      "intensity": 1.25,
+      "warp": 0.83,
+      "grain": 0.14,
+      "angle": 51,
+      "detail": 1.25,
+      "mode": "suede"
+    }
+  },
+  {
+    "id": "crushed-velvet-40",
+    "name": "Coral Vortex",
+    "style": "crushed-velvet",
+    "colors": [
+      "#2f090e",
+      "#88166e",
+      "#9543ea",
+      "#e0e6fb"
+    ],
+    "stops": [
+      {
+        "color": "#2f090e",
+        "pos": 0
+      },
+      {
+        "color": "#88166e",
+        "pos": 33
+      },
+      {
+        "color": "#9543ea",
+        "pos": 67
+      },
+      {
+        "color": "#e0e6fb",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub uiGradients",
+    "tags": [
+      "github",
+      "dark"
+    ],
+    "params": {
+      "seed": 800,
+      "speed": 1.01,
+      "scale": 1.11,
+      "intensity": 1.35,
+      "warp": 0.97,
+      "grain": 0.14,
+      "angle": 78,
+      "detail": 1.4,
+      "mode": "crushed"
+    }
+  },
+  {
+    "id": "crushed-velvet-41",
+    "name": "Quartz Grain",
+    "style": "crushed-velvet",
+    "colors": [
+      "#33180a",
+      "#8c5e17",
+      "#ebda47",
+      "#e9f5b7"
+    ],
+    "stops": [
+      {
+        "color": "#33180a",
+        "pos": 0
+      },
+      {
+        "color": "#8c5e17",
+        "pos": 33
+      },
+      {
+        "color": "#ebda47",
+        "pos": 67
+      },
+      {
+        "color": "#e9f5b7",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub webgradients",
+    "tags": [
+      "signature",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 819,
+      "speed": 1.15,
+      "scale": 1.23,
+      "intensity": 0.95,
+      "warp": 1.11,
+      "grain": 0.14,
+      "angle": 105,
+      "detail": 0.8,
+      "mode": "drape"
+    }
+  },
+  {
+    "id": "crushed-velvet-42",
+    "name": "Onyx Current",
+    "style": "crushed-velvet",
+    "colors": [
+      "#38300b",
+      "#914e18",
+      "#eb4d4c",
+      "#f6bcd5"
+    ],
+    "stops": [
+      {
+        "color": "#38300b",
+        "pos": 0
+      },
+      {
+        "color": "#914e18",
+        "pos": 33
+      },
+      {
+        "color": "#eb4d4c",
+        "pos": 67
+      },
+      {
+        "color": "#f6bcd5",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub nice-color-palettes",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 838,
+      "speed": 1.29,
+      "scale": 1.35,
+      "intensity": 1.05,
+      "warp": 1.25,
+      "grain": 0.14,
+      "angle": 132,
+      "detail": 0.95,
+      "mode": "suede"
+    }
+  },
+  {
+    "id": "crushed-velvet-43",
+    "name": "Celadon Ember",
+    "style": "crushed-velvet",
+    "colors": [
+      "#192207",
+      "#2e9518",
+      "#51ec91",
+      "#c0f6f6"
+    ],
+    "stops": [
+      {
+        "color": "#192207",
+        "pos": 0
+      },
+      {
+        "color": "#2e9518",
+        "pos": 33
+      },
+      {
+        "color": "#51ec91",
+        "pos": 67
+      },
+      {
+        "color": "#c0f6f6",
+        "pos": 100
+      }
+    ],
+    "source": "Wonder Studio Curated",
+    "tags": [
+      "github",
+      "dark"
+    ],
+    "params": {
+      "seed": 857,
+      "speed": 0.45,
+      "scale": 0.75,
+      "intensity": 1.15,
+      "warp": 0.55,
+      "grain": 0.14,
+      "angle": 159,
+      "detail": 1.1,
+      "mode": "crushed"
+    }
+  },
+  {
+    "id": "crushed-velvet-44",
+    "name": "Rosewood Folio",
+    "style": "crushed-velvet",
+    "colors": [
+      "#0e2707",
+      "#859a19",
+      "#ec9555",
+      "#f7c5d4"
+    ],
+    "stops": [
+      {
+        "color": "#0e2707",
+        "pos": 0
+      },
+      {
+        "color": "#859a19",
+        "pos": 33
+      },
+      {
+        "color": "#ec9555",
+        "pos": 67
+      },
+      {
+        "color": "#f7c5d4",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub chromotome",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 876,
+      "speed": 0.59,
+      "scale": 0.87,
+      "intensity": 1.25,
+      "warp": 0.69,
+      "grain": 0.14,
+      "angle": 186,
+      "detail": 1.25,
+      "mode": "drape"
+    }
+  },
+  {
+    "id": "crushed-velvet-45",
+    "name": "Cobalt Shard",
+    "style": "crushed-velvet",
+    "colors": [
+      "#082b12",
+      "#1a9e61",
+      "#5aedd4",
+      "#c9f2f8"
+    ],
+    "stops": [
+      {
+        "color": "#082b12",
+        "pos": 0
+      },
+      {
+        "color": "#1a9e61",
+        "pos": 33
+      },
+      {
+        "color": "#5aedd4",
+        "pos": 67
+      },
+      {
+        "color": "#c9f2f8",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub uiGradients",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 895,
+      "speed": 0.73,
+      "scale": 0.99,
+      "intensity": 1.35,
+      "warp": 0.83,
+      "grain": 0.14,
+      "angle": 213,
+      "detail": 1.4,
+      "mode": "suede"
+    }
+  },
+  {
+    "id": "crushed-velvet-46",
+    "name": "Graphite Scan",
+    "style": "crushed-velvet",
+    "colors": [
+      "#092f26",
+      "#1aa24e",
+      "#67ed5e",
+      "#e3f8ce"
+    ],
+    "stops": [
+      {
+        "color": "#092f26",
+        "pos": 0
+      },
+      {
+        "color": "#1aa24e",
+        "pos": 33
+      },
+      {
+        "color": "#67ed5e",
+        "pos": 67
+      },
+      {
+        "color": "#e3f8ce",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub webgradients",
+    "tags": [
+      "signature",
+      "dark"
+    ],
+    "params": {
+      "seed": 914,
+      "speed": 0.87,
+      "scale": 1.11,
+      "intensity": 0.95,
+      "warp": 0.97,
+      "grain": 0.14,
+      "angle": 240,
+      "detail": 0.8,
+      "mode": "crushed"
+    }
+  },
+  {
+    "id": "crushed-velvet-47",
+    "name": "Marigold Ripple",
+    "style": "crushed-velvet",
+    "colors": [
+      "#0a2933",
+      "#1b3ca7",
+      "#9363ee",
+      "#f6d2f9"
+    ],
+    "stops": [
+      {
+        "color": "#0a2933",
+        "pos": 0
+      },
+      {
+        "color": "#1b3ca7",
+        "pos": 33
+      },
+      {
+        "color": "#9363ee",
+        "pos": 67
+      },
+      {
+        "color": "#f6d2f9",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub nice-color-palettes",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 933,
+      "speed": 1.01,
+      "scale": 1.23,
+      "intensity": 1.05,
+      "warp": 1.11,
+      "grain": 0.14,
+      "angle": 267,
+      "detail": 0.95,
+      "mode": "drape"
+    }
+  },
+  {
+    "id": "crushed-velvet-48",
+    "name": "Amethyst Silk",
+    "style": "crushed-velvet",
+    "colors": [
+      "#0b1738",
+      "#1c9eab",
+      "#68ee98",
+      "#e4f9d7"
+    ],
+    "stops": [
+      {
+        "color": "#0b1738",
+        "pos": 0
+      },
+      {
+        "color": "#1c9eab",
+        "pos": 33
+      },
+      {
+        "color": "#68ee98",
+        "pos": 67
+      },
+      {
+        "color": "#e4f9d7",
+        "pos": 100
+      }
+    ],
+    "source": "Wonder Studio Curated",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 952,
+      "speed": 1.15,
+      "scale": 1.35,
+      "intensity": 1.15,
+      "warp": 1.25,
+      "grain": 0.14,
+      "angle": 294,
+      "detail": 1.1,
+      "mode": "suede"
+    }
+  },
+  {
+    "id": "crushed-velvet-49",
+    "name": "Teal Dawn",
+    "style": "crushed-velvet",
+    "colors": [
+      "#0d0722",
+      "#45147b",
+      "#bf35e9",
+      "#fadbf8"
+    ],
+    "stops": [
+      {
+        "color": "#0d0722",
+        "pos": 0
+      },
+      {
+        "color": "#45147b",
+        "pos": 33
+      },
+      {
+        "color": "#bf35e9",
+        "pos": 67
+      },
+      {
+        "color": "#fadbf8",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub chromotome",
+    "tags": [
+      "github",
+      "dark"
+    ],
+    "params": {
+      "seed": 971,
+      "speed": 1.29,
+      "scale": 0.75,
+      "intensity": 1.25,
+      "warp": 0.55,
+      "grain": 0.14,
+      "angle": 321,
+      "detail": 1.25,
+      "mode": "crushed"
+    }
+  },
+  {
+    "id": "crushed-velvet-50",
+    "name": "Solar Drift",
+    "style": "crushed-velvet",
+    "colors": [
+      "#1d0727",
+      "#36157f",
+      "#3a50e9",
+      "#e0effb"
+    ],
+    "stops": [
+      {
+        "color": "#1d0727",
+        "pos": 0
+      },
+      {
+        "color": "#36157f",
+        "pos": 33
+      },
+      {
+        "color": "#3a50e9",
+        "pos": 67
+      },
+      {
+        "color": "#e0effb",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub uiGradients",
+    "tags": [
+      "github",
+      "vibrant"
+    ],
+    "params": {
+      "seed": 990,
+      "speed": 0.45,
+      "scale": 0.87,
+      "intensity": 1.35,
+      "warp": 0.69,
+      "grain": 0.14,
+      "angle": 348,
+      "detail": 1.4,
+      "mode": "drape"
+    }
   }
 ]
