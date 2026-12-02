@@ -1,0 +1,692 @@
+[
+  {
+    "id": "marbled-paper-01",
+    "name": "Florentine Gold",
+    "style": "marbled-paper",
+    "colors": [
+      "#16121e",
+      "#1d4ed8",
+      "#d97706",
+      "#f5ead6"
+    ],
+    "stops": [
+      {
+        "color": "#16121e",
+        "pos": 0
+      },
+      {
+        "color": "#1d4ed8",
+        "pos": 33
+      },
+      {
+        "color": "#d97706",
+        "pos": 67
+      },
+      {
+        "color": "#f5ead6",
+        "pos": 100
+      }
+    ],
+    "source": "Ebru Archive",
+    "tags": [
+      "signature"
+    ],
+    "params": {
+      "seed": 14,
+      "speed": 0.65,
+      "scale": 1.15,
+      "intensity": 1.1,
+      "warp": 1.35,
+      "grain": 0.12,
+      "angle": 35,
+      "detail": 1.3,
+      "mode": "ebru",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "marbled-paper-02",
+    "name": "Indigo Suminagashi",
+    "style": "marbled-paper",
+    "colors": [
+      "#091326",
+      "#3b5b8c",
+      "#94b3d4",
+      "#f4f1ea"
+    ],
+    "stops": [
+      {
+        "color": "#091326",
+        "pos": 0
+      },
+      {
+        "color": "#3b5b8c",
+        "pos": 33
+      },
+      {
+        "color": "#94b3d4",
+        "pos": 67
+      },
+      {
+        "color": "#f4f1ea",
+        "pos": 100
+      }
+    ],
+    "source": "Suminagashi Ink",
+    "tags": [
+      "signature"
+    ],
+    "params": {
+      "seed": 55,
+      "speed": 0.65,
+      "scale": 1.15,
+      "intensity": 1.1,
+      "warp": 1.35,
+      "grain": 0.12,
+      "angle": 35,
+      "detail": 1.3,
+      "mode": "ebru",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "marbled-paper-03",
+    "name": "Rose Carrara",
+    "style": "marbled-paper",
+    "colors": [
+      "#290f18",
+      "#9d174d",
+      "#f9a8d4",
+      "#fdf6f0"
+    ],
+    "stops": [
+      {
+        "color": "#290f18",
+        "pos": 0
+      },
+      {
+        "color": "#9d174d",
+        "pos": 33
+      },
+      {
+        "color": "#f9a8d4",
+        "pos": 67
+      },
+      {
+        "color": "#fdf6f0",
+        "pos": 100
+      }
+    ],
+    "source": "Bookbinder Paper",
+    "tags": [
+      "signature"
+    ],
+    "params": {
+      "seed": 96,
+      "speed": 0.65,
+      "scale": 1.15,
+      "intensity": 1.1,
+      "warp": 1.35,
+      "grain": 0.12,
+      "angle": 35,
+      "detail": 1.3,
+      "mode": "ebru",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "marbled-paper-04",
+    "name": "Malachite Ink",
+    "style": "marbled-paper",
+    "colors": [
+      "#041f18",
+      "#047857",
+      "#6ee7b7",
+      "#f3f4eb"
+    ],
+    "stops": [
+      {
+        "color": "#041f18",
+        "pos": 0
+      },
+      {
+        "color": "#047857",
+        "pos": 33
+      },
+      {
+        "color": "#6ee7b7",
+        "pos": 67
+      },
+      {
+        "color": "#f3f4eb",
+        "pos": 100
+      }
+    ],
+    "source": "Mineral Vein",
+    "tags": [
+      "signature"
+    ],
+    "params": {
+      "seed": 137,
+      "speed": 0.65,
+      "scale": 1.15,
+      "intensity": 1.1,
+      "warp": 1.35,
+      "grain": 0.12,
+      "angle": 35,
+      "detail": 1.3,
+      "mode": "ebru",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "marbled-paper-05",
+    "name": "Ochre & Charcoal",
+    "style": "marbled-paper",
+    "colors": [
+      "#141210",
+      "#57534e",
+      "#d97706",
+      "#f7efe2"
+    ],
+    "stops": [
+      {
+        "color": "#141210",
+        "pos": 0
+      },
+      {
+        "color": "#57534e",
+        "pos": 33
+      },
+      {
+        "color": "#d97706",
+        "pos": 67
+      },
+      {
+        "color": "#f7efe2",
+        "pos": 100
+      }
+    ],
+    "source": "Italian Marbling",
+    "tags": [
+      "signature"
+    ],
+    "params": {
+      "seed": 178,
+      "speed": 0.65,
+      "scale": 1.15,
+      "intensity": 1.1,
+      "warp": 1.35,
+      "grain": 0.12,
+      "angle": 35,
+      "detail": 1.3,
+      "mode": "ebru",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "marbled-paper-06",
+    "name": "Cc 239",
+    "style": "marbled-paper",
+    "colors": [
+      "#281623",
+      "#ce0841",
+      "#78e0e3",
+      "#e0eff0"
+    ],
+    "stops": [
+      {
+        "color": "#281623",
+        "pos": 0
+      },
+      {
+        "color": "#ce0841",
+        "pos": 33
+      },
+      {
+        "color": "#78e0e3",
+        "pos": 67
+      },
+      {
+        "color": "#e0eff0",
+        "pos": 100
+      }
+    ],
+    "source": "Chromotome · colourscafe (GitHub)",
+    "tags": [
+      "github"
+    ],
+    "params": {
+      "seed": 458,
+      "speed": 0.63,
+      "scale": 1.15,
+      "intensity": 1.22,
+      "warp": 1.13,
+      "grain": 0.12,
+      "angle": 357,
+      "detail": 1.26,
+      "mode": "stone",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "marbled-paper-07",
+    "name": "Present Correct",
+    "style": "marbled-paper",
+    "colors": [
+      "#2e0a33",
+      "#d63800",
+      "#6ce176",
+      "#f9e894"
+    ],
+    "stops": [
+      {
+        "color": "#2e0a33",
+        "pos": 0
+      },
+      {
+        "color": "#d63800",
+        "pos": 33
+      },
+      {
+        "color": "#6ce176",
+        "pos": 67
+      },
+      {
+        "color": "#f9e894",
+        "pos": 100
+      }
+    ],
+    "source": "Chromotome · roygbivs (GitHub)",
+    "tags": [
+      "github"
+    ],
+    "params": {
+      "seed": 459,
+      "speed": 0.6,
+      "scale": 1.17,
+      "intensity": 1.13,
+      "warp": 1.31,
+      "grain": 0.12,
+      "angle": 24,
+      "detail": 1.26,
+      "mode": "ebru",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "marbled-paper-08",
+    "name": "Farhan",
+    "style": "marbled-paper",
+    "colors": [
+      "#23003d",
+      "#580086",
+      "#ac00f5",
+      "#ed94f9"
+    ],
+    "stops": [
+      {
+        "color": "#23003d",
+        "pos": 0
+      },
+      {
+        "color": "#580086",
+        "pos": 33
+      },
+      {
+        "color": "#ac00f5",
+        "pos": 67
+      },
+      {
+        "color": "#ed94f9",
+        "pos": 100
+      }
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "github"
+    ],
+    "params": {
+      "seed": 858,
+      "speed": 0.58,
+      "scale": 1.15,
+      "intensity": 1.2,
+      "warp": 1.38,
+      "grain": 0.12,
+      "angle": 7,
+      "detail": 1.33,
+      "mode": "suminagashi",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "marbled-paper-09",
+    "name": "Under Blue Green",
+    "style": "marbled-paper",
+    "colors": [
+      "#031939",
+      "#004066",
+      "#00f592",
+      "#d9f797"
+    ],
+    "stops": [
+      {
+        "color": "#031939",
+        "pos": 0
+      },
+      {
+        "color": "#004066",
+        "pos": 33
+      },
+      {
+        "color": "#00f592",
+        "pos": 67
+      },
+      {
+        "color": "#d9f797",
+        "pos": 100
+      }
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "github"
+    ],
+    "params": {
+      "seed": 506,
+      "speed": 0.57,
+      "scale": 1.16,
+      "intensity": 1.11,
+      "warp": 1.31,
+      "grain": 0.12,
+      "angle": 30,
+      "detail": 1.38,
+      "mode": "stone",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "marbled-paper-10",
+    "name": "Mystic",
+    "style": "marbled-paper",
+    "colors": [
+      "#181c25",
+      "#2f52a7",
+      "#789ee3",
+      "#ffffff"
+    ],
+    "stops": [
+      {
+        "color": "#181c25",
+        "pos": 0
+      },
+      {
+        "color": "#2f52a7",
+        "pos": 33
+      },
+      {
+        "color": "#789ee3",
+        "pos": 67
+      },
+      {
+        "color": "#ffffff",
+        "pos": 100
+      }
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "github"
+    ],
+    "params": {
+      "seed": 456,
+      "speed": 0.57,
+      "scale": 1.11,
+      "intensity": 1.14,
+      "warp": 1.26,
+      "grain": 0.12,
+      "angle": 51,
+      "detail": 1.24,
+      "mode": "ebru",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "marbled-paper-11",
+    "name": "Solid Stone",
+    "style": "marbled-paper",
+    "colors": [
+      "#13202b",
+      "#1c4565",
+      "#2a83cb",
+      "#b7bfd7"
+    ],
+    "stops": [
+      {
+        "color": "#13202b",
+        "pos": 0
+      },
+      {
+        "color": "#1c4565",
+        "pos": 33
+      },
+      {
+        "color": "#2a83cb",
+        "pos": 67
+      },
+      {
+        "color": "#b7bfd7",
+        "pos": 100
+      }
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "github"
+    ],
+    "params": {
+      "seed": 691,
+      "speed": 0.66,
+      "scale": 1.36,
+      "intensity": 1,
+      "warp": 1.21,
+      "grain": 0.12,
+      "angle": 1,
+      "detail": 1.29,
+      "mode": "suminagashi",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "marbled-paper-12",
+    "name": "Mars Party",
+    "style": "marbled-paper",
+    "colors": [
+      "#240439",
+      "#5424b3",
+      "#4362d9",
+      "#ea9cf2"
+    ],
+    "stops": [
+      {
+        "color": "#240439",
+        "pos": 0
+      },
+      {
+        "color": "#5424b3",
+        "pos": 33
+      },
+      {
+        "color": "#4362d9",
+        "pos": 67
+      },
+      {
+        "color": "#ea9cf2",
+        "pos": 100
+      }
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "github"
+    ],
+    "params": {
+      "seed": 451,
+      "speed": 0.7,
+      "scale": 1.3,
+      "intensity": 1.16,
+      "warp": 1.51,
+      "grain": 0.12,
+      "angle": 12,
+      "detail": 1.16,
+      "mode": "stone",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "marbled-paper-13",
+    "name": "Titanium",
+    "style": "marbled-paper",
+    "colors": [
+      "#141929",
+      "#214474",
+      "#44b2d9",
+      "#c5c6c9"
+    ],
+    "stops": [
+      {
+        "color": "#141929",
+        "pos": 0
+      },
+      {
+        "color": "#214474",
+        "pos": 33
+      },
+      {
+        "color": "#44b2d9",
+        "pos": 67
+      },
+      {
+        "color": "#c5c6c9",
+        "pos": 100
+      }
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "github"
+    ],
+    "params": {
+      "seed": 561,
+      "speed": 0.67,
+      "scale": 1.29,
+      "intensity": 1.22,
+      "warp": 1.44,
+      "grain": 0.12,
+      "angle": 65,
+      "detail": 1.3,
+      "mode": "ebru",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "marbled-paper-14",
+    "name": "Portrait",
+    "style": "marbled-paper",
+    "colors": [
+      "#191f25",
+      "#2f7aa7",
+      "#78cee3",
+      "#ffffff"
+    ],
+    "stops": [
+      {
+        "color": "#191f25",
+        "pos": 0
+      },
+      {
+        "color": "#2f7aa7",
+        "pos": 33
+      },
+      {
+        "color": "#78cee3",
+        "pos": 67
+      },
+      {
+        "color": "#ffffff",
+        "pos": 100
+      }
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "github"
+    ],
+    "params": {
+      "seed": 866,
+      "speed": 0.67,
+      "scale": 1.32,
+      "intensity": 1.05,
+      "warp": 1.6,
+      "grain": 0.12,
+      "angle": 43,
+      "detail": 1.23,
+      "mode": "suminagashi",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "marbled-paper-15",
+    "name": "Royal Blue",
+    "style": "marbled-paper",
+    "colors": [
+      "#141829",
+      "#1b385e",
+      "#412acb",
+      "#bdc9d1"
+    ],
+    "stops": [
+      {
+        "color": "#141829",
+        "pos": 0
+      },
+      {
+        "color": "#1b385e",
+        "pos": 33
+      },
+      {
+        "color": "#412acb",
+        "pos": 67
+      },
+      {
+        "color": "#bdc9d1",
+        "pos": 100
+      }
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "github"
+    ],
+    "params": {
+      "seed": 315,
+      "speed": 0.78,
+      "scale": 1.02,
+      "intensity": 1.26,
+      "warp": 1.37,
+      "grain": 0.12,
+      "angle": 9,
+      "detail": 1.44,
+      "mode": "stone",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  }
+]

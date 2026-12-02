@@ -1,0 +1,88 @@
+# Wonder Backgrounds
+
+> Free browser-based background, shader, and wallpaper generator studio at https://background.wondermayank.in featuring 69 interactive style pages (15 bespoke root generators + 54 style collections), 3,195+ curated & GitHub-sourced presets, custom Neumorphism UI, and instant exports in PNG (up to 4K), Vector SVG, animated GIF, MP4/WebM, and JSON.
+
+## Core Tools
+- [Home & Directory](https://background.wondermayank.in/): Complete directory of all 69 background studios and presets.
+- [Preset Gallery](https://background.wondermayank.in/gallery.html): Browse and download 3,195+ presets across all 69 styles.
+- [Universal 54-Style Editor](https://background.wondermayank.in/editor.html): Switch between all 54 shader & pattern styles in one workspace.
+- [Gradient Maker](https://background.wondermayank.in/gradient-maker.html): Design linear, radial, and conic CSS/SVG gradients with harmony rules and WCAG contrast checking.
+
+## 15 Bespoke Root Studios (Custom Neumorphic UI)
+- [Thermal Gradient](https://background.wondermayank.in/thermal-gradient.html): FLIR-inspired infrared thermal camera plumes with glowing isotherm contour bands and heat-map color ramps. (15 presets)
+- [3D Particles](https://background.wondermayank.in/3d-particles.html): Real-time 3D perspective particle field with orbital camera depth, glowing bokeh orbs, and optional constellation links. (15 presets)
+- [Fluted Glass](https://background.wondermayank.in/fluted-glass.html): Architectural reeded glass lens refraction streaking luminous background shapes with crisp specular rib edges. (15 presets)
+- [Persian Rugs](https://background.wondermayank.in/persian-rugs.html): Procedural 8-fold radial Oriental carpet medallions, geometric guard borders, and fine woven warp-and-weft texture. (15 presets)
+- [ASCII & Pixels](https://background.wondermayank.in/ascii-pixels.html): Hybrid generative studio fusing quantized retro pixel mosaic blocks with glowing procedural ASCII typography. (15 presets)
+- [Marbled Paper](https://background.wondermayank.in/marbled-paper.html): Traditional Ebru and Japanese Suminagashi marbling baths with concentric ink swirls and raked feather veins. (15 presets)
+- [CRT Scanlines](https://background.wondermayank.in/crt-scanlines.html): Curved analog CRT phosphor mask with RGB aperture-grille subpixels, rolling sync bar, and warm tube bloom. (15 presets)
+- [Crushed Velvet](https://background.wondermayank.in/crushed-velvet.html): Rich anisotropic 3D crushed-velvet fabric normals with directional nap sheen and deep jewel-toned folds. (15 presets)
+- [Pressed Flowers](https://background.wondermayank.in/pressed-flowers.html): Procedural botanical herbarium arrangement of translucent pressed blossoms, stems, and leaves on textured parchment. (15 presets)
+- [Damaged Film](https://background.wondermayank.in/damaged-film.html): 35mm analog celluloid film distress featuring warm light leaks, vertical scratches, dust specks, and silver-halide grain. (15 presets)
+- [Water Ripples](https://background.wondermayank.in/water-ripples.html): Multi-source interfering water wave physics generating luminous refracted caustics and specular pool ripples. (15 presets)
+- [Wasp Nest](https://background.wondermayank.in/wasp-nest.html): Organic Voronoi-perturbed hexagonal paper-wasp & honeycomb architecture with fibrous cell rims and warm amber depth. (15 presets)
+- [Iridescent Shades](https://background.wondermayank.in/iridescent-shades.html): Architectural venetian shade slats catching soap-bubble thin-film rainbow interference and soft diffused sunlight. (15 presets)
+- [Foggy Window](https://background.wondermayank.in/foggy-window.html): Steamy condensation window pane blurring warm city bokeh lights behind frosted mist and trickling water droplets. (15 presets)
+- [Liquid Metal](https://background.wondermayank.in/liquid-metal.html): Molten mercury metaballs and 3D fluid chrome ripples reflecting crisp high-contrast studio light sweeps. (15 presets)
+
+## 54 Style Collections (55 Presets Each)
+- [Edge Glow](https://background.wondermayank.in/styles/edge-glow.html): Luminous rim-lit gradients radiating softly from frame borders into deep atmospheric centers.
+- [Bloomhaze](https://background.wondermayank.in/styles/bloomhaze.html): Soft-focus blooming petals and diffused ambient light haze with dreamy overexposed warmth.
+- [Light Beam](https://background.wondermayank.in/styles/light-beam.html): Diagonal shafts of volumetric light cutting smoothly through subtle dark or vibrant fields.
+- [Animated Backgrounds](https://background.wondermayank.in/styles/animated-backgrounds.html): Fluid continuously looping motion fields built for seamless hero backdrops, MP4 and GIF loops.
+- [ASCII](https://background.wondermayank.in/styles/ascii.html): Live procedural ASCII character matrices driven by plasma waves, flow fields and typography density.
+- [Dreamor](https://background.wondermayank.in/styles/dreamor.html): Surreal cosmic horizons blending deep void backdrops with vibrant planetary neon rims.
+- [Curtains](https://background.wondermayank.in/styles/curtains.html): Vertical flowing light curtains and pleated velvet ribbons undulating in soft vertical gradients.
+- [Aurorix](https://background.wondermayank.in/styles/aurorix.html): Sleek futuristic 3D steel and chrome ribbons curving fluidly across deep studio backdrops.
+- [Etherial](https://background.wondermayank.in/styles/etherial.html): Molten metallic gold and champagne ribbons suspended in obsidian darkness with fine stardust.
+- [Chromatica](https://background.wondermayank.in/styles/chromatica.html): Glossy high-chroma liquid waves bathed in electric blues, ultraviolet and magenta speculars.
+- [Flow Mesh](https://background.wondermayank.in/styles/flow-mesh.html): Organic multi-point flowing color mesh with velvety domain-warped FBM transitions.
+- [Flora](https://background.wondermayank.in/styles/flora.html): Silky organic petal folds and soft botanical bokeh fields in lush natural tones.
+- [Elysian](https://background.wondermayank.in/styles/elysian.html): Classical celestial atmosphere pairing warm marble tones, serene skies and golden framing light.
+- [Gradience](https://background.wondermayank.in/styles/gradience.html): Minimalist multi-stop studio gradients engineered for clean UI surfaces, cards and hero sections.
+- [Spectral](https://background.wondermayank.in/styles/spectral.html): Concentric spectral interference rings and rainbow dispersion waves across luminous fields.
+- [Halftone Wonders](https://background.wondermayank.in/styles/halftone-wonders.html): Crisp wave-modulated halftone dot matrices with SVG vector export and retro-modern print grain.
+- [Gradient BGs](https://background.wondermayank.in/styles/gradient-bgs.html): Classic linear, radial and conic color-stop gradients with live angle control and crisp SVG export.
+- [High-exposure Gradients](https://background.wondermayank.in/styles/high-exposure-gradients.html): Overexposed satin light waves and vivid white-hot bloom streaks over rich saturated fields.
+- [Burst](https://background.wondermayank.in/styles/burst.html): Radial starburst swirls and high-energy centrifugal light flares spiraling from center.
+- [Horizon](https://background.wondermayank.in/styles/horizon.html): Expansive atmospheric horizon lines with glowing twilight bands and distant misty depth.
+- [Iridescence](https://background.wondermayank.in/styles/iridescence.html): Translucent soap-bubble and holographic pearl ribbons shifting smoothly across pastel spectra.
+- [Nebuluxe](https://background.wondermayank.in/styles/nebuluxe.html): Luxurious liquid chrome meets cosmic nebula fog with high-contrast specular reflections.
+- [Aurora](https://background.wondermayank.in/styles/aurora.html): Shimmering polar aurora borealis ribbons dancing across crisp nocturnal skies.
+- [Nocturne](https://background.wondermayank.in/styles/nocturne.html): Moody midnight silhouettes, starlight stipples and deep indigo atmospheric mist.
+- [Perplex](https://background.wondermayank.in/styles/perplex.html): Dramatic sculpted monolith light beams, faceted canyons and warm golden-hour contrast.
+- [Portals](https://background.wondermayank.in/styles/portals.html): Hypnotic concentric vortex rings and glowing dimensional gateways pulling toward depth.
+- [Plasma](https://background.wondermayank.in/styles/plasma.html): High-energy electromagnetic sine-interference plasma clouds pulsing with vivid gradients.
+- [Prismal](https://background.wondermayank.in/styles/prismal.html): Refractive 3D crystal ridges and chromatic thin-film facets catching directional light.
+- [Reverie](https://background.wondermayank.in/styles/reverie.html): Atmospheric dreamscape horizons with glowing digital wave grids and nocturnal violet haze.
+- [Swirl](https://background.wondermayank.in/styles/swirl.html): Vortex-twisted glossy liquid chrome waves and spiral neon ribbons in smooth rotation.
+- [Smoke](https://background.wondermayank.in/styles/smoke.html): Layered FBM turbulent smoke plumes curling gracefully through moody lit space.
+- [Smudge](https://background.wondermayank.in/styles/smudge.html): Painterly brushed pigment smudges blending rich contrasting hues across textured canvas.
+- [Serenox](https://background.wondermayank.in/styles/serenox.html): Serene undulating dune silhouettes and soft horizon gradients bathed in tranquil daylight.
+- [Velvex](https://background.wondermayank.in/styles/velvex.html): Rich velvety ridge textures and warm alpine peak gradients with crisp tactile depth.
+- [Mesh Gradient](https://background.wondermayank.in/styles/mesh-gradient.html): Smooth multi-pole organic mesh gradient blending four harmonious stops with silky curves.
+- [Viridian](https://background.wondermayank.in/styles/viridian.html): Lush coastal viridian, emerald lagoons and turquoise valley contours in natural harmony.
+- [Velvoura](https://background.wondermayank.in/styles/velvoura.html): Glossy translucent glass ribbons and silky 3D waves with luminous particle highlights.
+- [Zephyr](https://background.wondermayank.in/styles/zephyr.html): Expansive sky-blue and sunlit meadow breezes with crisp airy luminosity.
+- [Ember Beam](https://background.wondermayank.in/styles/ember-beam.html): Glowing molten ember rays and warm copper light beams piercing dark obsidian fields.
+- [Surrealis - 1](https://background.wondermayank.in/styles/surrealis-1.html): Stacked metallic chrome rings and sleek monolithic horizon reflections in futuristic light.
+- [Surrealis - 2](https://background.wondermayank.in/styles/surrealis-2.html): Prismatic glossy curves and floating refractive spheres bending neon spectrum light.
+- [Surrealis - 3](https://background.wondermayank.in/styles/surrealis-3.html): Abstract sculpted light arches and atmospheric surrealist horizon gradients.
+- [Peony Curtains](https://background.wondermayank.in/styles/peony-curtains.html): Romantic pleated peony-pink light curtains with soft rose-gold highlights and silk folds.
+- [Aether Glow](https://background.wondermayank.in/styles/aether-glow.html): Ethereal glowing celestial mist and subtle film grain diffusing across radiant centers.
+- [Glass Halo](https://background.wondermayank.in/styles/glass-halo.html): Refractive circular glass rings with luminous bloom halos floating in soft atmospheric depth.
+- [Night Rise](https://background.wondermayank.in/styles/night-rise.html): Deep twilight blue and indigo rising gradients with crisp pre-dawn glow along the horizon.
+- [Midnight Silk](https://background.wondermayank.in/styles/midnight-silk.html): 3D lit midnight silk fabric ripples with soft specular sheen over dark rich palettes.
+- [Sky Prism](https://background.wondermayank.in/styles/sky-prism.html): Atmospheric sky gradients refracted through luminous rainbow prism arcs and crisp clouds.
+- [Rust Grain](https://background.wondermayank.in/styles/rust-grain.html): Tactile film-grain gradients infused with warm rust, copper, burnt sienna and glow.
+- [Prism Bloom](https://background.wondermayank.in/styles/prism-bloom.html): Blooming chromatic light caustics where soft rainbow flares melt into velvety gradients.
+- [Pixel Dawn](https://background.wondermayank.in/styles/pixel-dawn.html): Retro-futuristic quantized pixel mosaic & Bayer dither gradients with crisp SVG rect export.
+- [Neon Arcs](https://background.wondermayank.in/styles/neon-arcs.html): Electrified concentric neon soundwaves and glowing orbital arcs pulsing over dark fields.
+- [Contour](https://background.wondermayank.in/styles/contour.html): Flowing topographic elevation isolines with smooth vector SVG path rendering and subtle glow.
+- [Mercury](https://background.wondermayank.in/styles/mercury.html): 3D undulating liquid mercury ripples with glossy metallic specular highlights and fluid motion.
+
+## Documentation & Machine-Readable Data
+- [Full Technical Reference (llms-full.txt)](https://background.wondermayank.in/llms-full.txt)
+- [XML Sitemap](https://background.wondermayank.in/sitemap.xml)
+- [54-Style Catalog JSON](https://background.wondermayank.in/preset/catalog.json)
+- [15 Special Studios Catalog JSON](https://background.wondermayank.in/preset/special-15.json)

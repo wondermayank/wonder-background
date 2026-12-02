@@ -1,0 +1,692 @@
+[
+  {
+    "id": "liquid-metal-01",
+    "name": "Quicksilver",
+    "style": "liquid-metal",
+    "colors": [
+      "#07090e",
+      "#283244",
+      "#8d9db6",
+      "#f8fafc"
+    ],
+    "stops": [
+      {
+        "color": "#07090e",
+        "pos": 0
+      },
+      {
+        "color": "#283244",
+        "pos": 33
+      },
+      {
+        "color": "#8d9db6",
+        "pos": 67
+      },
+      {
+        "color": "#f8fafc",
+        "pos": 100
+      }
+    ],
+    "source": "Chrome Studio",
+    "tags": [
+      "signature"
+    ],
+    "params": {
+      "seed": 14,
+      "speed": 0.85,
+      "scale": 1.05,
+      "intensity": 1.35,
+      "warp": 1.1,
+      "grain": 0.04,
+      "angle": 120,
+      "detail": 1.2,
+      "mode": "mercury",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "liquid-metal-02",
+    "name": "Molten 24K Gold",
+    "style": "liquid-metal",
+    "colors": [
+      "#0a0602",
+      "#523508",
+      "#d99b26",
+      "#fff4cc"
+    ],
+    "stops": [
+      {
+        "color": "#0a0602",
+        "pos": 0
+      },
+      {
+        "color": "#523508",
+        "pos": 33
+      },
+      {
+        "color": "#d99b26",
+        "pos": 67
+      },
+      {
+        "color": "#fff4cc",
+        "pos": 100
+      }
+    ],
+    "source": "Aurum Alloy",
+    "tags": [
+      "signature"
+    ],
+    "params": {
+      "seed": 55,
+      "speed": 0.85,
+      "scale": 1.05,
+      "intensity": 1.35,
+      "warp": 1.1,
+      "grain": 0.04,
+      "angle": 120,
+      "detail": 1.2,
+      "mode": "mercury",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "liquid-metal-03",
+    "name": "Titanium Cobalt",
+    "style": "liquid-metal",
+    "colors": [
+      "#050a18",
+      "#1e3a8a",
+      "#60a5fa",
+      "#eff6ff"
+    ],
+    "stops": [
+      {
+        "color": "#050a18",
+        "pos": 0
+      },
+      {
+        "color": "#1e3a8a",
+        "pos": 33
+      },
+      {
+        "color": "#60a5fa",
+        "pos": 67
+      },
+      {
+        "color": "#eff6ff",
+        "pos": 100
+      }
+    ],
+    "source": "Anodized Steel",
+    "tags": [
+      "signature"
+    ],
+    "params": {
+      "seed": 96,
+      "speed": 0.85,
+      "scale": 1.05,
+      "intensity": 1.35,
+      "warp": 1.1,
+      "grain": 0.04,
+      "angle": 120,
+      "detail": 1.2,
+      "mode": "mercury",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "liquid-metal-04",
+    "name": "Rose Copper",
+    "style": "liquid-metal",
+    "colors": [
+      "#140808",
+      "#6b2121",
+      "#e07a5f",
+      "#ffeae3"
+    ],
+    "stops": [
+      {
+        "color": "#140808",
+        "pos": 0
+      },
+      {
+        "color": "#6b2121",
+        "pos": 33
+      },
+      {
+        "color": "#e07a5f",
+        "pos": 67
+      },
+      {
+        "color": "#ffeae3",
+        "pos": 100
+      }
+    ],
+    "source": "Liquid Bronze",
+    "tags": [
+      "signature"
+    ],
+    "params": {
+      "seed": 137,
+      "speed": 0.85,
+      "scale": 1.05,
+      "intensity": 1.35,
+      "warp": 1.1,
+      "grain": 0.04,
+      "angle": 120,
+      "detail": 1.2,
+      "mode": "mercury",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "liquid-metal-05",
+    "name": "Oil Slick Chrome",
+    "style": "liquid-metal",
+    "colors": [
+      "#080512",
+      "#312e81",
+      "#c084fc",
+      "#67e8f9"
+    ],
+    "stops": [
+      {
+        "color": "#080512",
+        "pos": 0
+      },
+      {
+        "color": "#312e81",
+        "pos": 33
+      },
+      {
+        "color": "#c084fc",
+        "pos": 67
+      },
+      {
+        "color": "#67e8f9",
+        "pos": 100
+      }
+    ],
+    "source": "Iridescent Alloy",
+    "tags": [
+      "signature"
+    ],
+    "params": {
+      "seed": 178,
+      "speed": 0.85,
+      "scale": 1.05,
+      "intensity": 1.35,
+      "warp": 1.1,
+      "grain": 0.04,
+      "angle": 120,
+      "detail": 1.2,
+      "mode": "mercury",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "liquid-metal-06",
+    "name": "Telko",
+    "style": "liquid-metal",
+    "colors": [
+      "#002538",
+      "#cb460b",
+      "#2acba9",
+      "#b8e0ad"
+    ],
+    "stops": [
+      {
+        "color": "#002538",
+        "pos": 0
+      },
+      {
+        "color": "#cb460b",
+        "pos": 33
+      },
+      {
+        "color": "#2acba9",
+        "pos": 67
+      },
+      {
+        "color": "#b8e0ad",
+        "pos": 100
+      }
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "github"
+    ],
+    "params": {
+      "seed": 530,
+      "speed": 0.98,
+      "scale": 0.99,
+      "intensity": 1.34,
+      "warp": 1.05,
+      "grain": 0.04,
+      "angle": 105,
+      "detail": 1.05,
+      "mode": "gold",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "liquid-metal-07",
+    "name": "Hazel",
+    "style": "liquid-metal",
+    "colors": [
+      "#0d1d30",
+      "#bb1b60",
+      "#a378e3",
+      "#aee0df"
+    ],
+    "stops": [
+      {
+        "color": "#0d1d30",
+        "pos": 0
+      },
+      {
+        "color": "#bb1b60",
+        "pos": 33
+      },
+      {
+        "color": "#a378e3",
+        "pos": 67
+      },
+      {
+        "color": "#aee0df",
+        "pos": 100
+      }
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "github"
+    ],
+    "params": {
+      "seed": 836,
+      "speed": 0.7,
+      "scale": 1.1,
+      "intensity": 1.28,
+      "warp": 0.98,
+      "grain": 0.04,
+      "angle": 146,
+      "detail": 1.09,
+      "mode": "mercury",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "liquid-metal-08",
+    "name": "Snow Again",
+    "style": "liquid-metal",
+    "colors": [
+      "#151b28",
+      "#2f5ea7",
+      "#78a6e3",
+      "#ffffff"
+    ],
+    "stops": [
+      {
+        "color": "#151b28",
+        "pos": 0
+      },
+      {
+        "color": "#2f5ea7",
+        "pos": 33
+      },
+      {
+        "color": "#78a6e3",
+        "pos": 67
+      },
+      {
+        "color": "#ffffff",
+        "pos": 100
+      }
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "github"
+    ],
+    "params": {
+      "seed": 135,
+      "speed": 0.98,
+      "scale": 1.25,
+      "intensity": 1.37,
+      "warp": 1.06,
+      "grain": 0.04,
+      "angle": 152,
+      "detail": 1.14,
+      "mode": "chrome",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "liquid-metal-09",
+    "name": "Kashmir",
+    "style": "liquid-metal",
+    "colors": [
+      "#1e132a",
+      "#36288c",
+      "#2a54cb",
+      "#bab9d5"
+    ],
+    "stops": [
+      {
+        "color": "#1e132a",
+        "pos": 0
+      },
+      {
+        "color": "#36288c",
+        "pos": 33
+      },
+      {
+        "color": "#2a54cb",
+        "pos": 67
+      },
+      {
+        "color": "#bab9d5",
+        "pos": 100
+      }
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "github"
+    ],
+    "params": {
+      "seed": 423,
+      "speed": 0.8,
+      "scale": 0.94,
+      "intensity": 1.19,
+      "warp": 0.89,
+      "grain": 0.04,
+      "angle": 98,
+      "detail": 1.38,
+      "mode": "gold",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "liquid-metal-10",
+    "name": "Sky Glider",
+    "style": "liquid-metal",
+    "colors": [
+      "#130736",
+      "#294bad",
+      "#b576e5",
+      "#ade1dd"
+    ],
+    "stops": [
+      {
+        "color": "#130736",
+        "pos": 0
+      },
+      {
+        "color": "#294bad",
+        "pos": 33
+      },
+      {
+        "color": "#b576e5",
+        "pos": 67
+      },
+      {
+        "color": "#ade1dd",
+        "pos": 100
+      }
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "github"
+    ],
+    "params": {
+      "seed": 768,
+      "speed": 0.98,
+      "scale": 1.07,
+      "intensity": 1.22,
+      "warp": 1.16,
+      "grain": 0.04,
+      "angle": 128,
+      "detail": 1.34,
+      "mode": "mercury",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "liquid-metal-11",
+    "name": "Night Fade",
+    "style": "liquid-metal",
+    "colors": [
+      "#19102d",
+      "#7f2fa7",
+      "#f566cd",
+      "#ffffff"
+    ],
+    "stops": [
+      {
+        "color": "#19102d",
+        "pos": 0
+      },
+      {
+        "color": "#7f2fa7",
+        "pos": 33
+      },
+      {
+        "color": "#f566cd",
+        "pos": 67
+      },
+      {
+        "color": "#ffffff",
+        "pos": 100
+      }
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "github"
+    ],
+    "params": {
+      "seed": 619,
+      "speed": 0.84,
+      "scale": 0.9,
+      "intensity": 1.3,
+      "warp": 0.96,
+      "grain": 0.04,
+      "angle": 132,
+      "detail": 1.13,
+      "mode": "chrome",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "liquid-metal-12",
+    "name": "Steel Gray",
+    "style": "liquid-metal",
+    "colors": [
+      "#191627",
+      "#2d1f6d",
+      "#705bdd",
+      "#cac5cf"
+    ],
+    "stops": [
+      {
+        "color": "#191627",
+        "pos": 0
+      },
+      {
+        "color": "#2d1f6d",
+        "pos": 33
+      },
+      {
+        "color": "#705bdd",
+        "pos": 67
+      },
+      {
+        "color": "#cac5cf",
+        "pos": 100
+      }
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "github"
+    ],
+    "params": {
+      "seed": 298,
+      "speed": 0.74,
+      "scale": 0.94,
+      "intensity": 1.16,
+      "warp": 1.1,
+      "grain": 0.04,
+      "angle": 83,
+      "detail": 1.24,
+      "mode": "gold",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "liquid-metal-13",
+    "name": "Deep Relief",
+    "style": "liquid-metal",
+    "colors": [
+      "#131a2a",
+      "#2b5eab",
+      "#78abe3",
+      "#def3f8"
+    ],
+    "stops": [
+      {
+        "color": "#131a2a",
+        "pos": 0
+      },
+      {
+        "color": "#2b5eab",
+        "pos": 33
+      },
+      {
+        "color": "#78abe3",
+        "pos": 67
+      },
+      {
+        "color": "#def3f8",
+        "pos": 100
+      }
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "github"
+    ],
+    "params": {
+      "seed": 563,
+      "speed": 0.75,
+      "scale": 0.94,
+      "intensity": 1.33,
+      "warp": 1.15,
+      "grain": 0.04,
+      "angle": 136,
+      "detail": 1.26,
+      "mode": "mercury",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "liquid-metal-14",
+    "name": "Yoda",
+    "style": "liquid-metal",
+    "colors": [
+      "#261720",
+      "#8f0c5b",
+      "#ff0099",
+      "#cebfc4"
+    ],
+    "stops": [
+      {
+        "color": "#261720",
+        "pos": 0
+      },
+      {
+        "color": "#8f0c5b",
+        "pos": 33
+      },
+      {
+        "color": "#ff0099",
+        "pos": 67
+      },
+      {
+        "color": "#cebfc4",
+        "pos": 100
+      }
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "github"
+    ],
+    "params": {
+      "seed": 579,
+      "speed": 0.74,
+      "scale": 0.97,
+      "intensity": 1.15,
+      "warp": 1.09,
+      "grain": 0.04,
+      "angle": 122,
+      "detail": 1.23,
+      "mode": "chrome",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "liquid-metal-15",
+    "name": "Zeus Miracle",
+    "style": "liquid-metal",
+    "colors": [
+      "#220638",
+      "#710ec8",
+      "#855cff",
+      "#ffffff"
+    ],
+    "stops": [
+      {
+        "color": "#220638",
+        "pos": 0
+      },
+      {
+        "color": "#710ec8",
+        "pos": 33
+      },
+      {
+        "color": "#855cff",
+        "pos": 67
+      },
+      {
+        "color": "#ffffff",
+        "pos": 100
+      }
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "github"
+    ],
+    "params": {
+      "seed": 627,
+      "speed": 0.7,
+      "scale": 0.93,
+      "intensity": 1.46,
+      "warp": 1.19,
+      "grain": 0.04,
+      "angle": 111,
+      "detail": 1.36,
+      "mode": "gold",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  }
+]

@@ -1,0 +1,31 @@
+{
+  "name": "Wonder Backgrounds",
+  "short_name": "WonderBG",
+  "description": "69 interactive Neumorphism background & shader studios with 3,195+ presets and SVG, PNG, JSON, GIF, and MP4 exports.",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#e7ecf5",
+  "theme_color": "#5b46f6",
+  "icons": [
+    {
+      "src": "/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

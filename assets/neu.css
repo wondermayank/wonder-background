@@ -1134,4 +1134,39 @@ svg {
 .neu-dd-opt svg { width: 15px; height: 15px; opacity: 0; color: var(--accent); }
 .neu-dd-opt[aria-selected="true"] svg { opacity: 1; }
 
+/* Mobile & Touch UX Polish */
+html, body { overflow-x: hidden; max-width: 100%; }
+@media (max-width: 680px) {
+  .wrap { padding: 0 14px; }
+  .neu-card { padding: 16px; border-radius: 22px; }
+  .neu-header .wrap { gap: 10px; padding-top: 8px; padding-bottom: 8px; }
+  .brand-txt small { display: none; }
+  .nav-row { gap: 7px; }
+  .neu-btn { height: 38px; padding: 0 12px; font-size: 12.5px; }
+  .neu-btn.icon { width: 38px; }
+  .stage-well { padding: 10px; min-height: 200px; }
+  .canvas-frame { max-height: 44vh; }
+  .stage-overlay { left: 8px; right: 8px; bottom: 8px; flex-wrap: wrap; gap: 6px; }
+  .stage-chip { font-size: 10.5px; padding: 4px 8px; }
+  .stage-top-bar { gap: 8px; }
+  .seg-pills { max-width: 100%; overflow-x: auto; }
+  .seg-pills .neu-btn { padding: 0 9px; font-size: 11.5px; white-space: nowrap; }
+  .blend-pills { grid-template-columns: repeat(2, 1fr); }
+  .dl-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .export-opts { flex-direction: column; align-items: stretch; }
+  .export-opts > * { width: 100%; }
+  .search-input { min-width: 0; width: 100%; }
+  .preset-grid, .styles-grid { grid-template-columns: repeat(auto-fill, minmax(165px, 1fr)); gap: 12px; }
+  .neu-pk-pop {
+    left: 0 !important;
+    right: 0 !important;
+    top: auto !important;
+    bottom: 0 !important;
+    width: 100% !important;
+    border-radius: 24px 24px 0 0;
+    padding-bottom: calc(18px + env(safe-area-inset-bottom, 0px));
+  }
+}
+
+
 

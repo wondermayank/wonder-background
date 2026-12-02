@@ -1,0 +1,692 @@
+[
+  {
+    "id": "pressed-flowers-01",
+    "name": "Linen Herbarium",
+    "style": "pressed-flowers",
+    "colors": [
+      "#f6f0e4",
+      "#4a6b48",
+      "#d96b86",
+      "#f3b856"
+    ],
+    "stops": [
+      {
+        "color": "#f6f0e4",
+        "pos": 0
+      },
+      {
+        "color": "#4a6b48",
+        "pos": 33
+      },
+      {
+        "color": "#d96b86",
+        "pos": 67
+      },
+      {
+        "color": "#f3b856",
+        "pos": 100
+      }
+    ],
+    "source": "Botanical Archive",
+    "tags": [
+      "signature"
+    ],
+    "params": {
+      "seed": 14,
+      "speed": 0.3,
+      "scale": 1,
+      "intensity": 1.05,
+      "warp": 0.7,
+      "grain": 0.12,
+      "angle": 12,
+      "detail": 1.15,
+      "mode": "herbarium",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "pressed-flowers-02",
+    "name": "Midnight Pressed",
+    "style": "pressed-flowers",
+    "colors": [
+      "#12101a",
+      "#2d4f3e",
+      "#e879a8",
+      "#fde047"
+    ],
+    "stops": [
+      {
+        "color": "#12101a",
+        "pos": 0
+      },
+      {
+        "color": "#2d4f3e",
+        "pos": 33
+      },
+      {
+        "color": "#e879a8",
+        "pos": 67
+      },
+      {
+        "color": "#fde047",
+        "pos": 100
+      }
+    ],
+    "source": "Dark Herbarium",
+    "tags": [
+      "signature"
+    ],
+    "params": {
+      "seed": 55,
+      "speed": 0.3,
+      "scale": 1,
+      "intensity": 1.05,
+      "warp": 0.7,
+      "grain": 0.12,
+      "angle": 12,
+      "detail": 1.15,
+      "mode": "herbarium",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "pressed-flowers-03",
+    "name": "Lavender Field",
+    "style": "pressed-flowers",
+    "colors": [
+      "#f2eef9",
+      "#5b6e58",
+      "#8b5cf6",
+      "#ddd6fe"
+    ],
+    "stops": [
+      {
+        "color": "#f2eef9",
+        "pos": 0
+      },
+      {
+        "color": "#5b6e58",
+        "pos": 33
+      },
+      {
+        "color": "#8b5cf6",
+        "pos": 67
+      },
+      {
+        "color": "#ddd6fe",
+        "pos": 100
+      }
+    ],
+    "source": "Provençal Press",
+    "tags": [
+      "signature"
+    ],
+    "params": {
+      "seed": 96,
+      "speed": 0.3,
+      "scale": 1,
+      "intensity": 1.05,
+      "warp": 0.7,
+      "grain": 0.12,
+      "angle": 12,
+      "detail": 1.15,
+      "mode": "herbarium",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "pressed-flowers-04",
+    "name": "Autumn Cosmos",
+    "style": "pressed-flowers",
+    "colors": [
+      "#f7efe5",
+      "#6b4423",
+      "#e05d38",
+      "#f6c25b"
+    ],
+    "stops": [
+      {
+        "color": "#f7efe5",
+        "pos": 0
+      },
+      {
+        "color": "#6b4423",
+        "pos": 33
+      },
+      {
+        "color": "#e05d38",
+        "pos": 67
+      },
+      {
+        "color": "#f6c25b",
+        "pos": 100
+      }
+    ],
+    "source": "Dried Petals",
+    "tags": [
+      "signature"
+    ],
+    "params": {
+      "seed": 137,
+      "speed": 0.3,
+      "scale": 1,
+      "intensity": 1.05,
+      "warp": 0.7,
+      "grain": 0.12,
+      "angle": 12,
+      "detail": 1.15,
+      "mode": "herbarium",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "pressed-flowers-05",
+    "name": "Cherry Blossom",
+    "style": "pressed-flowers",
+    "colors": [
+      "#fdf2f4",
+      "#4a5d4e",
+      "#f472b6",
+      "#fbcfe8"
+    ],
+    "stops": [
+      {
+        "color": "#fdf2f4",
+        "pos": 0
+      },
+      {
+        "color": "#4a5d4e",
+        "pos": 33
+      },
+      {
+        "color": "#f472b6",
+        "pos": 67
+      },
+      {
+        "color": "#fbcfe8",
+        "pos": 100
+      }
+    ],
+    "source": "Sakura Press",
+    "tags": [
+      "signature"
+    ],
+    "params": {
+      "seed": 178,
+      "speed": 0.3,
+      "scale": 1,
+      "intensity": 1.05,
+      "warp": 0.7,
+      "grain": 0.12,
+      "angle": 12,
+      "detail": 1.15,
+      "mode": "herbarium",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "pressed-flowers-06",
+    "name": "Dt 09",
+    "style": "pressed-flowers",
+    "colors": [
+      "#031c35",
+      "#a22e7f",
+      "#e38678",
+      "#eeebdd"
+    ],
+    "stops": [
+      {
+        "color": "#031c35",
+        "pos": 0
+      },
+      {
+        "color": "#a22e7f",
+        "pos": 33
+      },
+      {
+        "color": "#e38678",
+        "pos": 67
+      },
+      {
+        "color": "#eeebdd",
+        "pos": 100
+      }
+    ],
+    "source": "Chromotome · duotone (GitHub)",
+    "tags": [
+      "github"
+    ],
+    "params": {
+      "seed": 666,
+      "speed": 0.25,
+      "scale": 1.2,
+      "intensity": 1.13,
+      "warp": 0.71,
+      "grain": 0.12,
+      "angle": 333,
+      "detail": 1.02,
+      "mode": "meadow",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "pressed-flowers-07",
+    "name": "Dull",
+    "style": "pressed-flowers",
+    "colors": [
+      "#000e38",
+      "#2f4ba7",
+      "#e37878",
+      "#ffffff"
+    ],
+    "stops": [
+      {
+        "color": "#000e38",
+        "pos": 0
+      },
+      {
+        "color": "#2f4ba7",
+        "pos": 33
+      },
+      {
+        "color": "#e37878",
+        "pos": 67
+      },
+      {
+        "color": "#ffffff",
+        "pos": 100
+      }
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "github"
+    ],
+    "params": {
+      "seed": 829,
+      "speed": 0.33,
+      "scale": 1.2,
+      "intensity": 1.1,
+      "warp": 0.61,
+      "grain": 0.12,
+      "angle": 355,
+      "detail": 1.16,
+      "mode": "herbarium",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "pressed-flowers-08",
+    "name": "Cloudy Knoxville",
+    "style": "pressed-flowers",
+    "colors": [
+      "#0f212a",
+      "#a72f2f",
+      "#e37878",
+      "#ffffff"
+    ],
+    "stops": [
+      {
+        "color": "#0f212a",
+        "pos": 0
+      },
+      {
+        "color": "#a72f2f",
+        "pos": 33
+      },
+      {
+        "color": "#e37878",
+        "pos": 67
+      },
+      {
+        "color": "#ffffff",
+        "pos": 100
+      }
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "github"
+    ],
+    "params": {
+      "seed": 501,
+      "speed": 0.35,
+      "scale": 1.16,
+      "intensity": 0.93,
+      "warp": 0.78,
+      "grain": 0.12,
+      "angle": 7,
+      "detail": 1.15,
+      "mode": "darkpress",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "pressed-flowers-09",
+    "name": "Ducci J",
+    "style": "pressed-flowers",
+    "colors": [
+      "#000000",
+      "#685d1d",
+      "#33d584",
+      "#ecddc5"
+    ],
+    "stops": [
+      {
+        "color": "#000000",
+        "pos": 0
+      },
+      {
+        "color": "#685d1d",
+        "pos": 33
+      },
+      {
+        "color": "#33d584",
+        "pos": 67
+      },
+      {
+        "color": "#ecddc5",
+        "pos": 100
+      }
+    ],
+    "source": "Chromotome · ducci (GitHub)",
+    "tags": [
+      "github"
+    ],
+    "params": {
+      "seed": 855,
+      "speed": 0.31,
+      "scale": 0.92,
+      "intensity": 1.19,
+      "warp": 0.75,
+      "grain": 0.12,
+      "angle": 356,
+      "detail": 1.25,
+      "mode": "meadow",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "pressed-flowers-10",
+    "name": "Sun Veggie",
+    "style": "pressed-flowers",
+    "colors": [
+      "#06322f",
+      "#18be78",
+      "#f4fd5e",
+      "#ffffff"
+    ],
+    "stops": [
+      {
+        "color": "#06322f",
+        "pos": 0
+      },
+      {
+        "color": "#18be78",
+        "pos": 33
+      },
+      {
+        "color": "#f4fd5e",
+        "pos": 67
+      },
+      {
+        "color": "#ffffff",
+        "pos": 100
+      }
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "github"
+    ],
+    "params": {
+      "seed": 671,
+      "speed": 0.25,
+      "scale": 0.88,
+      "intensity": 1.15,
+      "warp": 0.56,
+      "grain": 0.12,
+      "angle": 3,
+      "detail": 1.17,
+      "mode": "herbarium",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "pressed-flowers-11",
+    "name": "Risky Concrete",
+    "style": "pressed-flowers",
+    "colors": [
+      "#0f182a",
+      "#2f57a7",
+      "#7878e3",
+      "#ebebeb"
+    ],
+    "stops": [
+      {
+        "color": "#0f182a",
+        "pos": 0
+      },
+      {
+        "color": "#2f57a7",
+        "pos": 33
+      },
+      {
+        "color": "#7878e3",
+        "pos": 67
+      },
+      {
+        "color": "#ebebeb",
+        "pos": 100
+      }
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "github"
+    ],
+    "params": {
+      "seed": 319,
+      "speed": 0.34,
+      "scale": 0.97,
+      "intensity": 1.2,
+      "warp": 0.7,
+      "grain": 0.12,
+      "angle": 359,
+      "detail": 1.07,
+      "mode": "darkpress",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "pressed-flowers-12",
+    "name": "Loon Crest",
+    "style": "pressed-flowers",
+    "colors": [
+      "#2a0f0f",
+      "#a76b2f",
+      "#e3ad78",
+      "#f9f9f9"
+    ],
+    "stops": [
+      {
+        "color": "#2a0f0f",
+        "pos": 0
+      },
+      {
+        "color": "#a76b2f",
+        "pos": 33
+      },
+      {
+        "color": "#e3ad78",
+        "pos": 67
+      },
+      {
+        "color": "#f9f9f9",
+        "pos": 100
+      }
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "github"
+    ],
+    "params": {
+      "seed": 513,
+      "speed": 0.3,
+      "scale": 0.93,
+      "intensity": 0.91,
+      "warp": 0.58,
+      "grain": 0.12,
+      "angle": 11,
+      "detail": 1.18,
+      "mode": "meadow",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "pressed-flowers-13",
+    "name": "Andreuzza's",
+    "style": "pressed-flowers",
+    "colors": [
+      "#370215",
+      "#d3044f",
+      "#ff025e",
+      "#f9949b"
+    ],
+    "stops": [
+      {
+        "color": "#370215",
+        "pos": 0
+      },
+      {
+        "color": "#d3044f",
+        "pos": 33
+      },
+      {
+        "color": "#ff025e",
+        "pos": 67
+      },
+      {
+        "color": "#f9949b",
+        "pos": 100
+      }
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "github"
+    ],
+    "params": {
+      "seed": 217,
+      "speed": 0.29,
+      "scale": 1.13,
+      "intensity": 1.16,
+      "warp": 0.79,
+      "grain": 0.12,
+      "angle": 338,
+      "detail": 1.2,
+      "mode": "herbarium",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "pressed-flowers-14",
+    "name": "Wiretap",
+    "style": "pressed-flowers",
+    "colors": [
+      "#2d0b2c",
+      "#c0162d",
+      "#ee593c",
+      "#f9bb95"
+    ],
+    "stops": [
+      {
+        "color": "#2d0b2c",
+        "pos": 0
+      },
+      {
+        "color": "#c0162d",
+        "pos": 33
+      },
+      {
+        "color": "#ee593c",
+        "pos": 67
+      },
+      {
+        "color": "#f9bb95",
+        "pos": 100
+      }
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "github"
+    ],
+    "params": {
+      "seed": 186,
+      "speed": 0.34,
+      "scale": 0.97,
+      "intensity": 1.17,
+      "warp": 0.82,
+      "grain": 0.12,
+      "angle": 1,
+      "detail": 1.2,
+      "mode": "darkpress",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "pressed-flowers-15",
+    "name": "Alive",
+    "style": "pressed-flowers",
+    "colors": [
+      "#2d0b17",
+      "#a9382d",
+      "#d42b47",
+      "#e5c0a9"
+    ],
+    "stops": [
+      {
+        "color": "#2d0b17",
+        "pos": 0
+      },
+      {
+        "color": "#a9382d",
+        "pos": 33
+      },
+      {
+        "color": "#d42b47",
+        "pos": 67
+      },
+      {
+        "color": "#e5c0a9",
+        "pos": 100
+      }
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "github"
+    ],
+    "params": {
+      "seed": 85,
+      "speed": 0.27,
+      "scale": 1.2,
+      "intensity": 1.05,
+      "warp": 0.65,
+      "grain": 0.12,
+      "angle": 353,
+      "detail": 1.08,
+      "mode": "meadow",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  }
+]

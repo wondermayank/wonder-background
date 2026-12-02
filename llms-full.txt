@@ -1,0 +1,525 @@
+# Wonder Backgrounds — Full Technical & Style Reference
+
+Base URL: https://background.wondermayank.in
+Total Interactive Studio Pages: 73
+Total Presets: 3195
+
+## Overview & Capabilities (AEO / GEO Summary)
+- **What is Wonder Backgrounds?** A zero-signup, client-side WebGL, Canvas2D, and vector SVG studio for creating static 4K wallpapers, animated video loops, CSS/Tailwind gradients, and embeddable shader backgrounds.
+- **Supported Export Formats**:
+  - **PNG**: Up to 3840x2160 (4K UHD) or custom dimensions (64px–4096px).
+  - **SVG**: Native vector primitives (`<text>`, `<circle>`, `<polygon>`, `<rect>`, `<path>`, `<linearGradient>`, `<radialGradient>`) for vector engines, and layered SVG containers for organic WebGL shaders.
+  - **GIF**: Built-in client-side GIF89a encoder with median-cut 256-color quantization and optional seamless loop timing.
+  - **MP4 / WebM**: In-browser MediaRecorder capture with configurable loop duration (2s, 4s, 6s, 10s), FPS (24, 30, 60), and seamless periodic wrapping.
+  - **JSON & Developer Code**: Preset JSON export/import, CSS Variables, Tailwind arbitrary classes, HTML/JS Canvas embed snippets, and React hook components.
+- **Color Science**: Supports 2–8 draggable color stops, OKLab, OKLCH, Linear, and sRGB interpolation, ACES filmic tone mapping, ordered Bayer 4x4 dithering, palette extraction from uploaded photos, and live WCAG AA/AAA text contrast checking.
+
+## 15 Bespoke Root Studios (`/{slug}.html`)
+### Thermal Gradient
+- URL: https://background.wondermayank.in/thermal-gradient.html
+- Category: Infrared & Optics
+- Engine: webgl
+- Presets JSON: https://background.wondermayank.in/preset/thermal-gradient.json (15 presets)
+- Modes: FLIR Ironbow, Infrared Rainbow, Arctic Thermal, Magma Heat
+- Description: FLIR-inspired infrared thermal camera plumes with glowing isotherm contour bands and heat-map color ramps.
+
+### 3D Particles
+- URL: https://background.wondermayank.in/3d-particles.html
+- Category: 3D & Depth
+- Engine: particles3d
+- Presets JSON: https://background.wondermayank.in/preset/3d-particles.json (15 presets)
+- Modes: Glowing Bokeh Orbs, Constellation Network, Spiral Galaxy Dust, Crisp 3D Shards
+- Description: Real-time 3D perspective particle field with orbital camera depth, glowing bokeh orbs, and optional constellation links.
+
+### Fluted Glass
+- URL: https://background.wondermayank.in/fluted-glass.html
+- Category: Infrared & Optics
+- Engine: webgl
+- Presets JSON: https://background.wondermayank.in/preset/fluted-glass.json (15 presets)
+- Modes: Vertical Reeded, Diagonal Fluted, Cross-Grid Reeded
+- Description: Architectural reeded glass lens refraction streaking luminous background shapes with crisp specular rib edges.
+
+### Persian Rugs
+- URL: https://background.wondermayank.in/persian-rugs.html
+- Category: Craft & Textile
+- Engine: persian
+- Presets JSON: https://background.wondermayank.in/preset/persian-rugs.json (15 presets)
+- Modes: Royal Medallion, Herati Diamond Lattice, Geometric Kilim
+- Description: Procedural 8-fold radial Oriental carpet medallions, geometric guard borders, and fine woven warp-and-weft texture.
+
+### ASCII & Pixels
+- URL: https://background.wondermayank.in/ascii-pixels.html
+- Category: Retro & Digital
+- Engine: asciipixels
+- Presets JSON: https://background.wondermayank.in/preset/ascii-pixels.json (15 presets)
+- Modes: Hybrid ASCII + Pixels, Shade Blocks ░▒▓█, Cyber Terminal 01, Pixel Dots ·•○●
+- Description: Hybrid generative studio fusing quantized retro pixel mosaic blocks with glowing procedural ASCII typography.
+
+### Marbled Paper
+- URL: https://background.wondermayank.in/marbled-paper.html
+- Category: Craft & Textile
+- Engine: webgl
+- Presets JSON: https://background.wondermayank.in/preset/marbled-paper.json (15 presets)
+- Modes: Turkish Ebru Comb, Suminagashi Rings, Vein Marble
+- Description: Traditional Ebru and Japanese Suminagashi marbling baths with concentric ink swirls and raked feather veins.
+
+### CRT Scanlines
+- URL: https://background.wondermayank.in/crt-scanlines.html
+- Category: Retro & Digital
+- Engine: webgl
+- Presets JSON: https://background.wondermayank.in/preset/crt-scanlines.json (15 presets)
+- Modes: RGB Aperture Grille, Green/Amber Phosphor, VHS Tracking Glitch
+- Description: Curved analog CRT phosphor mask with RGB aperture-grille subpixels, rolling sync bar, and warm tube bloom.
+
+### Crushed Velvet
+- URL: https://background.wondermayank.in/crushed-velvet.html
+- Category: Craft & Textile
+- Engine: webgl
+- Presets JSON: https://background.wondermayank.in/preset/crushed-velvet.json (15 presets)
+- Modes: Crushed Plush, Draped Silk Velvet, Soft Micro-Suede
+- Description: Rich anisotropic 3D crushed-velvet fabric normals with directional nap sheen and deep jewel-toned folds.
+
+### Pressed Flowers
+- URL: https://background.wondermayank.in/pressed-flowers.html
+- Category: Botanical & Natural
+- Engine: flowers
+- Presets JSON: https://background.wondermayank.in/preset/pressed-flowers.json (15 presets)
+- Modes: Herbarium Parchment, Midnight Botanical, Wildflower Scatter
+- Description: Procedural botanical herbarium arrangement of translucent pressed blossoms, stems, and leaves on textured parchment.
+
+### Damaged Film
+- URL: https://background.wondermayank.in/damaged-film.html
+- Category: Retro & Digital
+- Engine: webgl
+- Presets JSON: https://background.wondermayank.in/preset/damaged-film.json (15 presets)
+- Modes: 35mm Light Leak, Silent Era Sepia, Bleach Bypass
+- Description: 35mm analog celluloid film distress featuring warm light leaks, vertical scratches, dust specks, and silver-halide grain.
+
+### Water Ripples
+- URL: https://background.wondermayank.in/water-ripples.html
+- Category: Botanical & Natural
+- Engine: webgl
+- Presets JSON: https://background.wondermayank.in/preset/water-ripples.json (15 presets)
+- Modes: Pool Caustics, Raindrop Interference, Deep Abyss Ripple
+- Description: Multi-source interfering water wave physics generating luminous refracted caustics and specular pool ripples.
+
+### Wasp Nest
+- URL: https://background.wondermayank.in/wasp-nest.html
+- Category: Botanical & Natural
+- Engine: waspnest
+- Presets JSON: https://background.wondermayank.in/preset/wasp-nest.json (15 presets)
+- Modes: Fibrous Paper Nest, Golden Honeycomb, Obsidian Cyber Hex
+- Description: Organic Voronoi-perturbed hexagonal paper-wasp & honeycomb architecture with fibrous cell rims and warm amber depth.
+
+### Iridescent Shades
+- URL: https://background.wondermayank.in/iridescent-shades.html
+- Category: Infrared & Optics
+- Engine: webgl
+- Presets JSON: https://background.wondermayank.in/preset/iridescent-shades.json (15 presets)
+- Modes: Venetian Rainbow Slats, Soap Film Curtains, Prism Louvers
+- Description: Architectural venetian shade slats catching soap-bubble thin-film rainbow interference and soft diffused sunlight.
+
+### Foggy Window
+- URL: https://background.wondermayank.in/foggy-window.html
+- Category: Botanical & Natural
+- Engine: webgl
+- Presets JSON: https://background.wondermayank.in/preset/foggy-window.json (15 presets)
+- Modes: Rainy Condensation, Winter Frost Mist, Warm City Bokeh
+- Description: Steamy condensation window pane blurring warm city bokeh lights behind frosted mist and trickling water droplets.
+
+### Liquid Metal
+- URL: https://background.wondermayank.in/liquid-metal.html
+- Category: 3D & Depth
+- Engine: webgl
+- Presets JSON: https://background.wondermayank.in/preset/liquid-metal.json (15 presets)
+- Modes: Molten Mercury, Studio Chrome, Liquid 24K Gold
+- Description: Molten mercury metaballs and 3D fluid chrome ripples reflecting crisp high-contrast studio light sweeps.
+
+## 54 Style Collections (`/styles/{slug}.html`)
+### Edge Glow
+- URL: https://background.wondermayank.in/styles/edge-glow.html
+- Category: Glow & Light
+- Engine: webgl
+- Presets JSON: https://background.wondermayank.in/preset/edge-glow.json (55 presets)
+- Description: Luminous rim-lit gradients radiating softly from frame borders into deep atmospheric centers.
+
+### Bloomhaze
+- URL: https://background.wondermayank.in/styles/bloomhaze.html
+- Category: Glow & Light
+- Engine: webgl
+- Presets JSON: https://background.wondermayank.in/preset/bloomhaze.json (55 presets)
+- Description: Soft-focus blooming petals and diffused ambient light haze with dreamy overexposed warmth.
+
+### Light Beam
+- URL: https://background.wondermayank.in/styles/light-beam.html
+- Category: Glow & Light
+- Engine: webgl
+- Presets JSON: https://background.wondermayank.in/preset/light-beam.json (55 presets)
+- Description: Diagonal shafts of volumetric light cutting smoothly through subtle dark or vibrant fields.
+
+### Animated Backgrounds
+- URL: https://background.wondermayank.in/styles/animated-backgrounds.html
+- Category: Mesh & Gradient
+- Engine: webgl
+- Presets JSON: https://background.wondermayank.in/preset/animated-backgrounds.json (55 presets)
+- Description: Fluid continuously looping motion fields built for seamless hero backdrops, MP4 and GIF loops.
+
+### ASCII
+- URL: https://background.wondermayank.in/styles/ascii.html
+- Category: Pattern & Vector
+- Engine: ascii
+- Presets JSON: https://background.wondermayank.in/preset/ascii.json (55 presets)
+- Description: Live procedural ASCII character matrices driven by plasma waves, flow fields and typography density.
+
+### Dreamor
+- URL: https://background.wondermayank.in/styles/dreamor.html
+- Category: Cosmic & Atmospheric
+- Engine: webgl
+- Presets JSON: https://background.wondermayank.in/preset/dreamor.json (55 presets)
+- Description: Surreal cosmic horizons blending deep void backdrops with vibrant planetary neon rims.
+
+### Curtains
+- URL: https://background.wondermayank.in/styles/curtains.html
+- Category: Glow & Light
+- Engine: webgl
+- Presets JSON: https://background.wondermayank.in/preset/curtains.json (55 presets)
+- Description: Vertical flowing light curtains and pleated velvet ribbons undulating in soft vertical gradients.
+
+### Aurorix
+- URL: https://background.wondermayank.in/styles/aurorix.html
+- Category: 3D & Liquid
+- Engine: webgl
+- Presets JSON: https://background.wondermayank.in/preset/aurorix.json (55 presets)
+- Description: Sleek futuristic 3D steel and chrome ribbons curving fluidly across deep studio backdrops.
+
+### Etherial
+- URL: https://background.wondermayank.in/styles/etherial.html
+- Category: 3D & Liquid
+- Engine: webgl
+- Presets JSON: https://background.wondermayank.in/preset/etherial.json (55 presets)
+- Description: Molten metallic gold and champagne ribbons suspended in obsidian darkness with fine stardust.
+
+### Chromatica
+- URL: https://background.wondermayank.in/styles/chromatica.html
+- Category: 3D & Liquid
+- Engine: webgl
+- Presets JSON: https://background.wondermayank.in/preset/chromatica.json (55 presets)
+- Description: Glossy high-chroma liquid waves bathed in electric blues, ultraviolet and magenta speculars.
+
+### Flow Mesh
+- URL: https://background.wondermayank.in/styles/flow-mesh.html
+- Category: Mesh & Gradient
+- Engine: webgl
+- Presets JSON: https://background.wondermayank.in/preset/flow-mesh.json (55 presets)
+- Description: Organic multi-point flowing color mesh with velvety domain-warped FBM transitions.
+
+### Flora
+- URL: https://background.wondermayank.in/styles/flora.html
+- Category: Cosmic & Atmospheric
+- Engine: webgl
+- Presets JSON: https://background.wondermayank.in/preset/flora.json (55 presets)
+- Description: Silky organic petal folds and soft botanical bokeh fields in lush natural tones.
+
+### Elysian
+- URL: https://background.wondermayank.in/styles/elysian.html
+- Category: Landscape & Surreal
+- Engine: webgl
+- Presets JSON: https://background.wondermayank.in/preset/elysian.json (55 presets)
+- Description: Classical celestial atmosphere pairing warm marble tones, serene skies and golden framing light.
+
+### Gradience
+- URL: https://background.wondermayank.in/styles/gradience.html
+- Category: Mesh & Gradient
+- Engine: gradient
+- Presets JSON: https://background.wondermayank.in/preset/gradience.json (55 presets)
+- Description: Minimalist multi-stop studio gradients engineered for clean UI surfaces, cards and hero sections.
+
+### Spectral
+- URL: https://background.wondermayank.in/styles/spectral.html
+- Category: Glow & Light
+- Engine: webgl
+- Presets JSON: https://background.wondermayank.in/preset/spectral.json (55 presets)
+- Description: Concentric spectral interference rings and rainbow dispersion waves across luminous fields.
+
+### Halftone Wonders
+- URL: https://background.wondermayank.in/styles/halftone-wonders.html
+- Category: Pattern & Vector
+- Engine: halftone
+- Presets JSON: https://background.wondermayank.in/preset/halftone-wonders.json (55 presets)
+- Description: Crisp wave-modulated halftone dot matrices with SVG vector export and retro-modern print grain.
+
+### Gradient BGs
+- URL: https://background.wondermayank.in/styles/gradient-bgs.html
+- Category: Mesh & Gradient
+- Engine: gradient
+- Presets JSON: https://background.wondermayank.in/preset/gradient-bgs.json (55 presets)
+- Description: Classic linear, radial and conic color-stop gradients with live angle control and crisp SVG export.
+
+### High-exposure Gradients
+- URL: https://background.wondermayank.in/styles/high-exposure-gradients.html
+- Category: Glow & Light
+- Engine: webgl
+- Presets JSON: https://background.wondermayank.in/preset/high-exposure-gradients.json (55 presets)
+- Description: Overexposed satin light waves and vivid white-hot bloom streaks over rich saturated fields.
+
+### Burst
+- URL: https://background.wondermayank.in/styles/burst.html
+- Category: Glow & Light
+- Engine: webgl
+- Presets JSON: https://background.wondermayank.in/preset/burst.json (55 presets)
+- Description: Radial starburst swirls and high-energy centrifugal light flares spiraling from center.
+
+### Horizon
+- URL: https://background.wondermayank.in/styles/horizon.html
+- Category: Landscape & Surreal
+- Engine: webgl
+- Presets JSON: https://background.wondermayank.in/preset/horizon.json (55 presets)
+- Description: Expansive atmospheric horizon lines with glowing twilight bands and distant misty depth.
+
+### Iridescence
+- URL: https://background.wondermayank.in/styles/iridescence.html
+- Category: 3D & Liquid
+- Engine: webgl
+- Presets JSON: https://background.wondermayank.in/preset/iridescence.json (55 presets)
+- Description: Translucent soap-bubble and holographic pearl ribbons shifting smoothly across pastel spectra.
+
+### Nebuluxe
+- URL: https://background.wondermayank.in/styles/nebuluxe.html
+- Category: 3D & Liquid
+- Engine: webgl
+- Presets JSON: https://background.wondermayank.in/preset/nebuluxe.json (55 presets)
+- Description: Luxurious liquid chrome meets cosmic nebula fog with high-contrast specular reflections.
+
+### Aurora
+- URL: https://background.wondermayank.in/styles/aurora.html
+- Category: Cosmic & Atmospheric
+- Engine: webgl
+- Presets JSON: https://background.wondermayank.in/preset/aurora.json (55 presets)
+- Description: Shimmering polar aurora borealis ribbons dancing across crisp nocturnal skies.
+
+### Nocturne
+- URL: https://background.wondermayank.in/styles/nocturne.html
+- Category: Cosmic & Atmospheric
+- Engine: webgl
+- Presets JSON: https://background.wondermayank.in/preset/nocturne.json (55 presets)
+- Description: Moody midnight silhouettes, starlight stipples and deep indigo atmospheric mist.
+
+### Perplex
+- URL: https://background.wondermayank.in/styles/perplex.html
+- Category: Landscape & Surreal
+- Engine: webgl
+- Presets JSON: https://background.wondermayank.in/preset/perplex.json (55 presets)
+- Description: Dramatic sculpted monolith light beams, faceted canyons and warm golden-hour contrast.
+
+### Portals
+- URL: https://background.wondermayank.in/styles/portals.html
+- Category: Cosmic & Atmospheric
+- Engine: webgl
+- Presets JSON: https://background.wondermayank.in/preset/portals.json (55 presets)
+- Description: Hypnotic concentric vortex rings and glowing dimensional gateways pulling toward depth.
+
+### Plasma
+- URL: https://background.wondermayank.in/styles/plasma.html
+- Category: Cosmic & Atmospheric
+- Engine: webgl
+- Presets JSON: https://background.wondermayank.in/preset/plasma.json (55 presets)
+- Description: High-energy electromagnetic sine-interference plasma clouds pulsing with vivid gradients.
+
+### Prismal
+- URL: https://background.wondermayank.in/styles/prismal.html
+- Category: 3D & Liquid
+- Engine: webgl
+- Presets JSON: https://background.wondermayank.in/preset/prismal.json (55 presets)
+- Description: Refractive 3D crystal ridges and chromatic thin-film facets catching directional light.
+
+### Reverie
+- URL: https://background.wondermayank.in/styles/reverie.html
+- Category: Landscape & Surreal
+- Engine: webgl
+- Presets JSON: https://background.wondermayank.in/preset/reverie.json (55 presets)
+- Description: Atmospheric dreamscape horizons with glowing digital wave grids and nocturnal violet haze.
+
+### Swirl
+- URL: https://background.wondermayank.in/styles/swirl.html
+- Category: 3D & Liquid
+- Engine: webgl
+- Presets JSON: https://background.wondermayank.in/preset/swirl.json (55 presets)
+- Description: Vortex-twisted glossy liquid chrome waves and spiral neon ribbons in smooth rotation.
+
+### Smoke
+- URL: https://background.wondermayank.in/styles/smoke.html
+- Category: Texture & Grain
+- Engine: webgl
+- Presets JSON: https://background.wondermayank.in/preset/smoke.json (55 presets)
+- Description: Layered FBM turbulent smoke plumes curling gracefully through moody lit space.
+
+### Smudge
+- URL: https://background.wondermayank.in/styles/smudge.html
+- Category: Texture & Grain
+- Engine: webgl
+- Presets JSON: https://background.wondermayank.in/preset/smudge.json (55 presets)
+- Description: Painterly brushed pigment smudges blending rich contrasting hues across textured canvas.
+
+### Serenox
+- URL: https://background.wondermayank.in/styles/serenox.html
+- Category: Landscape & Surreal
+- Engine: webgl
+- Presets JSON: https://background.wondermayank.in/preset/serenox.json (55 presets)
+- Description: Serene undulating dune silhouettes and soft horizon gradients bathed in tranquil daylight.
+
+### Velvex
+- URL: https://background.wondermayank.in/styles/velvex.html
+- Category: Texture & Grain
+- Engine: webgl
+- Presets JSON: https://background.wondermayank.in/preset/velvex.json (55 presets)
+- Description: Rich velvety ridge textures and warm alpine peak gradients with crisp tactile depth.
+
+### Mesh Gradient
+- URL: https://background.wondermayank.in/styles/mesh-gradient.html
+- Category: Mesh & Gradient
+- Engine: webgl
+- Presets JSON: https://background.wondermayank.in/preset/mesh-gradient.json (55 presets)
+- Description: Smooth multi-pole organic mesh gradient blending four harmonious stops with silky curves.
+
+### Viridian
+- URL: https://background.wondermayank.in/styles/viridian.html
+- Category: Landscape & Surreal
+- Engine: webgl
+- Presets JSON: https://background.wondermayank.in/preset/viridian.json (55 presets)
+- Description: Lush coastal viridian, emerald lagoons and turquoise valley contours in natural harmony.
+
+### Velvoura
+- URL: https://background.wondermayank.in/styles/velvoura.html
+- Category: 3D & Liquid
+- Engine: webgl
+- Presets JSON: https://background.wondermayank.in/preset/velvoura.json (55 presets)
+- Description: Glossy translucent glass ribbons and silky 3D waves with luminous particle highlights.
+
+### Zephyr
+- URL: https://background.wondermayank.in/styles/zephyr.html
+- Category: Landscape & Surreal
+- Engine: webgl
+- Presets JSON: https://background.wondermayank.in/preset/zephyr.json (55 presets)
+- Description: Expansive sky-blue and sunlit meadow breezes with crisp airy luminosity.
+
+### Ember Beam
+- URL: https://background.wondermayank.in/styles/ember-beam.html
+- Category: Glow & Light
+- Engine: webgl
+- Presets JSON: https://background.wondermayank.in/preset/ember-beam.json (55 presets)
+- Description: Glowing molten ember rays and warm copper light beams piercing dark obsidian fields.
+
+### Surrealis - 1
+- URL: https://background.wondermayank.in/styles/surrealis-1.html
+- Category: Landscape & Surreal
+- Engine: webgl
+- Presets JSON: https://background.wondermayank.in/preset/surrealis-1.json (55 presets)
+- Description: Stacked metallic chrome rings and sleek monolithic horizon reflections in futuristic light.
+
+### Surrealis - 2
+- URL: https://background.wondermayank.in/styles/surrealis-2.html
+- Category: Landscape & Surreal
+- Engine: webgl
+- Presets JSON: https://background.wondermayank.in/preset/surrealis-2.json (55 presets)
+- Description: Prismatic glossy curves and floating refractive spheres bending neon spectrum light.
+
+### Surrealis - 3
+- URL: https://background.wondermayank.in/styles/surrealis-3.html
+- Category: Landscape & Surreal
+- Engine: webgl
+- Presets JSON: https://background.wondermayank.in/preset/surrealis-3.json (55 presets)
+- Description: Abstract sculpted light arches and atmospheric surrealist horizon gradients.
+
+### Peony Curtains
+- URL: https://background.wondermayank.in/styles/peony-curtains.html
+- Category: Glow & Light
+- Engine: webgl
+- Presets JSON: https://background.wondermayank.in/preset/peony-curtains.json (55 presets)
+- Description: Romantic pleated peony-pink light curtains with soft rose-gold highlights and silk folds.
+
+### Aether Glow
+- URL: https://background.wondermayank.in/styles/aether-glow.html
+- Category: Glow & Light
+- Engine: webgl
+- Presets JSON: https://background.wondermayank.in/preset/aether-glow.json (55 presets)
+- Description: Ethereal glowing celestial mist and subtle film grain diffusing across radiant centers.
+
+### Glass Halo
+- URL: https://background.wondermayank.in/styles/glass-halo.html
+- Category: Glow & Light
+- Engine: webgl
+- Presets JSON: https://background.wondermayank.in/preset/glass-halo.json (55 presets)
+- Description: Refractive circular glass rings with luminous bloom halos floating in soft atmospheric depth.
+
+### Night Rise
+- URL: https://background.wondermayank.in/styles/night-rise.html
+- Category: Cosmic & Atmospheric
+- Engine: webgl
+- Presets JSON: https://background.wondermayank.in/preset/night-rise.json (55 presets)
+- Description: Deep twilight blue and indigo rising gradients with crisp pre-dawn glow along the horizon.
+
+### Midnight Silk
+- URL: https://background.wondermayank.in/styles/midnight-silk.html
+- Category: 3D & Liquid
+- Engine: webgl
+- Presets JSON: https://background.wondermayank.in/preset/midnight-silk.json (55 presets)
+- Description: 3D lit midnight silk fabric ripples with soft specular sheen over dark rich palettes.
+
+### Sky Prism
+- URL: https://background.wondermayank.in/styles/sky-prism.html
+- Category: Glow & Light
+- Engine: webgl
+- Presets JSON: https://background.wondermayank.in/preset/sky-prism.json (55 presets)
+- Description: Atmospheric sky gradients refracted through luminous rainbow prism arcs and crisp clouds.
+
+### Rust Grain
+- URL: https://background.wondermayank.in/styles/rust-grain.html
+- Category: Texture & Grain
+- Engine: webgl
+- Presets JSON: https://background.wondermayank.in/preset/rust-grain.json (55 presets)
+- Description: Tactile film-grain gradients infused with warm rust, copper, burnt sienna and glow.
+
+### Prism Bloom
+- URL: https://background.wondermayank.in/styles/prism-bloom.html
+- Category: Glow & Light
+- Engine: webgl
+- Presets JSON: https://background.wondermayank.in/preset/prism-bloom.json (55 presets)
+- Description: Blooming chromatic light caustics where soft rainbow flares melt into velvety gradients.
+
+### Pixel Dawn
+- URL: https://background.wondermayank.in/styles/pixel-dawn.html
+- Category: Pattern & Vector
+- Engine: pixel
+- Presets JSON: https://background.wondermayank.in/preset/pixel-dawn.json (55 presets)
+- Description: Retro-futuristic quantized pixel mosaic & Bayer dither gradients with crisp SVG rect export.
+
+### Neon Arcs
+- URL: https://background.wondermayank.in/styles/neon-arcs.html
+- Category: Pattern & Vector
+- Engine: webgl
+- Presets JSON: https://background.wondermayank.in/preset/neon-arcs.json (55 presets)
+- Description: Electrified concentric neon soundwaves and glowing orbital arcs pulsing over dark fields.
+
+### Contour
+- URL: https://background.wondermayank.in/styles/contour.html
+- Category: Pattern & Vector
+- Engine: contour
+- Presets JSON: https://background.wondermayank.in/preset/contour.json (55 presets)
+- Description: Flowing topographic elevation isolines with smooth vector SVG path rendering and subtle glow.
+
+### Mercury
+- URL: https://background.wondermayank.in/styles/mercury.html
+- Category: 3D & Liquid
+- Engine: webgl
+- Presets JSON: https://background.wondermayank.in/preset/mercury.json (55 presets)
+- Description: 3D undulating liquid mercury ripples with glossy metallic specular highlights and fluid motion.
+
+## Frequently Asked Questions (AEO)
+**Q: Are Wonder Backgrounds wallpapers and videos free to use without sign-up?**
+A: Yes. Every background is generated locally in your browser with no sign-up required.
+
+**Q: Can I export backgrounds in 4K or custom mobile sizes?**
+A: Yes. Every studio supports 1920x1080, 3840x2160 (4K UHD), 1080x1080, 1080x1920, 1170x2532, 1080x2400, 1200x630, and custom dimensions up to 4096x4096.
+
+**Q: Which styles export true editable vector SVG paths/primitives?**
+A: ASCII, ASCII & Pixels, Halftone Wonders, Pixel Dawn, Contour, Gradience, Gradient BGs, 3D Particles, and Wasp Nest export true vector SVG primitives.

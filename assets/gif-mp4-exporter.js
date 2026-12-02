@@ -287,11 +287,13 @@ window.WonderExport = (() => {
     const cv = document.createElement('canvas');
     cv.width = w;
     cv.height = h;
+    cv.style.cssText = 'position:fixed;left:-9999px;top:0;width:4px;height:4px;opacity:0.01;pointer-events:none';
+    document.body.appendChild(cv);
+
     const durationSec = Math.max(2, Math.min(10, Number(opts.duration ?? state.params?.duration ?? 4)));
     const fps = Math.max(24, Math.min(60, Number(opts.fps ?? state.params?.fps ?? 30)));
     const seamless = opts.seamless !== undefined ? opts.seamless : (state.params?.seamlessLoop !== false);
     const speed = Math.max(0.25, Number(state.params?.speed ?? 1.0));
-    const stepMs = Math.max(40, Math.round(1000 / Math.min(fps, 25)));
 
     function tryRecord(mime, ext) {
       return new Promise((resolve, reject) => {
@@ -299,8 +301,9 @@ window.WonderExport = (() => {
         const track = stream.getVideoTracks()[0];
         let rec;
         try {
-          rec = new MediaRecorder(stream, { mimeType: mime, videoBitsPerSecond: 6_000_000 });
+          rec = new MediaRecorder(stream, { mimeType: mime });
         } catch (e) {
+          stream.getTracks().forEach(t => t.stop());
           return reject(e);
         }
         const chunks = [];
@@ -308,8 +311,13 @@ window.WonderExport = (() => {
         const t0 = performance.now();
 
         rec.ondataavailable = e => { if (e.data && e.data.size > 0) chunks.push(e.data); };
-        rec.onerror = err => { stopped = true; reject(err); };
+        rec.onerror = err => {
+          stopped = true;
+          stream.getTracks().forEach(t => t.stop());
+          reject(err);
+        };
         rec.onstop = () => {
+          stream.getTracks().forEach(t => t.stop());
           const blob = new Blob(chunks, { type: mime });
           if (blob.size < 128) return reject(new Error('Empty recording for ' + mime));
           resolve({ blob, ext, width: w, height: h });
@@ -318,7 +326,7 @@ window.WonderExport = (() => {
         const initT = seamless ? WonderEngine.loopTime(0, startTime, speed) : startTime;
         WonderEngine.renderFrameToCanvas(cv, state, initT);
         if (track && track.requestFrame) track.requestFrame();
-        rec.start();
+        ext === 'webm' ? rec.start(250) : rec.start();
 
         function step() {
           if (stopped) return;
@@ -333,26 +341,30 @@ window.WonderExport = (() => {
           if (elapsed >= durationSec) {
             stopped = true;
             if (onProgress) onProgress(100);
-            setTimeout(() => { if (rec.state !== 'inactive') rec.stop(); }, 60);
+            setTimeout(() => { if (rec.state !== 'inactive') rec.stop(); }, 80);
           } else {
-            setTimeout(step, stepMs);
+            requestAnimationFrame(() => setTimeout(step, 25));
           }
         }
-        setTimeout(step, stepMs);
+        requestAnimationFrame(step);
       });
     }
 
     let lastErr = null;
-    for (const [mime, ext] of candidates) {
-      try {
-        const res = await tryRecord(mime, ext);
-        downloadBlob(res.blob, `${safeName(state.style)}-${safeName(state.name)}-${w}x${h}.${res.ext}`);
-        return { ext: res.ext, width: w, height: h };
-      } catch (err) {
-        lastErr = err;
+    try {
+      for (const [mime, ext] of candidates) {
+        try {
+          const res = await tryRecord(mime, ext);
+          downloadBlob(res.blob, `${safeName(state.style)}-${safeName(state.name)}-${w}x${h}.${res.ext}`);
+          return { ext: res.ext, width: w, height: h };
+        } catch (err) {
+          lastErr = err;
+        }
       }
+      throw lastErr || new Error('Video recording failed');
+    } finally {
+      cv.remove();
     }
-    throw lastErr || new Error('Video recording failed');
   }
 
   return {

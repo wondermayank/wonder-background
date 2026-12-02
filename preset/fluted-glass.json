@@ -1,0 +1,692 @@
+[
+  {
+    "id": "fluted-glass-01",
+    "name": "Studio Amber Glass",
+    "style": "fluted-glass",
+    "colors": [
+      "#0b0614",
+      "#5c164e",
+      "#e0476a",
+      "#ffd29c"
+    ],
+    "stops": [
+      {
+        "color": "#0b0614",
+        "pos": 0
+      },
+      {
+        "color": "#5c164e",
+        "pos": 33
+      },
+      {
+        "color": "#e0476a",
+        "pos": 67
+      },
+      {
+        "color": "#ffd29c",
+        "pos": 100
+      }
+    ],
+    "source": "Paper Shaders Ref",
+    "tags": [
+      "signature"
+    ],
+    "params": {
+      "seed": 14,
+      "speed": 0.7,
+      "scale": 1,
+      "intensity": 1.2,
+      "warp": 0.95,
+      "grain": 0.06,
+      "angle": 8,
+      "detail": 1.15,
+      "mode": "vertical",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "fluted-glass-02",
+    "name": "Arctic Prism Rib",
+    "style": "fluted-glass",
+    "colors": [
+      "#041224",
+      "#0f4c75",
+      "#38bdf8",
+      "#f0f9ff"
+    ],
+    "stops": [
+      {
+        "color": "#041224",
+        "pos": 0
+      },
+      {
+        "color": "#0f4c75",
+        "pos": 33
+      },
+      {
+        "color": "#38bdf8",
+        "pos": 67
+      },
+      {
+        "color": "#f0f9ff",
+        "pos": 100
+      }
+    ],
+    "source": "Paper Shaders Ref",
+    "tags": [
+      "signature"
+    ],
+    "params": {
+      "seed": 55,
+      "speed": 0.7,
+      "scale": 1,
+      "intensity": 1.2,
+      "warp": 0.95,
+      "grain": 0.06,
+      "angle": 8,
+      "detail": 1.15,
+      "mode": "vertical",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "fluted-glass-03",
+    "name": "Sage Frosted Pane",
+    "style": "fluted-glass",
+    "colors": [
+      "#081a14",
+      "#14533c",
+      "#34d399",
+      "#ecfdf5"
+    ],
+    "stops": [
+      {
+        "color": "#081a14",
+        "pos": 0
+      },
+      {
+        "color": "#14533c",
+        "pos": 33
+      },
+      {
+        "color": "#34d399",
+        "pos": 67
+      },
+      {
+        "color": "#ecfdf5",
+        "pos": 100
+      }
+    ],
+    "source": "Paper Shaders Ref",
+    "tags": [
+      "signature"
+    ],
+    "params": {
+      "seed": 96,
+      "speed": 0.7,
+      "scale": 1,
+      "intensity": 1.2,
+      "warp": 0.95,
+      "grain": 0.06,
+      "angle": 8,
+      "detail": 1.15,
+      "mode": "vertical",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "fluted-glass-04",
+    "name": "Crimson Reed",
+    "style": "fluted-glass",
+    "colors": [
+      "#14020a",
+      "#7a1137",
+      "#f43f5e",
+      "#ffe4e6"
+    ],
+    "stops": [
+      {
+        "color": "#14020a",
+        "pos": 0
+      },
+      {
+        "color": "#7a1137",
+        "pos": 33
+      },
+      {
+        "color": "#f43f5e",
+        "pos": 67
+      },
+      {
+        "color": "#ffe4e6",
+        "pos": 100
+      }
+    ],
+    "source": "Paper Shaders Ref",
+    "tags": [
+      "signature"
+    ],
+    "params": {
+      "seed": 137,
+      "speed": 0.7,
+      "scale": 1,
+      "intensity": 1.2,
+      "warp": 0.95,
+      "grain": 0.06,
+      "angle": 8,
+      "detail": 1.15,
+      "mode": "vertical",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "fluted-glass-05",
+    "name": "Smoked Quartz",
+    "style": "fluted-glass",
+    "colors": [
+      "#08090d",
+      "#2b3040",
+      "#8b95b0",
+      "#f1f5f9"
+    ],
+    "stops": [
+      {
+        "color": "#08090d",
+        "pos": 0
+      },
+      {
+        "color": "#2b3040",
+        "pos": 33
+      },
+      {
+        "color": "#8b95b0",
+        "pos": 67
+      },
+      {
+        "color": "#f1f5f9",
+        "pos": 100
+      }
+    ],
+    "source": "Paper Shaders Ref",
+    "tags": [
+      "signature"
+    ],
+    "params": {
+      "seed": 178,
+      "speed": 0.7,
+      "scale": 1,
+      "intensity": 1.2,
+      "warp": 0.95,
+      "grain": 0.06,
+      "angle": 8,
+      "detail": 1.15,
+      "mode": "vertical",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "fluted-glass-06",
+    "name": "Spatial 01",
+    "style": "fluted-glass",
+    "colors": [
+      "#000c38",
+      "#a72f9e",
+      "#ff5937",
+      "#f6f6f4"
+    ],
+    "stops": [
+      {
+        "color": "#000c38",
+        "pos": 0
+      },
+      {
+        "color": "#a72f9e",
+        "pos": 33
+      },
+      {
+        "color": "#ff5937",
+        "pos": 67
+      },
+      {
+        "color": "#f6f6f4",
+        "pos": 100
+      }
+    ],
+    "source": "Chromotome · spatial (GitHub)",
+    "tags": [
+      "github"
+    ],
+    "params": {
+      "seed": 579,
+      "speed": 0.82,
+      "scale": 0.93,
+      "intensity": 1.15,
+      "warp": 0.88,
+      "grain": 0.06,
+      "angle": 333,
+      "detail": 1.21,
+      "mode": "cross",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "fluted-glass-07",
+    "name": "Olympia",
+    "style": "fluted-glass",
+    "colors": [
+      "#2a0f0f",
+      "#008c36",
+      "#ffb33a",
+      "#faf2e5"
+    ],
+    "stops": [
+      {
+        "color": "#2a0f0f",
+        "pos": 0
+      },
+      {
+        "color": "#008c36",
+        "pos": 33
+      },
+      {
+        "color": "#ffb33a",
+        "pos": 67
+      },
+      {
+        "color": "#faf2e5",
+        "pos": 100
+      }
+    ],
+    "source": "Chromotome · misc (GitHub)",
+    "tags": [
+      "github"
+    ],
+    "params": {
+      "seed": 16,
+      "speed": 0.74,
+      "scale": 1.09,
+      "intensity": 1.03,
+      "warp": 0.86,
+      "grain": 0.06,
+      "angle": 42,
+      "detail": 1.28,
+      "mode": "vertical",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "fluted-glass-08",
+    "name": "Exposito Sub 3",
+    "style": "fluted-glass",
+    "colors": [
+      "#000000",
+      "#352fa7",
+      "#e97272",
+      "#f9ce94"
+    ],
+    "stops": [
+      {
+        "color": "#000000",
+        "pos": 0
+      },
+      {
+        "color": "#352fa7",
+        "pos": 33
+      },
+      {
+        "color": "#e97272",
+        "pos": 67
+      },
+      {
+        "color": "#f9ce94",
+        "pos": 100
+      }
+    ],
+    "source": "Chromotome · exposito (GitHub)",
+    "tags": [
+      "github"
+    ],
+    "params": {
+      "seed": 78,
+      "speed": 0.8,
+      "scale": 1.1,
+      "intensity": 1.04,
+      "warp": 1.08,
+      "grain": 0.06,
+      "angle": 10,
+      "detail": 1.04,
+      "mode": "diagonal",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "fluted-glass-09",
+    "name": "Sweet Dessert",
+    "style": "fluted-glass",
+    "colors": [
+      "#1b0f2a",
+      "#bf00d6",
+      "#f566e7",
+      "#f994da"
+    ],
+    "stops": [
+      {
+        "color": "#1b0f2a",
+        "pos": 0
+      },
+      {
+        "color": "#bf00d6",
+        "pos": 33
+      },
+      {
+        "color": "#f566e7",
+        "pos": 67
+      },
+      {
+        "color": "#f994da",
+        "pos": 100
+      }
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "github"
+    ],
+    "params": {
+      "seed": 791,
+      "speed": 0.71,
+      "scale": 0.91,
+      "intensity": 1.36,
+      "warp": 1.12,
+      "grain": 0.06,
+      "angle": 44,
+      "detail": 1.16,
+      "mode": "cross",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "fluted-glass-10",
+    "name": "Marble Wall",
+    "style": "fluted-glass",
+    "colors": [
+      "#0e122a",
+      "#2f2fa7",
+      "#c678e3",
+      "#ffffff"
+    ],
+    "stops": [
+      {
+        "color": "#0e122a",
+        "pos": 0
+      },
+      {
+        "color": "#2f2fa7",
+        "pos": 33
+      },
+      {
+        "color": "#c678e3",
+        "pos": 67
+      },
+      {
+        "color": "#ffffff",
+        "pos": 100
+      }
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "github"
+    ],
+    "params": {
+      "seed": 176,
+      "speed": 0.64,
+      "scale": 0.97,
+      "intensity": 1.11,
+      "warp": 1.04,
+      "grain": 0.06,
+      "angle": 34,
+      "detail": 1.29,
+      "mode": "vertical",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "fluted-glass-11",
+    "name": "Blue Red",
+    "style": "fluted-glass",
+    "colors": [
+      "#3b0313",
+      "#c90d0c",
+      "#2a41cb",
+      "#a7dde7"
+    ],
+    "stops": [
+      {
+        "color": "#3b0313",
+        "pos": 0
+      },
+      {
+        "color": "#c90d0c",
+        "pos": 33
+      },
+      {
+        "color": "#2a41cb",
+        "pos": 67
+      },
+      {
+        "color": "#a7dde7",
+        "pos": 100
+      }
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "github"
+    ],
+    "params": {
+      "seed": 86,
+      "speed": 0.73,
+      "scale": 0.88,
+      "intensity": 1.34,
+      "warp": 1.1,
+      "grain": 0.06,
+      "angle": 40,
+      "detail": 0.99,
+      "mode": "diagonal",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "fluted-glass-12",
+    "name": "Curiosity blue",
+    "style": "fluted-glass",
+    "colors": [
+      "#201d1d",
+      "#23487b",
+      "#2a72cb",
+      "#aeb5e0"
+    ],
+    "stops": [
+      {
+        "color": "#201d1d",
+        "pos": 0
+      },
+      {
+        "color": "#23487b",
+        "pos": 33
+      },
+      {
+        "color": "#2a72cb",
+        "pos": 67
+      },
+      {
+        "color": "#aeb5e0",
+        "pos": 100
+      }
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "github"
+    ],
+    "params": {
+      "seed": 718,
+      "speed": 0.61,
+      "scale": 1,
+      "intensity": 1.1,
+      "warp": 0.86,
+      "grain": 0.06,
+      "angle": 339,
+      "detail": 1.03,
+      "mode": "cross",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "fluted-glass-13",
+    "name": "Emerald Water",
+    "style": "fluted-glass",
+    "colors": [
+      "#0f2e19",
+      "#29927a",
+      "#4eb8db",
+      "#a9c4e5"
+    ],
+    "stops": [
+      {
+        "color": "#0f2e19",
+        "pos": 0
+      },
+      {
+        "color": "#29927a",
+        "pos": 33
+      },
+      {
+        "color": "#4eb8db",
+        "pos": 67
+      },
+      {
+        "color": "#a9c4e5",
+        "pos": 100
+      }
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "github"
+    ],
+    "params": {
+      "seed": 17,
+      "speed": 0.78,
+      "scale": 1.15,
+      "intensity": 1.27,
+      "warp": 0.85,
+      "grain": 0.06,
+      "angle": 347,
+      "detail": 1.19,
+      "mode": "vertical",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "fluted-glass-14",
+    "name": "Twitch",
+    "style": "fluted-glass",
+    "colors": [
+      "#220538",
+      "#361860",
+      "#bb20d5",
+      "#c0afdf"
+    ],
+    "stops": [
+      {
+        "color": "#220538",
+        "pos": 0
+      },
+      {
+        "color": "#361860",
+        "pos": 33
+      },
+      {
+        "color": "#bb20d5",
+        "pos": 67
+      },
+      {
+        "color": "#c0afdf",
+        "pos": 100
+      }
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "github"
+    ],
+    "params": {
+      "seed": 105,
+      "speed": 0.6,
+      "scale": 0.95,
+      "intensity": 1.38,
+      "warp": 1,
+      "grain": 0.06,
+      "angle": 34,
+      "detail": 1.3,
+      "mode": "diagonal",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "fluted-glass-15",
+    "name": "Jodhpur",
+    "style": "fluted-glass",
+    "colors": [
+      "#00183d",
+      "#0f6cc7",
+      "#64c7f7",
+      "#9debfa"
+    ],
+    "stops": [
+      {
+        "color": "#00183d",
+        "pos": 0
+      },
+      {
+        "color": "#0f6cc7",
+        "pos": 33
+      },
+      {
+        "color": "#64c7f7",
+        "pos": 67
+      },
+      {
+        "color": "#9debfa",
+        "pos": 100
+      }
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "github"
+    ],
+    "params": {
+      "seed": 533,
+      "speed": 0.64,
+      "scale": 1.11,
+      "intensity": 1.05,
+      "warp": 1.07,
+      "grain": 0.06,
+      "angle": 21,
+      "detail": 1.26,
+      "mode": "cross",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  }
+]

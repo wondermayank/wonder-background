@@ -1,0 +1,692 @@
+[
+  {
+    "id": "wasp-nest-01",
+    "name": "Paper Wasp Nest",
+    "style": "wasp-nest",
+    "colors": [
+      "#2b2218",
+      "#6b563c",
+      "#c4a47c",
+      "#f3e6d4"
+    ],
+    "stops": [
+      {
+        "color": "#2b2218",
+        "pos": 0
+      },
+      {
+        "color": "#6b563c",
+        "pos": 33
+      },
+      {
+        "color": "#c4a47c",
+        "pos": 67
+      },
+      {
+        "color": "#f3e6d4",
+        "pos": 100
+      }
+    ],
+    "source": "Organic Cellulose",
+    "tags": [
+      "signature"
+    ],
+    "params": {
+      "seed": 14,
+      "speed": 0.45,
+      "scale": 1,
+      "intensity": 1.15,
+      "warp": 0.65,
+      "grain": 0.14,
+      "angle": 15,
+      "detail": 1,
+      "mode": "papernest",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "wasp-nest-02",
+    "name": "Golden Wax",
+    "style": "wasp-nest",
+    "colors": [
+      "#2e1503",
+      "#9a5412",
+      "#f6b64c",
+      "#f5debb"
+    ],
+    "stops": [
+      {
+        "color": "#2e1503",
+        "pos": 0
+      },
+      {
+        "color": "#9a5412",
+        "pos": 33
+      },
+      {
+        "color": "#f6b64c",
+        "pos": 67
+      },
+      {
+        "color": "#f5debb",
+        "pos": 100
+      }
+    ],
+    "source": "GitHub Honeycomb",
+    "tags": [
+      "signature"
+    ],
+    "params": {
+      "seed": 55,
+      "speed": 0.45,
+      "scale": 1,
+      "intensity": 1.15,
+      "warp": 0.65,
+      "grain": 0.14,
+      "angle": 15,
+      "detail": 1,
+      "mode": "papernest",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "wasp-nest-03",
+    "name": "Amber Hive",
+    "style": "wasp-nest",
+    "colors": [
+      "#1f0d02",
+      "#78350f",
+      "#d97706",
+      "#fef3c7"
+    ],
+    "stops": [
+      {
+        "color": "#1f0d02",
+        "pos": 0
+      },
+      {
+        "color": "#78350f",
+        "pos": 33
+      },
+      {
+        "color": "#d97706",
+        "pos": 67
+      },
+      {
+        "color": "#fef3c7",
+        "pos": 100
+      }
+    ],
+    "source": "Apiary Glow",
+    "tags": [
+      "signature"
+    ],
+    "params": {
+      "seed": 96,
+      "speed": 0.45,
+      "scale": 1,
+      "intensity": 1.15,
+      "warp": 0.65,
+      "grain": 0.14,
+      "angle": 15,
+      "detail": 1,
+      "mode": "papernest",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "wasp-nest-04",
+    "name": "Silver Hornet",
+    "style": "wasp-nest",
+    "colors": [
+      "#14161a",
+      "#3f444e",
+      "#9ca3af",
+      "#e5e7eb"
+    ],
+    "stops": [
+      {
+        "color": "#14161a",
+        "pos": 0
+      },
+      {
+        "color": "#3f444e",
+        "pos": 33
+      },
+      {
+        "color": "#9ca3af",
+        "pos": 67
+      },
+      {
+        "color": "#e5e7eb",
+        "pos": 100
+      }
+    ],
+    "source": "Grey Pulp",
+    "tags": [
+      "signature"
+    ],
+    "params": {
+      "seed": 137,
+      "speed": 0.45,
+      "scale": 1,
+      "intensity": 1.15,
+      "warp": 0.65,
+      "grain": 0.14,
+      "angle": 15,
+      "detail": 1,
+      "mode": "papernest",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "wasp-nest-05",
+    "name": "Neon Hex Matrix",
+    "style": "wasp-nest",
+    "colors": [
+      "#050814",
+      "#1e1b4b",
+      "#06b6d4",
+      "#a5f3fc"
+    ],
+    "stops": [
+      {
+        "color": "#050814",
+        "pos": 0
+      },
+      {
+        "color": "#1e1b4b",
+        "pos": 33
+      },
+      {
+        "color": "#06b6d4",
+        "pos": 67
+      },
+      {
+        "color": "#a5f3fc",
+        "pos": 100
+      }
+    ],
+    "source": "Cyber Hive",
+    "tags": [
+      "signature"
+    ],
+    "params": {
+      "seed": 178,
+      "speed": 0.45,
+      "scale": 1,
+      "intensity": 1.15,
+      "warp": 0.65,
+      "grain": 0.14,
+      "angle": 15,
+      "detail": 1,
+      "mode": "papernest",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "wasp-nest-06",
+    "name": "Healthy Water",
+    "style": "wasp-nest",
+    "colors": [
+      "#0d2b29",
+      "#2fa7a1",
+      "#78c9e3",
+      "#d0f0ef"
+    ],
+    "stops": [
+      {
+        "color": "#0d2b29",
+        "pos": 0
+      },
+      {
+        "color": "#2fa7a1",
+        "pos": 33
+      },
+      {
+        "color": "#78c9e3",
+        "pos": 67
+      },
+      {
+        "color": "#d0f0ef",
+        "pos": 100
+      }
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "github"
+    ],
+    "params": {
+      "seed": 458,
+      "speed": 0.48,
+      "scale": 1.01,
+      "intensity": 0.99,
+      "warp": 0.57,
+      "grain": 0.14,
+      "angle": 0,
+      "detail": 1.01,
+      "mode": "obsidianhex",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "wasp-nest-07",
+    "name": "Old Hat",
+    "style": "wasp-nest",
+    "colors": [
+      "#2a0e1d",
+      "#2fa72f",
+      "#77e2e3",
+      "#e6ebd6"
+    ],
+    "stops": [
+      {
+        "color": "#2a0e1d",
+        "pos": 0
+      },
+      {
+        "color": "#2fa72f",
+        "pos": 33
+      },
+      {
+        "color": "#77e2e3",
+        "pos": 67
+      },
+      {
+        "color": "#e6ebd6",
+        "pos": 100
+      }
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "github"
+    ],
+    "params": {
+      "seed": 720,
+      "speed": 0.36,
+      "scale": 1.1,
+      "intensity": 1,
+      "warp": 0.69,
+      "grain": 0.14,
+      "angle": 13,
+      "detail": 1.01,
+      "mode": "papernest",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "wasp-nest-08",
+    "name": "Book",
+    "style": "wasp-nest",
+    "colors": [
+      "#0f192a",
+      "#037b68",
+      "#e29c71",
+      "#f6bb98"
+    ],
+    "stops": [
+      {
+        "color": "#0f192a",
+        "pos": 0
+      },
+      {
+        "color": "#037b68",
+        "pos": 33
+      },
+      {
+        "color": "#e29c71",
+        "pos": 67
+      },
+      {
+        "color": "#f6bb98",
+        "pos": 100
+      }
+    ],
+    "source": "Chromotome · misc (GitHub)",
+    "tags": [
+      "github"
+    ],
+    "params": {
+      "seed": 591,
+      "speed": 0.38,
+      "scale": 0.89,
+      "intensity": 1.2,
+      "warp": 0.66,
+      "grain": 0.14,
+      "angle": 8,
+      "detail": 1.14,
+      "mode": "honeycomb",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "wasp-nest-09",
+    "name": "Pale Wood",
+    "style": "wasp-nest",
+    "colors": [
+      "#2b1e0d",
+      "#a8742e",
+      "#e3b778",
+      "#eae4c3"
+    ],
+    "stops": [
+      {
+        "color": "#2b1e0d",
+        "pos": 0
+      },
+      {
+        "color": "#a8742e",
+        "pos": 33
+      },
+      {
+        "color": "#e3b778",
+        "pos": 67
+      },
+      {
+        "color": "#eae4c3",
+        "pos": 100
+      }
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "github"
+    ],
+    "params": {
+      "seed": 315,
+      "speed": 0.41,
+      "scale": 0.91,
+      "intensity": 1.14,
+      "warp": 0.57,
+      "grain": 0.14,
+      "angle": 17,
+      "detail": 1.08,
+      "mode": "obsidianhex",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "wasp-nest-10",
+    "name": "Atlas",
+    "style": "wasp-nest",
+    "colors": [
+      "#300a08",
+      "#37a72f",
+      "#ed942f",
+      "#f4e9d5"
+    ],
+    "stops": [
+      {
+        "color": "#300a08",
+        "pos": 0
+      },
+      {
+        "color": "#37a72f",
+        "pos": 33
+      },
+      {
+        "color": "#ed942f",
+        "pos": 67
+      },
+      {
+        "color": "#f4e9d5",
+        "pos": 100
+      }
+    ],
+    "source": "Chromotome · flourish (GitHub)",
+    "tags": [
+      "github"
+    ],
+    "params": {
+      "seed": 363,
+      "speed": 0.43,
+      "scale": 1.1,
+      "intensity": 1.3,
+      "warp": 0.58,
+      "grain": 0.14,
+      "angle": 45,
+      "detail": 0.85,
+      "mode": "papernest",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "wasp-nest-11",
+    "name": "Lemon Citrus",
+    "style": "wasp-nest",
+    "colors": [
+      "#0f2a22",
+      "#c6102d",
+      "#e2d574",
+      "#f1f4f7"
+    ],
+    "stops": [
+      {
+        "color": "#0f2a22",
+        "pos": 0
+      },
+      {
+        "color": "#c6102d",
+        "pos": 33
+      },
+      {
+        "color": "#e2d574",
+        "pos": 67
+      },
+      {
+        "color": "#f1f4f7",
+        "pos": 100
+      }
+    ],
+    "source": "Chromotome · misc (GitHub)",
+    "tags": [
+      "github"
+    ],
+    "params": {
+      "seed": 428,
+      "speed": 0.45,
+      "scale": 1.13,
+      "intensity": 1.25,
+      "warp": 0.68,
+      "grain": 0.14,
+      "angle": 349,
+      "detail": 1.09,
+      "mode": "honeycomb",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "wasp-nest-12",
+    "name": "Olympia",
+    "style": "wasp-nest",
+    "colors": [
+      "#2a0f0f",
+      "#008c36",
+      "#ffb33a",
+      "#faf2e5"
+    ],
+    "stops": [
+      {
+        "color": "#2a0f0f",
+        "pos": 0
+      },
+      {
+        "color": "#008c36",
+        "pos": 33
+      },
+      {
+        "color": "#ffb33a",
+        "pos": 67
+      },
+      {
+        "color": "#faf2e5",
+        "pos": 100
+      }
+    ],
+    "source": "Chromotome · misc (GitHub)",
+    "tags": [
+      "github"
+    ],
+    "params": {
+      "seed": 314,
+      "speed": 0.47,
+      "scale": 0.95,
+      "intensity": 1.16,
+      "warp": 0.75,
+      "grain": 0.14,
+      "angle": 5,
+      "detail": 0.97,
+      "mode": "obsidianhex",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "wasp-nest-13",
+    "name": "Lizard",
+    "style": "wasp-nest",
+    "colors": [
+      "#0f1e2a",
+      "#2f74a7",
+      "#e3b278",
+      "#ffffff"
+    ],
+    "stops": [
+      {
+        "color": "#0f1e2a",
+        "pos": 0
+      },
+      {
+        "color": "#2f74a7",
+        "pos": 33
+      },
+      {
+        "color": "#e3b278",
+        "pos": 67
+      },
+      {
+        "color": "#ffffff",
+        "pos": 100
+      }
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "github"
+    ],
+    "params": {
+      "seed": 523,
+      "speed": 0.38,
+      "scale": 0.91,
+      "intensity": 1.06,
+      "warp": 0.76,
+      "grain": 0.14,
+      "angle": 343,
+      "detail": 1.12,
+      "mode": "papernest",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "wasp-nest-14",
+    "name": "Rag Virupaksha",
+    "style": "wasp-nest",
+    "colors": [
+      "#2a120f",
+      "#c91a0d",
+      "#feba4c",
+      "#eedfa2"
+    ],
+    "stops": [
+      {
+        "color": "#2a120f",
+        "pos": 0
+      },
+      {
+        "color": "#c91a0d",
+        "pos": 33
+      },
+      {
+        "color": "#feba4c",
+        "pos": 67
+      },
+      {
+        "color": "#eedfa2",
+        "pos": 100
+      }
+    ],
+    "source": "Chromotome · ranganath (GitHub)",
+    "tags": [
+      "github"
+    ],
+    "params": {
+      "seed": 630,
+      "speed": 0.44,
+      "scale": 1,
+      "intensity": 1.28,
+      "warp": 0.63,
+      "grain": 0.14,
+      "angle": 22,
+      "detail": 1.14,
+      "mode": "honeycomb",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "wasp-nest-15",
+    "name": "Teen Notebook",
+    "style": "wasp-nest",
+    "colors": [
+      "#080731",
+      "#632fa7",
+      "#f46788",
+      "#ffffff"
+    ],
+    "stops": [
+      {
+        "color": "#080731",
+        "pos": 0
+      },
+      {
+        "color": "#632fa7",
+        "pos": 33
+      },
+      {
+        "color": "#f46788",
+        "pos": 67
+      },
+      {
+        "color": "#ffffff",
+        "pos": 100
+      }
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "github"
+    ],
+    "params": {
+      "seed": 442,
+      "speed": 0.45,
+      "scale": 1.18,
+      "intensity": 1.02,
+      "warp": 0.54,
+      "grain": 0.14,
+      "angle": 13,
+      "detail": 0.87,
+      "mode": "obsidianhex",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  }
+]

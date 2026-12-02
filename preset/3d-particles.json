@@ -1,0 +1,712 @@
+[
+  {
+    "id": "3d-particles-01",
+    "name": "Nebula Bokeh",
+    "style": "3d-particles",
+    "colors": [
+      "#050414",
+      "#2a146b",
+      "#8b5cf6",
+      "#38bdf8"
+    ],
+    "stops": [
+      {
+        "color": "#050414",
+        "pos": 0
+      },
+      {
+        "color": "#2a146b",
+        "pos": 25
+      },
+      {
+        "color": "#8b5cf6",
+        "pos": 50
+      },
+      {
+        "color": "#38bdf8",
+        "pos": 75
+      },
+      {
+        "color": "#f8fafc",
+        "pos": 100
+      }
+    ],
+    "source": "Wonder 3D",
+    "tags": [
+      "signature"
+    ],
+    "params": {
+      "seed": 14,
+      "speed": 0.85,
+      "scale": 1,
+      "intensity": 1.2,
+      "warp": 0.8,
+      "grain": 0,
+      "angle": 30,
+      "detail": 1.2,
+      "mode": "bokeh",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "3d-particles-02",
+    "name": "Solar Swarm",
+    "style": "3d-particles",
+    "colors": [
+      "#120503",
+      "#69190a",
+      "#f97316",
+      "#fde047"
+    ],
+    "stops": [
+      {
+        "color": "#120503",
+        "pos": 0
+      },
+      {
+        "color": "#69190a",
+        "pos": 25
+      },
+      {
+        "color": "#f97316",
+        "pos": 50
+      },
+      {
+        "color": "#fde047",
+        "pos": 75
+      },
+      {
+        "color": "#ffffff",
+        "pos": 100
+      }
+    ],
+    "source": "Wonder 3D",
+    "tags": [
+      "signature"
+    ],
+    "params": {
+      "seed": 55,
+      "speed": 0.85,
+      "scale": 1,
+      "intensity": 1.2,
+      "warp": 0.8,
+      "grain": 0,
+      "angle": 30,
+      "detail": 1.2,
+      "mode": "bokeh",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "3d-particles-03",
+    "name": "Deep Bioluminescence",
+    "style": "3d-particles",
+    "colors": [
+      "#020b14",
+      "#073b54",
+      "#06b6d4",
+      "#5eead4"
+    ],
+    "stops": [
+      {
+        "color": "#020b14",
+        "pos": 0
+      },
+      {
+        "color": "#073b54",
+        "pos": 25
+      },
+      {
+        "color": "#06b6d4",
+        "pos": 50
+      },
+      {
+        "color": "#5eead4",
+        "pos": 75
+      },
+      {
+        "color": "#ecfeff",
+        "pos": 100
+      }
+    ],
+    "source": "Wonder 3D",
+    "tags": [
+      "signature"
+    ],
+    "params": {
+      "seed": 96,
+      "speed": 0.85,
+      "scale": 1,
+      "intensity": 1.2,
+      "warp": 0.8,
+      "grain": 0,
+      "angle": 30,
+      "detail": 1.2,
+      "mode": "bokeh",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "3d-particles-04",
+    "name": "Rose Stardust",
+    "style": "3d-particles",
+    "colors": [
+      "#140412",
+      "#6b1448",
+      "#ec4899",
+      "#fbcfe8"
+    ],
+    "stops": [
+      {
+        "color": "#140412",
+        "pos": 0
+      },
+      {
+        "color": "#6b1448",
+        "pos": 25
+      },
+      {
+        "color": "#ec4899",
+        "pos": 50
+      },
+      {
+        "color": "#fbcfe8",
+        "pos": 75
+      },
+      {
+        "color": "#fff1f2",
+        "pos": 100
+      }
+    ],
+    "source": "Wonder 3D",
+    "tags": [
+      "signature"
+    ],
+    "params": {
+      "seed": 137,
+      "speed": 0.85,
+      "scale": 1,
+      "intensity": 1.2,
+      "warp": 0.8,
+      "grain": 0,
+      "angle": 30,
+      "detail": 1.2,
+      "mode": "bokeh",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "3d-particles-05",
+    "name": "Monochrome Void",
+    "style": "3d-particles",
+    "colors": [
+      "#06070a",
+      "#272b38",
+      "#64748b",
+      "#cbd5e1"
+    ],
+    "stops": [
+      {
+        "color": "#06070a",
+        "pos": 0
+      },
+      {
+        "color": "#272b38",
+        "pos": 25
+      },
+      {
+        "color": "#64748b",
+        "pos": 50
+      },
+      {
+        "color": "#cbd5e1",
+        "pos": 75
+      },
+      {
+        "color": "#ffffff",
+        "pos": 100
+      }
+    ],
+    "source": "Wonder 3D",
+    "tags": [
+      "signature"
+    ],
+    "params": {
+      "seed": 178,
+      "speed": 0.85,
+      "scale": 1,
+      "intensity": 1.2,
+      "warp": 0.8,
+      "grain": 0,
+      "angle": 30,
+      "detail": 1.2,
+      "mode": "bokeh",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "3d-particles-06",
+    "name": "Heavy Rain",
+    "style": "3d-particles",
+    "colors": [
+      "#081117",
+      "#2f77a7",
+      "#78bde3",
+      "#ffffff"
+    ],
+    "stops": [
+      {
+        "color": "#081117",
+        "pos": 0
+      },
+      {
+        "color": "#2f77a7",
+        "pos": 33
+      },
+      {
+        "color": "#78bde3",
+        "pos": 67
+      },
+      {
+        "color": "#ffffff",
+        "pos": 100
+      }
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "github"
+    ],
+    "params": {
+      "seed": 457,
+      "speed": 0.78,
+      "scale": 0.92,
+      "intensity": 1.02,
+      "warp": 0.83,
+      "grain": 0,
+      "angle": 24,
+      "detail": 1.29,
+      "mode": "constellation",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "3d-particles-07",
+    "name": "Afternoon",
+    "style": "3d-particles",
+    "colors": [
+      "#000c40",
+      "#1f3c6e",
+      "#2a97cb",
+      "#bfc5cf"
+    ],
+    "stops": [
+      {
+        "color": "#000c40",
+        "pos": 0
+      },
+      {
+        "color": "#1f3c6e",
+        "pos": 33
+      },
+      {
+        "color": "#2a97cb",
+        "pos": 67
+      },
+      {
+        "color": "#bfc5cf",
+        "pos": 100
+      }
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "github"
+    ],
+    "params": {
+      "seed": 387,
+      "speed": 0.83,
+      "scale": 1.14,
+      "intensity": 1.23,
+      "warp": 0.69,
+      "grain": 0,
+      "angle": 7,
+      "detail": 1.34,
+      "mode": "galaxy",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "3d-particles-08",
+    "name": "Awesome Pine",
+    "style": "3d-particles",
+    "colors": [
+      "#190b06",
+      "#a72f5b",
+      "#836eed",
+      "#ffffff"
+    ],
+    "stops": [
+      {
+        "color": "#190b06",
+        "pos": 0
+      },
+      {
+        "color": "#a72f5b",
+        "pos": 33
+      },
+      {
+        "color": "#836eed",
+        "pos": 67
+      },
+      {
+        "color": "#ffffff",
+        "pos": 100
+      }
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "github"
+    ],
+    "params": {
+      "seed": 564,
+      "speed": 0.79,
+      "scale": 1.08,
+      "intensity": 1.36,
+      "warp": 0.89,
+      "grain": 0,
+      "angle": 17,
+      "detail": 1.27,
+      "mode": "confetti",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "3d-particles-09",
+    "name": "Atlas",
+    "style": "3d-particles",
+    "colors": [
+      "#300a08",
+      "#37a72f",
+      "#ed942f",
+      "#f4e9d5"
+    ],
+    "stops": [
+      {
+        "color": "#300a08",
+        "pos": 0
+      },
+      {
+        "color": "#37a72f",
+        "pos": 33
+      },
+      {
+        "color": "#ed942f",
+        "pos": 67
+      },
+      {
+        "color": "#f4e9d5",
+        "pos": 100
+      }
+    ],
+    "source": "Chromotome · flourish (GitHub)",
+    "tags": [
+      "github"
+    ],
+    "params": {
+      "seed": 710,
+      "speed": 0.91,
+      "scale": 1.06,
+      "intensity": 1.11,
+      "warp": 0.89,
+      "grain": 0,
+      "angle": 54,
+      "detail": 1.2,
+      "mode": "bokeh",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "3d-particles-10",
+    "name": "Cc 234",
+    "style": "3d-particles",
+    "colors": [
+      "#380900",
+      "#d60039",
+      "#e3c478",
+      "#f7f4ed"
+    ],
+    "stops": [
+      {
+        "color": "#380900",
+        "pos": 0
+      },
+      {
+        "color": "#d60039",
+        "pos": 33
+      },
+      {
+        "color": "#e3c478",
+        "pos": 67
+      },
+      {
+        "color": "#f7f4ed",
+        "pos": 100
+      }
+    ],
+    "source": "Chromotome · colourscafe (GitHub)",
+    "tags": [
+      "github"
+    ],
+    "params": {
+      "seed": 215,
+      "speed": 0.75,
+      "scale": 0.94,
+      "intensity": 1.06,
+      "warp": 0.76,
+      "grain": 0,
+      "angle": 68,
+      "detail": 1.25,
+      "mode": "constellation",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "3d-particles-11",
+    "name": "Orange Juice",
+    "style": "3d-particles",
+    "colors": [
+      "#370109",
+      "#d42503",
+      "#ff9a44",
+      "#fae6a5"
+    ],
+    "stops": [
+      {
+        "color": "#370109",
+        "pos": 0
+      },
+      {
+        "color": "#d42503",
+        "pos": 33
+      },
+      {
+        "color": "#ff9a44",
+        "pos": 67
+      },
+      {
+        "color": "#fae6a5",
+        "pos": 100
+      }
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "github"
+    ],
+    "params": {
+      "seed": 452,
+      "speed": 0.8,
+      "scale": 1.08,
+      "intensity": 1.08,
+      "warp": 0.86,
+      "grain": 0,
+      "angle": 357,
+      "detail": 1.03,
+      "mode": "galaxy",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "3d-particles-12",
+    "name": "Passionate Bed",
+    "style": "3d-particles",
+    "colors": [
+      "#380009",
+      "#d6003b",
+      "#ff5c9f",
+      "#fddce0"
+    ],
+    "stops": [
+      {
+        "color": "#380009",
+        "pos": 0
+      },
+      {
+        "color": "#d6003b",
+        "pos": 33
+      },
+      {
+        "color": "#ff5c9f",
+        "pos": 67
+      },
+      {
+        "color": "#fddce0",
+        "pos": 100
+      }
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "github"
+    ],
+    "params": {
+      "seed": 453,
+      "speed": 0.71,
+      "scale": 0.97,
+      "intensity": 1.36,
+      "warp": 0.88,
+      "grain": 0,
+      "angle": 47,
+      "detail": 1.23,
+      "mode": "confetti",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "3d-particles-13",
+    "name": "Arielle's Smile",
+    "style": "3d-particles",
+    "colors": [
+      "#022136",
+      "#0d91c9",
+      "#30c7ec",
+      "#99f1f5"
+    ],
+    "stops": [
+      {
+        "color": "#022136",
+        "pos": 0
+      },
+      {
+        "color": "#0d91c9",
+        "pos": 33
+      },
+      {
+        "color": "#30c7ec",
+        "pos": 67
+      },
+      {
+        "color": "#99f1f5",
+        "pos": 100
+      }
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "github"
+    ],
+    "params": {
+      "seed": 124,
+      "speed": 0.79,
+      "scale": 1.05,
+      "intensity": 1.15,
+      "warp": 0.94,
+      "grain": 0,
+      "angle": 20,
+      "detail": 1.19,
+      "mode": "bokeh",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "3d-particles-14",
+    "name": "Mango Papaya",
+    "style": "3d-particles",
+    "colors": [
+      "#301b08",
+      "#80a72f",
+      "#2ada53",
+      "#a2ecc9"
+    ],
+    "stops": [
+      {
+        "color": "#301b08",
+        "pos": 0
+      },
+      {
+        "color": "#80a72f",
+        "pos": 33
+      },
+      {
+        "color": "#2ada53",
+        "pos": 67
+      },
+      {
+        "color": "#a2ecc9",
+        "pos": 100
+      }
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "github"
+    ],
+    "params": {
+      "seed": 162,
+      "speed": 0.73,
+      "scale": 1.17,
+      "intensity": 1.29,
+      "warp": 0.65,
+      "grain": 0,
+      "angle": 16,
+      "detail": 1.11,
+      "mode": "constellation",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  },
+  {
+    "id": "3d-particles-15",
+    "name": "Sand to Blue",
+    "style": "3d-particles",
+    "colors": [
+      "#0f2a2a",
+      "#9aa72f",
+      "#e3c078",
+      "#f6f5e8"
+    ],
+    "stops": [
+      {
+        "color": "#0f2a2a",
+        "pos": 0
+      },
+      {
+        "color": "#9aa72f",
+        "pos": 33
+      },
+      {
+        "color": "#e3c078",
+        "pos": 67
+      },
+      {
+        "color": "#f6f5e8",
+        "pos": 100
+      }
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "github"
+    ],
+    "params": {
+      "seed": 495,
+      "speed": 0.95,
+      "scale": 0.88,
+      "intensity": 1.14,
+      "warp": 0.8,
+      "grain": 0,
+      "angle": 38,
+      "detail": 1.25,
+      "mode": "galaxy",
+      "exposure": 1.05,
+      "vignette": 0.2
+    }
+  }
+]
