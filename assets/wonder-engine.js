@@ -1,14 +1,15 @@
 /* Wonder Backgrounds — Multi-Engine Studio Renderer
-   Fast per-style WebGL shader compilation + OKLab perceptual blending + ASCII/Halftone/Pixel/Contour/Gradient Canvas2D & Vector SVG */
+   Fast per-style WebGL shader compilation + 2-8 Multi-Stop OKLab/OKLCH/Linear/sRGB blending + Focal Center + Bias/Sharpness + Ordered Dither + Seamless Loop + Vector SVG */
 window.WonderEngine = (() => {
   const VS = `attribute vec2 a_pos; void main() { gl_Position = vec4(a_pos, 0.0, 1.0); }`;
 
-  // Common GLSL utilities with perceptual OKLab color blending, value noise, FBM, 3D normals, and thin-film iridescence
   const FS_HEAD = `
 precision highp float;
-uniform vec2 R;
-uniform float T, S, U_SCALE, U_INT, U_WARP, U_GRAIN, U_ANG, U_DENS, U_EXP, U_VIG;
-uniform vec3 C1, C2, C3, C4;
+uniform vec2 R, U_CENTER;
+uniform float T, S, U_SCALE, U_INT, U_WARP, U_GRAIN, U_ANG, U_DENS, U_EXP, U_VIG, U_BIAS, U_SHARP, U_DITHER;
+uniform int U_BLEND;
+uniform vec3 U_COLS[8];
+uniform float U_POS[8];
 
 float hash(vec2 p) {
   return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453123);
@@ -48,7 +49,6 @@ vec3 calcNormal(vec2 w, float t) {
   ));
 }
 
-// Perceptual OKLab mixing so gradients stay vivid without muddy grey midpoints
 float cbrtApprox(float x) {
   return x >= 0.0 ? pow(max(x, 1e-6), 0.3333333) : -pow(max(-x, 1e-6), 0.3333333);
 }
@@ -78,17 +78,74 @@ vec3 oklabToSrgb(vec3 lab) {
 vec3 mixOklab(vec3 a, vec3 b, float t) {
   return oklabToSrgb(mix(srgbToOklab(a), srgbToOklab(b), clamp(t, 0.0, 1.0)));
 }
+vec3 mixOklch(vec3 a, vec3 b, float t) {
+  vec3 la = srgbToOklab(a), lb = srgbToOklab(b);
+  float c1 = length(la.yz), c2 = length(lb.yz);
+  float h1 = atan(la.z, la.y), h2 = atan(lb.z, lb.y);
+  float dh = mod(h2 - h1 + 3.14159265, 6.2831853) - 3.14159265;
+  float h = h1 + dh * clamp(t, 0.0, 1.0);
+  float c = mix(c1, c2, clamp(t, 0.0, 1.0));
+  float L = mix(la.x, lb.x, clamp(t, 0.0, 1.0));
+  return oklabToSrgb(vec3(L, c * cos(h), c * sin(h)));
+}
+vec3 mixBlend(vec3 a, vec3 b, float t) {
+  t = clamp(t, 0.0, 1.0);
+  if (U_BLEND == 1) return mixOklch(a, b, t);
+  if (U_BLEND == 2) return pow(mix(pow(max(a, 0.0), vec3(2.2)), pow(max(b, 0.0), vec3(2.2)), t), vec3(1.0 / 2.2));
+  if (U_BLEND == 3) return mix(a, b, t);
+  return mixOklab(a, b, t);
+}
 vec3 pal(float t) {
-  t = clamp(t, 0.0, 1.0) * 3.0;
-  return t < 1.0 ? mixOklab(C1, C2, t) : (t < 2.0 ? mixOklab(C2, C3, t - 1.0) : mixOklab(C3, C4, t - 2.0));
+  t = clamp((clamp(t, 0.0, 1.0) - 0.5 + U_BIAS) * U_SHARP + 0.5, 0.0, 1.0);
+  vec3 a = U_COLS[0];
+  vec3 b = U_COLS[0];
+  float f = 0.0;
+  if (t > U_POS[0]) {
+    a = U_COLS[7];
+    b = U_COLS[7];
+    for (int i = 0; i < 7; i++) {
+      if (t >= U_POS[i] && t <= U_POS[i + 1]) {
+        a = U_COLS[i];
+        b = U_COLS[i + 1];
+        f = (t - U_POS[i]) / max(U_POS[i + 1] - U_POS[i], 0.0001);
+      }
+    }
+  }
+  return mixBlend(a, b, f);
+}
+vec3 acesFilm(vec3 x) {
+  float a = 2.51, b = 0.03, c = 2.43, d = 0.59, e = 0.14;
+  return clamp((x * (a * x + b)) / (x * (c * x + d) + e), 0.0, 1.0);
 }
 vec3 iridescenceColor(float x) {
   return 0.5 + 0.5 * cos(6.28318 * (x + vec3(0.0, 0.33, 0.67)));
 }
+float bayer4(vec2 xy) {
+  float x = mod(floor(xy.x), 4.0);
+  float y = mod(floor(xy.y), 4.0);
+  float i = x + y * 4.0;
+  if (i < 0.5) return 0.0 / 16.0;
+  if (i < 1.5) return 8.0 / 16.0;
+  if (i < 2.5) return 2.0 / 16.0;
+  if (i < 3.5) return 10.0 / 16.0;
+  if (i < 4.5) return 12.0 / 16.0;
+  if (i < 5.5) return 4.0 / 16.0;
+  if (i < 6.5) return 14.0 / 16.0;
+  if (i < 7.5) return 6.0 / 16.0;
+  if (i < 8.5) return 3.0 / 16.0;
+  if (i < 9.5) return 11.0 / 16.0;
+  if (i < 10.5) return 1.0 / 16.0;
+  if (i < 11.5) return 9.0 / 16.0;
+  if (i < 12.5) return 15.0 / 16.0;
+  if (i < 13.5) return 7.0 / 16.0;
+  if (i < 14.5) return 13.0 / 16.0;
+  return 5.0 / 16.0;
+}
 
 void main() {
-  vec2 u = gl_FragCoord.xy / R;
-  vec2 p = (gl_FragCoord.xy - 0.5 * R) / R.y;
+  vec2 rawU = gl_FragCoord.xy / R;
+  vec2 u = clamp(rawU - (U_CENTER - 0.5) * 0.65, 0.0, 1.0);
+  vec2 p = (gl_FragCoord.xy - U_CENTER * R) / R.y;
   vec2 rp = rot2(p, U_ANG);
   vec2 seedOff = vec2(mod(S * 0.73, 37.0), mod(S * 0.37, 29.0));
   vec2 q = rp * U_SCALE + seedOff;
@@ -102,30 +159,31 @@ void main() {
   const FS_TAIL = `
   if (!customCol) col = pal(v);
   col *= U_EXP;
-  float vig = 1.0 - U_VIG * 0.55 * dot(u - 0.5, u - 0.5) * 2.2;
-  col *= clamp(vig, 0.25, 1.0);
-  float grain = (hash(gl_FragCoord.xy + fract(t) * 31.0) - 0.5) * (0.02 + U_GRAIN * 0.24);
-  gl_FragColor = vec4(clamp(col + grain, 0.0, 1.0), 1.0);
+  col = mix(col, acesFilm(col * 1.18), 0.42);
+  float vig = 1.0 - U_VIG * 0.65 * dot(rawU - U_CENTER, rawU - U_CENTER) * 2.2;
+  col *= clamp(vig, 0.2, 1.0);
+  float dith = U_DITHER > 0.5 ? (bayer4(gl_FragCoord.xy) - 0.5) * (3.0 / 255.0) : 0.0;
+  float grain = (hash(gl_FragCoord.xy + fract(t) * 31.0) - 0.5) * (0.018 + U_GRAIN * 0.24);
+  gl_FragColor = vec4(clamp(col + dith + grain, 0.0, 1.0), 1.0);
 }
 `;
 
-  // Individual compact shader bodies for each WebGL style (compiles in <3ms!)
   const STYLE_BODIES = {
     'edge-glow': `
-      vec2 edge = abs(u - 0.5) * 2.0;
+      vec2 edge = abs(rawU - U_CENTER) * 2.0;
       float d = max(edge.x, edge.y);
       float ring = pow(clamp(d, 0.0, 1.0), 2.1 / max(U_SCALE, 0.3));
       float wv = fbm(vec2(q.x * 2.1, q.y * 2.1 + t * 0.16)) * 0.46 * U_WARP;
       v = clamp(ring * U_INT + wv * (0.35 + 0.65 * ring) - 0.12, 0.0, 1.0);
     `,
     'bloomhaze': `
-      vec2 c1p = vec2(sin(t * 0.2 + S) * 0.28, cos(t * 0.17 + S) * 0.2);
-      vec2 c2p = vec2(cos(t * 0.15 + S * 2.0) * 0.32, sin(t * 0.22) * 0.24);
+      vec2 c1p = vec2(sin(t * 0.2 + S) * 0.24, cos(t * 0.17 + S) * 0.18);
+      vec2 c2p = vec2(cos(t * 0.15 + S * 2.0) * 0.28, sin(t * 0.22) * 0.22);
       float b1 = exp(-dot(p - c1p, p - c1p) * (3.0 / max(U_SCALE, 0.3)));
       float b2 = exp(-dot(p - c2p, p - c2p) * (2.5 / max(U_SCALE, 0.3)));
       float haze = fbm(q * 1.4 + t * 0.08) * U_WARP;
       v = clamp((b1 * 0.65 + b2 * 0.6 + haze * 0.35) * U_INT, 0.0, 1.0);
-      col = mixOklab(pal(v), C4, clamp(pow(b1 + b2, 2.0) * 0.35 * U_INT, 0.0, 0.85));
+      col = mixOklab(pal(v), U_COLS[7], clamp(pow(b1 + b2, 2.0) * 0.35 * U_INT, 0.0, 0.85));
       customCol = true;
     `,
     'light-beam': `
@@ -140,9 +198,9 @@ void main() {
       v = smoothstep(0.12, 0.88, noise(w * 1.45 + t * 0.1) * 0.7 + noise(w * 2.9 - t * 0.08) * 0.3) * U_INT;
     `,
     'dreamor': `
-      float r = length(p - vec2(0.0, -0.15));
+      float r = length(p - vec2(0.0, -0.1));
       float planet = smoothstep(0.38, 0.36, r);
-      float rim = exp(-abs(r - 0.37) * 24.0) * (0.65 + 0.35 * sin(atan(p.y + 0.15, p.x) * 2.0 + t * 0.4));
+      float rim = exp(-abs(r - 0.37) * 24.0) * (0.65 + 0.35 * sin(atan(p.y + 0.1, p.x) * 2.0 + t * 0.4));
       float neb = fbm(q * 1.8 + t * 0.08) * U_WARP;
       v = clamp(neb * 0.65 + rim * 0.9 * U_INT - planet * 0.35, 0.0, 1.0);
     `,
@@ -190,13 +248,13 @@ void main() {
       v = clamp((u.y * 0.5 + arch * 0.35 + soft * 0.35) * U_INT, 0.0, 1.0);
     `,
     'spectral': `
-      float d = length((u - vec2(0.5, -0.05)) * vec2(R.x / R.y, 1.0));
+      float d = length(p * vec2(1.0, 1.0));
       v = 0.5 + 0.5 * sin(6.28318 * (d * 1.3 * U_DENS - t * 0.06 + fbm(q * 2.0) * 0.28 * U_WARP));
       v = clamp(v * U_INT, 0.0, 1.0);
     `,
     'high-exposure-gradients': `
       float w = fbm(q * 1.3 + t * 0.12) * U_WARP;
-      float streak = exp(-pow((rp.x + rp.y * 0.4 - 0.15 + w * 0.35) * 3.0, 2.0));
+      float streak = exp(-pow((rp.x + rp.y * 0.4 - 0.08 + w * 0.35) * 3.0, 2.0));
       v = clamp((0.35 + w * 0.45 + streak * 0.75) * U_INT, 0.0, 1.0);
       col = mix(pal(v), vec3(1.0), clamp(pow(streak, 2.0) * 0.65 * U_INT, 0.0, 0.92));
       customCol = true;
@@ -207,8 +265,8 @@ void main() {
       v = clamp(v * U_INT, 0.0, 1.0);
     `,
     'horizon': `
-      float hor = exp(-abs(u.y - 0.42 - fbm(vec2(q.x * 1.6, t * 0.05)) * 0.08 * U_WARP) * 6.5);
-      v = clamp((hor * 0.85 + (1.0 - u.y) * 0.35) * U_INT, 0.0, 1.0);
+      float hor = exp(-abs(rawU.y - (1.0 - U_CENTER.y) - fbm(vec2(q.x * 1.6, t * 0.05)) * 0.08 * U_WARP) * 6.5);
+      v = clamp((hor * 0.85 + (1.0 - rawU.y) * 0.35) * U_INT, 0.0, 1.0);
     `,
     'iridescence': `
       vec3 N = calcNormal(q * 0.74, t);
@@ -227,12 +285,12 @@ void main() {
     `,
     'aurora': `
       float a = fbm(vec2(q.x * 2.2, t * 0.12)) * U_WARP;
-      float curtain = exp(-pow((u.y - 0.44 - a * 0.38) * 3.4, 2.0)) * 1.05;
+      float curtain = exp(-pow((rawU.y - (1.0 - U_CENTER.y) - a * 0.34) * 3.4, 2.0)) * 1.05;
       float rays = fbm(vec2(q.x * 9.0 * U_DENS, q.y * 0.5 + t * 0.14)) * 0.28;
       v = clamp((curtain + rays) * U_INT, 0.0, 1.0);
     `,
     'nocturne': `
-      float hill1 = smoothstep(0.0, 0.02, u.y - (0.28 + 0.08 * sin(u.x * 4.5 + S) + fbm(vec2(u.x * 3.0, 1.0)) * 0.08));
+      float hill1 = smoothstep(0.0, 0.02, rawU.y - (0.28 + 0.08 * sin(u.x * 4.5 + S) + fbm(vec2(u.x * 3.0, 1.0)) * 0.08));
       float stars = step(0.994, hash(floor(gl_FragCoord.xy * 0.55))) * hill1;
       float mist = fbm(q * 1.8 + t * 0.05) * 0.45 * U_WARP;
       v = clamp((u.y * 0.45 + mist) * hill1 * U_INT + stars * 0.9, 0.0, 1.0);
@@ -260,16 +318,16 @@ void main() {
       customCol = true;
     `,
     'reverie': `
-      float hor = 0.45;
-      if (u.y < hor) {
-        float z = 0.25 / max(hor - u.y, 0.015);
+      float hor = clamp(1.0 - U_CENTER.y, 0.2, 0.8);
+      if (rawU.y < hor) {
+        float z = 0.25 / max(hor - rawU.y, 0.015);
         vec2 grid = vec2(p.x * z, z + t * 0.8);
         float gx = smoothstep(0.06, 0.0, abs(fract(grid.x * 1.2) - 0.5));
         float gz = smoothstep(0.08, 0.0, abs(fract(grid.y * 0.5) - 0.5));
         float g = max(gx, gz) * exp(-z * 0.08);
         v = clamp((0.25 + g * 0.8) * U_INT, 0.0, 1.0);
       } else {
-        float glow = exp(-(u.y - hor) * 6.0);
+        float glow = exp(-(rawU.y - hor) * 6.0);
         v = clamp((glow * 0.8 + fbm(q * 1.5 + t * 0.05) * 0.35) * U_INT, 0.0, 1.0);
       }
     `,
@@ -306,16 +364,20 @@ void main() {
       v = clamp((smoothstep(wave1 - 0.1, wave1 + 0.15, u.y) * 0.65 + ridge + tex * 0.5) * U_INT, 0.0, 1.0);
     `,
     'mesh-gradient': `
-      vec2 p1 = vec2(-0.4, -0.3) + 0.18 * vec2(sin(t * 0.3 + S), cos(t * 0.25));
-      vec2 p2 = vec2(0.45, -0.25) + 0.18 * vec2(cos(t * 0.28), sin(t * 0.33 + S));
-      vec2 p3 = vec2(-0.35, 0.35) + 0.18 * vec2(cos(t * 0.22 + 2.0), sin(t * 0.29));
-      vec2 p4 = vec2(0.38, 0.32) + 0.18 * vec2(sin(t * 0.26 + 1.0), cos(t * 0.31));
-      float d1 = 1.0 / (0.08 + dot(rp - p1, rp - p1) * 2.8);
-      float d2 = 1.0 / (0.08 + dot(rp - p2, rp - p2) * 2.8);
-      float d3 = 1.0 / (0.08 + dot(rp - p3, rp - p3) * 2.8);
-      float d4 = 1.0 / (0.08 + dot(rp - p4, rp - p4) * 2.8);
-      col = (C1 * d1 + C2 * d2 + C3 * d3 + C4 * d4) / (d1 + d2 + d3 + d4);
-      col = mixOklab(col, pal(noise(q * 1.4 + t * 0.08)), 0.22 * U_WARP);
+      vec2 w1 = q * 0.85;
+      w1 += vec2(noise(w1 * 1.4 + t * 0.14), noise(w1 * 1.4 - t * 0.12 + 3.7)) * (1.45 * U_WARP);
+      vec2 w2 = w1 + vec2(noise(w1 * 2.2 - t * 0.1), noise(w1 * 2.2 + t * 0.11 + 6.1)) * (0.75 * U_WARP);
+      float folds = smoothstep(0.12, 0.88, fbm(w2 * 1.15 + t * 0.08));
+      vec2 p1 = vec2(-0.38, -0.28) + 0.18 * vec2(sin(t * 0.28 + S), cos(t * 0.24));
+      vec2 p2 = vec2(0.42, -0.22) + 0.18 * vec2(cos(t * 0.25), sin(t * 0.3 + S));
+      vec2 p3 = vec2(-0.32, 0.34) + 0.18 * vec2(cos(t * 0.2 + 2.0), sin(t * 0.27));
+      vec2 p4 = vec2(0.36, 0.32) + 0.18 * vec2(sin(t * 0.24 + 1.0), cos(t * 0.29));
+      float d1 = 1.0 / (0.09 + dot(rp - p1, rp - p1) * 2.5);
+      float d2 = 1.0 / (0.09 + dot(rp - p2, rp - p2) * 2.5);
+      float d3 = 1.0 / (0.09 + dot(rp - p3, rp - p3) * 2.5);
+      float d4 = 1.0 / (0.09 + dot(rp - p4, rp - p4) * 2.5);
+      vec3 meshCol = (U_COLS[0] * d1 + U_COLS[1] * d2 + U_COLS[2] * d3 + U_COLS[7] * d4) / (d1 + d2 + d3 + d4);
+      col = mixBlend(meshCol, pal(clamp(folds * U_INT, 0.0, 1.0)), 0.62);
       customCol = true;
     `,
     'viridian': `
@@ -363,8 +425,8 @@ void main() {
       customCol = true;
     `,
     'surrealis-3': `
-      float arch1 = exp(-abs(length(p - vec2(0.0, -0.22)) - 0.36) * 14.0);
-      float arch2 = exp(-abs(length(p - vec2(0.0, -0.22)) - 0.52) * 16.0);
+      float arch1 = exp(-abs(length(p - vec2(0.0, -0.18)) - 0.36) * 14.0);
+      float arch2 = exp(-abs(length(p - vec2(0.0, -0.18)) - 0.52) * 16.0);
       float fog = fbm(q * 1.5 + t * 0.08) * 0.4 * U_WARP;
       v = clamp((arch1 * 0.75 + arch2 * 0.5 + fog + u.y * 0.25) * U_INT, 0.0, 1.0);
     `,
@@ -375,7 +437,7 @@ void main() {
       v = clamp((u.y * 0.55 + sheen * 0.65) * U_INT, 0.0, 1.0);
     `,
     'aether-glow': `
-      vec2 center = vec2(0.25 * sin(t * 0.18 + S), 0.14 * cos(t * 0.15));
+      vec2 center = vec2(0.22 * sin(t * 0.18 + S), 0.14 * cos(t * 0.15));
       float d = length(p - center);
       float glow = exp(-d * 2.3 / max(U_SCALE, 0.35));
       float mist = fbm(q * 1.8 + t * 0.09) * 0.35 * U_WARP;
@@ -388,8 +450,8 @@ void main() {
       v = clamp((ring * 1.1 + refr) * smoothstep(0.11, 0.29, d) * U_INT, 0.0, 1.0);
     `,
     'night-rise': `
-      float hor = exp(-abs(u.y - 0.32 - fbm(vec2(q.x * 1.6, t * 0.05)) * 0.08 * U_WARP) * 6.5);
-      v = clamp((hor * 0.85 + u.y * 0.55 * 0.5) * U_INT, 0.0, 1.0);
+      float hor = exp(-abs(rawU.y - (1.0 - U_CENTER.y) - fbm(vec2(q.x * 1.6, t * 0.05)) * 0.08 * U_WARP) * 6.5);
+      v = clamp((hor * 0.85 + rawU.y * 0.3) * U_INT, 0.0, 1.0);
     `,
     'midnight-silk': `
       vec3 N = calcNormal(q * 0.72, t);
@@ -406,7 +468,7 @@ void main() {
       customCol = true;
     `,
     'rust-grain': `
-      float base = exp(-length(p - vec2(0.28 * sin(t * 0.16), 0.08)) * 2.0) + u.y * 0.25;
+      float base = exp(-length(p - vec2(0.24 * sin(t * 0.16), 0.08)) * 2.0) + u.y * 0.25;
       float gr = (hash(gl_FragCoord.xy * 1.17 + fract(t) * 19.0) - 0.5) * (0.28 + U_GRAIN * 0.45);
       col = pal(clamp(base * U_INT, 0.0, 1.0)) + gr;
       customCol = true;
@@ -419,9 +481,9 @@ void main() {
       customCol = true;
     `,
     'neon-arcs': `
-      float d = length(p - vec2(0.0, -0.52));
+      float d = length(p - vec2(0.0, -0.35));
       float r = 0.5 + 0.5 * sin(d * 18.0 * U_DENS - t * 0.55 + fbm(q * 2.0) * 2.0 * U_WARP);
-      v = clamp((0.08 + 0.92 * pow(r, 3.2) * (1.0 - u.y * 0.42)) * U_INT, 0.0, 1.0);
+      v = clamp((0.08 + 0.92 * pow(r, 3.2) * (1.0 - rawU.y * 0.42)) * U_INT, 0.0, 1.0);
     `,
     'mercury': `
       vec3 N = calcNormal(q * 0.78, t);
@@ -438,13 +500,39 @@ void main() {
     return [parseInt(h.slice(0, 2), 16) / 255, parseInt(h.slice(2, 4), 16) / 255, parseInt(h.slice(4, 6), 16) / 255];
   }
   function hexToRgb255(hex) { return hexToRgbArr(hex).map(v => Math.round(v * 255)); }
-  function lerpColor(colors, t) {
-    const cl = Math.max(0, Math.min(1, t)) * 3;
-    const idx = Math.min(2, Math.floor(cl));
-    const f = cl - idx;
-    const a = hexToRgb255(colors[idx]), b = hexToRgb255(colors[idx + 1]);
-    return [Math.round(a[0] + (b[0] - a[0]) * f), Math.round(a[1] + (b[1] - a[1]) * f), Math.round(a[2] + (b[2] - a[2]) * f)];
+
+  function getStops(state) {
+    if (Array.isArray(state.stops) && state.stops.length >= 2) {
+      return state.stops
+        .slice(0, 8)
+        .map(s => ({ color: s.color, pos: Math.max(0, Math.min(100, Number(s.pos))) }))
+        .sort((a, b) => a.pos - b.pos);
+    }
+    const cols = Array.isArray(state.colors) && state.colors.length >= 2
+      ? state.colors.slice(0, 8)
+      : ['#0a0618', '#5b21b6', '#e0476a', '#ffd29c'];
+    const n = cols.length;
+    return cols.map((c, i) => ({ color: c, pos: Math.round((i / (n - 1)) * 100) }));
   }
+
+  function lerpStops(stops, t01, bias = 0, sharp = 1) {
+    const t = Math.max(0, Math.min(1, (Math.max(0, Math.min(1, t01)) - 0.5 + bias) * sharp + 0.5)) * 100;
+    if (t <= stops[0].pos) return hexToRgb255(stops[0].color);
+    const last = stops[stops.length - 1];
+    if (t >= last.pos) return hexToRgb255(last.color);
+    let a = stops[0], b = last;
+    for (let i = 0; i < stops.length - 1; i++) {
+      if (t >= stops[i].pos && t <= stops[i + 1].pos) { a = stops[i]; b = stops[i + 1]; break; }
+    }
+    const f = b.pos === a.pos ? 0 : (t - a.pos) / (b.pos - a.pos);
+    const ra = hexToRgb255(a.color), rb = hexToRgb255(b.color);
+    return [
+      Math.round(ra[0] + (rb[0] - ra[0]) * f),
+      Math.round(ra[1] + (rb[1] - ra[1]) * f),
+      Math.round(ra[2] + (rb[2] - ra[2]) * f)
+    ];
+  }
+
   function rgbCss(rgb) { return `rgb(${rgb[0]},${rgb[1]},${rgb[2]})`; }
   function rgbHex(rgb) { return '#' + rgb.map(v => Math.max(0, Math.min(255, v)).toString(16).padStart(2, '0')).join(''); }
 
@@ -461,8 +549,11 @@ void main() {
     return v;
   }
 
-  // Per-WebGL-context cache of compiled single-style programs
-  const glCache = new WeakMap();
+  // Seamless periodic time helper: maps phase 0..1 smoothly back to starting state
+  function loopTime(phase01, baseTime = 3.5, speed = 1.0) {
+    const amp = 2.4 * Math.max(0.2, speed);
+    return baseTime + Math.sin(phase01 * Math.PI * 2) * amp;
+  }
 
   function createGLContext(cv) {
     const gl = cv.getContext('webgl', { preserveDrawingBuffer: true, antialias: true });
@@ -476,7 +567,8 @@ void main() {
     gl.compileShader(vs);
 
     const progs = new Map();
-    glCache.set(gl, { vs, progs });
+    const flatCols = new Float32Array(24);
+    const flatPos = new Float32Array(8);
 
     function getProg(slug) {
       if (progs.has(slug)) return progs.get(slug);
@@ -493,36 +585,49 @@ void main() {
       gl.linkProgram(prog);
       const loc = gl.getAttribLocation(prog, 'a_pos');
       const U = {};
-      ['R', 'T', 'S', 'C1', 'C2', 'C3', 'C4', 'U_SCALE', 'U_INT', 'U_WARP', 'U_GRAIN', 'U_ANG', 'U_DENS', 'U_EXP', 'U_VIG']
+      ['R', 'U_CENTER', 'T', 'S', 'U_COLS[0]', 'U_POS[0]', 'U_SCALE', 'U_INT', 'U_WARP', 'U_GRAIN', 'U_ANG', 'U_DENS', 'U_EXP', 'U_VIG', 'U_BIAS', 'U_SHARP', 'U_DITHER', 'U_BLEND']
         .forEach(n => { U[n] = gl.getUniformLocation(prog, n); });
       const entry = { prog, loc, U };
       progs.set(slug, entry);
       return entry;
     }
 
+    const BLEND_MAP = { oklab: 0, oklch: 1, linear: 2, srgb: 3 };
     return (state, t) => {
       const { prog, loc, U } = getProg(state.style);
       const p = state.params || {};
+      const stops = getStops(state);
+      const last = stops[stops.length - 1];
+      for (let i = 0; i < 8; i++) {
+        const st = i < stops.length ? stops[i] : last;
+        const rgb = hexToRgbArr(st.color);
+        flatCols[i * 3] = rgb[0]; flatCols[i * 3 + 1] = rgb[1]; flatCols[i * 3 + 2] = rgb[2];
+        flatPos[i] = i < stops.length ? st.pos / 100 : 1.0;
+      }
+
       gl.viewport(0, 0, cv.width, cv.height);
       gl.useProgram(prog);
       gl.bindBuffer(gl.ARRAY_BUFFER, buf);
       gl.enableVertexAttribArray(loc);
       gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
       gl.uniform2f(U.R, cv.width, cv.height);
+      gl.uniform2f(U.U_CENTER, Number(p.cx ?? 50) / 100, 1.0 - Number(p.cy ?? 50) / 100);
       gl.uniform1f(U.T, t);
       gl.uniform1f(U.S, Number(p.seed ?? 12));
-      gl.uniform3fv(U.C1, hexToRgbArr(state.colors[0]));
-      gl.uniform3fv(U.C2, hexToRgbArr(state.colors[1]));
-      gl.uniform3fv(U.C3, hexToRgbArr(state.colors[2]));
-      gl.uniform3fv(U.C4, hexToRgbArr(state.colors[3]));
+      gl.uniform3fv(U['U_COLS[0]'], flatCols);
+      gl.uniform1fv(U['U_POS[0]'], flatPos);
       gl.uniform1f(U.U_SCALE, Number(p.scale ?? 1.0));
       gl.uniform1f(U.U_INT, Number(p.intensity ?? 1.15));
       gl.uniform1f(U.U_WARP, Number(p.warp ?? 0.9));
       gl.uniform1f(U.U_GRAIN, Number(p.grain ?? 0.1));
       gl.uniform1f(U.U_ANG, (Number(p.angle ?? 0) * Math.PI) / 180);
       gl.uniform1f(U.U_DENS, Number(p.density ?? 1.0));
-      gl.uniform1f(U.U_EXP, Number(p.exposure ?? 1.0));
-      gl.uniform1f(U.U_VIG, Number(p.vignette ?? 0.18));
+      gl.uniform1f(U.U_EXP, Number(p.exposure ?? 1.05));
+      gl.uniform1f(U.U_VIG, Number(p.vignette ?? 0.2));
+      gl.uniform1f(U.U_BIAS, Number(p.bias ?? 0));
+      gl.uniform1f(U.U_SHARP, Number(p.sharpness ?? 1.0));
+      gl.uniform1f(U.U_DITHER, p.dither === false ? 0.0 : 1.0);
+      gl.uniform1i(U.U_BLEND, BLEND_MAP[(p.blend || 'oklab').toLowerCase()] ?? 0);
       gl.drawArrays(gl.TRIANGLES, 0, 3);
     };
   }
@@ -541,7 +646,7 @@ void main() {
     const scale = Number(p.scale ?? 1.0);
     const warp = Number(p.warp ?? 0.9);
     const ang = (Number(p.angle ?? 0) * Math.PI) / 180;
-    const cx = nx - 0.5, cy = ny - 0.5;
+    const cx = nx - Number(p.cx ?? 50) / 100, cy = ny - Number(p.cy ?? 50) / 100;
     const rx = (cx * Math.cos(ang) - cy * Math.sin(ang)) * scale;
     const ry = (cx * Math.sin(ang) + cy * Math.cos(ang)) * scale;
     const n1 = fbm2(rx * 3.1 + seed + t * 0.22, ry * 3.1 + seed - t * 0.18);
@@ -550,11 +655,14 @@ void main() {
   }
 
   function renderCanvas2D(ctx, w, h, state, t) {
-    const st = state.style, p = state.params || {}, colors = state.colors;
+    const st = state.style, p = state.params || {};
+    const stops = getStops(state);
+    const bias = Number(p.bias ?? 0), sharp = Number(p.sharpness ?? 1);
+
     if (st === 'ascii') {
       const chars = ASCII_SETS[p.mode || 'classic'] || ASCII_SETS.classic;
       const cell = Math.max(10, Math.round((Math.min(w, h) / 34) / Math.max(0.45, Number(p.density ?? 1.0))));
-      ctx.fillStyle = colors[0];
+      ctx.fillStyle = stops[0].color;
       ctx.fillRect(0, 0, w, h);
       ctx.font = `700 ${Math.round(cell * 0.92)}px ui-monospace, SFMono-Regular, Menlo, monospace`;
       ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
@@ -563,7 +671,7 @@ void main() {
           const val = evalField(x / w, y / h, state, t);
           const ch = chars[Math.min(chars.length - 1, Math.floor(val * chars.length))];
           if (ch === ' ') continue;
-          ctx.fillStyle = rgbCss(lerpColor(colors, Math.min(1, 0.25 + val * 0.85)));
+          ctx.fillStyle = rgbCss(lerpStops(stops, Math.min(1, 0.25 + val * 0.85), bias, sharp));
           ctx.fillText(ch, x, y);
         }
       }
@@ -572,7 +680,7 @@ void main() {
     if (st === 'halftone-wonders') {
       const shape = p.mode || 'circle';
       const step = Math.max(10, Math.round((Math.min(w, h) / 28) / Math.max(0.45, Number(p.density ?? 1.0))));
-      ctx.fillStyle = colors[0]; ctx.fillRect(0, 0, w, h);
+      ctx.fillStyle = stops[0].color; ctx.fillRect(0, 0, w, h);
       const ang = (Number(p.angle ?? 28) * Math.PI) / 180;
       ctx.save(); ctx.translate(w / 2, h / 2); ctx.rotate(ang);
       const diag = Math.hypot(w, h) * 0.62;
@@ -583,7 +691,7 @@ void main() {
           const val = evalField(nx, ny, state, t);
           const r = step * 0.46 * Math.pow(val, 0.85);
           if (r < 0.7) continue;
-          ctx.fillStyle = rgbCss(lerpColor(colors, Math.min(1, 0.2 + val * 0.85)));
+          ctx.fillStyle = rgbCss(lerpStops(stops, Math.min(1, 0.2 + val * 0.85), bias, sharp));
           if (shape === 'square') ctx.fillRect(x - r, y - r, r * 2, r * 2);
           else if (shape === 'diamond') {
             ctx.beginPath(); ctx.moveTo(x, y - r * 1.2); ctx.lineTo(x + r * 1.2, y);
@@ -609,7 +717,7 @@ void main() {
           let qv = (1 - (ry + 0.5) / rows) * 0.45 + evalField((rx + 0.5) / cols, (ry + 0.5) / rows, state, t) * 0.65;
           if (mode === 'bayer') qv = Math.round(Math.max(0, Math.min(1, qv + (bayer4[ry % 4][rx % 4] / 16 - 0.5) * 0.25)) * 3) / 3;
           else if (mode === 'scanline' && ry % 2 === 1) qv = Math.max(0, qv * 0.72);
-          ctx.fillStyle = rgbCss(lerpColor(colors, qv));
+          ctx.fillStyle = rgbCss(lerpStops(stops, qv, bias, sharp));
           ctx.fillRect(rx * cell, ry * cell, cell + 0.5, cell + 0.5);
         }
       }
@@ -617,7 +725,7 @@ void main() {
     }
     if (st === 'contour') {
       const grad = ctx.createLinearGradient(0, 0, w, h);
-      grad.addColorStop(0, colors[0]); grad.addColorStop(0.55, colors[1]); grad.addColorStop(1, colors[2]);
+      stops.forEach(s => grad.addColorStop(s.pos / 100, s.color));
       ctx.fillStyle = grad; ctx.fillRect(0, 0, w, h);
       const gx = 72, gy = Math.max(40, Math.round(72 * (h / w)));
       const levels = Math.max(6, Math.round(12 * Number(p.density ?? 1.1)));
@@ -627,7 +735,7 @@ void main() {
       ctx.lineWidth = Math.max(1.2, Math.min(w, h) * 0.0022);
       for (let l = 1; l < levels; l++) {
         const th = l / levels;
-        ctx.strokeStyle = rgbCss(lerpColor(colors, 0.35 + (l / levels) * 0.65));
+        ctx.strokeStyle = rgbCss(lerpStops(stops, 0.35 + (l / levels) * 0.65, bias, sharp));
         ctx.beginPath();
         for (let j = 0; j < gy; j++) {
           for (let i = 0; i < gx; i++) {
@@ -650,19 +758,20 @@ void main() {
     if (st === 'gradience' || st === 'gradient-bgs') {
       const mode = p.mode || (st === 'gradience' ? 'linear' : 'radial');
       const ang = ((Number(p.angle ?? 135) + Math.sin(t * 0.4) * 18 * Number(p.warp ?? 0.3)) * Math.PI) / 180;
+      const cx0 = Number(p.cx ?? 50) / 100, cy0 = Number(p.cy ?? 50) / 100;
       let g;
       if (mode === 'radial') {
-        const cx = w * (0.5 + 0.14 * Math.sin(t * 0.5) * Number(p.warp ?? 0.3));
-        const cy = h * (0.5 + 0.14 * Math.cos(t * 0.4) * Number(p.warp ?? 0.3));
-        g = ctx.createRadialGradient(cx, cy, 0, cx, cy, Math.hypot(w, h) * 0.65);
+        const cx = w * (cx0 + 0.08 * Math.sin(t * 0.5) * Number(p.warp ?? 0.3));
+        const cy = h * (cy0 + 0.08 * Math.cos(t * 0.4) * Number(p.warp ?? 0.3));
+        g = ctx.createRadialGradient(cx, cy, 0, cx, cy, Math.hypot(Math.max(cx, w - cx), Math.max(cy, h - cy)));
       } else if (mode === 'conic' && ctx.createConicGradient) {
-        g = ctx.createConicGradient(ang, w * 0.5, h * 0.5);
+        g = ctx.createConicGradient(ang, w * cx0, h * cy0);
       } else {
         const L = Math.abs(w * Math.sin(ang)) + Math.abs(h * Math.cos(ang));
         const dx = Math.sin(ang) * L * 0.5, dy = -Math.cos(ang) * L * 0.5;
-        g = ctx.createLinearGradient(w * 0.5 - dx, h * 0.5 - dy, w * 0.5 + dx, h * 0.5 + dy);
+        g = ctx.createLinearGradient(w * cx0 - dx, h * cy0 - dy, w * cx0 + dx, h * cy0 + dy);
       }
-      g.addColorStop(0, colors[0]); g.addColorStop(0.35, colors[1]); g.addColorStop(0.7, colors[2]); g.addColorStop(1, colors[3]);
+      stops.forEach(s => g.addColorStop(s.pos / 100, s.color));
       ctx.fillStyle = g; ctx.fillRect(0, 0, w, h);
       const grainAmt = Number(p.grain ?? 0.05);
       if (grainAmt > 0.01 && w * h <= 2000000) {
@@ -689,14 +798,16 @@ void main() {
       glDraw = createGLContext(glCanvas);
     }
     if (glDraw) {
-      glCanvas.width = targetCanvas.width;
-      glCanvas.height = targetCanvas.height;
+      if (glCanvas.width !== targetCanvas.width || glCanvas.height !== targetCanvas.height) {
+        glCanvas.width = targetCanvas.width;
+        glCanvas.height = targetCanvas.height;
+      }
       glDraw(state, t);
       targetCanvas.getContext('2d').drawImage(glCanvas, 0, 0);
     } else {
       const ctx = targetCanvas.getContext('2d');
       const g = ctx.createLinearGradient(0, 0, targetCanvas.width, targetCanvas.height);
-      state.colors.forEach((c, i) => g.addColorStop(i / 3, c));
+      getStops(state).forEach(s => g.addColorStop(s.pos / 100, s.color));
       ctx.fillStyle = g;
       ctx.fillRect(0, 0, targetCanvas.width, targetCanvas.height);
     }
@@ -714,7 +825,7 @@ void main() {
     const st = getState();
     const glDrawFn = isCanvas2DStyle(st.style) ? null : createGLContext(cv);
     const ctx2d = isCanvas2DStyle(st.style) ? cv.getContext('2d') : null;
-    let rafId = 0, paused = false, tAccum = 3.5, lastNow = performance.now(), lastDraw = 0;
+    let rafId = 0, paused = false, tAccum = 3.5, phase = 0, lastNow = performance.now(), lastDraw = 0;
 
     function fit() {
       const dpr = Math.min(window.devicePixelRatio || 1, ctx2d ? 1.0 : 1.5);
@@ -727,17 +838,29 @@ void main() {
     const ro = new ResizeObserver(() => { fit(); drawNow(); });
     ro.observe(cv);
 
+    function currentT(cur) {
+      if (cur.params && cur.params.seamlessLoop) {
+        const dur = Number(cur.params.duration ?? 4);
+        return loopTime(phase / Math.max(1, dur), 3.5, Number(cur.params.speed ?? 1));
+      }
+      return tAccum;
+    }
+
     function drawNow() {
       const cur = getState();
-      if (ctx2d) renderCanvas2D(ctx2d, cv.width, cv.height, cur, tAccum);
-      else if (glDrawFn) glDrawFn(cur, tAccum);
+      const t = currentT(cur);
+      if (ctx2d) renderCanvas2D(ctx2d, cv.width, cv.height, cur, t);
+      else if (glDrawFn) glDrawFn(cur, t);
     }
 
     function loop(now) {
       const dt = Math.min(0.05, (now - lastNow) / 1000);
       lastNow = now;
       const cur = getState();
-      if (!paused) tAccum += dt * Number(cur.params?.speed ?? 1.0);
+      if (!paused) {
+        tAccum += dt * Number(cur.params?.speed ?? 1.0);
+        phase = (phase + dt) % Math.max(1, Number(cur.params?.duration ?? 4));
+      }
       if (!ctx2d || (now - lastDraw) >= 55) {
         lastDraw = now;
         drawNow();
@@ -748,7 +871,7 @@ void main() {
 
     return {
       drawNow,
-      getTime: () => tAccum,
+      getTime: () => currentT(getState()),
       setPaused(v) { paused = v; },
       isPaused: () => paused,
       destroy() { cancelAnimationFrame(rafId); ro.disconnect(); }
@@ -756,12 +879,13 @@ void main() {
   }
 
   function generateSVG(state, w, h, t = 4.2) {
-    const st = state.style, p = state.params || {}, colors = state.colors;
+    const st = state.style, p = state.params || {}, stops = getStops(state);
+    const bias = Number(p.bias ?? 0), sharp = Number(p.sharpness ?? 1);
     const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
     if (st === 'ascii') {
       const chars = ASCII_SETS[p.mode || 'classic'] || ASCII_SETS.classic;
-      const cell = Math.max(10, Math.round((Math.min(w, h) / 42) / Math.max(0.45, Number(p.density ?? 1.0))));
+      const cell = Math.max(10, Math.round((Math.min(w, h) / 34) / Math.max(0.45, Number(p.density ?? 1.0))));
       const fs = Math.round(cell * 0.92);
       let items = '';
       for (let y = cell * 0.5; y < h; y += cell) {
@@ -769,16 +893,16 @@ void main() {
           const val = evalField(x / w, y / h, state, t);
           const ch = chars[Math.min(chars.length - 1, Math.floor(val * chars.length))];
           if (ch === ' ') continue;
-          const fill = rgbHex(lerpColor(colors, Math.min(1, 0.25 + val * 0.85)));
+          const fill = rgbHex(lerpStops(stops, Math.min(1, 0.25 + val * 0.85), bias, sharp));
           items += `<text x="${x.toFixed(1)}" y="${y.toFixed(1)}" fill="${fill}">${esc(ch)}</text>`;
         }
       }
-      return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}"><rect width="${w}" height="${h}" fill="${colors[0]}"/><g font-family="ui-monospace,Menlo,monospace" font-weight="700" font-size="${fs}" text-anchor="middle" dominant-baseline="central">${items}</g></svg>`;
+      return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}"><rect width="${w}" height="${h}" fill="${stops[0].color}"/><g font-family="ui-monospace,Menlo,monospace" font-weight="700" font-size="${fs}" text-anchor="middle" dominant-baseline="central">${items}</g></svg>`;
     }
 
     if (st === 'halftone-wonders') {
       const shape = p.mode || 'circle';
-      const step = Math.max(10, Math.round((Math.min(w, h) / 34) / Math.max(0.45, Number(p.density ?? 1.0))));
+      const step = Math.max(10, Math.round((Math.min(w, h) / 28) / Math.max(0.45, Number(p.density ?? 1.0))));
       const angDeg = Number(p.angle ?? 28), ang = (angDeg * Math.PI) / 180, diag = Math.hypot(w, h) * 0.62;
       let shapes = '';
       for (let y = -diag; y <= diag; y += step) {
@@ -788,7 +912,7 @@ void main() {
           const val = evalField(nx, ny, state, t);
           const r = step * 0.46 * Math.pow(val, 0.85);
           if (r < 0.7) continue;
-          const fill = rgbHex(lerpColor(colors, Math.min(1, 0.2 + val * 0.85)));
+          const fill = rgbHex(lerpStops(stops, Math.min(1, 0.2 + val * 0.85), bias, sharp));
           const px = x + w / 2, py = y + h / 2;
           if (shape === 'square') shapes += `<rect x="${(px - r).toFixed(1)}" y="${(py - r).toFixed(1)}" width="${(r * 2).toFixed(1)}" height="${(r * 2).toFixed(1)}" fill="${fill}"/>`;
           else if (shape === 'diamond') { const rr = r * 1.2; shapes += `<polygon points="${px.toFixed(1)},${(py - rr).toFixed(1)} ${(px + rr).toFixed(1)},${py.toFixed(1)} ${px.toFixed(1)},${(py + rr).toFixed(1)} ${(px - rr).toFixed(1)},${py.toFixed(1)}" fill="${fill}"/>`; }
@@ -796,12 +920,12 @@ void main() {
           else shapes += `<circle cx="${px.toFixed(1)}" cy="${py.toFixed(1)}" r="${r.toFixed(1)}" fill="${fill}"/>`;
         }
       }
-      return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}"><rect width="${w}" height="${h}" fill="${colors[0]}"/><g transform="rotate(${angDeg} ${w / 2} ${h / 2})">${shapes}</g></svg>`;
+      return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}"><rect width="${w}" height="${h}" fill="${stops[0].color}"/><g transform="rotate(${angDeg} ${w / 2} ${h / 2})">${shapes}</g></svg>`;
     }
 
     if (st === 'pixel-dawn') {
       const mode = p.mode || 'bayer', bayer4 = [[0,8,2,10],[12,4,14,6],[3,11,1,9],[15,7,13,5]];
-      const cell = Math.max(8, Math.round((Math.min(w, h) / 48) / Math.max(0.45, Number(p.density ?? 1.0))));
+      const cell = Math.max(8, Math.round((Math.min(w, h) / 38) / Math.max(0.45, Number(p.density ?? 1.0))));
       const cols = Math.ceil(w / cell), rows = Math.ceil(h / cell);
       let rects = '';
       for (let ry = 0; ry < rows; ry++) {
@@ -809,7 +933,7 @@ void main() {
           let qv = (1 - (ry + 0.5) / rows) * 0.45 + evalField((rx + 0.5) / cols, (ry + 0.5) / rows, state, t) * 0.65;
           if (mode === 'bayer') qv = Math.round(Math.max(0, Math.min(1, qv + (bayer4[ry % 4][rx % 4] / 16 - 0.5) * 0.25)) * 3) / 3;
           else if (mode === 'scanline' && ry % 2 === 1) qv = Math.max(0, qv * 0.72);
-          rects += `<rect x="${rx * cell}" y="${ry * cell}" width="${cell + 1}" height="${cell + 1}" fill="${rgbHex(lerpColor(colors, qv))}"/>`;
+          rects += `<rect x="${rx * cell}" y="${ry * cell}" width="${cell + 1}" height="${cell + 1}" fill="${rgbHex(lerpStops(stops, qv, bias, sharp))}"/>`;
         }
       }
       return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}">${rects}</svg>`;
@@ -822,7 +946,7 @@ void main() {
       const cw = w / gx, ch = h / gy, lw = Math.max(1.2, Math.min(w, h) * 0.0022).toFixed(1);
       let paths = '';
       for (let l = 1; l < levels; l++) {
-        const th = l / levels, sc = rgbHex(lerpColor(colors, 0.35 + (l / levels) * 0.65));
+        const th = l / levels, sc = rgbHex(lerpStops(stops, 0.35 + (l / levels) * 0.65, bias, sharp));
         let d = '';
         for (let j = 0; j < gy; j++) {
           for (let i = 0; i < gx; i++) {
@@ -840,18 +964,20 @@ void main() {
         }
         if (d) paths += `<path d="${d}" fill="none" stroke="${sc}" stroke-width="${lw}"/>`;
       }
-      return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}"><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="${colors[0]}"/><stop offset="55%" stop-color="${colors[1]}"/><stop offset="100%" stop-color="${colors[2]}"/></linearGradient></defs><rect width="${w}" height="${h}" fill="url(#bg)"/>${paths}</svg>`;
+      const bgStops = stops.map(s => `<stop offset="${s.pos}%" stop-color="${s.color}"/>`).join('');
+      return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}"><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">${bgStops}</linearGradient></defs><rect width="${w}" height="${h}" fill="url(#bg)"/>${paths}</svg>`;
     }
 
     if (st === 'gradience' || st === 'gradient-bgs') {
       const mode = p.mode || (st === 'gradience' ? 'linear' : 'radial'), ang = (Number(p.angle ?? 135) * Math.PI) / 180;
-      const stops = `<stop offset="0%" stop-color="${colors[0]}"/><stop offset="35%" stop-color="${colors[1]}"/><stop offset="70%" stop-color="${colors[2]}"/><stop offset="100%" stop-color="${colors[3]}"/>`;
+      const cx0 = Number(p.cx ?? 50), cy0 = Number(p.cy ?? 50);
+      const stopTags = stops.map(s => `<stop offset="${s.pos}%" stop-color="${s.color}"/>`).join('');
       let def = '';
-      if (mode === 'radial') def = `<radialGradient id="g" cx="50%" cy="50%" r="65%">${stops}</radialGradient>`;
+      if (mode === 'radial') def = `<radialGradient id="g" cx="${cx0}%" cy="${cy0}%" r="65%">${stopTags}</radialGradient>`;
       else {
         const L = Math.abs(w * Math.sin(ang)) + Math.abs(h * Math.cos(ang));
         const dx = Math.sin(ang) * L * 0.5, dy = -Math.cos(ang) * L * 0.5;
-        def = `<linearGradient id="g" gradientUnits="userSpaceOnUse" x1="${(w * 0.5 - dx).toFixed(1)}" y1="${(h * 0.5 - dy).toFixed(1)}" x2="${(w * 0.5 + dx).toFixed(1)}" y2="${(h * 0.5 + dy).toFixed(1)}">${stops}</linearGradient>`;
+        def = `<linearGradient id="g" gradientUnits="userSpaceOnUse" x1="${(w * (cx0 / 100) - dx).toFixed(1)}" y1="${(h * (cy0 / 100) - dy).toFixed(1)}" x2="${(w * (cx0 / 100) + dx).toFixed(1)}" y2="${(h * (cy0 / 100) + dy).toFixed(1)}">${stopTags}</linearGradient>`;
       }
       const grain = Number(p.grain ?? 0.05);
       const nf = grain > 0.01 ? `<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>` : '';
@@ -860,12 +986,16 @@ void main() {
     }
 
     const pngData = snapDataURL(state, w, h, 'image/png', t);
-    return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}"><defs><linearGradient id="fallback" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="${colors[0]}"/><stop offset="35%" stop-color="${colors[1]}"/><stop offset="70%" stop-color="${colors[2]}"/><stop offset="100%" stop-color="${colors[3]}"/></linearGradient></defs><rect width="${w}" height="${h}" fill="url(#fallback)"/><image width="${w}" height="${h}" href="${pngData}"/></svg>`;
+    const stopTags = stops.map(s => `<stop offset="${s.pos}%" stop-color="${s.color}"/>`).join('');
+    return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}"><defs><linearGradient id="fallback" x1="0%" y1="0%" x2="100%" y2="100%">${stopTags}</linearGradient></defs><rect width="${w}" height="${h}" fill="url(#fallback)"/><image width="${w}" height="${h}" href="${pngData}"/></svg>`;
   }
 
   return {
     ASCII_SETS,
     isCanvas2DStyle,
+    getStops,
+    lerpStops,
+    loopTime,
     mount,
     renderFrameToCanvas,
     snapDataURL,

@@ -5,8 +5,8 @@
     "style": "serenox",
     "colors": [
       "#241911",
-      "#8c6343",
-      "#e6be9a",
+      "#a1602e",
+      "#e3ab78",
       "#fdf6ed"
     ],
     "source": "Wonder Curated",
@@ -15,6 +15,9 @@
       "signature"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 12,
       "speed": 0.5,
       "scale": 0.9,
@@ -31,8 +34,8 @@
     "style": "serenox",
     "colors": [
       "#0f2229",
-      "#2b5e70",
-      "#81b8c7",
+      "#226279",
+      "#68c6e0",
       "#eef8fa"
     ],
     "source": "Wonder Curated",
@@ -41,6 +44,9 @@
       "signature"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 49,
       "speed": 0.5,
       "scale": 0.9,
@@ -57,8 +63,8 @@
     "style": "serenox",
     "colors": [
       "#132118",
-      "#3a6147",
-      "#98c4a6",
+      "#22793f",
+      "#78e39a",
       "#f2faf4"
     ],
     "source": "Wonder Curated",
@@ -67,6 +73,9 @@
       "signature"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 86,
       "speed": 0.5,
       "scale": 0.9,
@@ -82,10 +91,10 @@
     "name": "Blue Skies",
     "style": "serenox",
     "colors": [
-      "#2f80ed",
-      "#8794f1",
+      "#041934",
+      "#162bc0",
       "#44aaf0",
-      "#56ccf2"
+      "#97e0f7"
     ],
     "source": "uiGradients (GitHub)",
     "tags": [
@@ -94,6 +103,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 340,
       "speed": 0.57,
       "scale": 0.97,
@@ -109,10 +121,10 @@
     "name": "Twitter",
     "style": "serenox",
     "colors": [
-      "#009ffc",
-      "#10a0f7",
+      "#002338",
+      "#0784cf",
       "#1da1f2",
-      "#5d91fb"
+      "#94b6f9"
     ],
     "source": "uiGradients (GitHub)",
     "tags": [
@@ -121,6 +133,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 453,
       "speed": 0.62,
       "scale": 0.76,
@@ -138,7 +153,7 @@
     "colors": [
       "#311f27",
       "#007861",
-      "#bab9a4",
+      "#e3de78",
       "#dddddd"
     ],
     "source": "Chromotome · misc (GitHub)",
@@ -148,6 +163,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 716,
       "speed": 0.47,
       "scale": 0.98,
@@ -163,10 +181,10 @@
     "name": "From Ice To Fire",
     "style": "serenox",
     "colors": [
-      "#063de5",
+      "#010f37",
       "#004e8f",
-      "#3f90c4",
-      "#72c6ef"
+      "#2f94d4",
+      "#9ad6f4"
     ],
     "source": "uiGradients (GitHub)",
     "tags": [
@@ -175,6 +193,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 824,
       "speed": 0.4,
       "scale": 0.8,
@@ -190,9 +211,9 @@
     "name": "Autumn",
     "style": "serenox",
     "colors": [
-      "#b0dab9",
-      "#c7d6a7",
-      "#dad299",
+      "#0f2a14",
+      "#81a72f",
+      "#e3d678",
       "#eff7f3"
     ],
     "source": "uiGradients (GitHub)",
@@ -202,6 +223,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 80,
       "speed": 0.59,
       "scale": 0.82,
@@ -217,9 +241,9 @@
     "name": "Wild Apple",
     "style": "serenox",
     "colors": [
-      "#d299c2",
-      "#e6c4cb",
-      "#fef9d7",
+      "#2a0f22",
+      "#a72f48",
+      "#fbe760",
       "#ffffff"
     ],
     "source": "WebGradients (GitHub)",
@@ -229,6 +253,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 728,
       "speed": 0.49,
       "scale": 0.92,
@@ -245,9 +272,9 @@
     "style": "serenox",
     "colors": [
       "#000000",
-      "#524e9c",
+      "#352fa7",
       "#ffae43",
-      "#8bc9c3"
+      "#b2dbd7"
     ],
     "source": "Chromotome · exposito (GitHub)",
     "tags": [
@@ -256,6 +283,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 641,
       "speed": 0.42,
       "scale": 0.94,
@@ -271,9 +301,9 @@
     "name": "Rohlfs  2",
     "style": "serenox",
     "colors": [
-      "#4d3d9a",
-      "#f76975",
-      "#eff0dd",
+      "#130f2a",
+      "#cb0b1b",
+      "#dee378",
       "#ffffff"
     ],
     "source": "Chromotome · rohlfs (GitHub)",
@@ -283,6 +313,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 606,
       "speed": 0.5,
       "scale": 1.03,
@@ -299,9 +332,9 @@
     "style": "serenox",
     "colors": [
       "#181818",
-      "#464646",
-      "#71570c",
-      "#ba8b02"
+      "#6d1f1f",
+      "#ddaa18",
+      "#f9e094"
     ],
     "source": "uiGradients (GitHub)",
     "tags": [
@@ -310,6 +343,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 470,
       "speed": 0.48,
       "scale": 1.11,
@@ -325,10 +361,10 @@
     "name": "Lemon Lime",
     "style": "serenox",
     "colors": [
-      "#7ec6bc",
-      "#afd572",
+      "#0f2a26",
+      "#79a72f",
       "#ebe717",
-      "#cbee70"
+      "#dbf39b"
     ],
     "source": "uiGradients (GitHub)",
     "tags": [
@@ -337,6 +373,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 310,
       "speed": 0.41,
       "scale": 0.95,
@@ -352,9 +391,9 @@
     "name": "Frozen Rose",
     "style": "serenox",
     "colors": [
-      "#1b164d",
-      "#29368f",
-      "#f7d996",
+      "#0f0c2c",
+      "#283690",
+      "#f3c867",
       "#f2e8e4"
     ],
     "source": "Chromotome · misc (GitHub)",
@@ -364,6 +403,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 406,
       "speed": 0.46,
       "scale": 0.96,
@@ -380,9 +422,9 @@
     "style": "serenox",
     "colors": [
       "#091e3a",
-      "#2f80ed",
+      "#115ec5",
       "#2e8fe7",
-      "#2d9ee0"
+      "#9dd2f1"
     ],
     "source": "uiGradients (GitHub)",
     "tags": [
@@ -391,6 +433,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 702,
       "speed": 0.47,
       "scale": 0.74,
@@ -406,9 +451,9 @@
     "name": "Aqualicious",
     "style": "serenox",
     "colors": [
-      "#50c9c3",
-      "#70d2cd",
-      "#96deda",
+      "#0d2b29",
+      "#2fa7a1",
+      "#78e3dd",
       "#ddedf3"
     ],
     "source": "uiGradients (GitHub)",
@@ -418,6 +463,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 698,
       "speed": 0.45,
       "scale": 1.11,
@@ -433,10 +481,10 @@
     "name": "Pun Yeta",
     "style": "serenox",
     "colors": [
-      "#108dc7",
-      "#748d87",
+      "#042534",
+      "#2fa78a",
       "#ef8e38",
-      "#f3dc90"
+      "#f4df9a"
     ],
     "source": "uiGradients (GitHub)",
     "tags": [
@@ -445,6 +493,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 640,
       "speed": 0.41,
       "scale": 0.84,
@@ -460,10 +511,10 @@
     "name": "Malibu Beach",
     "style": "serenox",
     "colors": [
-      "#4facfe",
-      "#2bccfe",
+      "#001e38",
+      "#01a3d5",
       "#5fc5fb",
-      "#00f2fe"
+      "#94f5f9"
     ],
     "source": "WebGradients (GitHub)",
     "tags": [
@@ -472,6 +523,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 838,
       "speed": 0.6,
       "scale": 1.12,
@@ -487,8 +541,8 @@
     "name": "Rag Bangalore",
     "style": "serenox",
     "colors": [
-      "#52534f",
-      "#ca5130",
+      "#232a0f",
+      "#ad4529",
       "#e9c25a",
       "#f9ecd3"
     ],
@@ -499,6 +553,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 94,
       "speed": 0.55,
       "scale": 1.05,
@@ -514,10 +571,10 @@
     "name": "Lemon Twist",
     "style": "serenox",
     "colors": [
-      "#3ca55c",
-      "#72a853",
-      "#b5ac49",
-      "#becc8e"
+      "#0f2a17",
+      "#5ba72f",
+      "#d3c52b",
+      "#d3dcb2"
     ],
     "source": "uiGradients (GitHub)",
     "tags": [
@@ -526,6 +583,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 628,
       "speed": 0.62,
       "scale": 0.94,
@@ -541,9 +601,9 @@
     "name": "Venice",
     "style": "serenox",
     "colors": [
-      "#6190e8",
-      "#81a5e8",
-      "#a7bfe8",
+      "#071631",
+      "#2155b5",
+      "#789fe3",
       "#f0f1fb"
     ],
     "source": "uiGradients (GitHub)",
@@ -553,6 +613,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 492,
       "speed": 0.42,
       "scale": 0.74,
@@ -568,9 +631,9 @@
     "name": "Deep Relief",
     "style": "serenox",
     "colors": [
-      "#7085b6",
-      "#87a7d9",
-      "#b3cde9",
+      "#0f172a",
+      "#2f5ea7",
+      "#78abe3",
       "#def3f8"
     ],
     "source": "WebGradients (GitHub)",
@@ -580,6 +643,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 116,
       "speed": 0.48,
       "scale": 0.95,
@@ -595,9 +661,9 @@
     "name": "Heavy Rain",
     "style": "serenox",
     "colors": [
-      "#cfd9df",
-      "#d8e1e7",
-      "#e2ebf0",
+      "#0f1f2a",
+      "#2f77a7",
+      "#78bde3",
       "#ffffff"
     ],
     "source": "WebGradients (GitHub)",
@@ -607,6 +673,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 279,
       "speed": 0.55,
       "scale": 0.88,
@@ -622,8 +691,8 @@
     "name": "Risograph",
     "style": "serenox",
     "colors": [
-      "#f56f64",
-      "#f79d42",
+      "#350703",
+      "#ce6c09",
       "#f9cb1f",
       "#f0eace"
     ],
@@ -634,6 +703,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 30,
       "speed": 0.47,
       "scale": 1.11,
@@ -649,8 +721,8 @@
     "name": "Harmonic Energy",
     "style": "serenox",
     "colors": [
-      "#16a085",
-      "#7ab666",
+      "#073129",
+      "#4da72f",
       "#f4d03f",
       "#edf699"
     ],
@@ -661,6 +733,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 801,
       "speed": 0.47,
       "scale": 1.08,
@@ -676,10 +751,10 @@
     "name": "Atlas",
     "style": "serenox",
     "colors": [
-      "#c779d0",
-      "#899dcc",
-      "#4bc0c8",
-      "#feac5e"
+      "#270f2a",
+      "#2f53a7",
+      "#3ccdd7",
+      "#f9c694"
     ],
     "source": "uiGradients (GitHub)",
     "tags": [
@@ -688,6 +763,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 720,
       "speed": 0.61,
       "scale": 1.03,
@@ -703,10 +781,10 @@
     "name": "MegaTron",
     "style": "serenox",
     "colors": [
-      "#f7797d",
-      "#f9a882",
-      "#fbd786",
-      "#c6ffdd"
+      "#350305",
+      "#cc480a",
+      "#facb61",
+      "#c9fcde"
     ],
     "source": "uiGradients (GitHub)",
     "tags": [
@@ -715,6 +793,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 256,
       "speed": 0.62,
       "scale": 0.99,
@@ -730,9 +811,9 @@
     "name": "Soft Lipstick",
     "style": "serenox",
     "colors": [
-      "#f578dc",
-      "#d2a7e3",
-      "#b6cee8",
+      "#34042b",
+      "#852fa7",
+      "#78abe3",
       "#facfe4"
     ],
     "source": "WebGradients (GitHub)",
@@ -742,6 +823,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 136,
       "speed": 0.5,
       "scale": 1.05,
@@ -757,8 +841,8 @@
     "name": "Jung Wolf",
     "style": "serenox",
     "colors": [
-      "#e51c39",
-      "#666666",
+      "#32060c",
+      "#9f2d2d",
       "#f1b844",
       "#ffffff"
     ],
@@ -769,6 +853,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 893,
       "speed": 0.48,
       "scale": 1,
@@ -784,10 +871,10 @@
     "name": "Miaka",
     "style": "serenox",
     "colors": [
-      "#fc354c",
-      "#8f737e",
-      "#0abfbc",
-      "#36baef"
+      "#370107",
+      "#a72f5e",
+      "#0ce9e5",
+      "#97dbf7"
     ],
     "source": "uiGradients (GitHub)",
     "tags": [
@@ -796,6 +883,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 775,
       "speed": 0.41,
       "scale": 0.8,
@@ -811,10 +901,10 @@
     "name": "Sunny Morning",
     "style": "serenox",
     "colors": [
-      "#fda085",
-      "#f9bc73",
+      "#370d01",
+      "#cd7409",
       "#f6d365",
-      "#fef0e0"
+      "#fdf0e1"
     ],
     "source": "WebGradients (GitHub)",
     "tags": [
@@ -823,6 +913,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 794,
       "speed": 0.46,
       "scale": 1.11,
@@ -839,9 +932,9 @@
     "style": "serenox",
     "colors": [
       "#000000",
-      "#5d3552",
+      "#72205b",
       "#f6d700",
-      "#f2d692"
+      "#f3d99b"
     ],
     "source": "Chromotome · ducci (GitHub)",
     "tags": [
@@ -850,6 +943,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 359,
       "speed": 0.6,
       "scale": 1.08,
@@ -865,8 +961,8 @@
     "name": "Circus",
     "style": "serenox",
     "colors": [
-      "#207986",
-      "#f37377",
+      "#0b292d",
+      "#c51117",
       "#f4a910",
       "#eadcb6"
     ],
@@ -877,6 +973,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 23,
       "speed": 0.55,
       "scale": 0.78,
@@ -892,10 +991,10 @@
     "name": "Sea Blue",
     "style": "serenox",
     "colors": [
-      "#4e4376",
-      "#3b4f76",
-      "#2b5876",
-      "#8b70a5"
+      "#140f2a",
+      "#27498a",
+      "#2a8bcb",
+      "#c7bad4"
     ],
     "source": "uiGradients (GitHub)",
     "tags": [
@@ -904,6 +1003,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 255,
       "speed": 0.58,
       "scale": 0.89,
@@ -919,10 +1021,10 @@
     "name": "Cocoaa Ice",
     "style": "serenox",
     "colors": [
-      "#7bccfc",
-      "#c0c0aa",
-      "#76d5d0",
-      "#1cefff"
+      "#012337",
+      "#a7a72f",
+      "#6ae1da",
+      "#94f2f9"
     ],
     "source": "uiGradients (GitHub)",
     "tags": [
@@ -931,6 +1033,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 589,
       "speed": 0.61,
       "scale": 1.08,
@@ -946,10 +1051,10 @@
     "name": "Stellar",
     "style": "serenox",
     "colors": [
-      "#7474bf",
-      "#577ec3",
-      "#348ac7",
-      "#7f98d8"
+      "#0f0f2a",
+      "#2f5aa7",
+      "#2b8cd0",
+      "#a9bae5"
     ],
     "source": "uiGradients (GitHub)",
     "tags": [
@@ -958,6 +1063,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 733,
       "speed": 0.56,
       "scale": 1.01,
@@ -973,10 +1081,10 @@
     "name": "Superman",
     "style": "serenox",
     "colors": [
-      "#f11712",
-      "#6c5f90",
+      "#350403",
+      "#4f2fa7",
       "#0099f7",
-      "#f2986d"
+      "#f6b698"
     ],
     "source": "uiGradients (GitHub)",
     "tags": [
@@ -985,6 +1093,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 14,
       "speed": 0.42,
       "scale": 0.77,
@@ -1000,8 +1111,8 @@
     "name": "Palo Alto",
     "style": "serenox",
     "colors": [
-      "#16a085",
-      "#7ab666",
+      "#073129",
+      "#4da72f",
       "#f4d03f",
       "#edf699"
     ],
@@ -1012,6 +1123,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 610,
       "speed": 0.49,
       "scale": 0.92,
@@ -1027,7 +1141,7 @@
     "name": "Ludo",
     "style": "serenox",
     "colors": [
-      "#df302f",
+      "#310807",
       "#0466b3",
       "#e5a320",
       "#dedccd"
@@ -1039,6 +1153,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 164,
       "speed": 0.6,
       "scale": 1.09,
@@ -1055,9 +1172,9 @@
     "style": "serenox",
     "colors": [
       "#000c40",
-      "#2b3f62",
-      "#607d8b",
-      "#97a0b0"
+      "#1f3c6e",
+      "#2a97cb",
+      "#bfc5cf"
     ],
     "source": "uiGradients (GitHub)",
     "tags": [
@@ -1066,6 +1183,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 168,
       "speed": 0.56,
       "scale": 1.12,
@@ -1081,9 +1201,9 @@
     "name": "Friday",
     "style": "serenox",
     "colors": [
-      "#83a4d4",
-      "#9acbe7",
-      "#b6fbff",
+      "#0e1a2a",
+      "#297dad",
+      "#5cf6ff",
       "#ffffff"
     ],
     "source": "uiGradients (GitHub)",
@@ -1093,6 +1213,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 155,
       "speed": 0.52,
       "scale": 0.75,
@@ -1108,9 +1231,9 @@
     "name": "Sand Strike",
     "style": "serenox",
     "colors": [
-      "#c1c161",
-      "#caca85",
-      "#d4d4b1",
+      "#2a2a0f",
+      "#a7a72f",
+      "#e3e378",
       "#f2f4ed"
     ],
     "source": "WebGradients (GitHub)",
@@ -1120,6 +1243,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 537,
       "speed": 0.41,
       "scale": 0.91,
@@ -1135,9 +1261,9 @@
     "name": "Iiso Zeitung",
     "style": "serenox",
     "colors": [
-      "#00a9c0",
-      "#ee8067",
-      "#f3df76",
+      "#003138",
+      "#c13516",
+      "#f2dc69",
       "#f5efcb"
     ],
     "source": "Chromotome · iivonen (GitHub)",
@@ -1147,6 +1273,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 562,
       "speed": 0.4,
       "scale": 0.79,
@@ -1162,10 +1291,10 @@
     "name": "Tsu Akasaka",
     "style": "serenox",
     "colors": [
-      "#424637",
-      "#ad8470",
-      "#dec36f",
-      "#dec7af"
+      "#222a0f",
+      "#a7562f",
+      "#e1c46c",
+      "#dec7b0"
     ],
     "source": "Chromotome · tsuchimochi (GitHub)",
     "tags": [
@@ -1174,6 +1303,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 508,
       "speed": 0.51,
       "scale": 0.85,
@@ -1189,10 +1321,10 @@
     "name": "Titanium",
     "style": "serenox",
     "colors": [
-      "#283048",
-      "#525d6c",
-      "#859398",
-      "#babcbf"
+      "#0f152a",
+      "#2a5794",
+      "#44b2d9",
+      "#c5c6c9"
     ],
     "source": "uiGradients (GitHub)",
     "tags": [
@@ -1201,6 +1333,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 77,
       "speed": 0.5,
       "scale": 0.99,
@@ -1216,10 +1351,10 @@
     "name": "Joomla",
     "style": "serenox",
     "colors": [
-      "#1e3c72",
+      "#0c172c",
       "#234683",
-      "#2a5298",
-      "#555cc9"
+      "#2a64cb",
+      "#aaade4"
     ],
     "source": "uiGradients (GitHub)",
     "tags": [
@@ -1228,6 +1363,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 327,
       "speed": 0.42,
       "scale": 0.79,
@@ -1243,10 +1381,10 @@
     "name": "Hyper Blue",
     "style": "serenox",
     "colors": [
-      "#1f16d8",
+      "#070533",
       "#0a2a88",
-      "#3584bd",
-      "#59cde9"
+      "#2a87cb",
+      "#9ce1f2"
     ],
     "source": "uiGradients (GitHub)",
     "tags": [
@@ -1255,6 +1393,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 257,
       "speed": 0.58,
       "scale": 0.97,
@@ -1270,9 +1411,9 @@
     "name": "Kaffeprat",
     "style": "serenox",
     "colors": [
-      "#484a42",
-      "#9a8c73",
-      "#d8cdbe",
+      "#232a0f",
+      "#a77c2f",
+      "#e3b678",
       "#ffffff"
     ],
     "source": "Chromotome · misc (GitHub)",
@@ -1282,6 +1423,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 99,
       "speed": 0.5,
       "scale": 0.78,
@@ -1297,9 +1441,9 @@
     "name": "Royal Blue + Petrol",
     "style": "serenox",
     "colors": [
-      "#292e49",
-      "#3e4c60",
-      "#536976",
+      "#0f132a",
+      "#23477b",
+      "#2a8fcb",
       "#bbd2c5"
     ],
     "source": "uiGradients (GitHub)",
@@ -1309,6 +1453,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 394,
       "speed": 0.43,
       "scale": 0.78,
@@ -1324,10 +1471,10 @@
     "name": "By Design",
     "style": "serenox",
     "colors": [
-      "#ec2f4b",
-      "#6a6dae",
+      "#33050c",
+      "#2f34a7",
       "#009fff",
-      "#f09786"
+      "#f3a99b"
     ],
     "source": "uiGradients (GitHub)",
     "tags": [
@@ -1336,6 +1483,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 231,
       "speed": 0.42,
       "scale": 1.07,
@@ -1351,10 +1501,10 @@
     "name": "Space Shift",
     "style": "serenox",
     "colors": [
-      "#3d3393",
-      "#2b76b9",
-      "#2cacd1",
-      "#35eb93"
+      "#110e2a",
+      "#286fae",
+      "#2badd2",
+      "#99f5c8"
     ],
     "source": "WebGradients (GitHub)",
     "tags": [
@@ -1363,6 +1513,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 404,
       "speed": 0.42,
       "scale": 0.73,
@@ -1378,9 +1531,9 @@
     "name": "Hilda 01",
     "style": "serenox",
     "colors": [
-      "#ec5526",
-      "#f4ac12",
-      "#e7e8d4",
+      "#341005",
+      "#cd8f0a",
+      "#dee378",
       "#f7f4e2"
     ],
     "source": "Chromotome · hilda (GitHub)",
@@ -1390,6 +1543,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 51,
       "speed": 0.55,
       "scale": 0.74,
@@ -1405,9 +1561,9 @@
     "name": "System.# 05",
     "style": "serenox",
     "colors": [
-      "#2e3853",
-      "#db4549",
-      "#d1e1e1",
+      "#0f162a",
+      "#b32327",
+      "#78e3e3",
       "#ffffff"
     ],
     "source": "Chromotome · system (GitHub)",
@@ -1417,6 +1573,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 744,
       "speed": 0.45,
       "scale": 0.92,
@@ -1432,9 +1591,9 @@
     "name": "Telegram",
     "style": "serenox",
     "colors": [
-      "#1c92d2",
-      "#7cc2e6",
-      "#f2fcfe",
+      "#072231",
+      "#2282b4",
+      "#67dcf3",
       "#ffffff"
     ],
     "source": "uiGradients (GitHub)",
@@ -1444,6 +1603,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 394,
       "speed": 0.49,
       "scale": 0.75,
@@ -1459,9 +1621,9 @@
     "name": "Premium White",
     "style": "serenox",
     "colors": [
-      "#d5d4d0",
-      "#e0e0dd",
-      "#eeeeec",
+      "#2a240f",
+      "#a7a72f",
+      "#e3e378",
       "#ffffff"
     ],
     "source": "WebGradients (GitHub)",
@@ -1471,6 +1633,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 272,
       "speed": 0.45,
       "scale": 0.88,

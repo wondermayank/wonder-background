@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235b46f6' stroke-width='2.4'%3E%3Cpath d='M3 15c3-6 6-6 9 0s6 6 9 0'/%3E%3C/svg%3E">
 <title>Preset Gallery — 54 Styles &amp; 2,970+ Wallpapers | Wonder Backgrounds</title>
 <meta name="description" content="Browse 2,970+ background presets across 54 styles. Download any wallpaper as PNG, SVG, or JSON, or open it in its dedicated maker studio.">
 <script>try{document.documentElement.dataset.theme=localStorage.getItem('theme')||'light'}catch(e){}</script>
@@ -57,11 +58,17 @@
 <div class="neu-toast" id="toast" role="status"></div>
 
 <script src="preset/catalog.js"></script>
+<script src="preset/special-15.js"></script>
 <script src="assets/wonder-engine.js"></script>
+<script>window._CoreWonderEngine = window.WonderEngine;</script>
+<script src="assets/special-engines.js"></script>
+<script>window.WonderEngine = window._CoreWonderEngine;</script>
 <script src="assets/gif-mp4-exporter.js"></script>
 <script>
 (() => {
   const catalog = window.WONDER_CATALOG || [];
+  const special15 = window.WONDER_SPECIAL_15 || [];
+  const allStyles = [...special15.map(s => ({ ...s, isSpecial: true })), ...catalog];
   const $ = s => document.querySelector(s);
   let tk = 0;
 
@@ -77,7 +84,7 @@
   }
 
   const chips = $('#style-chips');
-  chips.innerHTML = catalog.map(s => `<button class="neu-btn sm" data-slug="${s.slug}">${s.name}</button>`).join('');
+  chips.innerHTML = allStyles.map(s => `<button class="neu-btn sm" data-slug="${s.slug}">${s.name}${s.isSpecial ? ' ★' : ''}</button>`).join('');
 
   function loadStyleScript(slug) {
     return new Promise(resolve => {
@@ -91,20 +98,23 @@
   }
 
   async function showStyle(slug) {
-    const meta = catalog.find(s => s.slug === slug) || catalog[0];
+    const meta = allStyles.find(s => s.slug === slug) || allStyles[0];
     if (!meta) return;
+    const eng = meta.isSpecial ? SpecialEngine : WonderEngine;
+    window.WonderEngine = eng;
     history.replaceState(0, '', `#${meta.slug}`);
     chips.querySelectorAll('[data-slug]').forEach(b => b.classList.toggle('active', b.dataset.slug === meta.slug));
     $('#g-badge').textContent = `${meta.category} · ${meta.presetCount} Presets`;
     $('#g-title').textContent = meta.name;
     $('#g-desc').textContent = meta.description;
-    $('#g-studio-link').href = `styles/${meta.slug}.html`;
+    $('#g-studio-link').href = meta.isSpecial ? `${meta.slug}.html` : `styles/${meta.slug}.html`;
 
     const list = await loadStyleScript(meta.slug);
     const grid = $('#g-grid');
+    const targetHref = meta.isSpecial ? `${meta.slug}.html` : `styles/${meta.slug}.html`;
     grid.innerHTML = list.map((p, i) => `
       <article class="preset-card">
-        <a class="preset-thumb" href="styles/${meta.slug}.html#p=${p.id}">
+        <a class="preset-thumb" href="${targetHref}#p=${p.id}">
           <img alt="${p.name}" loading="lazy" style="background:linear-gradient(135deg,${p.colors.join(',')})">
         </a>
         <div class="preset-title-row">
@@ -115,7 +125,7 @@
           <span class="dots-mini">${p.colors.map(c => `<i style="background:${c}"></i>`).join('')}</span>
         </div>
         <div class="preset-actions">
-          <a class="neu-btn sm primary" href="styles/${meta.slug}.html#p=${p.id}">Edit</a>
+          <a class="neu-btn sm primary" href="${targetHref}#p=${p.id}">Edit</a>
           <button class="neu-btn sm" data-png="${i}">PNG</button>
           <button class="neu-btn sm" data-svg="${i}">SVG</button>
           <button class="neu-btn sm" data-json="${i}">JSON</button>
@@ -129,7 +139,7 @@
     function step() {
       if (my !== tk) return;
       for (let b = 0; b < 4 && i < list.length; b++, i++) {
-        imgs[i].src = WonderEngine.snapDataURL(list[i], 360, 225, 'image/jpeg', 4.2);
+        imgs[i].src = eng.snapDataURL(list[i], 360, 225, 'image/jpeg', 4.2);
       }
       if (i < list.length) setTimeout(step, 12);
     }
@@ -152,7 +162,7 @@
   };
 
   const hash = location.hash.slice(1);
-  const initial = catalog.find(s => s.slug === hash) ? hash : (catalog[0]?.slug || 'edge-glow');
+  const initial = allStyles.find(s => s.slug === hash) ? hash : (catalog[0]?.slug || 'edge-glow');
   showStyle(initial);
 })();
 </script>

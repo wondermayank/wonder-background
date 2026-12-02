@@ -4,10 +4,10 @@
     "name": "Studio Indigo",
     "style": "gradience",
     "colors": [
-      "#1e1b4b",
-      "#4f46e5",
-      "#818cf8",
-      "#eef2ff"
+      "#100f2a",
+      "#241abc",
+      "#6472f6",
+      "#eff2fe"
     ],
     "source": "Wonder Curated",
     "tags": [
@@ -15,6 +15,9 @@
       "signature"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 12,
       "speed": 0.5,
       "scale": 1,
@@ -32,9 +35,9 @@
     "style": "gradience",
     "colors": [
       "#431407",
-      "#ea580c",
-      "#fdba74",
-      "#fff7ed"
+      "#cc4d0a",
+      "#fdaf5e",
+      "#fef7ee"
     ],
     "source": "Wonder Curated",
     "tags": [
@@ -42,6 +45,9 @@
       "signature"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 49,
       "speed": 0.5,
       "scale": 1,
@@ -69,6 +75,9 @@
       "signature"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 86,
       "speed": 0.5,
       "scale": 1,
@@ -85,10 +94,10 @@
     "name": "Skyline",
     "style": "gradience",
     "colors": [
-      "#2b32b2",
-      "#1e61c0",
-      "#8165d4",
-      "#1488cc"
+      "#0b0d2d",
+      "#1d5eb9",
+      "#7c5bde",
+      "#c7e7fa"
     ],
     "source": "uiGradients (GitHub)",
     "tags": [
@@ -97,6 +106,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 780,
       "speed": 0.43,
       "scale": 1.16,
@@ -113,10 +125,10 @@
     "name": "Martini",
     "style": "gradience",
     "colors": [
-      "#24fe41",
-      "#9bfd44",
-      "#83fbb7",
-      "#fdfc47"
+      "#003808",
+      "#65d402",
+      "#61faa3",
+      "#fcfcc5"
     ],
     "source": "uiGradients (GitHub)",
     "tags": [
@@ -125,6 +137,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 402,
       "speed": 0.45,
       "scale": 1.11,
@@ -141,10 +156,10 @@
     "name": "Dawn",
     "style": "gradience",
     "colors": [
-      "#3b4371",
-      "#6d63a4",
-      "#a06d5e",
-      "#f3904f"
+      "#0f132a",
+      "#422fa7",
+      "#d3512b",
+      "#fbdbc6"
     ],
     "source": "uiGradients (GitHub)",
     "tags": [
@@ -153,6 +168,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 175,
       "speed": 0.58,
       "scale": 1.16,
@@ -169,10 +187,10 @@
     "name": "Azur Lane",
     "style": "gradience",
     "colors": [
-      "#7f7fd5",
-      "#86a8e7",
-      "#8cc9e6",
-      "#91eae4"
+      "#0e0e2a",
+      "#2356b3",
+      "#78c1e3",
+      "#ccf5f2"
     ],
     "source": "uiGradients (GitHub)",
     "tags": [
@@ -181,6 +199,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 717,
       "speed": 0.41,
       "scale": 1,
@@ -197,9 +218,9 @@
     "name": "Fresh Milk",
     "style": "gradience",
     "colors": [
-      "#feada6",
-      "#facbc7",
-      "#f5efef",
+      "#370501",
+      "#c52012",
+      "#e37878",
       "#ffffff"
     ],
     "source": "WebGradients (GitHub)",
@@ -209,6 +230,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 387,
       "speed": 0.59,
       "scale": 0.98,
@@ -225,9 +249,9 @@
     "name": "Norse Beauty",
     "style": "gradience",
     "colors": [
-      "#7873f5",
-      "#b875cc",
-      "#ec77ab",
+      "#060434",
+      "#8c2fa7",
+      "#eb70a7",
       "#dacafa"
     ],
     "source": "WebGradients (GitHub)",
@@ -237,6 +261,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 552,
       "speed": 0.62,
       "scale": 1.24,
@@ -253,9 +280,9 @@
     "name": "Iiso Curcuit",
     "style": "gradience",
     "colors": [
-      "#1a3643",
-      "#f0865c",
-      "#f2b07b",
+      "#0f212a",
+      "#c44512",
+      "#f0a66a",
       "#f0f0e8"
     ],
     "source": "Chromotome · iivonen (GitHub)",
@@ -265,6 +292,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 232,
       "speed": 0.45,
       "scale": 0.82,
@@ -281,9 +311,9 @@
     "name": "Tundra 1",
     "style": "gradience",
     "colors": [
-      "#5d3f37",
-      "#40708c",
-      "#8e998c",
+      "#2a140f",
+      "#2d759f",
+      "#61da4b",
       "#f2e9e2"
     ],
     "source": "Chromotome · tundra (GitHub)",
@@ -293,6 +323,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 503,
       "speed": 0.42,
       "scale": 0.88,
@@ -309,10 +342,10 @@
     "name": "Mantle",
     "style": "gradience",
     "colors": [
-      "#514a9d",
-      "#388ec0",
-      "#9b84be",
-      "#24c6dc"
+      "#110f2a",
+      "#2f7ba7",
+      "#9463df",
+      "#caf1f7"
     ],
     "source": "uiGradients (GitHub)",
     "tags": [
@@ -321,6 +354,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 591,
       "speed": 0.52,
       "scale": 0.83,
@@ -337,10 +373,10 @@
     "name": "Christmas",
     "style": "gradience",
     "colors": [
-      "#aa3a38",
-      "#665937",
-      "#2f7336",
-      "#cb8f73"
+      "#2a0e0e",
+      "#7a6223",
+      "#2acb3a",
+      "#eedbd2"
     ],
     "source": "uiGradients (GitHub)",
     "tags": [
@@ -349,6 +385,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 267,
       "speed": 0.57,
       "scale": 0.85,
@@ -365,10 +404,10 @@
     "name": "Purpink",
     "style": "gradience",
     "colors": [
-      "#7f00ff",
-      "#ab00ff",
+      "#1c0038",
+      "#9000d6",
       "#e100ff",
-      "#fb60df"
+      "#fcc5f2"
     ],
     "source": "uiGradients (GitHub)",
     "tags": [
@@ -377,6 +416,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 701,
       "speed": 0.59,
       "scale": 1.15,
@@ -393,10 +435,10 @@
     "name": "Racker",
     "style": "gradience",
     "colors": [
-      "#3300fc",
+      "#0b0038",
       "#6400c3",
-      "#95008a",
-      "#eb0000"
+      "#f500e3",
+      "#fcc5c5"
     ],
     "source": "uiGradients (GitHub)",
     "tags": [
@@ -405,6 +447,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 221,
       "speed": 0.56,
       "scale": 1.22,
@@ -421,10 +466,10 @@
     "name": "Healthy Water",
     "style": "gradience",
     "colors": [
-      "#50c9c3",
-      "#77d5d0",
-      "#9acbdb",
-      "#96deda"
+      "#0d2b29",
+      "#2fa7a1",
+      "#78c9e3",
+      "#d0f0ef"
     ],
     "source": "WebGradients (GitHub)",
     "tags": [
@@ -433,6 +478,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 355,
       "speed": 0.49,
       "scale": 1.09,
@@ -450,9 +498,9 @@
     "style": "gradience",
     "colors": [
       "#000000",
-      "#863f52",
-      "#d3990e",
-      "#ecddc5"
+      "#9a2b49",
+      "#e6a60f",
+      "#f0e4d1"
     ],
     "source": "Chromotome · ducci (GitHub)",
     "tags": [
@@ -461,6 +509,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 332,
       "speed": 0.6,
       "scale": 1.16,
@@ -478,9 +529,9 @@
     "style": "gradience",
     "colors": [
       "#270b32",
-      "#471e43",
+      "#50164a",
       "#ea6a82",
-      "#ef9198"
+      "#f7cacd"
     ],
     "source": "Chromotome · misc (GitHub)",
     "tags": [
@@ -489,6 +540,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 445,
       "speed": 0.43,
       "scale": 0.81,
@@ -505,10 +559,10 @@
     "name": "Copper",
     "style": "gradience",
     "colors": [
-      "#94716b",
-      "#a78680",
-      "#b79891",
-      "#b6aca4"
+      "#2a130f",
+      "#a7422f",
+      "#e07e68",
+      "#e4e0dd"
     ],
     "source": "uiGradients (GitHub)",
     "tags": [
@@ -517,6 +571,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 195,
       "speed": 0.61,
       "scale": 0.93,
@@ -533,10 +590,10 @@
     "name": "Shore",
     "style": "gradience",
     "colors": [
-      "#70e1f5",
-      "#b0dac9",
-      "#ffd194",
-      "#fffdf0"
+      "#042d34",
+      "#2fa777",
+      "#ffb95c",
+      "#fefcf1"
     ],
     "source": "uiGradients (GitHub)",
     "tags": [
@@ -545,6 +602,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 321,
       "speed": 0.62,
       "scale": 0.92,
@@ -561,10 +621,10 @@
     "name": "Ed's Sunset Gradient",
     "style": "gradience",
     "colors": [
-      "#ff7e5f",
-      "#ff966c",
-      "#feb47b",
-      "#fef3d7"
+      "#380b00",
+      "#d63d00",
+      "#fea35d",
+      "#fdf3d8"
     ],
     "source": "uiGradients (GitHub)",
     "tags": [
@@ -573,6 +633,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 205,
       "speed": 0.48,
       "scale": 1.18,
@@ -589,10 +652,10 @@
     "name": "Kyoo Tah",
     "style": "gradience",
     "colors": [
-      "#544a7d",
-      "#a1886a",
+      "#140f2a",
+      "#a7712f",
       "#ffd452",
-      "#f9fdb0"
+      "#f9fcc5"
     ],
     "source": "uiGradients (GitHub)",
     "tags": [
@@ -601,6 +664,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 328,
       "speed": 0.62,
       "scale": 0.91,
@@ -617,9 +683,9 @@
     "name": "New York",
     "style": "gradience",
     "colors": [
-      "#ace0f9",
-      "#dae9f1",
-      "#fff1eb",
+      "#042534",
+      "#2f7da7",
+      "#ff8d5c",
       "#ffffff"
     ],
     "source": "WebGradients (GitHub)",
@@ -629,6 +695,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 514,
       "speed": 0.62,
       "scale": 1.25,
@@ -645,9 +714,9 @@
     "name": "Forest Inei",
     "style": "gradience",
     "colors": [
-      "#df89b5",
-      "#d1add6",
-      "#bfd9fe",
+      "#2c0c1c",
+      "#982fa7",
+      "#5ea0fc",
       "#ffffff"
     ],
     "source": "WebGradients (GitHub)",
@@ -657,6 +726,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 659,
       "speed": 0.49,
       "scale": 1.21,
@@ -673,8 +745,8 @@
     "name": "Hilda 02",
     "style": "gradience",
     "colors": [
-      "#eb5627",
-      "#4e9eb8",
+      "#331005",
+      "#2f8aa7",
       "#eebb20",
       "#f7f5d0"
     ],
@@ -685,6 +757,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 252,
       "speed": 0.45,
       "scale": 0.91,
@@ -701,9 +776,9 @@
     "name": "System.# 06",
     "style": "gradience",
     "colors": [
-      "#28343b",
-      "#eb8078",
-      "#f7c6a3",
+      "#0f202a",
+      "#bb271c",
+      "#f2a269",
       "#ffffff"
     ],
     "source": "Chromotome · system (GitHub)",
@@ -713,6 +788,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 785,
       "speed": 0.58,
       "scale": 0.83,
@@ -729,10 +807,10 @@
     "name": "Shroom Haze",
     "style": "gradience",
     "colors": [
-      "#5c258d",
-      "#515296",
-      "#4389a2",
-      "#7e9cc3"
+      "#1d0c2c",
+      "#2f31a7",
+      "#2aa1cb",
+      "#d5dfec"
     ],
     "source": "uiGradients (GitHub)",
     "tags": [
@@ -741,6 +819,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 72,
       "speed": 0.48,
       "scale": 1.08,
@@ -757,10 +838,10 @@
     "name": "Inbox",
     "style": "gradience",
     "colors": [
-      "#457fca",
-      "#4d87c9",
-      "#5691c8",
-      "#9facdb"
+      "#0c1a2c",
+      "#2f67a7",
+      "#4592d9",
+      "#d2d9ee"
     ],
     "source": "uiGradients (GitHub)",
     "tags": [
@@ -769,6 +850,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 745,
       "speed": 0.41,
       "scale": 1.06,
@@ -785,10 +869,10 @@
     "name": "Crimson Tide",
     "style": "gradience",
     "colors": [
-      "#642b73",
-      "#903571",
-      "#c6426e",
-      "#d78c8f"
+      "#240f2a",
+      "#9a2b74",
+      "#d53369",
+      "#efd2d3"
     ],
     "source": "uiGradients (GitHub)",
     "tags": [
@@ -797,6 +881,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 718,
       "speed": 0.41,
       "scale": 0.89,
@@ -813,10 +900,10 @@
     "name": "Coffee Gold",
     "style": "gradience",
     "colors": [
-      "#554023",
-      "#896833",
-      "#c99846",
-      "#dad591"
+      "#2a1e0f",
+      "#936a29",
+      "#d69b39",
+      "#f0eed1"
     ],
     "source": "uiGradients (GitHub)",
     "tags": [
@@ -825,6 +912,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 590,
       "speed": 0.52,
       "scale": 0.95,
@@ -841,10 +931,10 @@
     "name": "Mars Party",
     "style": "gradience",
     "colors": [
-      "#9b23ea",
-      "#7a4ed1",
-      "#5f72bd",
-      "#e37bee"
+      "#210533",
+      "#562caa",
+      "#4362d9",
+      "#f3c9f8"
     ],
     "source": "WebGradients (GitHub)",
     "tags": [
@@ -853,6 +943,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 61,
       "speed": 0.6,
       "scale": 1.09,
@@ -869,9 +962,9 @@
     "name": "Cc 245",
     "style": "gradience",
     "colors": [
-      "#0d4a4e",
-      "#5284ab",
-      "#ead3a2",
+      "#082e30",
+      "#2f73a7",
+      "#e3c178",
       "#f6f4ed"
     ],
     "source": "Chromotome · colourscafe (GitHub)",
@@ -881,6 +974,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 157,
       "speed": 0.58,
       "scale": 0.85,
@@ -897,8 +993,8 @@
     "name": "Sprague",
     "style": "gradience",
     "colors": [
-      "#ec2f28",
-      "#1e95bb",
+      "#340605",
+      "#1e93b9",
       "#f8cd28",
       "#fcefdf"
     ],
@@ -909,6 +1005,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 901,
       "speed": 0.58,
       "scale": 1.11,
@@ -925,10 +1024,10 @@
     "name": "Mango",
     "style": "gradience",
     "colors": [
-      "#ffa751",
-      "#ffc755",
+      "#381c00",
+      "#d69000",
       "#ffe259",
-      "#fdedaf"
+      "#fcf1c5"
     ],
     "source": "uiGradients (GitHub)",
     "tags": [
@@ -937,6 +1036,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 626,
       "speed": 0.57,
       "scale": 1.22,
@@ -956,7 +1058,7 @@
       "#000000",
       "#68221b",
       "#e74c3c",
-      "#eeb691"
+      "#f7dcca"
     ],
     "source": "uiGradients (GitHub)",
     "tags": [
@@ -965,6 +1067,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 82,
       "speed": 0.56,
       "scale": 1.08,
@@ -981,10 +1086,10 @@
     "name": "Disco",
     "style": "gradience",
     "colors": [
-      "#556270",
-      "#878a9a",
-      "#519d9e",
-      "#4ecdc4"
+      "#0f1c2a",
+      "#2f42a7",
+      "#2ac9cb",
+      "#cff2ef"
     ],
     "source": "uiGradients (GitHub)",
     "tags": [
@@ -993,6 +1098,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 10,
       "speed": 0.44,
       "scale": 0.91,
@@ -1009,10 +1117,10 @@
     "name": "Rastafari",
     "style": "gradience",
     "colors": [
-      "#ff0000",
+      "#380000",
       "#1e9600",
       "#ff7900",
-      "#fff200"
+      "#fcf9c5"
     ],
     "source": "uiGradients (GitHub)",
     "tags": [
@@ -1021,6 +1129,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 767,
       "speed": 0.41,
       "scale": 0.89,
@@ -1037,10 +1148,10 @@
     "name": "Old Hat",
     "style": "gradience",
     "colors": [
-      "#e4afcb",
-      "#b8cbb8",
-      "#7edbdc",
-      "#c2ce9c"
+      "#2a0e1d",
+      "#2fa72f",
+      "#77e2e3",
+      "#e6ebd6"
     ],
     "source": "WebGradients (GitHub)",
     "tags": [
@@ -1049,6 +1160,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 858,
       "speed": 0.4,
       "scale": 1.02,
@@ -1065,10 +1179,10 @@
     "name": "Fruit Blend",
     "style": "gradience",
     "colors": [
-      "#ff4e50",
-      "#fc9837",
-      "#fdc3ac",
-      "#f9d423"
+      "#380001",
+      "#d36a03",
+      "#fb8c60",
+      "#fcf2c5"
     ],
     "source": "WebGradients (GitHub)",
     "tags": [
@@ -1077,6 +1191,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 775,
       "speed": 0.41,
       "scale": 0.81,
@@ -1094,8 +1211,8 @@
     "style": "gradience",
     "colors": [
       "#151c2e",
-      "#689c7d",
-      "#e2a1a8",
+      "#2fa760",
+      "#e37883",
       "#e5f4e9"
     ],
     "source": "Chromotome · flourish (GitHub)",
@@ -1105,6 +1222,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 456,
       "speed": 0.46,
       "scale": 0.87,
@@ -1121,9 +1241,9 @@
     "name": "Spatial 03i",
     "style": "gradience",
     "colors": [
-      "#4169ff",
-      "#92a8fa",
-      "#f6f6f4",
+      "#000c38",
+      "#0933cd",
+      "#e3e378",
       "#ffffff"
     ],
     "source": "Chromotome · spatial (GitHub)",
@@ -1133,6 +1253,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 427,
       "speed": 0.43,
       "scale": 1.18,
@@ -1150,9 +1273,9 @@
     "style": "gradience",
     "colors": [
       "#1f1c2c",
-      "#534f65",
-      "#928dab",
-      "#cac5cf"
+      "#3a288c",
+      "#705bdd",
+      "#e0dee3"
     ],
     "source": "uiGradients (GitHub)",
     "tags": [
@@ -1161,6 +1284,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 822,
       "speed": 0.56,
       "scale": 0.89,
@@ -1179,8 +1305,8 @@
     "colors": [
       "#1f1c18",
       "#5c140b",
-      "#8e0e00",
-      "#4f4e44"
+      "#f51800",
+      "#e3e2de"
     ],
     "source": "uiGradients (GitHub)",
     "tags": [
@@ -1189,6 +1315,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 612,
       "speed": 0.58,
       "scale": 1.23,
@@ -1205,10 +1334,10 @@
     "name": "Meridian",
     "style": "gradience",
     "colors": [
-      "#283c86",
-      "#356a6a",
-      "#45a247",
-      "#80c296"
+      "#0d132b",
+      "#237c7c",
+      "#2acb2d",
+      "#d6ebdd"
     ],
     "source": "uiGradients (GitHub)",
     "tags": [
@@ -1217,6 +1346,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 599,
       "speed": 0.41,
       "scale": 1.14,
@@ -1233,9 +1365,9 @@
     "name": "Peach Sea",
     "style": "gradience",
     "colors": [
-      "#e6ae8c",
-      "#cabcaa",
-      "#a8cecf",
+      "#2e180a",
+      "#a7732f",
+      "#78e0e3",
       "#e4ebef"
     ],
     "source": "uiGradients (GitHub)",
@@ -1245,6 +1377,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 209,
       "speed": 0.47,
       "scale": 1.03,
@@ -1261,10 +1396,10 @@
     "name": "Phoenix Start",
     "style": "gradience",
     "colors": [
-      "#f83600",
-      "#f87d10",
+      "#380c00",
+      "#d06506",
       "#f9d423",
-      "#e9f880"
+      "#f5fcc5"
     ],
     "source": "WebGradients (GitHub)",
     "tags": [
@@ -1273,6 +1408,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 199,
       "speed": 0.5,
       "scale": 1.13,
@@ -1290,9 +1428,9 @@
     "style": "gradience",
     "colors": [
       "#000000",
-      "#d55a3a",
-      "#7e7d14",
-      "#dbdac9"
+      "#b14226",
+      "#d3d222",
+      "#e7e6da"
     ],
     "source": "Chromotome · cako (GitHub)",
     "tags": [
@@ -1301,6 +1439,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 352,
       "speed": 0.41,
       "scale": 1.22,
@@ -1317,8 +1458,8 @@
     "name": "Verena",
     "style": "gradience",
     "colors": [
-      "#2969de",
-      "#f1594a",
+      "#071631",
+      "#c7200f",
       "#f5b50e",
       "#e2e6e8"
     ],
@@ -1329,6 +1470,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 267,
       "speed": 0.47,
       "scale": 1.16,
@@ -1345,9 +1489,9 @@
     "name": "Ver Black",
     "style": "gradience",
     "colors": [
-      "#acbb78",
-      "#c7d7b8",
-      "#d5ddbe",
+      "#232a0f",
+      "#69a72f",
+      "#c7e378",
       "#f7f8f8"
     ],
     "source": "uiGradients (GitHub)",
@@ -1357,6 +1501,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 731,
       "speed": 0.52,
       "scale": 0.89,
@@ -1373,9 +1520,9 @@
     "name": "Virgin",
     "style": "gradience",
     "colors": [
-      "#ffafbd",
-      "#e1dbbe",
-      "#c9ffbf",
+      "#38000a",
+      "#a7932f",
+      "#75ff5c",
       "#ffffff"
     ],
     "source": "uiGradients (GitHub)",
@@ -1385,6 +1532,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 583,
       "speed": 0.48,
       "scale": 1.05,
@@ -1401,10 +1551,10 @@
     "name": "Sun on the Horizon",
     "style": "gradience",
     "colors": [
-      "#f8b500",
-      "#fad267",
-      "#fceabb",
-      "#f6fb59"
+      "#382900",
+      "#cf9907",
+      "#f8cf63",
+      "#fafcc5"
     ],
     "source": "uiGradients (GitHub)",
     "tags": [
@@ -1413,6 +1563,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 348,
       "speed": 0.42,
       "scale": 0.86,
@@ -1429,9 +1582,9 @@
     "name": "Evening Night",
     "style": "gradience",
     "colors": [
-      "#005aa7",
-      "#73a3c2",
-      "#fffde4",
+      "#001e38",
+      "#2f78a7",
+      "#fff35c",
       "#ffffff"
     ],
     "source": "uiGradients (GitHub)",
@@ -1441,6 +1594,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 790,
       "speed": 0.61,
       "scale": 1.13,
@@ -1457,9 +1613,9 @@
     "name": "Blessing",
     "style": "gradience",
     "colors": [
-      "#fddb92",
-      "#e9eac3",
-      "#d1fdff",
+      "#372601",
+      "#a4a72f",
+      "#5cf8ff",
       "#ffffff"
     ],
     "source": "WebGradients (GitHub)",
@@ -1469,6 +1625,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 429,
       "speed": 0.56,
       "scale": 0.85,
@@ -1485,10 +1644,10 @@
     "name": "African Field",
     "style": "gradience",
     "colors": [
-      "#65bd60",
-      "#5ac1a8",
-      "#4cc4cb",
-      "#3ec6ed"
+      "#102a0f",
+      "#2fa78a",
+      "#3fcfd8",
+      "#c7eefa"
     ],
     "source": "WebGradients (GitHub)",
     "tags": [
@@ -1497,6 +1656,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 327,
       "speed": 0.53,
       "scale": 1.09,
@@ -1514,9 +1676,9 @@
     "style": "gradience",
     "colors": [
       "#180305",
-      "#e85b30",
-      "#c6ac71",
-      "#ede4cb"
+      "#c13d15",
+      "#ddb55a",
+      "#efe7d2"
     ],
     "source": "Chromotome · flourish (GitHub)",
     "tags": [
@@ -1525,6 +1687,9 @@
       "github"
     ],
     "params": {
+      "blend": "oklab",
+      "exposure": 1.05,
+      "vignette": 0.2,
       "seed": 730,
       "speed": 0.56,
       "scale": 1.02,

@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235b46f6' stroke-width='2.4'%3E%3Cpath d='M3 15c3-6 6-6 9 0s6 6 9 0'/%3E%3C/svg%3E">
 <title>Wonder Backgrounds — 54 Style Studios &amp; 2,970+ Presets</title>
 <meta name="description" content="54 interactive background styles with 55+ curated presets each. Design in neumorphism, customize colors &amp; size, and export as JSON, PNG, SVG, GIF, or MP4.">
 <script>try{document.documentElement.dataset.theme=localStorage.getItem('theme')||'light'}catch(e){}</script>
@@ -30,16 +31,17 @@
   </div>
 </header>
 
-<main class="wrap">
+<main class="wrap ambient-hero">
   <section class="hub-hero">
     <div>
-      <span class="neu-badge">54 Styles × 55 Presets = 2,970+ Backgrounds</span>
-      <h1>54 <em>background</em> studios, each with its own maker</h1>
-      <p>Every style has its own dedicated page, 55+ curated &amp; GitHub-sourced presets, live parameter controls, custom export sizes, and instant JSON, PNG, SVG, GIF &amp; MP4 downloads.</p>
+      <span class="neu-badge">69 Studios · 3,195+ Curated Presets</span>
+      <h1>69 <em>background</em> studios, each with its own maker</h1>
+      <p>15 bespoke root studios (<code>/{style}.html</code>) + 54 style collections, custom neumorphic colour pickers, 2–8 multi-stop ramps, device mockups, and instant SVG, PNG, JSON, GIF &amp; MP4 exports.</p>
       <div class="nav-row" style="margin-top:22px">
-        <a class="neu-btn primary" href="#styles-directory">Explore 54 Styles</a>
+        <a class="neu-btn primary" href="#special-15">15 Bespoke Studios</a>
+        <a class="neu-btn" href="#styles-directory">54 Style Collections</a>
         <a class="neu-btn" href="gallery.html">Browse Presets</a>
-        <a class="neu-btn" href="editor.html">Open Universal Editor</a>
+        <a class="neu-btn" href="editor.html">Universal Editor</a>
       </div>
     </div>
     <div class="neu-card" style="padding:16px">
@@ -53,6 +55,16 @@
         </div>
       </div>
     </div>
+  </section>
+
+  <section id="special-15" style="padding:18px 0 36px">
+    <div class="presets-head">
+      <div>
+        <h2>15 Bespoke Background Studios (<code>/{file}.html</code>)</h2>
+        <p style="font-size:13.5px;color:var(--muted)">Thermal gradient, 3D particles, Fluted glass, Persian rugs, Marbled paper, CRT, Velvet, Pressed flowers, Water ripples, Wasp nest &amp; more — 15 presets &amp; custom neumorphic picker each.</p>
+      </div>
+    </div>
+    <div class="styles-grid" id="special-grid"></div>
   </section>
 
   <section id="styles-directory" style="padding:20px 0 48px">
@@ -81,10 +93,15 @@
 </footer>
 
 <script src="preset/catalog.js"></script>
+<script src="preset/special-15.js"></script>
 <script src="assets/wonder-engine.js"></script>
+<script>window._CoreWonderEngine = window.WonderEngine;</script>
+<script src="assets/special-engines.js"></script>
+<script>window.WonderEngine = window._CoreWonderEngine;</script>
 <script>
 (() => {
   const catalog = window.WONDER_CATALOG || [];
+  const special15 = window.WONDER_SPECIAL_15 || [];
   const $ = s => document.querySelector(s);
   $('#theme-btn').onclick = () => {
     const n = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
@@ -92,13 +109,17 @@
     localStorage.setItem('theme', n);
   };
 
-  // Hero live cycling canvas
-  const featured = catalog.find(s => s.slug === 'chromatica') || catalog[0];
+  // Hero live cycling canvas (Mesh Sunset)
+  const featured = catalog.find(s => s.slug === 'mesh-gradient') || catalog[0];
   const heroState = {
     style: featured.slug,
     colors: featured.previewColors,
-    params: { seed: 24, ...featured.defaults }
+    params: { seed: 24, blend: 'oklab', exposure: 1.08, vignette: 0.2, ...featured.defaults }
   };
+  document.documentElement.style.setProperty('--amb-1', `${featured.previewColors[1]}33`);
+  document.documentElement.style.setProperty('--amb-2', `${featured.previewColors[2]}2b`);
+  $('#hero-style-name').textContent = `${featured.name} · Live Preview`;
+  $('#hero-open-link').href = `styles/${featured.slug}.html`;
   WonderEngine.mount($('#hero-canvas'), () => heroState);
 
   const cats = ['All', ...new Set(catalog.map(s => s.category))];
@@ -164,6 +185,36 @@
     render();
   });
   $('#style-search').oninput = e => { query = e.target.value; render(); };
+
+  // Render 15 Bespoke Root Studios
+  const sGrid = $('#special-grid');
+  sGrid.innerHTML = special15.map(s => `
+    <a class="style-card" href="${s.slug}.html">
+      <div class="style-card-preview">
+        <img alt="${s.name} preview" loading="lazy" style="background:linear-gradient(135deg,${s.previewColors.join(',')})">
+      </div>
+      <div class="style-card-meta">
+        <b>${s.name}</b>
+        <span class="neu-badge">${s.presetCount} presets</span>
+      </div>
+      <p class="style-card-desc">${s.description}</p>
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:4px">
+        <small style="color:var(--accent);font-weight:600">/${s.slug}.html</small>
+        <span class="dots-mini">${s.previewColors.map(c => `<i style="background:${c}"></i>`).join('')}</span>
+      </div>
+    </a>
+  `).join('');
+  const sImgs = sGrid.querySelectorAll('img');
+  let si = 0;
+  (function stepSpecial() {
+    for (let b = 0; b < 3 && si < special15.length; b++, si++) {
+      const s = special15[si];
+      sImgs[si].src = SpecialEngine.snapDataURL({
+        style: s.slug, colors: s.previewColors, params: { seed: 14, ...s.defaults }
+      }, 360, 225, 'image/jpeg', 4.2);
+    }
+    if (si < special15.length) setTimeout(stepSpecial, 20);
+  })();
 
   render();
 })();

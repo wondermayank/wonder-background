@@ -16,17 +16,31 @@ window.WonderExport = (() => {
   }
 
   function exportJSON(state, width, height) {
+    const stops = WonderEngine.getStops(state);
     const payload = {
       name: state.name || state.style,
       style: state.style,
       size: { width, height },
-      colors: state.colors,
+      colors: stops.map(s => s.color),
+      stops,
       params: state.params,
       generator: 'Wonder Backgrounds',
       exportedAt: new Date().toISOString()
     };
     const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
     downloadBlob(blob, `${safeName(state.style)}-${safeName(state.name)}.json`);
+  }
+
+  function exportBatchJSON(styleSlug, list) {
+    const payload = {
+      style: styleSlug,
+      count: list.length,
+      generator: 'Wonder Backgrounds',
+      exportedAt: new Date().toISOString(),
+      presets: list
+    };
+    const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+    downloadBlob(blob, `${safeName(styleSlug)}-presets-pack-${list.length}.json`);
   }
 
   function exportPNG(state, width, height, time = 4.2) {
@@ -188,14 +202,15 @@ window.WonderExport = (() => {
     return subBlocks;
   }
 
-  async function exportGIF(state, targetW, targetH, onProgress, startTime = 3.5) {
-    // Scale to aspect-preserved max 420px edge so GIF encoding completes in ~1s
-    const maxEdge = 420;
+  async function exportGIF(state, targetW, targetH, onProgress, startTime = 3.5, opts = {}) {
+    const maxEdge = 360;
     const ratio = Math.min(1, maxEdge / Math.max(targetW, targetH));
     const w = Math.max(64, Math.round(targetW * ratio));
     const h = Math.max(64, Math.round(targetH * ratio));
-    const frames = 22;
-    const delayCs = 8; // 80ms per frame (~12.5 fps)
+    const duration = Math.max(2, Math.min(10, Number(opts.duration ?? state.params?.duration ?? 4)));
+    const frames = Math.min(28, Math.max(12, Math.round(duration * 6)));
+    const delayCs = Math.max(4, Math.round((duration / frames) * 100));
+    const seamless = opts.seamless !== undefined ? opts.seamless : (state.params?.seamlessLoop !== false);
 
     const cv = document.createElement('canvas');
     cv.width = w;
@@ -206,12 +221,10 @@ window.WonderExport = (() => {
     const pushStr = s => { for (let i = 0; i < s.length; i++) out.push(s.charCodeAt(i)); };
     const push16 = n => { out.push(n & 0xff, (n >> 8) & 0xff); };
 
-    // Header + Logical Screen Descriptor
     pushStr('GIF89a');
     push16(w); push16(h);
     out.push(0x70, 0x00, 0x00);
 
-    // Netscape 2.0 infinite loop extension
     out.push(0x21, 0xff, 0x0b);
     pushStr('NETSCAPE2.0');
     out.push(0x03, 0x01, 0x00, 0x00, 0x00);
@@ -221,7 +234,10 @@ window.WonderExport = (() => {
     const speed = Math.max(0.25, Number(state.params?.speed ?? 1.0));
 
     for (let f = 0; f < frames; f++) {
-      const t = startTime + (f / frames) * 3.0 * speed;
+      const phase = f / frames;
+      const t = seamless
+        ? WonderEngine.loopTime(phase, startTime, speed)
+        : startTime + phase * duration * speed;
       WonderEngine.renderFrameToCanvas(cv, state, t);
       const rgba = ctx.getImageData(0, 0, w, h).data;
       if (!sharedPalette) {
@@ -231,12 +247,10 @@ window.WonderExport = (() => {
       const indices = mapper(rgba, w, h);
       const lzw = encodeLZW(indices, 8);
 
-      // Graphic Control Extension
       out.push(0x21, 0xf9, 0x04, 0x04);
       push16(delayCs);
       out.push(0x00, 0x00);
 
-      // Image Descriptor + Local Color Table (256 colors)
       out.push(0x2c);
       push16(0); push16(0); push16(w); push16(h);
       out.push(0x87);
@@ -254,76 +268,96 @@ window.WonderExport = (() => {
     downloadBlob(blob, `${safeName(state.style)}-${safeName(state.name)}-${w}x${h}.gif`);
   }
 
-  async function exportMP4(state, targetW, targetH, onProgress, startTime = 3.5) {
-    // Cap video dimension at 1920px max edge for reliable hardware/software MediaRecorder encoding
-    const maxEdge = 1920;
+  async function exportMP4(state, targetW, targetH, onProgress, startTime = 3.5, opts = {}) {
+    const maxEdge = 1280;
     const ratio = Math.min(1, maxEdge / Math.max(targetW, targetH));
-    // Ensure even dimensions for H.264/MP4 codecs
     const w = Math.max(64, Math.round((targetW * ratio) / 2) * 2);
     const h = Math.max(64, Math.round((targetH * ratio) / 2) * 2);
 
-    const mp4Types = [
-      'video/mp4;codecs=avc1.42E01E',
-      'video/mp4;codecs=avc1',
-      'video/mp4'
-    ];
-    const webmTypes = [
-      'video/webm;codecs=vp9',
-      'video/webm;codecs=vp8',
-      'video/webm'
-    ];
-    let mime = mp4Types.find(t => window.MediaRecorder && MediaRecorder.isTypeSupported(t));
-    let ext = 'mp4';
-    if (!mime) {
-      mime = webmTypes.find(t => window.MediaRecorder && MediaRecorder.isTypeSupported(t));
-      ext = 'webm';
+    const candidates = [
+      ['video/mp4', 'mp4'],
+      ['video/webm;codecs=vp9', 'webm'],
+      ['video/webm', 'webm']
+    ].filter(([m]) => window.MediaRecorder && MediaRecorder.isTypeSupported(m));
+
+    if (candidates.length === 0) {
+      throw new Error('Video recording is not supported in this browser.');
     }
-    if (!mime) throw new Error('Video recording is not supported in this browser.');
 
     const cv = document.createElement('canvas');
     cv.width = w;
     cv.height = h;
-    const durationSec = 4;
-    const stream = cv.captureStream(30);
-    const rec = new MediaRecorder(stream, { mimeType: mime, videoBitsPerSecond: 8_000_000 });
-    const chunks = [];
-    rec.ondataavailable = e => { if (e.data && e.data.size > 0) chunks.push(e.data); };
+    const durationSec = Math.max(2, Math.min(10, Number(opts.duration ?? state.params?.duration ?? 4)));
+    const fps = Math.max(24, Math.min(60, Number(opts.fps ?? state.params?.fps ?? 30)));
+    const seamless = opts.seamless !== undefined ? opts.seamless : (state.params?.seamlessLoop !== false);
+    const speed = Math.max(0.25, Number(state.params?.speed ?? 1.0));
+    const stepMs = Math.max(40, Math.round(1000 / Math.min(fps, 25)));
 
-    return new Promise((resolve, reject) => {
-      let stopped = false;
-      const t0 = performance.now();
-      const speed = Math.max(0.25, Number(state.params?.speed ?? 1.0));
-
-      rec.onstop = () => {
-        const blob = new Blob(chunks, { type: mime });
-        downloadBlob(blob, `${safeName(state.style)}-${safeName(state.name)}-${w}x${h}.${ext}`);
-        resolve({ ext, width: w, height: h });
-      };
-      rec.onerror = err => reject(err);
-
-      WonderEngine.renderFrameToCanvas(cv, state, startTime);
-      rec.start(120);
-
-      function step(now) {
-        if (stopped) return;
-        const elapsed = (now - t0) / 1000;
-        const t = startTime + elapsed * speed;
-        WonderEngine.renderFrameToCanvas(cv, state, t);
-        if (onProgress) onProgress(Math.min(99, Math.round((elapsed / durationSec) * 100)));
-        if (elapsed >= durationSec) {
-          stopped = true;
-          if (onProgress) onProgress(100);
-          rec.stop();
-        } else {
-          requestAnimationFrame(step);
+    function tryRecord(mime, ext) {
+      return new Promise((resolve, reject) => {
+        const stream = cv.captureStream(fps);
+        const track = stream.getVideoTracks()[0];
+        let rec;
+        try {
+          rec = new MediaRecorder(stream, { mimeType: mime, videoBitsPerSecond: 6_000_000 });
+        } catch (e) {
+          return reject(e);
         }
+        const chunks = [];
+        let stopped = false;
+        const t0 = performance.now();
+
+        rec.ondataavailable = e => { if (e.data && e.data.size > 0) chunks.push(e.data); };
+        rec.onerror = err => { stopped = true; reject(err); };
+        rec.onstop = () => {
+          const blob = new Blob(chunks, { type: mime });
+          if (blob.size < 128) return reject(new Error('Empty recording for ' + mime));
+          resolve({ blob, ext, width: w, height: h });
+        };
+
+        const initT = seamless ? WonderEngine.loopTime(0, startTime, speed) : startTime;
+        WonderEngine.renderFrameToCanvas(cv, state, initT);
+        if (track && track.requestFrame) track.requestFrame();
+        rec.start();
+
+        function step() {
+          if (stopped) return;
+          const elapsed = (performance.now() - t0) / 1000;
+          const phase = Math.min(1, elapsed / durationSec);
+          const t = seamless
+            ? WonderEngine.loopTime(phase, startTime, speed)
+            : startTime + elapsed * speed;
+          WonderEngine.renderFrameToCanvas(cv, state, t);
+          if (track && track.requestFrame) track.requestFrame();
+          if (onProgress) onProgress(Math.min(99, Math.round(phase * 100)));
+          if (elapsed >= durationSec) {
+            stopped = true;
+            if (onProgress) onProgress(100);
+            setTimeout(() => { if (rec.state !== 'inactive') rec.stop(); }, 60);
+          } else {
+            setTimeout(step, stepMs);
+          }
+        }
+        setTimeout(step, stepMs);
+      });
+    }
+
+    let lastErr = null;
+    for (const [mime, ext] of candidates) {
+      try {
+        const res = await tryRecord(mime, ext);
+        downloadBlob(res.blob, `${safeName(state.style)}-${safeName(state.name)}-${w}x${h}.${res.ext}`);
+        return { ext: res.ext, width: w, height: h };
+      } catch (err) {
+        lastErr = err;
       }
-      requestAnimationFrame(step);
-    });
+    }
+    throw lastErr || new Error('Video recording failed');
   }
 
   return {
     exportJSON,
+    exportBatchJSON,
     exportPNG,
     exportSVG,
     exportGIF,
