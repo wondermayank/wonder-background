@@ -59,7 +59,7 @@
     style: slug,
     name: firstPreset.name,
     colors: [...firstPreset.colors],
-    params: { ...firstPreset.params },
+    params: { exposure: 1.0, vignette: 0.18, ...firstPreset.params },
     size: '1920x1080',
     customW: 1600,
     customH: 900,
@@ -165,10 +165,16 @@
         <div class="stage-well">
           <div class="canvas-frame" id="canvas-frame" style="--ar:16/9">
             <canvas id="stage-canvas"></canvas>
+            <div class="stage-mockup" id="stage-mockup" hidden>
+              <h3>${styleMeta.name} UI Preview</h3>
+              <p>Live glassmorphic surface readability check over your animated background.</p>
+              <span>Explore Collection →</span>
+            </div>
             <div class="stage-overlay">
               <span class="stage-chip" id="stage-label">${state.name}</span>
               <div style="display:flex;gap:8px;align-items:center">
                 <span class="stage-chip" id="res-label">1920 × 1080</span>
+                <button class="stage-chip" id="btn-mockup" style="cursor:pointer">UI Preview</button>
                 <button class="stage-chip" id="btn-pause" style="cursor:pointer">Pause</button>
               </div>
             </div>
@@ -263,6 +269,14 @@
             <div class="slider-item">
               <label for="sl-density">Detail / Density <b id="val-density">${state.params.density}</b></label>
               <input class="neu-range" type="range" id="sl-density" min="0.4" max="2.4" step="0.05" value="${state.params.density}">
+            </div>
+            <div class="slider-item">
+              <label for="sl-exposure">Exposure <b id="val-exposure">${state.params.exposure}</b></label>
+              <input class="neu-range" type="range" id="sl-exposure" min="0.5" max="1.6" step="0.05" value="${state.params.exposure}">
+            </div>
+            <div class="slider-item">
+              <label for="sl-vignette">Vignette <b id="val-vignette">${state.params.vignette}</b></label>
+              <input class="neu-range" type="range" id="sl-vignette" min="0" max="0.9" step="0.05" value="${state.params.vignette}">
             </div>
           </div>
         </div>
@@ -359,7 +373,7 @@
       if (hi && document.activeElement !== hi) hi.value = c.toUpperCase();
     });
 
-    ['seed', 'speed', 'scale', 'intensity', 'warp', 'grain', 'angle', 'density'].forEach(k => {
+    ['seed', 'speed', 'scale', 'intensity', 'warp', 'grain', 'angle', 'density', 'exposure', 'vignette'].forEach(k => {
       const sl = $(`#sl-${k}`);
       const vl = $(`#val-${k}`);
       if (sl) sl.value = state.params[k];
@@ -387,11 +401,16 @@
     localStorage.setItem('theme', next);
   };
 
-  // Pause/Play
+  // Pause/Play & UI Mockup Preview
   $('#btn-pause').onclick = () => {
     const next = !live.isPaused();
     live.setPaused(next);
     $('#btn-pause').textContent = next ? 'Play' : 'Pause';
+  };
+  $('#btn-mockup').onclick = () => {
+    const m = $('#stage-mockup');
+    m.hidden = !m.hidden;
+    $('#btn-mockup').textContent = m.hidden ? 'UI Preview' : 'Hide UI';
   };
 
   // Size controls
@@ -432,7 +451,7 @@
   };
 
   // Parameter sliders
-  ['seed', 'speed', 'scale', 'intensity', 'warp', 'grain', 'angle', 'density'].forEach(k => {
+  ['seed', 'speed', 'scale', 'intensity', 'warp', 'grain', 'angle', 'density', 'exposure', 'vignette'].forEach(k => {
     $(`#sl-${k}`).oninput = e => {
       state.params[k] = Number(e.target.value);
       syncUI();
@@ -472,7 +491,7 @@
   $('#btn-reset').onclick = () => {
     state.name = firstPreset.name;
     state.colors = [...firstPreset.colors];
-    state.params = { ...firstPreset.params };
+    state.params = { exposure: 1.0, vignette: 0.18, ...firstPreset.params };
     state.selectedId = firstPreset.id;
     syncUI();
     toast('Reset to signature preset');
@@ -641,18 +660,43 @@
       </article>
     `).join('');
 
-    // Render live style thumbnails asynchronously in small batches
+    // Render visible preset thumbnails lazily via IntersectionObserver
     const token = ++renderToken;
-    const imgs = grid.querySelectorAll('.preset-thumb img');
-    let i = 0;
-    function step() {
+    const imgs = [...grid.querySelectorAll('.preset-thumb img')];
+    const queue = [];
+    let pumping = false;
+    function pump() {
       if (token !== renderToken) return;
-      for (let b = 0; b < 4 && i < list.length; b++, i++) {
-        imgs[i].src = WonderEngine.snapDataURL(list[i], 360, 225, 'image/jpeg', 4.2);
+      pumping = false;
+      const item = queue.shift();
+      if (!item) return;
+      const [img, idx] = item;
+      if (!img.dataset.rendered) {
+        img.dataset.rendered = '1';
+        img.src = WonderEngine.snapDataURL(list[idx], 320, 200, 'image/jpeg', 4.2);
       }
-      if (i < list.length) setTimeout(step, 12);
+      if (queue.length > 0) {
+        pumping = true;
+        setTimeout(pump, 16);
+      }
     }
-    setTimeout(step, 15);
+    if ('IntersectionObserver' in window) {
+      const io = new IntersectionObserver(entries => {
+        if (token !== renderToken) { io.disconnect(); return; }
+        for (const en of entries) {
+          if (en.isIntersecting) {
+            io.unobserve(en.target);
+            const idx = imgs.indexOf(en.target);
+            if (idx >= 0) queue.push([en.target, idx]);
+          }
+        }
+        if (queue.length && !pumping) { pumping = true; setTimeout(pump, 10); }
+      }, { rootMargin: '250px' });
+      imgs.forEach(im => io.observe(im));
+    } else {
+      imgs.forEach((im, idx) => queue.push([im, idx]));
+      pumping = true; setTimeout(pump, 10);
+    }
 
     grid.onclick = async e => {
       const useEl = e.target.closest('[data-use]');
@@ -721,13 +765,15 @@
   $('#modal-search').oninput = e => renderModal(e.target.value);
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && !modal.hidden) modal.hidden = true; });
 
-  // Also try fetching preset/<slug>.json if served over HTTP (stays up to date if JSON edited directly)
-  fetch(`../preset/${slug}.json`).then(r => r.ok ? r.json() : null).then(data => {
-    if (Array.isArray(data) && data.length > 0 && presets.length === 0) {
-      presets = data;
-      renderPresets();
-    }
-  }).catch(() => {});
+  // Also fetch preset/<slug>.json over HTTP only if needed (avoids file:// CORS warning)
+  if (presets.length === 0 && location.protocol.startsWith('http')) {
+    fetch(`../preset/${slug}.json`).then(r => r.ok ? r.json() : null).then(data => {
+      if (Array.isArray(data) && data.length > 0) {
+        presets = data;
+        renderPresets();
+      }
+    }).catch(() => {});
+  }
 
   syncUI();
   renderPresets();

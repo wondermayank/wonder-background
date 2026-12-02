@@ -49,10 +49,11 @@ window.WonderExport = (() => {
     downloadBlob(blob, `${safeName(state.style)}-${safeName(state.name)}-${width}x${height}.svg`);
   }
 
-  // Median-cut 256-color quantizer for smooth gradient GIFs
-  function buildPaletteMedianCut(rgba, step = 4) {
+  // Median-cut 256-color quantizer + 15-bit LUT for fast smooth gradient GIFs
+  function buildPaletteMedianCut(rgba) {
     const samples = [];
-    for (let i = 0; i < rgba.length; i += 4 * step) {
+    const stride = Math.max(4, Math.floor((rgba.length / 4) / 2500)) * 4;
+    for (let i = 0; i < rgba.length; i += stride) {
       samples.push([rgba[i], rgba[i + 1], rgba[i + 2]]);
     }
     function boxRange(pts) {
@@ -66,7 +67,7 @@ window.WonderExport = (() => {
       const dr = r1 - r0, dg = g1 - g0, db = b1 - b0;
       return { axis: dr >= dg && dr >= db ? 0 : (dg >= db ? 1 : 2), span: Math.max(dr, dg, db) };
     }
-    let boxes = [samples];
+    const boxes = [samples];
     while (boxes.length < 256) {
       let bestIdx = -1, bestSpan = -1, bestAxis = 0;
       for (let i = 0; i < boxes.length; i++) {
@@ -93,33 +94,37 @@ window.WonderExport = (() => {
     return pal;
   }
 
-  function mapFrameToPalette(rgba, w, h, pal) {
-    const out = new Uint8Array(w * h);
-    const cache = new Map();
-    const bayer2 = [0, 8, -4, 4];
-    for (let y = 0; y < h; y++) {
-      for (let x = 0; x < w; x++) {
-        const idx = (y * w + x) * 4;
-        const d = bayer2[((y & 1) << 1) | (x & 1)];
-        const r = Math.max(0, Math.min(255, rgba[idx] + d));
-        const g = Math.max(0, Math.min(255, rgba[idx + 1] + d));
-        const b = Math.max(0, Math.min(255, rgba[idx + 2] + d));
-        const key = ((r >> 2) << 12) | ((g >> 2) << 6) | (b >> 2);
-        let ci = cache.get(key);
-        if (ci === undefined) {
-          let best = 0, bestDist = 1e9;
-          for (let p = 0; p < 256; p++) {
-            const dr = r - pal[p * 3], dg = g - pal[p * 3 + 1], db = b - pal[p * 3 + 2];
-            const dist = dr * dr + dg * dg + db * db;
-            if (dist < bestDist) { bestDist = dist; best = p; if (dist === 0) break; }
+  function createPaletteMapper(pal) {
+    const lut = new Int16Array(32768).fill(-1);
+    return function mapFrame(rgba, w, h) {
+      const out = new Uint8Array(w * h);
+      const bayer2 = [0, 8, -4, 4];
+      for (let y = 0; y < h; y++) {
+        const yw = y * w;
+        const yb = (y & 1) << 1;
+        for (let x = 0; x < w; x++) {
+          const idx = (yw + x) * 4;
+          const d = bayer2[yb | (x & 1)];
+          const r = Math.max(0, Math.min(255, rgba[idx] + d));
+          const g = Math.max(0, Math.min(255, rgba[idx + 1] + d));
+          const b = Math.max(0, Math.min(255, rgba[idx + 2] + d));
+          const key = ((r >> 3) << 10) | ((g >> 3) << 5) | (b >> 3);
+          let ci = lut[key];
+          if (ci < 0) {
+            let best = 0, bestDist = 1e9;
+            for (let p = 0; p < 256; p++) {
+              const dr = r - pal[p * 3], dg = g - pal[p * 3 + 1], db = b - pal[p * 3 + 2];
+              const dist = dr * dr + dg * dg + db * db;
+              if (dist < bestDist) { bestDist = dist; best = p; if (dist === 0) break; }
+            }
+            ci = best;
+            lut[key] = ci;
           }
-          ci = best;
-          cache.set(key, ci);
+          out[yw + x] = ci;
         }
-        out[y * w + x] = ci;
       }
-    }
-    return out;
+      return out;
+    };
   }
 
   function encodeLZW(indices, minCodeSize = 8) {
@@ -184,13 +189,13 @@ window.WonderExport = (() => {
   }
 
   async function exportGIF(state, targetW, targetH, onProgress, startTime = 3.5) {
-    // Scale to aspect-preserved max 560px edge so GIF encoding stays fast & crisp
-    const maxEdge = 560;
+    // Scale to aspect-preserved max 420px edge so GIF encoding completes in ~1s
+    const maxEdge = 420;
     const ratio = Math.min(1, maxEdge / Math.max(targetW, targetH));
     const w = Math.max(64, Math.round(targetW * ratio));
     const h = Math.max(64, Math.round(targetH * ratio));
-    const frames = 28;
-    const delayCs = 7; // 70ms per frame (~14.3 fps, ~2s smooth loop)
+    const frames = 22;
+    const delayCs = 8; // 80ms per frame (~12.5 fps)
 
     const cv = document.createElement('canvas');
     cv.width = w;
@@ -201,7 +206,7 @@ window.WonderExport = (() => {
     const pushStr = s => { for (let i = 0; i < s.length; i++) out.push(s.charCodeAt(i)); };
     const push16 = n => { out.push(n & 0xff, (n >> 8) & 0xff); };
 
-    // Header + Logical Screen Descriptor (no global palette, each frame gets optimized local palette)
+    // Header + Logical Screen Descriptor
     pushStr('GIF89a');
     push16(w); push16(h);
     out.push(0x70, 0x00, 0x00);
@@ -212,16 +217,18 @@ window.WonderExport = (() => {
     out.push(0x03, 0x01, 0x00, 0x00, 0x00);
 
     let sharedPalette = null;
+    let mapper = null;
     const speed = Math.max(0.25, Number(state.params?.speed ?? 1.0));
 
     for (let f = 0; f < frames; f++) {
       const t = startTime + (f / frames) * 3.0 * speed;
       WonderEngine.renderFrameToCanvas(cv, state, t);
       const rgba = ctx.getImageData(0, 0, w, h).data;
-      if (!sharedPalette || f % 7 === 0) {
-        sharedPalette = buildPaletteMedianCut(rgba, 3);
+      if (!sharedPalette) {
+        sharedPalette = buildPaletteMedianCut(rgba);
+        mapper = createPaletteMapper(sharedPalette);
       }
-      const indices = mapFrameToPalette(rgba, w, h, sharedPalette);
+      const indices = mapper(rgba, w, h);
       const lzw = encodeLZW(indices, 8);
 
       // Graphic Control Extension
@@ -232,17 +239,17 @@ window.WonderExport = (() => {
       // Image Descriptor + Local Color Table (256 colors)
       out.push(0x2c);
       push16(0); push16(0); push16(w); push16(h);
-      out.push(0x87); // Local Color Table Flag=1, size=7 (2^(7+1)=256)
+      out.push(0x87);
       for (let i = 0; i < sharedPalette.length; i++) out.push(sharedPalette[i]);
 
-      out.push(0x08); // LZW min code size
+      out.push(0x08);
       for (let i = 0; i < lzw.length; i++) out.push(lzw[i]);
 
       if (onProgress) onProgress(Math.round(((f + 1) / frames) * 100));
       await new Promise(r => setTimeout(r, 0));
     }
 
-    out.push(0x3b); // Trailer
+    out.push(0x3b);
     const blob = new Blob([new Uint8Array(out)], { type: 'image/gif' });
     downloadBlob(blob, `${safeName(state.style)}-${safeName(state.name)}-${w}x${h}.gif`);
   }
