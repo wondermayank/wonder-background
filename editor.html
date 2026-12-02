@@ -2,10 +2,27 @@
 <html lang="en" data-theme="light">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235b46f6' stroke-width='2.4'%3E%3Cpath d='M3 15c3-6 6-6 9 0s6 6 9 0'/%3E%3C/svg%3E">
-<title>Universal 54-Style Editor | Wonder Backgrounds</title>
-<meta name="description" content="Switch across all 54 background styles live, customize colors &amp; parameters, pick any size, and download as JSON, PNG, SVG, GIF, or MP4.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Universal 69-Style Background Editor | Wonder Backgrounds</title>
+<meta name="description" content="Switch across all 69 background styles live (15 bespoke generators + 54 shader collections), edit with custom neumorphic colour pickers, choose any size, and export JSON, PNG, SVG, GIF, or MP4.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://background.wondermayank.in/editor.html">
+<meta name="theme-color" content="#5b46f6">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32x32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="favicon-16x16.png" sizes="16x16" type="image/png">
+<link rel="shortcut icon" href="favicon.ico">
+<link rel="apple-touch-icon" href="apple-touch-icon.png" sizes="180x180">
+<link rel="manifest" href="site.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Wonder Backgrounds">
+<meta property="og:title" content="Universal 69-Style Background Editor | Wonder Backgrounds">
+<meta property="og:description" content="Edit all 69 procedural WebGL, Canvas2D, and vector SVG background styles live and export 4K PNG, SVG, GIF, MP4, or JSON.">
+<meta property="og:url" content="https://background.wondermayank.in/editor.html">
+<meta property="og:image" content="https://background.wondermayank.in/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://background.wondermayank.in/og-image.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Wonder Backgrounds Universal Editor","url":"https://background.wondermayank.in/editor.html","applicationCategory":"DesignApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
 <script>try{document.documentElement.dataset.theme=localStorage.getItem('theme')||'light'}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -17,10 +34,10 @@
   <div class="wrap">
     <a class="brand" href="index.html">
       <span class="brand-mark"><svg viewBox="0 0 24 24"><path d="M3 15c3-6 6-6 9 0s6 6 9 0"/></svg></span>
-      <span class="brand-txt"><b>Wonder<em>Backgrounds</em></b><small>Universal 54-Style Editor</small></span>
+      <span class="brand-txt"><b>Wonder<em>Backgrounds</em></b><small>Universal 69-Style Editor</small></span>
     </a>
     <nav class="nav-row">
-      <a class="neu-btn" href="index.html">All 54 Styles</a>
+      <a class="neu-btn" href="index.html">All 69 Studios</a>
       <a class="neu-btn" href="gallery.html">Preset Gallery</a>
       <a class="neu-btn active" href="editor.html">Universal Editor</a>
       <a class="neu-btn" href="gradient-maker.html">Gradient Maker</a>
@@ -32,14 +49,15 @@
 </header>
 
 <main class="wrap" style="padding-top:26px;padding-bottom:48px">
+  <h1 style="font-size:clamp(24px,3.2vw,34px);color:var(--ink);margin-bottom:18px">Universal 69-Style Editor</h1>
   <section class="studio-grid">
     <div class="neu-card">
       <div class="stage-well">
         <div class="canvas-frame" id="ed-frame" style="--ar:16/9">
           <canvas id="ed-canvas"></canvas>
           <div class="stage-overlay">
-            <span class="stage-chip" id="ed-label">Edge Glow</span>
-            <a class="stage-chip" id="ed-dedicated" href="styles/edge-glow.html">Open Dedicated Page →</a>
+            <span class="stage-chip" id="ed-label">Thermal Gradient</span>
+            <a class="stage-chip" id="ed-dedicated" href="thermal-gradient.html">Open Dedicated Page →</a>
           </div>
         </div>
       </div>
@@ -47,18 +65,11 @@
       <div class="export-box">
         <div class="section-lbl">Export Size &amp; Format <span id="ed-size-lbl">1920 × 1080</span></div>
         <div class="size-row">
-          <select class="neu-select" id="ed-size">
-            <option value="1920x1080">Full HD · 1920 × 1080</option>
-            <option value="3840x2160">4K UHD · 3840 × 2160</option>
-            <option value="1080x1080">Square · 1080 × 1080</option>
-            <option value="1080x1920">Story · 1080 × 1920</option>
-            <option value="1170x2532">iPhone · 1170 × 2532</option>
-            <option value="custom">Custom Width × Height</option>
-          </select>
+          <div id="ed-size-dd" style="flex:1;min-width:210px"></div>
           <div id="ed-cust" hidden style="display:flex;gap:8px;align-items:center">
-            <input class="neu-input neu-num" type="number" id="ed-w" value="1600" min="64" max="4096">
+            <input class="neu-input neu-num" type="number" id="ed-w" value="1600" min="64" max="4096" aria-label="Custom width">
             <span>×</span>
-            <input class="neu-input neu-num" type="number" id="ed-h" value="900" min="64" max="4096">
+            <input class="neu-input neu-num" type="number" id="ed-h" value="900" min="64" max="4096" aria-label="Custom height">
           </div>
         </div>
         <div class="dl-grid">
@@ -77,17 +88,17 @@
 
     <aside class="neu-card ctrl-panel">
       <div class="ctrl-group">
-        <div class="section-lbl">Style (All 54)</div>
-        <select class="neu-select" id="ed-style" style="width:100%"></select>
+        <div class="section-lbl">Style (All 69 Studios)</div>
+        <div id="ed-style-dd"></div>
       </div>
       <div class="ctrl-group">
-        <div class="section-lbl">Colors <button class="neu-btn sm" id="ed-shuf">Randomize</button></div>
+        <div class="section-lbl">Custom Neumorphic Colors <button class="neu-btn sm" id="ed-shuf">Randomize</button></div>
         <div class="color-slots" id="ed-colors"></div>
       </div>
       <div class="ctrl-group">
         <div class="section-lbl">Parameters</div>
         <div class="slider-grid">
-          <div class="slider-item"><label>Seed <b id="v-seed">12</b></label><input class="neu-range" type="range" id="s-seed" min="0" max="999" value="12"></div>
+          <div class="slider-item"><label>Seed <b id="v-seed">14</b></label><input class="neu-range" type="range" id="s-seed" min="0" max="999" value="14"></div>
           <div class="slider-item"><label>Speed <b id="v-speed">0.9</b></label><input class="neu-range" type="range" id="s-speed" min="0" max="3" step="0.05" value="0.9"></div>
           <div class="slider-item"><label>Scale <b id="v-scale">1</b></label><input class="neu-range" type="range" id="s-scale" min="0.3" max="2.6" step="0.05" value="1"></div>
           <div class="slider-item"><label>Glow <b id="v-intensity">1.2</b></label><input class="neu-range" type="range" id="s-intensity" min="0.3" max="2" step="0.05" value="1.2"></div>
@@ -103,12 +114,20 @@
 
 <div class="neu-toast" id="toast" role="status"></div>
 <script src="preset/catalog.js"></script>
+<script src="preset/special-15.js"></script>
+<script src="assets/neu-ui.js"></script>
 <script src="assets/wonder-engine.js"></script>
+<script>window._CoreWonderEngine = window.WonderEngine;</script>
+<script src="assets/special-engines.js"></script>
+<script>window.WonderEngine = window._CoreWonderEngine;</script>
 <script src="assets/gif-mp4-exporter.js"></script>
 <script>
 (() => {
   const catalog = window.WONDER_CATALOG || [];
+  const special15 = window.WONDER_SPECIAL_15 || [];
+  const allStyles = [...special15.map(s => ({ ...s, isSpecial: true })), ...catalog];
   const $ = s => document.querySelector(s);
+
   $('#theme-btn').onclick = () => {
     const n = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
     document.documentElement.dataset.theme = n;
@@ -116,85 +135,101 @@
   };
   function toast(m) { const t = $('#toast'); t.textContent = m; t.classList.add('on'); setTimeout(() => t.classList.remove('on'), 2200); }
 
-  const first = catalog[0] || { slug: 'edge-glow', name: 'Edge Glow', previewColors: ['#060414','#2a0857','#9d4edd','#ff70a6'], defaults: { scale: 1.1, intensity: 1.25, warp: 0.7, grain: 0.12, speed: 0.9, angle: 180, density: 1 } };
-  const state = { style: first.slug, name: first.name, colors: [...first.previewColors], params: { seed: 12, ...first.defaults } };
+  const first = allStyles[0];
+  const state = { style: first.slug, name: first.name, colors: [...first.previewColors], params: { seed: 14, ...first.defaults }, size: '1920x1080' };
+  let activeMeta = first;
 
-  const sel = $('#ed-style');
-  sel.innerHTML = catalog.map(s => `<option value="${s.slug}">${s.name} (${s.category})</option>`).join('');
-
+  const picker = NeuUI.createColorPicker();
   $('#ed-colors').innerHTML = state.colors.map((c, i) => `
     <div class="color-pill">
-      <span class="color-swatch" style="background:${c}" data-sw="${i}"><input type="color" value="${c}" data-ci="${i}"></span>
-      <input class="color-hex" maxlength="7" value="${c.toUpperCase()}" data-hi="${i}">
+      <button type="button" class="color-swatch" style="background:${c}" data-sw="${i}" aria-label="Pick color ${i + 1}"></button>
+      <input class="color-hex" maxlength="7" value="${c.toUpperCase()}" data-hi="${i}" aria-label="Color ${i + 1} hex">
     </div>
   `).join('');
 
-  let cv = $('#ed-canvas');
-  let live = WonderEngine.mount(cv, () => state);
+  document.querySelectorAll('[data-sw]').forEach(btn => {
+    btn.onclick = () => {
+      const i = Number(btn.dataset.sw);
+      picker.open(btn, state.colors[i], hex => { state.colors[i] = hex; sync(); });
+    };
+  });
 
-  function remountIfNeeded() {
-    const fresh = document.createElement('canvas');
-    fresh.id = 'ed-canvas';
-    cv.replaceWith(fresh);
-    cv = fresh;
+  let cv = $('#ed-canvas');
+  let curEng = activeMeta.isSpecial ? SpecialEngine : window._CoreWonderEngine;
+  window.WonderEngine = curEng;
+  let live = curEng.mount(cv, () => state);
+
+  function remount(nextEng) {
+    const fresh = document.createElement('canvas'); fresh.id = 'ed-canvas';
+    cv.replaceWith(fresh); cv = fresh;
     live.destroy();
-    live = WonderEngine.mount(cv, () => state);
+    window.WonderEngine = nextEng;
+    curEng = nextEng;
+    live = nextEng.mount(cv, () => state);
   }
 
   function dims() {
-    const v = $('#ed-size').value;
-    if (v === 'custom') return [Math.max(64, Math.min(4096, +$('#ed-w').value || 1600)), Math.max(64, Math.min(4096, +$('#ed-h').value || 900))];
-    return v.split('x').map(Number);
+    if (state.size === 'custom') return [Math.max(64, Math.min(4096, +$('#ed-w').value || 1600)), Math.max(64, Math.min(4096, +$('#ed-h').value || 900))];
+    return state.size.split('x').map(Number);
   }
 
   function sync() {
     const [w, h] = dims();
     $('#ed-frame').style.setProperty('--ar', `${w}/${h}`);
     $('#ed-size-lbl').textContent = `${w} × ${h}`;
-    const meta = catalog.find(s => s.slug === state.style);
-    $('#ed-label').textContent = meta ? meta.name : state.style;
-    $('#ed-dedicated').href = `styles/${state.style}.html`;
+    $('#ed-label').textContent = activeMeta.name;
+    $('#ed-dedicated').href = activeMeta.isSpecial ? `${activeMeta.slug}.html` : `styles/${activeMeta.slug}.html`;
     state.colors.forEach((c, i) => {
       $(`[data-sw="${i}"]`).style.background = c;
-      $(`[data-ci="${i}"]`).value = c;
       const hi = $(`[data-hi="${i}"]`);
       if (document.activeElement !== hi) hi.value = c.toUpperCase();
     });
     ['seed','speed','scale','intensity','warp','grain','angle','density'].forEach(k => {
-      $(`#s-${k}`).value = state.params[k];
-      $(`#v-${k}`).textContent = k === 'angle' ? `${state.params[k]}°` : state.params[k];
+      const val = k === 'density' ? (state.params.detail ?? state.params.density ?? 1) : (state.params[k] ?? 1);
+      $(`#s-${k}`).value = val;
+      $(`#v-${k}`).textContent = k === 'angle' ? `${val}°` : val;
     });
   }
 
-  sel.onchange = e => {
-    const meta = catalog.find(s => s.slug === e.target.value);
+  NeuUI.createDropdown($('#ed-style-dd'), allStyles.map(s => [s.slug, `${s.name} · ${s.category}${s.isSpecial ? ' ★' : ''}`]), state.style, val => {
+    const meta = allStyles.find(s => s.slug === val);
     if (!meta) return;
-    const prev2d = WonderEngine.isCanvas2DStyle(state.style);
-    const next2d = WonderEngine.isCanvas2DStyle(meta.slug);
-    state.style = meta.slug;
-    state.name = meta.name;
+    const nextEng = meta.isSpecial ? SpecialEngine : window._CoreWonderEngine;
+    const needRemount = (nextEng !== curEng) || (curEng.isCanvas2DStyle(state.style) !== nextEng.isCanvas2DStyle(meta.slug));
+    activeMeta = meta;
+    state.style = meta.slug; state.name = meta.name;
     state.colors = [...meta.previewColors];
-    state.params = { seed: state.params.seed, ...meta.defaults };
-    if (prev2d !== next2d) remountIfNeeded();
+    state.params = { seed: state.params.seed, ...meta.defaults, density: meta.defaults.detail ?? meta.defaults.density ?? 1 };
+    if (needRemount) remount(nextEng);
     sync();
-  };
+  }, 'Select style');
 
-  $('#ed-size').onchange = () => { $('#ed-cust').hidden = $('#ed-size').value !== 'custom'; sync(); };
+  NeuUI.createDropdown($('#ed-size-dd'), [
+    ['1920x1080', 'Full HD · 1920 × 1080'],
+    ['3840x2160', '4K UHD · 3840 × 2160'],
+    ['1080x1080', 'Square · 1080 × 1080'],
+    ['1080x1920', 'Story · 1080 × 1920'],
+    ['1170x2532', 'iPhone · 1170 × 2532'],
+    ['custom', 'Custom Width × Height']
+  ], state.size, v => { state.size = v; $('#ed-cust').hidden = v !== 'custom'; sync(); }, 'Export size');
+
   $('#ed-w').oninput = $('#ed-h').oninput = sync;
-
-  document.querySelectorAll('[data-ci]').forEach(el => el.oninput = e => { state.colors[+e.target.dataset.ci] = e.target.value; sync(); });
   document.querySelectorAll('[data-hi]').forEach(el => el.oninput = e => {
     let v = e.target.value.trim(); if (/^[0-9a-f]{6}$/i.test(v)) v = '#' + v;
     if (/^#[0-9a-f]{6}$/i.test(v)) { state.colors[+e.target.dataset.hi] = v.toLowerCase(); sync(); }
   });
   ['seed','speed','scale','intensity','warp','grain','angle','density'].forEach(k => {
-    $(`#s-${k}`).oninput = e => { state.params[k] = Number(e.target.value); sync(); };
+    $(`#s-${k}`).oninput = e => {
+      const n = Number(e.target.value);
+      state.params[k] = n;
+      if (k === 'density') state.params.detail = n;
+      sync();
+    };
   });
 
   $('#ed-shuf').onclick = () => {
     const h = Math.random() * 360;
-    const hex = (hh, ss, ll) => { hh=((hh%360)+360)%360; ss/=100; ll/=100; const a=ss*Math.min(ll,1-ll), f=n=>Math.round(255*(ll-a*Math.max(-1,Math.min((n+hh/30)%12-3,9-(n+hh/30)%12,1)))).toString(16).padStart(2,'0'); return '#'+f(0)+f(8)+f(4); };
-    state.colors = [hex(h,70,9), hex(h+35,75,30), hex(h+70,82,56), hex(h+105,72,88)];
+    state.colors = [NeuUI.hslToHex(h,70,9), NeuUI.hslToHex(h+35,75,30), NeuUI.hslToHex(h+70,82,56), NeuUI.hslToHex(h+105,72,88)];
     state.params.seed = Math.floor(Math.random() * 900);
     sync();
   };
@@ -203,6 +238,7 @@
   document.querySelectorAll('[data-dl]').forEach(b => b.onclick = async () => {
     if (busy) return;
     const fmt = b.dataset.dl, [w, h] = dims(), t = live.getTime();
+    window.WonderEngine = curEng;
     if (fmt === 'json') { WonderExport.exportJSON(state, w, h); return toast('JSON downloaded'); }
     if (fmt === 'svg') { WonderExport.exportSVG(state, w, h, t); return toast('SVG downloaded'); }
     if (fmt === 'png') { await WonderExport.exportPNG(state, w, h, t); return toast('PNG downloaded'); }
@@ -213,8 +249,10 @@
         toast('GIF downloaded');
       } else {
         const res = await WonderExport.exportMP4(state, w, h, p => { $('#ed-prog-fill').style.width = p + '%'; $('#ed-prog-txt').textContent = `Recording video... ${p}%`; }, t);
-        toast(res.ext === 'mp4' ? 'MP4 downloaded' : 'WebM downloaded (browser lacks MP4 MediaRecorder)');
+        toast(`${res.ext.toUpperCase()} downloaded`);
       }
+    } catch (err) {
+      toast(`Export error: ${err.message || err}`);
     } finally { busy = false; $('#ed-prog').hidden = true; }
   });
 

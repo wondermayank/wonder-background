@@ -2,10 +2,27 @@
 <html lang="en" data-theme="light">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235b46f6' stroke-width='2.4'%3E%3Cpath d='M3 15c3-6 6-6 9 0s6 6 9 0'/%3E%3C/svg%3E">
-<title>Preset Gallery — 54 Styles &amp; 2,970+ Wallpapers | Wonder Backgrounds</title>
-<meta name="description" content="Browse 2,970+ background presets across 54 styles. Download any wallpaper as PNG, SVG, or JSON, or open it in its dedicated maker studio.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Preset Gallery — 69 Styles &amp; 3,195+ Wallpapers | Wonder Backgrounds</title>
+<meta name="description" content="Browse 3,195+ background presets across 69 styles (15 bespoke studios + 54 collections). Download any wallpaper as PNG (4K), SVG, or JSON, or open it in its maker.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://background.wondermayank.in/gallery.html">
+<meta name="theme-color" content="#5b46f6">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32x32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="favicon-16x16.png" sizes="16x16" type="image/png">
+<link rel="shortcut icon" href="favicon.ico">
+<link rel="apple-touch-icon" href="apple-touch-icon.png" sizes="180x180">
+<link rel="manifest" href="site.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Wonder Backgrounds">
+<meta property="og:title" content="Preset Gallery — 69 Styles &amp; 3,195+ Wallpapers">
+<meta property="og:description" content="Browse 3,195+ background presets across 69 styles and download as 4K PNG, SVG, or JSON.">
+<meta property="og:url" content="https://background.wondermayank.in/gallery.html">
+<meta property="og:image" content="https://background.wondermayank.in/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://background.wondermayank.in/og-image.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Wonder Backgrounds Preset Gallery","url":"https://background.wondermayank.in/gallery.html","description":"3,195+ free procedural background presets across 69 styles."}</script>
 <script>try{document.documentElement.dataset.theme=localStorage.getItem('theme')||'light'}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -17,10 +34,10 @@
   <div class="wrap">
     <a class="brand" href="index.html">
       <span class="brand-mark"><svg viewBox="0 0 24 24"><path d="M3 15c3-6 6-6 9 0s6 6 9 0"/></svg></span>
-      <span class="brand-txt"><b>Wonder<em>Backgrounds</em></b><small>2,970+ Curated Presets</small></span>
+      <span class="brand-txt"><b>Wonder<em>Backgrounds</em></b><small>3,195+ Curated Presets</small></span>
     </a>
     <nav class="nav-row">
-      <a class="neu-btn" href="index.html">All 54 Styles</a>
+      <a class="neu-btn" href="index.html">All 69 Studios</a>
       <a class="neu-btn active" href="gallery.html">Preset Gallery</a>
       <a class="neu-btn" href="editor.html">Universal Editor</a>
       <a class="neu-btn" href="gradient-maker.html">Gradient Maker</a>
@@ -31,25 +48,26 @@
   </div>
 </header>
 
-<main class="wrap" style="padding-top:28px;padding-bottom:48px">
+<main class="wrap" style="padding-top:24px;padding-bottom:48px">
   <section class="neu-card" style="margin-bottom:24px">
-    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;margin-bottom:16px">
+    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;margin-bottom:14px">
       <div>
         <span class="neu-badge" id="g-badge">Style Gallery</span>
         <h1 style="font-size:clamp(24px,3.5vw,36px);color:var(--ink);margin-top:8px" id="g-title">Select a style</h1>
         <p id="g-desc" style="color:var(--muted);margin-top:4px"></p>
       </div>
       <div class="nav-row">
-        <select class="neu-select" id="g-size" aria-label="Download resolution" style="min-width:190px">
-          <option value="1920x1080">1920 × 1080 (Full HD)</option>
-          <option value="3840x2160">3840 × 2160 (4K UHD)</option>
-          <option value="1080x1080">1080 × 1080 (Square)</option>
-          <option value="1080x1920">1080 × 1920 (Story)</option>
-        </select>
+        <div id="g-size-dd" style="min-width:195px"></div>
         <a class="neu-btn primary" id="g-studio-link" href="styles/edge-glow.html">Open Style Studio →</a>
       </div>
     </div>
-    <div class="nav-row" id="style-chips" style="gap:8px;max-height:190px;overflow-y:auto;padding:4px"></div>
+    <div class="filter-bar" style="margin-bottom:12px">
+      <input class="neu-input search-input" type="search" id="g-style-search" placeholder="Filter 69 styles...">
+      <button class="neu-btn sm active" data-group="all">All 69</button>
+      <button class="neu-btn sm" data-group="special">15 Special Studios ★</button>
+      <button class="neu-btn sm" data-group="collections">54 Collections</button>
+    </div>
+    <div class="nav-row" id="style-chips" style="gap:8px;max-height:180px;overflow-y:auto;padding:4px"></div>
   </section>
 
   <section class="preset-grid" id="g-grid"></section>
@@ -59,6 +77,7 @@
 
 <script src="preset/catalog.js"></script>
 <script src="preset/special-15.js"></script>
+<script src="assets/neu-ui.js"></script>
 <script src="assets/wonder-engine.js"></script>
 <script>window._CoreWonderEngine = window.WonderEngine;</script>
 <script src="assets/special-engines.js"></script>
@@ -70,7 +89,7 @@
   const special15 = window.WONDER_SPECIAL_15 || [];
   const allStyles = [...special15.map(s => ({ ...s, isSpecial: true })), ...catalog];
   const $ = s => document.querySelector(s);
-  let tk = 0;
+  let tk = 0, curGroup = 'all', styleQ = '', sizeVal = '1920x1080', activeSlug = '';
 
   $('#theme-btn').onclick = () => {
     const n = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
@@ -83,8 +102,21 @@
     setTimeout(() => el.classList.remove('on'), 2200);
   }
 
-  const chips = $('#style-chips');
-  chips.innerHTML = allStyles.map(s => `<button class="neu-btn sm" data-slug="${s.slug}">${s.name}${s.isSpecial ? ' ★' : ''}</button>`).join('');
+  NeuUI.createDropdown($('#g-size-dd'), [
+    ['1920x1080', '1920 × 1080 (Full HD)'],
+    ['3840x2160', '3840 × 2160 (4K UHD)'],
+    ['1080x1080', '1080 × 1080 (Square)'],
+    ['1080x1920', '1080 × 1920 (Story)']
+  ], sizeVal, v => { sizeVal = v; }, 'Download resolution');
+
+  function renderChips() {
+    const q = styleQ.trim().toLowerCase();
+    const filtered = allStyles.filter(s =>
+      (curGroup === 'all' || (curGroup === 'special' && s.isSpecial) || (curGroup === 'collections' && !s.isSpecial)) &&
+      (!q || `${s.name} ${s.slug} ${s.category}`.toLowerCase().includes(q))
+    );
+    $('#style-chips').innerHTML = filtered.map(s => `<button class="neu-btn sm ${s.slug === activeSlug ? 'active' : ''}" data-slug="${s.slug}">${s.name}${s.isSpecial ? ' ★' : ''}</button>`).join('');
+  }
 
   function loadStyleScript(slug) {
     return new Promise(resolve => {
@@ -100,10 +132,11 @@
   async function showStyle(slug) {
     const meta = allStyles.find(s => s.slug === slug) || allStyles[0];
     if (!meta) return;
-    const eng = meta.isSpecial ? SpecialEngine : WonderEngine;
+    activeSlug = meta.slug;
+    const eng = meta.isSpecial ? SpecialEngine : window._CoreWonderEngine;
     window.WonderEngine = eng;
     history.replaceState(0, '', `#${meta.slug}`);
-    chips.querySelectorAll('[data-slug]').forEach(b => b.classList.toggle('active', b.dataset.slug === meta.slug));
+    renderChips();
     $('#g-badge').textContent = `${meta.category} · ${meta.presetCount} Presets`;
     $('#g-title').textContent = meta.name;
     $('#g-desc').textContent = meta.description;
@@ -118,10 +151,7 @@
           <img alt="${p.name}" loading="lazy" style="background:linear-gradient(135deg,${p.colors.join(',')})">
         </a>
         <div class="preset-title-row">
-          <div>
-            <b>${p.name}</b>
-            <span class="preset-src">${p.source}</span>
-          </div>
+          <div><b>${p.name}</b><span class="preset-src">${p.source}</span></div>
           <span class="dots-mini">${p.colors.map(c => `<i style="background:${c}"></i>`).join('')}</span>
         </div>
         <div class="preset-actions">
@@ -133,36 +163,34 @@
       </article>
     `).join('');
 
-    const my = ++tk;
-    const imgs = grid.querySelectorAll('img');
+    const my = ++tk, imgs = grid.querySelectorAll('img');
     let i = 0;
     function step() {
       if (my !== tk) return;
-      for (let b = 0; b < 4 && i < list.length; b++, i++) {
-        imgs[i].src = eng.snapDataURL(list[i], 360, 225, 'image/jpeg', 4.2);
-      }
+      for (let b = 0; b < 4 && i < list.length; b++, i++) imgs[i].src = eng.snapDataURL(list[i], 360, 225, 'image/jpeg', 4.2);
       if (i < list.length) setTimeout(step, 12);
     }
     setTimeout(step, 15);
 
     grid.onclick = async e => {
-      const [w, h] = $('#g-size').value.split('x').map(Number);
-      const bPng = e.target.closest('[data-png]');
-      const bSvg = e.target.closest('[data-svg]');
-      const bJson = e.target.closest('[data-json]');
+      const [w, h] = sizeVal.split('x').map(Number);
+      const bPng = e.target.closest('[data-png]'), bSvg = e.target.closest('[data-svg]'), bJson = e.target.closest('[data-json]');
       if (bPng) { await WonderExport.exportPNG(list[bPng.dataset.png], w, h, 4.2); toast(`Downloaded PNG (${w}×${h})`); }
       if (bSvg) { WonderExport.exportSVG(list[bSvg.dataset.svg], w, h, 4.2); toast(`Downloaded SVG (${w}×${h})`); }
       if (bJson) { WonderExport.exportJSON(list[bJson.dataset.json], w, h); toast('Downloaded JSON'); }
     };
   }
 
-  chips.onclick = e => {
-    const b = e.target.closest('[data-slug]');
-    if (b) showStyle(b.dataset.slug);
-  };
+  $('#style-chips').onclick = e => { const b = e.target.closest('[data-slug]'); if (b) showStyle(b.dataset.slug); };
+  document.querySelectorAll('[data-group]').forEach(b => b.onclick = () => {
+    curGroup = b.dataset.group;
+    document.querySelectorAll('[data-group]').forEach(x => x.classList.toggle('active', x === b));
+    renderChips();
+  });
+  $('#g-style-search').oninput = e => { styleQ = e.target.value; renderChips(); };
 
   const hash = location.hash.slice(1);
-  const initial = allStyles.find(s => s.slug === hash) ? hash : (catalog[0]?.slug || 'edge-glow');
+  const initial = allStyles.find(s => s.slug === hash) ? hash : (allStyles[0]?.slug || 'thermal-gradient');
   showStyle(initial);
 })();
 </script>
