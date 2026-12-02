@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Animated background editor | Wonder Backgrounds</title>
+<meta name="description" content="Edit a live animated background: choose a type, four colors, seed and speed. Download 4K PNG, record WebM, or copy embed code.">
+<link rel="canonical" href="https://background.wondermayank.in/editor.html">
+<script src="animated.js"></script>
+</head>
+<body>
+<main>
+<section class="w ed">
+  <div class="card"><canvas id="cv"></canvas><p id="err" hidden style="margin-top:12px">WebGL is not available in this browser, so the live preview cannot run.</p></div>
+  <div class="card pn">
+    <div><label>Type</label><div class="chips" id="t" style="margin-top:8px"></div></div>
+    <div><label>Colors, dark to light</label><div class="cs" id="c" style="margin-top:8px"></div></div>
+    <div><label for="s">Seed</label><input type="range" id="s" min="0" max="96"></div>
+    <div><label for="v">Speed</label><input type="range" id="v" min="0.2" max="3" step="0.1"></div>
+    <div class="row" style="margin-top:0">
+      <button class="btn" id="sh">Shuffle</button>
+      <button class="btn p" id="png">Download 4K</button>
+      <button class="btn" id="rc">Record 6s</button>
+    </div>
+    <div><label for="o">Embed code</label><textarea id="o" readonly style="margin-top:8px"></textarea></div>
+    <div class="row" style="margin-top:0"><button class="btn" id="cc">Copy code</button><button class="btn" id="cl">Copy link</button></div>
+  </div>
+</section>
+</main>
+<script>
+const q=s=>document.querySelector(s),o=BG.parse(location.hash)||BG.items()[0],r=BG.mount(q('#cv'),o);
+if(!r)q('#err').hidden=false;
+q('#t').innerHTML=BG.T.map((n,i)=>`<button class="ch" data-k="${i}">${n}</button>`).join('');
+q('#c').innerHTML=o.c.map((c,i)=>`<input type="color" value="${c}" data-i="${i}" aria-label="Color ${i+1}">`).join('');
+function up(){document.querySelectorAll('#t .ch').forEach(b=>b.classList.toggle('on',+b.dataset.k===o.k));q('#s').value=o.s;q('#v').value=o.v;q('#o').value=BG.code(o);history.replaceState(0,'','#'+BG.hash(o));r&&r.draw()}
+q('#t').onclick=e=>{const b=e.target.closest('.ch');if(b){o.k=+b.dataset.k;up()}};
+q('#c').oninput=e=>{o.c[e.target.dataset.i]=e.target.value;up()};
+q('#s').oninput=e=>{o.s=+e.target.value;up()};
+q('#v').oninput=e=>{o.v=+e.target.value;up()};
+q('#sh').onclick=()=>{o.c=[...BG.P[Math.random()*8|0]];o.s=Math.random()*96|0;document.querySelectorAll('#c input').forEach((n,i)=>n.value=o.c[i]);up()};
+q('#png').onclick=()=>BG.dl(o,3840,2160,'wonder-background');
+q('#rc').onclick=()=>r&&BG.rec(r,6);
+const cp=(t,b)=>navigator.clipboard.writeText(t).then(()=>{const x=b.textContent;b.textContent='Copied';setTimeout(()=>b.textContent=x,1400)});
+q('#cc').onclick=e=>cp(q('#o').value,e.target);
+q('#cl').onclick=e=>cp(location.href,e.target);
+up();
+</script>
+</body>
+</html>

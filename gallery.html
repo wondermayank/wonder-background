@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gallery | Wonder Backgrounds</title>
+<meta name="description" content="48 free gradient wallpapers across 8 collections. Download any one as a 4K PNG or open it in the editor.">
+<link rel="canonical" href="https://background.wondermayank.in/gallery.html">
+<script src="animated.js"></script>
+</head>
+<body>
+<main>
+<section class="w">
+  <h2>Wallpaper <em>gallery</em></h2>
+  <div class="chips" id="f" style="margin-bottom:24px"></div>
+  <div class="g" id="g"></div>
+</section>
+</main>
+<script>
+const L=BG.items(),g=document.getElementById('g'),f=document.getElementById('f');
+f.innerHTML=['All',...BG.T].map((n,i)=>`<button class="ch" data-k="${i-1}">${n}</button>`).join('');
+g.innerHTML=L.map((o,i)=>`<figure class="card" data-k="${o.k}"><img loading="lazy" alt="${o.n} wallpaper" src="${BG.snap(o,480,270,'image/jpeg')}"><div class="rw"><b>${o.n}</b><span style="display:flex;gap:8px"><button class="ib" data-d="${i}">4K</button><a class="ib" href="editor.html#${BG.hash(o)}">Edit</a></span></div></figure>`).join('');
+function show(k){[...f.children].forEach(b=>b.classList.toggle('on',+b.dataset.k===k));[...g.children].forEach(c=>c.hidden=k>=0&&+c.dataset.k!==k)}
+f.onclick=e=>{const b=e.target.closest('.ch');if(b){const k=+b.dataset.k;show(k);history.replaceState(0,'',k<0?'#':'#'+k)}};
+g.onclick=e=>{const b=e.target.closest('[data-d]');if(b){const o=L[b.dataset.d];BG.dl(o,3840,2160,o.n)}};
+show(location.hash.length>1&&!isNaN(location.hash.slice(1))?+location.hash.slice(1):-1);
+</script>
+</body>
+</html>
