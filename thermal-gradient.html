@@ -1803,8 +1803,8 @@ void main() {
   else if (U_SUBSTRATE == 2) col += step(0.9965, hash(floor(gl_FragCoord.xy * 0.5) + floor(T * 4.0))) * 0.22 + step(0.994, hash(vec2(floor(gl_FragCoord.x * 0.25), floor(T * 3.0)))) * 0.12;
   else if (U_SUBSTRATE == 3) col = mix(col, col + (noise(gl_FragCoord.xy * 0.6) - 0.5) * 0.08, 0.7);
   else if (U_SUBSTRATE == 4) col += (noise(vec2(gl_FragCoord.x * 0.08, gl_FragCoord.y * 1.4)) - 0.5) * 0.065;
-  float lum = dot(col, vec3(0.2126, 0.7152, 0.0722));
-  float grainMask = 0.28 + 3.2 * lum * (1.0 - lum);
+  float outLum = dot(col, vec3(0.2126, 0.7152, 0.0722));
+  float grainMask = 0.28 + 3.2 * outLum * (1.0 - outLum);
   float grain = (hash(gl_FragCoord.xy + fract(t) * 31.0) - 0.5) * (0.015 + U_GRAIN * 0.28) * grainMask;
   gl_FragColor = vec4(clamp(col + grain, 0.0, 1.0), 1.0);
 }
@@ -2130,19 +2130,17 @@ void main() {
         ctx.quadraticCurveTo(fx + (rand() - 0.5) * rad, fy + rad * 1.2, fx + (rand() - 0.5) * rad * 0.7, fy + rad * 2.2);
         ctx.stroke();
         ctx.save(); ctx.translate(fx, fy); ctx.rotate(rot);
-        if (plane !== 1 && ctx.filter !== undefined) ctx.filter = plane === 0 ? 'blur(2.5px)' : 'blur(1.8px)';
         for (let k = 0; k < pet; k++) {
           ctx.rotate((Math.PI * 2) / pet + (rand() - 0.5) * 0.08);
-          ctx.globalAlpha = plane === 0 ? 0.42 : (plane === 2 ? 0.58 : 0.76);
+          ctx.globalAlpha = plane === 0 ? 0.32 : (plane === 2 ? 0.44 : 0.78);
           ctx.fillStyle = stops[2 + (f % Math.max(1, stops.length - 2))]?.color || stops[stops.length - 1].color;
           ctx.beginPath();
           ctx.ellipse(rad * 0.55, 0, rad * (0.48 + rand() * 0.08), rad * (0.23 + rand() * 0.05), 0, 0, Math.PI * 2);
           ctx.fill();
         }
-        ctx.globalAlpha = plane === 1 ? 0.95 : 0.65;
+        ctx.globalAlpha = plane === 1 ? 0.95 : 0.52;
         ctx.fillStyle = stops[stops.length - 1].color;
         ctx.beginPath(); ctx.arc(0, 0, rad * 0.18, 0, Math.PI * 2); ctx.fill();
-        if (ctx.filter !== undefined) ctx.filter = 'none';
         ctx.restore();
       }
       ctx.globalAlpha = 1;
