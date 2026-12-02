@@ -1,0 +1,1484 @@
+[
+  {
+    "id": "perplex-01",
+    "name": "Canyon Gold",
+    "style": "perplex",
+    "colors": [
+      "#0f0804",
+      "#5c2b0e",
+      "#d97706",
+      "#fde68a"
+    ],
+    "source": "Wonder Curated",
+    "tags": [
+      "gold",
+      "signature"
+    ],
+    "params": {
+      "seed": 12,
+      "speed": 0.65,
+      "scale": 1.2,
+      "intensity": 1.3,
+      "warp": 0.95,
+      "grain": 0.14,
+      "angle": 40,
+      "density": 1
+    }
+  },
+  {
+    "id": "perplex-02",
+    "name": "Monolith Sun",
+    "style": "perplex",
+    "colors": [
+      "#140a08",
+      "#631d19",
+      "#ea580c",
+      "#ffedd5"
+    ],
+    "source": "Wonder Curated",
+    "tags": [
+      "gold",
+      "signature"
+    ],
+    "params": {
+      "seed": 49,
+      "speed": 0.65,
+      "scale": 1.2,
+      "intensity": 1.3,
+      "warp": 0.95,
+      "grain": 0.14,
+      "angle": 40,
+      "density": 1
+    }
+  },
+  {
+    "id": "perplex-03",
+    "name": "Basalt Amber",
+    "style": "perplex",
+    "colors": [
+      "#08090c",
+      "#2d2a24",
+      "#b45309",
+      "#fef08a"
+    ],
+    "source": "Wonder Curated",
+    "tags": [
+      "gold",
+      "signature"
+    ],
+    "params": {
+      "seed": 86,
+      "speed": 0.65,
+      "scale": 1.2,
+      "intensity": 1.3,
+      "warp": 0.95,
+      "grain": 0.14,
+      "angle": 40,
+      "density": 1
+    }
+  },
+  {
+    "id": "perplex-04",
+    "name": "Iiso Airlines",
+    "style": "perplex",
+    "colors": [
+      "#14182a",
+      "#ff5430",
+      "#fae5c8",
+      "#faf1e0"
+    ],
+    "source": "Chromotome · iivonen (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 567,
+      "speed": 0.56,
+      "scale": 1.5,
+      "intensity": 1.19,
+      "warp": 0.88,
+      "grain": 0.19,
+      "angle": 104,
+      "density": 1.13
+    }
+  },
+  {
+    "id": "perplex-05",
+    "name": "Ducci B",
+    "style": "perplex",
+    "colors": [
+      "#000000",
+      "#975134",
+      "#d5c08e",
+      "#ecddc5"
+    ],
+    "source": "Chromotome · ducci (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 618,
+      "speed": 0.67,
+      "scale": 1.08,
+      "intensity": 1.47,
+      "warp": 1.17,
+      "grain": 0.15,
+      "angle": 16,
+      "density": 0.96
+    }
+  },
+  {
+    "id": "perplex-06",
+    "name": "System.# 07",
+    "style": "perplex",
+    "colors": [
+      "#340f09",
+      "#3a8a91",
+      "#f0efea",
+      "#ffffff"
+    ],
+    "source": "Chromotome · system (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 428,
+      "speed": 0.53,
+      "scale": 1.12,
+      "intensity": 1.41,
+      "warp": 0.93,
+      "grain": 0.16,
+      "angle": 350,
+      "density": 1.19
+    }
+  },
+  {
+    "id": "perplex-07",
+    "name": "Cc 273",
+    "style": "perplex",
+    "colors": [
+      "#181d25",
+      "#68783f",
+      "#f4c172",
+      "#f0efe2"
+    ],
+    "source": "Chromotome · colourscafe (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 398,
+      "speed": 0.63,
+      "scale": 0.96,
+      "intensity": 1.19,
+      "warp": 1.03,
+      "grain": 0.15,
+      "angle": 355,
+      "density": 0.94
+    }
+  },
+  {
+    "id": "perplex-08",
+    "name": "Bloomberg",
+    "style": "perplex",
+    "colors": [
+      "#0b003d",
+      "#d64700",
+      "#f4c145",
+      "#fff3dd"
+    ],
+    "source": "Chromotome · misc (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 843,
+      "speed": 0.7,
+      "scale": 1.3,
+      "intensity": 1.55,
+      "warp": 0.81,
+      "grain": 0.1,
+      "angle": 52,
+      "density": 0.87
+    }
+  },
+  {
+    "id": "perplex-09",
+    "name": "Millennium Pine",
+    "style": "perplex",
+    "colors": [
+      "#0c311a",
+      "#88c328",
+      "#f5d100",
+      "#e1fb56"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 31,
+      "speed": 0.81,
+      "scale": 1.09,
+      "intensity": 1.5,
+      "warp": 0.74,
+      "grain": 0.15,
+      "angle": 135,
+      "density": 1.16
+    }
+  },
+  {
+    "id": "perplex-10",
+    "name": "Skyspider",
+    "style": "perplex",
+    "colors": [
+      "#061037",
+      "#005a74",
+      "#f4b232",
+      "#f2dbbd"
+    ],
+    "source": "Chromotome · flourish (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 572,
+      "speed": 0.73,
+      "scale": 0.96,
+      "intensity": 1.31,
+      "warp": 0.96,
+      "grain": 0.19,
+      "angle": 93,
+      "density": 1.09
+    }
+  },
+  {
+    "id": "perplex-11",
+    "name": "Light Orange",
+    "style": "perplex",
+    "colors": [
+      "#3d2500",
+      "#ff9504",
+      "#ffb75e",
+      "#f8e853"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 595,
+      "speed": 0.68,
+      "scale": 1.42,
+      "intensity": 1.22,
+      "warp": 1.02,
+      "grain": 0.16,
+      "angle": 64,
+      "density": 0.87
+    }
+  },
+  {
+    "id": "perplex-12",
+    "name": "Pinky",
+    "style": "perplex",
+    "colors": [
+      "#340918",
+      "#ea5e68",
+      "#f7bb97",
+      "#fdf8ed"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 494,
+      "speed": 0.73,
+      "scale": 1.04,
+      "intensity": 1.43,
+      "warp": 1.22,
+      "grain": 0.1,
+      "angle": 344,
+      "density": 1.12
+    }
+  },
+  {
+    "id": "perplex-13",
+    "name": "Hermes",
+    "style": "perplex",
+    "colors": [
+      "#2d1118",
+      "#152439",
+      "#ecbb51",
+      "#eeccc2"
+    ],
+    "source": "Chromotome · misc (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 852,
+      "speed": 0.7,
+      "scale": 1.25,
+      "intensity": 1.17,
+      "warp": 0.99,
+      "grain": 0.2,
+      "angle": 352,
+      "density": 0.98
+    }
+  },
+  {
+    "id": "perplex-14",
+    "name": "Blue & Orange",
+    "style": "perplex",
+    "colors": [
+      "#00283d",
+      "#005bfd",
+      "#8b8365",
+      "#fd8112"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 793,
+      "speed": 0.58,
+      "scale": 1.25,
+      "intensity": 1.42,
+      "warp": 0.76,
+      "grain": 0.13,
+      "angle": 50,
+      "density": 0.91
+    }
+  },
+  {
+    "id": "perplex-15",
+    "name": "Rohlfs  3",
+    "style": "perplex",
+    "colors": [
+      "#3c0206",
+      "#39b3b2",
+      "#fde500",
+      "#eff0dd"
+    ],
+    "source": "Chromotome · rohlfs (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 395,
+      "speed": 0.71,
+      "scale": 1.3,
+      "intensity": 1.22,
+      "warp": 0.92,
+      "grain": 0.16,
+      "angle": 82,
+      "density": 1.02
+    }
+  },
+  {
+    "id": "perplex-16",
+    "name": "Dt 10",
+    "style": "perplex",
+    "colors": [
+      "#161612",
+      "#6f6956",
+      "#e9b500",
+      "#e5dfcf"
+    ],
+    "source": "Chromotome · duotone (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 896,
+      "speed": 0.7,
+      "scale": 1.42,
+      "intensity": 1.39,
+      "warp": 0.96,
+      "grain": 0.14,
+      "angle": 353,
+      "density": 0.9
+    }
+  },
+  {
+    "id": "perplex-17",
+    "name": "Rag Taj",
+    "style": "perplex",
+    "colors": [
+      "#36071e",
+      "#cd2e39",
+      "#f8a100",
+      "#efdea2"
+    ],
+    "source": "Chromotome · ranganath (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 523,
+      "speed": 0.77,
+      "scale": 1.15,
+      "intensity": 1.35,
+      "warp": 0.91,
+      "grain": 0.11,
+      "angle": 76,
+      "density": 1.11
+    }
+  },
+  {
+    "id": "perplex-18",
+    "name": "Koko Caramel",
+    "style": "perplex",
+    "colors": [
+      "#33210a",
+      "#e99d38",
+      "#ffd194",
+      "#fffdf0"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 408,
+      "speed": 0.62,
+      "scale": 1.48,
+      "intensity": 1.39,
+      "warp": 1.17,
+      "grain": 0.1,
+      "angle": 23,
+      "density": 1.14
+    }
+  },
+  {
+    "id": "perplex-19",
+    "name": "Kov  06b",
+    "style": "perplex",
+    "colors": [
+      "#1c1b22",
+      "#cf5f23",
+      "#dfd4c1",
+      "#dfe0cc"
+    ],
+    "source": "Chromotome · kovecses (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 522,
+      "speed": 0.68,
+      "scale": 1.34,
+      "intensity": 1.52,
+      "warp": 0.95,
+      "grain": 0.13,
+      "angle": 83,
+      "density": 1.03
+    }
+  },
+  {
+    "id": "perplex-20",
+    "name": "Ducci V",
+    "style": "perplex",
+    "colors": [
+      "#000000",
+      "#416d68",
+      "#d3990e",
+      "#f6eccb"
+    ],
+    "source": "Chromotome · ducci (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 361,
+      "speed": 0.59,
+      "scale": 1.36,
+      "intensity": 1.48,
+      "warp": 0.78,
+      "grain": 0.14,
+      "angle": 75,
+      "density": 1.17
+    }
+  },
+  {
+    "id": "perplex-21",
+    "name": "Spotlight",
+    "style": "perplex",
+    "colors": [
+      "#29141e",
+      "#007b77",
+      "#f5b408",
+      "#dfdcd5"
+    ],
+    "source": "Chromotome · orbifold (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 404,
+      "speed": 0.77,
+      "scale": 1.39,
+      "intensity": 1.36,
+      "warp": 0.83,
+      "grain": 0.21,
+      "angle": 59,
+      "density": 0.99
+    }
+  },
+  {
+    "id": "perplex-22",
+    "name": "Happy Memories",
+    "style": "perplex",
+    "colors": [
+      "#3d0000",
+      "#ff560c",
+      "#f09819",
+      "#f2e473"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 743,
+      "speed": 0.57,
+      "scale": 1.11,
+      "intensity": 1.12,
+      "warp": 0.88,
+      "grain": 0.16,
+      "angle": -60,
+      "density": 1.07
+    }
+  },
+  {
+    "id": "perplex-23",
+    "name": "Iiso Curcuit",
+    "style": "perplex",
+    "colors": [
+      "#10242e",
+      "#f5662e",
+      "#f2b07b",
+      "#f0f0e8"
+    ],
+    "source": "Chromotome · iivonen (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 758,
+      "speed": 0.8,
+      "scale": 0.99,
+      "intensity": 1.46,
+      "warp": 0.8,
+      "grain": 0.15,
+      "angle": 332,
+      "density": 1.1
+    }
+  },
+  {
+    "id": "perplex-24",
+    "name": "Ducci A",
+    "style": "perplex",
+    "colors": [
+      "#000000",
+      "#702c3e",
+      "#d3990e",
+      "#ecddc5"
+    ],
+    "source": "Chromotome · ducci (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 147,
+      "speed": 0.53,
+      "scale": 1.43,
+      "intensity": 1.32,
+      "warp": 1.06,
+      "grain": 0.19,
+      "angle": 4,
+      "density": 1.06
+    }
+  },
+  {
+    "id": "perplex-25",
+    "name": "Shore",
+    "style": "perplex",
+    "colors": [
+      "#02323b",
+      "#8ed3b7",
+      "#ffd194",
+      "#fffdf0"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 122,
+      "speed": 0.79,
+      "scale": 1.04,
+      "intensity": 1.12,
+      "warp": 0.78,
+      "grain": 0.16,
+      "angle": 73,
+      "density": 0.98
+    }
+  },
+  {
+    "id": "perplex-26",
+    "name": "Ed's Sunset Gradient",
+    "style": "perplex",
+    "colors": [
+      "#3d0c00",
+      "#ff7943",
+      "#feb47b",
+      "#fef3d7"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 874,
+      "speed": 0.58,
+      "scale": 1.06,
+      "intensity": 1.14,
+      "warp": 1.21,
+      "grain": 0.12,
+      "angle": 354,
+      "density": 0.88
+    }
+  },
+  {
+    "id": "perplex-27",
+    "name": "Kyoo Tah",
+    "style": "perplex",
+    "colors": [
+      "#191528",
+      "#94744e",
+      "#ffd452",
+      "#f9fdb0"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 859,
+      "speed": 0.54,
+      "scale": 1.28,
+      "intensity": 1.18,
+      "warp": 0.99,
+      "grain": 0.15,
+      "angle": 24,
+      "density": 1.01
+    }
+  },
+  {
+    "id": "perplex-28",
+    "name": "Hilda 02",
+    "style": "perplex",
+    "colors": [
+      "#3a1104",
+      "#368ba7",
+      "#eebb20",
+      "#f7f5d0"
+    ],
+    "source": "Chromotome · hilda (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 456,
+      "speed": 0.74,
+      "scale": 1.44,
+      "intensity": 1.48,
+      "warp": 0.71,
+      "grain": 0.1,
+      "angle": 35,
+      "density": 0.94
+    }
+  },
+  {
+    "id": "perplex-29",
+    "name": "System.# 06",
+    "style": "perplex",
+    "colors": [
+      "#172126",
+      "#ee584d",
+      "#f7c6a3",
+      "#ffffff"
+    ],
+    "source": "Chromotome · system (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 373,
+      "speed": 0.67,
+      "scale": 0.98,
+      "intensity": 1.4,
+      "warp": 0.72,
+      "grain": 0.11,
+      "angle": 16,
+      "density": 0.97
+    }
+  },
+  {
+    "id": "perplex-30",
+    "name": "Coffee Gold",
+    "style": "perplex",
+    "colors": [
+      "#2d2110",
+      "#715322",
+      "#c99846",
+      "#dad591"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 650,
+      "speed": 0.64,
+      "scale": 1.5,
+      "intensity": 1.17,
+      "warp": 1.07,
+      "grain": 0.16,
+      "angle": 44,
+      "density": 0.96
+    }
+  },
+  {
+    "id": "perplex-31",
+    "name": "Cc 245",
+    "style": "perplex",
+    "colors": [
+      "#073336",
+      "#3c7098",
+      "#ead3a2",
+      "#f6f4ed"
+    ],
+    "source": "Chromotome · colourscafe (GitHub)",
+    "tags": [
+      "bright",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 762,
+      "speed": 0.79,
+      "scale": 1.14,
+      "intensity": 1.26,
+      "warp": 0.78,
+      "grain": 0.11,
+      "angle": 10,
+      "density": 1.09
+    }
+  },
+  {
+    "id": "perplex-32",
+    "name": "Sprague",
+    "style": "perplex",
+    "colors": [
+      "#3a0503",
+      "#117d9f",
+      "#f8cd28",
+      "#fcefdf"
+    ],
+    "source": "Chromotome · misc (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 874,
+      "speed": 0.58,
+      "scale": 1.31,
+      "intensity": 1.21,
+      "warp": 0.83,
+      "grain": 0.09,
+      "angle": 20,
+      "density": 1.06
+    }
+  },
+  {
+    "id": "perplex-33",
+    "name": "Mango",
+    "style": "perplex",
+    "colors": [
+      "#3d1e00",
+      "#ffba2c",
+      "#ffe259",
+      "#fdedaf"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 642,
+      "speed": 0.52,
+      "scale": 1.1,
+      "intensity": 1.39,
+      "warp": 0.96,
+      "grain": 0.11,
+      "angle": 349,
+      "density": 1
+    }
+  },
+  {
+    "id": "perplex-34",
+    "name": "Rastafari",
+    "style": "perplex",
+    "colors": [
+      "#3d0000",
+      "#166d00",
+      "#ff7900",
+      "#fff200"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 569,
+      "speed": 0.76,
+      "scale": 0.99,
+      "intensity": 1.18,
+      "warp": 1.22,
+      "grain": 0.14,
+      "angle": 7,
+      "density": 0.97
+    }
+  },
+  {
+    "id": "perplex-35",
+    "name": "Phoenix Start",
+    "style": "perplex",
+    "colors": [
+      "#3d0d00",
+      "#df6900",
+      "#f9d423",
+      "#e9f880"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 899,
+      "speed": 0.58,
+      "scale": 1.18,
+      "intensity": 1.13,
+      "warp": 0.74,
+      "grain": 0.21,
+      "angle": 135,
+      "density": 1.07
+    }
+  },
+  {
+    "id": "perplex-36",
+    "name": "Verena",
+    "style": "perplex",
+    "colors": [
+      "#071837",
+      "#f82f1b",
+      "#f5b50e",
+      "#e2e6e8"
+    ],
+    "source": "Chromotome · misc (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 653,
+      "speed": 0.59,
+      "scale": 1.31,
+      "intensity": 1.15,
+      "warp": 1.19,
+      "grain": 0.18,
+      "angle": 57,
+      "density": 0.98
+    }
+  },
+  {
+    "id": "perplex-37",
+    "name": "Sun on the Horizon",
+    "style": "perplex",
+    "colors": [
+      "#3d2d00",
+      "#ffc939",
+      "#fceabb",
+      "#f6fb59"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 571,
+      "speed": 0.71,
+      "scale": 1.32,
+      "intensity": 1.39,
+      "warp": 0.75,
+      "grain": 0.14,
+      "angle": 105,
+      "density": 0.99
+    }
+  },
+  {
+    "id": "perplex-38",
+    "name": "Nowak",
+    "style": "perplex",
+    "colors": [
+      "#190204",
+      "#e1400e",
+      "#c6ac71",
+      "#ede4cb"
+    ],
+    "source": "Chromotome · flourish (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 741,
+      "speed": 0.76,
+      "scale": 1.07,
+      "intensity": 1.23,
+      "warp": 1.18,
+      "grain": 0.19,
+      "angle": 75,
+      "density": 1.06
+    }
+  },
+  {
+    "id": "perplex-39",
+    "name": "Roygbiv Toned",
+    "style": "perplex",
+    "colors": [
+      "#27171f",
+      "#c61d2c",
+      "#817c77",
+      "#89e3b7"
+    ],
+    "source": "Chromotome · roygbivs (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 10,
+      "speed": 0.62,
+      "scale": 1.31,
+      "intensity": 1.16,
+      "warp": 0.86,
+      "grain": 0.14,
+      "angle": 87,
+      "density": 1.05
+    }
+  },
+  {
+    "id": "perplex-40",
+    "name": "Autumn",
+    "style": "perplex",
+    "colors": [
+      "#122b17",
+      "#b8d084",
+      "#dad299",
+      "#eff7f3"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 826,
+      "speed": 0.64,
+      "scale": 1.26,
+      "intensity": 1.32,
+      "warp": 1.09,
+      "grain": 0.1,
+      "angle": 333,
+      "density": 0.89
+    }
+  },
+  {
+    "id": "perplex-41",
+    "name": "Wild Apple",
+    "style": "perplex",
+    "colors": [
+      "#2c1124",
+      "#dfa2af",
+      "#fef9d7",
+      "#ffffff"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 614,
+      "speed": 0.69,
+      "scale": 1.25,
+      "intensity": 1.24,
+      "warp": 0.89,
+      "grain": 0.16,
+      "angle": 135,
+      "density": 1.03
+    }
+  },
+  {
+    "id": "perplex-42",
+    "name": "Exposito Sub 1",
+    "style": "perplex",
+    "colors": [
+      "#000000",
+      "#3d3989",
+      "#ffae43",
+      "#8bc9c3"
+    ],
+    "source": "Chromotome · exposito (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 729,
+      "speed": 0.64,
+      "scale": 1.13,
+      "intensity": 1.42,
+      "warp": 0.9,
+      "grain": 0.14,
+      "angle": 10,
+      "density": 1.05
+    }
+  },
+  {
+    "id": "perplex-43",
+    "name": "Dark Knight",
+    "style": "perplex",
+    "colors": [
+      "#191717",
+      "#362e2e",
+      "#71570c",
+      "#ba8b02"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 284,
+      "speed": 0.81,
+      "scale": 1.46,
+      "intensity": 1.18,
+      "warp": 0.93,
+      "grain": 0.11,
+      "angle": 34,
+      "density": 0.91
+    }
+  },
+  {
+    "id": "perplex-44",
+    "name": "Frozen Rose",
+    "style": "perplex",
+    "colors": [
+      "#0f0c31",
+      "#1a2675",
+      "#f7d996",
+      "#f2e8e4"
+    ],
+    "source": "Chromotome · misc (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 658,
+      "speed": 0.62,
+      "scale": 0.97,
+      "intensity": 1.36,
+      "warp": 0.96,
+      "grain": 0.16,
+      "angle": 21,
+      "density": 1.02
+    }
+  },
+  {
+    "id": "perplex-45",
+    "name": "Sunset",
+    "style": "perplex",
+    "colors": [
+      "#042639",
+      "#603f30",
+      "#f56217",
+      "#f5c673"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 600,
+      "speed": 0.55,
+      "scale": 0.97,
+      "intensity": 1.16,
+      "warp": 0.92,
+      "grain": 0.16,
+      "angle": 86,
+      "density": 0.87
+    }
+  },
+  {
+    "id": "perplex-46",
+    "name": "Pun Yeta",
+    "style": "perplex",
+    "colors": [
+      "#03293a",
+      "#597f76",
+      "#ef8e38",
+      "#f3dc90"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 862,
+      "speed": 0.8,
+      "scale": 1.42,
+      "intensity": 1.36,
+      "warp": 0.8,
+      "grain": 0.14,
+      "angle": 47,
+      "density": 1.06
+    }
+  },
+  {
+    "id": "perplex-47",
+    "name": "Rag Bangalore",
+    "style": "perplex",
+    "colors": [
+      "#20211c",
+      "#b13f20",
+      "#e9c25a",
+      "#f9ecd3"
+    ],
+    "source": "Chromotome · ranganath (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 863,
+      "speed": 0.68,
+      "scale": 1.16,
+      "intensity": 1.23,
+      "warp": 1.02,
+      "grain": 0.15,
+      "angle": 349,
+      "density": 1.18
+    }
+  },
+  {
+    "id": "perplex-48",
+    "name": "A Lost Memory",
+    "style": "perplex",
+    "colors": [
+      "#340909",
+      "#f06549",
+      "#ffb88c",
+      "#fef7e8"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 733,
+      "speed": 0.55,
+      "scale": 1.18,
+      "intensity": 1.39,
+      "warp": 0.87,
+      "grain": 0.12,
+      "angle": 67,
+      "density": 0.99
+    }
+  },
+  {
+    "id": "perplex-49",
+    "name": "Risograph",
+    "style": "perplex",
+    "colors": [
+      "#3b0602",
+      "#ff8911",
+      "#f9cb1f",
+      "#f0eace"
+    ],
+    "source": "Chromotome · orbifold (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 907,
+      "speed": 0.7,
+      "scale": 1.17,
+      "intensity": 1.53,
+      "warp": 1,
+      "grain": 0.19,
+      "angle": 83,
+      "density": 1.11
+    }
+  },
+  {
+    "id": "perplex-50",
+    "name": "Harmonic Energy",
+    "style": "perplex",
+    "colors": [
+      "#06372e",
+      "#5fae45",
+      "#f4d03f",
+      "#edf699"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 377,
+      "speed": 0.67,
+      "scale": 1.29,
+      "intensity": 1.24,
+      "warp": 0.8,
+      "grain": 0.13,
+      "angle": 331,
+      "density": 1.15
+    }
+  },
+  {
+    "id": "perplex-51",
+    "name": "MegaTron",
+    "style": "perplex",
+    "colors": [
+      "#3b0204",
+      "#fe8a54",
+      "#fbd786",
+      "#c6ffdd"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 308,
+      "speed": 0.73,
+      "scale": 1.18,
+      "intensity": 1.16,
+      "warp": 0.92,
+      "grain": 0.12,
+      "angle": 23,
+      "density": 1.07
+    }
+  },
+  {
+    "id": "perplex-52",
+    "name": "Jung Wolf",
+    "style": "perplex",
+    "colors": [
+      "#38050c",
+      "#584b4b",
+      "#f1b844",
+      "#ffffff"
+    ],
+    "source": "Chromotome · jung (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 243,
+      "speed": 0.67,
+      "scale": 1.45,
+      "intensity": 1.38,
+      "warp": 0.83,
+      "grain": 0.13,
+      "angle": 22,
+      "density": 0.95
+    }
+  },
+  {
+    "id": "perplex-53",
+    "name": "Purple White",
+    "style": "perplex",
+    "colors": [
+      "#2d1018",
+      "#d06e80",
+      "#f4e2d8",
+      "#ffffff"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 776,
+      "speed": 0.63,
+      "scale": 1.26,
+      "intensity": 1.46,
+      "warp": 1.11,
+      "grain": 0.13,
+      "angle": 10,
+      "density": 0.87
+    }
+  },
+  {
+    "id": "perplex-54",
+    "name": "Sunny Morning",
+    "style": "perplex",
+    "colors": [
+      "#3d0e00",
+      "#ffaa44",
+      "#f6d365",
+      "#fef0e0"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 298,
+      "speed": 0.64,
+      "scale": 1.25,
+      "intensity": 1.15,
+      "warp": 0.73,
+      "grain": 0.13,
+      "angle": 120,
+      "density": 0.88
+    }
+  },
+  {
+    "id": "perplex-55",
+    "name": "Ducci U",
+    "style": "perplex",
+    "colors": [
+      "#000000",
+      "#47223d",
+      "#f6d700",
+      "#f2d692"
+    ],
+    "source": "Chromotome · ducci (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 125,
+      "speed": 0.72,
+      "scale": 1.49,
+      "intensity": 1.2,
+      "warp": 0.88,
+      "grain": 0.15,
+      "angle": 106,
+      "density": 0.89
+    }
+  }
+]

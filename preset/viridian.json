@@ -1,0 +1,1484 @@
+[
+  {
+    "id": "viridian-01",
+    "name": "Emerald Coast",
+    "style": "viridian",
+    "colors": [
+      "#021a14",
+      "#047857",
+      "#34d399",
+      "#d1fae5"
+    ],
+    "source": "Wonder Curated",
+    "tags": [
+      "green",
+      "signature"
+    ],
+    "params": {
+      "seed": 12,
+      "speed": 0.7,
+      "scale": 1.05,
+      "intensity": 1.15,
+      "warp": 0.95,
+      "grain": 0.1,
+      "angle": 65,
+      "density": 1
+    }
+  },
+  {
+    "id": "viridian-02",
+    "name": "Lagoon Tide",
+    "style": "viridian",
+    "colors": [
+      "#031d24",
+      "#0e7490",
+      "#2dd4bf",
+      "#ecfeff"
+    ],
+    "source": "Wonder Curated",
+    "tags": [
+      "green",
+      "signature"
+    ],
+    "params": {
+      "seed": 49,
+      "speed": 0.7,
+      "scale": 1.05,
+      "intensity": 1.15,
+      "warp": 0.95,
+      "grain": 0.1,
+      "angle": 65,
+      "density": 1
+    }
+  },
+  {
+    "id": "viridian-03",
+    "name": "Moss Canopy",
+    "style": "viridian",
+    "colors": [
+      "#081c0d",
+      "#15803d",
+      "#84cc16",
+      "#f7fee7"
+    ],
+    "source": "Wonder Curated",
+    "tags": [
+      "green",
+      "signature"
+    ],
+    "params": {
+      "seed": 86,
+      "speed": 0.7,
+      "scale": 1.05,
+      "intensity": 1.15,
+      "warp": 0.95,
+      "grain": 0.1,
+      "angle": 65,
+      "density": 1
+    }
+  },
+  {
+    "id": "viridian-04",
+    "name": "Between The Clouds",
+    "style": "viridian",
+    "colors": [
+      "#373b44",
+      "#656671",
+      "#58897c",
+      "#73c8a9"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 188,
+      "speed": 0.61,
+      "scale": 0.94,
+      "intensity": 1.27,
+      "warp": 0.72,
+      "grain": 0.07,
+      "angle": 89,
+      "density": 1.15
+    }
+  },
+  {
+    "id": "viridian-05",
+    "name": "Harvey",
+    "style": "viridian",
+    "colors": [
+      "#1f4037",
+      "#569078",
+      "#99f2c8",
+      "#ebfcf9"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 331,
+      "speed": 0.69,
+      "scale": 1.01,
+      "intensity": 1.25,
+      "warp": 0.82,
+      "grain": 0.15,
+      "angle": 30,
+      "density": 1.13
+    }
+  },
+  {
+    "id": "viridian-06",
+    "name": "Petrol",
+    "style": "viridian",
+    "colors": [
+      "#536976",
+      "#858ea0",
+      "#8ca3a1",
+      "#bbd2c5"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 354,
+      "speed": 0.64,
+      "scale": 1.28,
+      "intensity": 1.2,
+      "warp": 1.2,
+      "grain": 0.17,
+      "angle": 59,
+      "density": 0.86
+    }
+  },
+  {
+    "id": "viridian-07",
+    "name": "System.# 08",
+    "style": "viridian",
+    "colors": [
+      "#272c3f",
+      "#f6625a",
+      "#92b29f",
+      "#ffffff"
+    ],
+    "source": "Chromotome · system (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 614,
+      "speed": 0.85,
+      "scale": 1.1,
+      "intensity": 1.04,
+      "warp": 0.79,
+      "grain": 0.17,
+      "angle": 20,
+      "density": 1.05
+    }
+  },
+  {
+    "id": "viridian-08",
+    "name": "Subu",
+    "style": "viridian",
+    "colors": [
+      "#20e3b2",
+      "#0cebeb",
+      "#25f1bc",
+      "#29ffc6"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 552,
+      "speed": 0.74,
+      "scale": 1.24,
+      "intensity": 1.16,
+      "warp": 1.22,
+      "grain": 0.17,
+      "angle": 122,
+      "density": 0.93
+    }
+  },
+  {
+    "id": "viridian-09",
+    "name": "Dale Paddle",
+    "style": "viridian",
+    "colors": [
+      "#515e8c",
+      "#4781c1",
+      "#abe9e8",
+      "#ffffff"
+    ],
+    "source": "Chromotome · dale (GitHub)",
+    "tags": [
+      "bright",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 207,
+      "speed": 0.69,
+      "scale": 0.86,
+      "intensity": 1.36,
+      "warp": 1.23,
+      "grain": 0.11,
+      "angle": 84,
+      "density": 1.12
+    }
+  },
+  {
+    "id": "viridian-10",
+    "name": "Neon Life",
+    "style": "viridian",
+    "colors": [
+      "#71d7fb",
+      "#12fff7",
+      "#6bffcd",
+      "#b3ffab"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 731,
+      "speed": 0.59,
+      "scale": 0.96,
+      "intensity": 1.06,
+      "warp": 1.02,
+      "grain": 0.09,
+      "angle": 105,
+      "density": 1.18
+    }
+  },
+  {
+    "id": "viridian-11",
+    "name": "Azure Pop",
+    "style": "viridian",
+    "colors": [
+      "#ef32d9",
+      "#c18ee9",
+      "#89fffd",
+      "#e5f7fe"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 398,
+      "speed": 0.72,
+      "scale": 0.97,
+      "intensity": 1.25,
+      "warp": 0.77,
+      "grain": 0.16,
+      "angle": 84,
+      "density": 0.98
+    }
+  },
+  {
+    "id": "viridian-12",
+    "name": "Faraway River",
+    "style": "viridian",
+    "colors": [
+      "#6e45e2",
+      "#7a85d9",
+      "#88d3ce",
+      "#cde3ea"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 763,
+      "speed": 0.6,
+      "scale": 1.17,
+      "intensity": 1.06,
+      "warp": 1.04,
+      "grain": 0.06,
+      "angle": -20,
+      "density": 0.89
+    }
+  },
+  {
+    "id": "viridian-13",
+    "name": "Aqua Marine",
+    "style": "viridian",
+    "colors": [
+      "#1a2980",
+      "#1f74a3",
+      "#26d0ce",
+      "#72c0e0"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 225,
+      "speed": 0.77,
+      "scale": 1.01,
+      "intensity": 0.98,
+      "warp": 0.81,
+      "grain": 0.17,
+      "angle": 63,
+      "density": 0.99
+    }
+  },
+  {
+    "id": "viridian-14",
+    "name": "Cinnamint",
+    "style": "viridian",
+    "colors": [
+      "#4ac29a",
+      "#7eddc2",
+      "#bdfff3",
+      "#ffffff"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 65,
+      "speed": 0.58,
+      "scale": 0.95,
+      "intensity": 1.06,
+      "warp": 1,
+      "grain": 0.17,
+      "angle": 62,
+      "density": 1.05
+    }
+  },
+  {
+    "id": "viridian-15",
+    "name": "Perfect White",
+    "style": "viridian",
+    "colors": [
+      "#ffe6fa",
+      "#f0f3f7",
+      "#e3fdf5",
+      "#ffffff"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 840,
+      "speed": 0.85,
+      "scale": 1.2,
+      "intensity": 1.34,
+      "warp": 1.06,
+      "grain": 0.16,
+      "angle": -225,
+      "density": 1.07
+    }
+  },
+  {
+    "id": "viridian-16",
+    "name": "Shady Water",
+    "style": "viridian",
+    "colors": [
+      "#9face6",
+      "#87cfdd",
+      "#74ebd5",
+      "#eae9f8"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 800,
+      "speed": 0.67,
+      "scale": 0.9,
+      "intensity": 1.27,
+      "warp": 1.11,
+      "grain": 0.06,
+      "angle": 135,
+      "density": 1.19
+    }
+  },
+  {
+    "id": "viridian-17",
+    "name": "Calm Darya",
+    "style": "viridian",
+    "colors": [
+      "#5f2c82",
+      "#55608e",
+      "#49a09d",
+      "#84b0c0"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 794,
+      "speed": 0.56,
+      "scale": 0.91,
+      "intensity": 1.15,
+      "warp": 1.13,
+      "grain": 0.06,
+      "angle": 114,
+      "density": 1.08
+    }
+  },
+  {
+    "id": "viridian-18",
+    "name": "Aqua Guidance",
+    "style": "viridian",
+    "colors": [
+      "#007adf",
+      "#00adcf",
+      "#00ecbc",
+      "#4deafa"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 859,
+      "speed": 0.63,
+      "scale": 0.9,
+      "intensity": 1.3,
+      "warp": 0.8,
+      "grain": 0.11,
+      "angle": 135,
+      "density": 1.12
+    }
+  },
+  {
+    "id": "viridian-19",
+    "name": "Kye Meh",
+    "style": "viridian",
+    "colors": [
+      "#8360c3",
+      "#5d8bad",
+      "#2ebf91",
+      "#71d7d6"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 419,
+      "speed": 0.78,
+      "scale": 1.23,
+      "intensity": 1.22,
+      "warp": 1.2,
+      "grain": 0.07,
+      "angle": 31,
+      "density": 0.9
+    }
+  },
+  {
+    "id": "viridian-20",
+    "name": "Teal Love",
+    "style": "viridian",
+    "colors": [
+      "#11ffbd",
+      "#65ffb2",
+      "#70f8fb",
+      "#aaffa9"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 740,
+      "speed": 0.75,
+      "scale": 0.93,
+      "intensity": 1.35,
+      "warp": 1,
+      "grain": 0.05,
+      "angle": 128,
+      "density": 1
+    }
+  },
+  {
+    "id": "viridian-21",
+    "name": "System.# 01",
+    "style": "viridian",
+    "colors": [
+      "#1841fe",
+      "#fec101",
+      "#82e9b5",
+      "#ffffff"
+    ],
+    "source": "Chromotome · system (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 32,
+      "speed": 0.87,
+      "scale": 1.03,
+      "intensity": 1.22,
+      "warp": 1.19,
+      "grain": 0.09,
+      "angle": 13,
+      "density": 0.94
+    }
+  },
+  {
+    "id": "viridian-22",
+    "name": "Cc 239",
+    "style": "viridian",
+    "colors": [
+      "#78496b",
+      "#f0527f",
+      "#a7e0e2",
+      "#e0eff0"
+    ],
+    "source": "Chromotome · colourscafe (GitHub)",
+    "tags": [
+      "bright",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 311,
+      "speed": 0.74,
+      "scale": 0.84,
+      "intensity": 1.22,
+      "warp": 0.74,
+      "grain": 0.15,
+      "angle": 81,
+      "density": 1.19
+    }
+  },
+  {
+    "id": "viridian-23",
+    "name": "Florida Citrus",
+    "style": "viridian",
+    "colors": [
+      "#02aca5",
+      "#ea7251",
+      "#9ae2d3",
+      "#ebf7f0"
+    ],
+    "source": "Chromotome · misc (GitHub)",
+    "tags": [
+      "bright",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 27,
+      "speed": 0.78,
+      "scale": 1.05,
+      "intensity": 1.36,
+      "warp": 1.2,
+      "grain": 0.11,
+      "angle": 40,
+      "density": 1.11
+    }
+  },
+  {
+    "id": "viridian-24",
+    "name": "IIIT Delhi",
+    "style": "viridian",
+    "colors": [
+      "#808080",
+      "#639492",
+      "#3fada8",
+      "#7eb7ca"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 638,
+      "speed": 0.66,
+      "scale": 1.01,
+      "intensity": 1.03,
+      "warp": 0.75,
+      "grain": 0.14,
+      "angle": 59,
+      "density": 1.18
+    }
+  },
+  {
+    "id": "viridian-25",
+    "name": "Sharpeye Eagle",
+    "style": "viridian",
+    "colors": [
+      "#9890e3",
+      "#a3bdda",
+      "#b1f4cf",
+      "#ffffff"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 544,
+      "speed": 0.74,
+      "scale": 0.93,
+      "intensity": 1.34,
+      "warp": 0.98,
+      "grain": 0.1,
+      "angle": 135,
+      "density": 0.94
+    }
+  },
+  {
+    "id": "viridian-26",
+    "name": "Jupiter",
+    "style": "viridian",
+    "colors": [
+      "#023629",
+      "#c03a53",
+      "#aab5af",
+      "#e6e2d6"
+    ],
+    "source": "Chromotome · flourish (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 612,
+      "speed": 0.63,
+      "scale": 1.22,
+      "intensity": 1.02,
+      "warp": 0.82,
+      "grain": 0.13,
+      "angle": 72,
+      "density": 1.19
+    }
+  },
+  {
+    "id": "viridian-27",
+    "name": "Chitty Chitty Bang Bang",
+    "style": "viridian",
+    "colors": [
+      "#007991",
+      "#36b5b0",
+      "#78ffd6",
+      "#d5fefe"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 221,
+      "speed": 0.75,
+      "scale": 1.02,
+      "intensity": 1.06,
+      "warp": 1.01,
+      "grain": 0.05,
+      "angle": 92,
+      "density": 0.91
+    }
+  },
+  {
+    "id": "viridian-28",
+    "name": "Summer Games",
+    "style": "viridian",
+    "colors": [
+      "#60acfb",
+      "#00c9ff",
+      "#50e6c9",
+      "#92fe9d"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 307,
+      "speed": 0.59,
+      "scale": 1.18,
+      "intensity": 1.24,
+      "warp": 0.74,
+      "grain": 0.1,
+      "angle": 135,
+      "density": 1.02
+    }
+  },
+  {
+    "id": "viridian-29",
+    "name": "Beleko",
+    "style": "viridian",
+    "colors": [
+      "#ff1e56",
+      "#1e90ff",
+      "#8cada1",
+      "#f9c942"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 680,
+      "speed": 0.57,
+      "scale": 0.87,
+      "intensity": 1.12,
+      "warp": 1.17,
+      "grain": 0.11,
+      "angle": 29,
+      "density": 1.08
+    }
+  },
+  {
+    "id": "viridian-30",
+    "name": "Winter Night",
+    "style": "viridian",
+    "colors": [
+      "#122438",
+      "#dd672e",
+      "#87c7ca",
+      "#ebebeb"
+    ],
+    "source": "Chromotome · misc (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 713,
+      "speed": 0.82,
+      "scale": 0.87,
+      "intensity": 1,
+      "warp": 0.76,
+      "grain": 0.11,
+      "angle": 112,
+      "density": 1.19
+    }
+  },
+  {
+    "id": "viridian-31",
+    "name": "Moor",
+    "style": "viridian",
+    "colors": [
+      "#616161",
+      "#7b8e8d",
+      "#9bc5c3",
+      "#d7e1e5"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 511,
+      "speed": 0.75,
+      "scale": 0.85,
+      "intensity": 1.37,
+      "warp": 0.97,
+      "grain": 0.06,
+      "angle": 49,
+      "density": 0.92
+    }
+  },
+  {
+    "id": "viridian-32",
+    "name": "Quepal",
+    "style": "viridian",
+    "colors": [
+      "#11998e",
+      "#23c086",
+      "#38ef7d",
+      "#90f3d3"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 308,
+      "speed": 0.6,
+      "scale": 0.9,
+      "intensity": 1.35,
+      "warp": 0.9,
+      "grain": 0.16,
+      "angle": 96,
+      "density": 1.13
+    }
+  },
+  {
+    "id": "viridian-33",
+    "name": "New Life",
+    "style": "viridian",
+    "colors": [
+      "#43e97b",
+      "#3ef0a4",
+      "#38f9d7",
+      "#94ecf9"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 454,
+      "speed": 0.62,
+      "scale": 1.23,
+      "intensity": 1.38,
+      "warp": 1.05,
+      "grain": 0.15,
+      "angle": 135,
+      "density": 0.91
+    }
+  },
+  {
+    "id": "viridian-34",
+    "name": "Seashore",
+    "style": "viridian",
+    "colors": [
+      "#209cff",
+      "#40bbe9",
+      "#68e0cf",
+      "#b6e5ed"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 780,
+      "speed": 0.57,
+      "scale": 1.14,
+      "intensity": 1.24,
+      "warp": 0.93,
+      "grain": 0.07,
+      "angle": 135,
+      "density": 1.02
+    }
+  },
+  {
+    "id": "viridian-35",
+    "name": "Pacific Dream",
+    "style": "viridian",
+    "colors": [
+      "#0f3443",
+      "#244e8a",
+      "#239775",
+      "#34e89e"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 485,
+      "speed": 0.73,
+      "scale": 0.92,
+      "intensity": 1.18,
+      "warp": 1,
+      "grain": 0.06,
+      "angle": 77,
+      "density": 1.1
+    }
+  },
+  {
+    "id": "viridian-36",
+    "name": "Under Blue Green",
+    "style": "viridian",
+    "colors": [
+      "#051937",
+      "#004d7a",
+      "#00bf72",
+      "#a8eb12"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 658,
+      "speed": 0.7,
+      "scale": 1.29,
+      "intensity": 1.19,
+      "warp": 1.06,
+      "grain": 0.12,
+      "angle": 71,
+      "density": 1.07
+    }
+  },
+  {
+    "id": "viridian-37",
+    "name": "Dt 04",
+    "style": "viridian",
+    "colors": [
+      "#50978e",
+      "#89b1b9",
+      "#acc8bb",
+      "#f7f0df"
+    ],
+    "source": "Chromotome · duotone (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 662,
+      "speed": 0.87,
+      "scale": 0.91,
+      "intensity": 1.05,
+      "warp": 0.98,
+      "grain": 0.15,
+      "angle": 95,
+      "density": 1.15
+    }
+  },
+  {
+    "id": "viridian-38",
+    "name": "EasyMed",
+    "style": "viridian",
+    "colors": [
+      "#45b649",
+      "#98cf53",
+      "#8acda0",
+      "#dce35b"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 518,
+      "speed": 0.82,
+      "scale": 1.29,
+      "intensity": 1.14,
+      "warp": 0.94,
+      "grain": 0.06,
+      "angle": 21,
+      "density": 0.88
+    }
+  },
+  {
+    "id": "viridian-39",
+    "name": "Martini",
+    "style": "viridian",
+    "colors": [
+      "#24fe41",
+      "#9bfd44",
+      "#83fbb7",
+      "#fdfc47"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 756,
+      "speed": 0.65,
+      "scale": 1.13,
+      "intensity": 0.99,
+      "warp": 0.78,
+      "grain": 0.11,
+      "angle": 120,
+      "density": 1.17
+    }
+  },
+  {
+    "id": "viridian-40",
+    "name": "Disco",
+    "style": "viridian",
+    "colors": [
+      "#556270",
+      "#878a9a",
+      "#519d9e",
+      "#4ecdc4"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 82,
+      "speed": 0.62,
+      "scale": 0.92,
+      "intensity": 1.2,
+      "warp": 0.97,
+      "grain": 0.15,
+      "angle": 95,
+      "density": 1.1
+    }
+  },
+  {
+    "id": "viridian-41",
+    "name": "Old Hat",
+    "style": "viridian",
+    "colors": [
+      "#e4afcb",
+      "#b8cbb8",
+      "#7edbdc",
+      "#c2ce9c"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 493,
+      "speed": 0.78,
+      "scale": 0.91,
+      "intensity": 1.28,
+      "warp": 0.77,
+      "grain": 0.15,
+      "angle": 135,
+      "density": 1.02
+    }
+  },
+  {
+    "id": "viridian-42",
+    "name": "Peach Sea",
+    "style": "viridian",
+    "colors": [
+      "#e6ae8c",
+      "#cabcaa",
+      "#a8cecf",
+      "#e4ebef"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 293,
+      "speed": 0.67,
+      "scale": 0.87,
+      "intensity": 1,
+      "warp": 1.04,
+      "grain": 0.08,
+      "angle": 356,
+      "density": 0.91
+    }
+  },
+  {
+    "id": "viridian-43",
+    "name": "Blessing",
+    "style": "viridian",
+    "colors": [
+      "#fddb92",
+      "#e9eac3",
+      "#d1fdff",
+      "#ffffff"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 741,
+      "speed": 0.64,
+      "scale": 1.3,
+      "intensity": 1.1,
+      "warp": 1.05,
+      "grain": 0.11,
+      "angle": 135,
+      "density": 0.98
+    }
+  },
+  {
+    "id": "viridian-44",
+    "name": "African Field",
+    "style": "viridian",
+    "colors": [
+      "#65bd60",
+      "#5ac1a8",
+      "#4cc4cb",
+      "#3ec6ed"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 271,
+      "speed": 0.58,
+      "scale": 1.08,
+      "intensity": 1.04,
+      "warp": 0.8,
+      "grain": 0.11,
+      "angle": 135,
+      "density": 1
+    }
+  },
+  {
+    "id": "viridian-45",
+    "name": "Sea Weed",
+    "style": "viridian",
+    "colors": [
+      "#4cb8c4",
+      "#45c4ba",
+      "#3cd3ad",
+      "#8bdce0"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 145,
+      "speed": 0.64,
+      "scale": 1.1,
+      "intensity": 1.31,
+      "warp": 0.72,
+      "grain": 0.05,
+      "angle": 113,
+      "density": 0.92
+    }
+  },
+  {
+    "id": "viridian-46",
+    "name": "Cochiti Lake",
+    "style": "viridian",
+    "colors": [
+      "#93a5cf",
+      "#b7c6db",
+      "#e4efe9",
+      "#ffffff"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 307,
+      "speed": 0.68,
+      "scale": 1.01,
+      "intensity": 1.08,
+      "warp": 1.1,
+      "grain": 0.11,
+      "angle": 45,
+      "density": 1.14
+    }
+  },
+  {
+    "id": "viridian-47",
+    "name": "Gagarin View",
+    "style": "viridian",
+    "colors": [
+      "#6654f1",
+      "#a890f5",
+      "#69eacb",
+      "#eaccf8"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 768,
+      "speed": 0.65,
+      "scale": 1.2,
+      "intensity": 1.19,
+      "warp": 0.94,
+      "grain": 0.16,
+      "angle": -225,
+      "density": 0.87
+    }
+  },
+  {
+    "id": "viridian-48",
+    "name": "Mini",
+    "style": "viridian",
+    "colors": [
+      "#ff8235",
+      "#8dba81",
+      "#30e8bf",
+      "#fcdb94"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 649,
+      "speed": 0.79,
+      "scale": 0.88,
+      "intensity": 1.24,
+      "warp": 1.2,
+      "grain": 0.08,
+      "angle": 134,
+      "density": 1.18
+    }
+  },
+  {
+    "id": "viridian-49",
+    "name": "Aqualicious",
+    "style": "viridian",
+    "colors": [
+      "#50c9c3",
+      "#70d2cd",
+      "#96deda",
+      "#ddedf3"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 353,
+      "speed": 0.86,
+      "scale": 1.05,
+      "intensity": 1,
+      "warp": 1.04,
+      "grain": 0.12,
+      "angle": 90,
+      "density": 0.94
+    }
+  },
+  {
+    "id": "viridian-50",
+    "name": "Atlas",
+    "style": "viridian",
+    "colors": [
+      "#c779d0",
+      "#899dcc",
+      "#4bc0c8",
+      "#feac5e"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 52,
+      "speed": 0.86,
+      "scale": 0.97,
+      "intensity": 1.27,
+      "warp": 0.92,
+      "grain": 0.11,
+      "angle": 62,
+      "density": 1.05
+    }
+  },
+  {
+    "id": "viridian-51",
+    "name": "Under the Lake",
+    "style": "viridian",
+    "colors": [
+      "#093028",
+      "#15513d",
+      "#237a57",
+      "#3ebbae"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 403,
+      "speed": 0.81,
+      "scale": 1.26,
+      "intensity": 1.15,
+      "warp": 1.17,
+      "grain": 0.14,
+      "angle": 124,
+      "density": 0.86
+    }
+  },
+  {
+    "id": "viridian-52",
+    "name": "Miaka",
+    "style": "viridian",
+    "colors": [
+      "#fc354c",
+      "#8f737e",
+      "#0abfbc",
+      "#36baef"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 834,
+      "speed": 0.68,
+      "scale": 1.29,
+      "intensity": 1.33,
+      "warp": 1.11,
+      "grain": 0.13,
+      "angle": 89,
+      "density": 0.9
+    }
+  },
+  {
+    "id": "viridian-53",
+    "name": "Rainbow Blue",
+    "style": "viridian",
+    "colors": [
+      "#0575e6",
+      "#5071f7",
+      "#02ba9c",
+      "#00f260"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 867,
+      "speed": 0.65,
+      "scale": 0.95,
+      "intensity": 0.99,
+      "warp": 0.72,
+      "grain": 0.06,
+      "angle": 114,
+      "density": 1.14
+    }
+  },
+  {
+    "id": "viridian-54",
+    "name": "Cocoaa Ice",
+    "style": "viridian",
+    "colors": [
+      "#7bccfc",
+      "#c0c0aa",
+      "#76d5d0",
+      "#1cefff"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 383,
+      "speed": 0.67,
+      "scale": 1.18,
+      "intensity": 1.08,
+      "warp": 0.76,
+      "grain": 0.13,
+      "angle": 98,
+      "density": 0.87
+    }
+  },
+  {
+    "id": "viridian-55",
+    "name": "Grown Early",
+    "style": "viridian",
+    "colors": [
+      "#0ba360",
+      "#21ad77",
+      "#3cba92",
+      "#81d1cf"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 183,
+      "speed": 0.85,
+      "scale": 1.05,
+      "intensity": 1.22,
+      "warp": 0.82,
+      "grain": 0.09,
+      "angle": 135,
+      "density": 1.09
+    }
+  }
+]

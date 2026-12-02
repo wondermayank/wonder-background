@@ -1,0 +1,1484 @@
+[
+  {
+    "id": "flora-01",
+    "name": "Lotus Silk",
+    "style": "flora",
+    "colors": [
+      "#260918",
+      "#8c2856",
+      "#f285ad",
+      "#ffe6ef"
+    ],
+    "source": "Wonder Curated",
+    "tags": [
+      "pastel",
+      "signature"
+    ],
+    "params": {
+      "seed": 12,
+      "speed": 0.65,
+      "scale": 0.9,
+      "intensity": 1.15,
+      "warp": 0.95,
+      "grain": 0.1,
+      "angle": 60,
+      "density": 1.1
+    }
+  },
+  {
+    "id": "flora-02",
+    "name": "Fern Canopy",
+    "style": "flora",
+    "colors": [
+      "#051f14",
+      "#14633e",
+      "#5fd18e",
+      "#e4ffef"
+    ],
+    "source": "Wonder Curated",
+    "tags": [
+      "pastel",
+      "signature"
+    ],
+    "params": {
+      "seed": 49,
+      "speed": 0.65,
+      "scale": 0.9,
+      "intensity": 1.15,
+      "warp": 0.95,
+      "grain": 0.1,
+      "angle": 60,
+      "density": 1.1
+    }
+  },
+  {
+    "id": "flora-03",
+    "name": "Iris Dew",
+    "style": "flora",
+    "colors": [
+      "#19113b",
+      "#5340a8",
+      "#a696f7",
+      "#f3f0ff"
+    ],
+    "source": "Wonder Curated",
+    "tags": [
+      "pastel",
+      "signature"
+    ],
+    "params": {
+      "seed": 86,
+      "speed": 0.65,
+      "scale": 0.9,
+      "intensity": 1.15,
+      "warp": 0.95,
+      "grain": 0.1,
+      "angle": 60,
+      "density": 1.1
+    }
+  },
+  {
+    "id": "flora-04",
+    "name": "New Retrowave",
+    "style": "flora",
+    "colors": [
+      "#3b41c5",
+      "#a981bb",
+      "#d4a5b2",
+      "#ffc8a9"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 491,
+      "speed": 0.69,
+      "scale": 0.75,
+      "intensity": 1.19,
+      "warp": 1.23,
+      "grain": 0.09,
+      "angle": 135,
+      "density": 1.22
+    }
+  },
+  {
+    "id": "flora-05",
+    "name": "Dt 04",
+    "style": "flora",
+    "colors": [
+      "#50978e",
+      "#89b1b9",
+      "#acc8bb",
+      "#f7f0df"
+    ],
+    "source": "Chromotome · duotone (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 337,
+      "speed": 0.59,
+      "scale": 0.86,
+      "intensity": 1.27,
+      "warp": 1.11,
+      "grain": 0.08,
+      "angle": 64,
+      "density": 1.14
+    }
+  },
+  {
+    "id": "flora-06",
+    "name": "EasyMed",
+    "style": "flora",
+    "colors": [
+      "#45b649",
+      "#98cf53",
+      "#8acda0",
+      "#dce35b"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 671,
+      "speed": 0.59,
+      "scale": 0.76,
+      "intensity": 1.14,
+      "warp": 0.79,
+      "grain": 0.15,
+      "angle": 352,
+      "density": 1.04
+    }
+  },
+  {
+    "id": "flora-07",
+    "name": "Jud Cabinet",
+    "style": "flora",
+    "colors": [
+      "#1477bb",
+      "#41bb9b",
+      "#f0afb7",
+      "#e3ded8"
+    ],
+    "source": "Chromotome · judson (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 806,
+      "speed": 0.76,
+      "scale": 1.04,
+      "intensity": 1.16,
+      "warp": 0.75,
+      "grain": 0.1,
+      "angle": 87,
+      "density": 1.28
+    }
+  },
+  {
+    "id": "flora-08",
+    "name": "Jungle",
+    "style": "flora",
+    "colors": [
+      "#151c2e",
+      "#689c7d",
+      "#e2a1a8",
+      "#e5f4e9"
+    ],
+    "source": "Chromotome · flourish (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 855,
+      "speed": 0.71,
+      "scale": 0.83,
+      "intensity": 1.3,
+      "warp": 0.92,
+      "grain": 0.15,
+      "angle": 42,
+      "density": 1.1
+    }
+  },
+  {
+    "id": "flora-09",
+    "name": "Cochiti Lake",
+    "style": "flora",
+    "colors": [
+      "#93a5cf",
+      "#b7c6db",
+      "#e4efe9",
+      "#ffffff"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 297,
+      "speed": 0.53,
+      "scale": 1.11,
+      "intensity": 1.24,
+      "warp": 0.78,
+      "grain": 0.07,
+      "angle": 45,
+      "density": 1.05
+    }
+  },
+  {
+    "id": "flora-10",
+    "name": "Young Grass",
+    "style": "flora",
+    "colors": [
+      "#00e3ae",
+      "#55e281",
+      "#9be15d",
+      "#45eefa"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 405,
+      "speed": 0.69,
+      "scale": 1.02,
+      "intensity": 1.25,
+      "warp": 0.72,
+      "grain": 0.11,
+      "angle": 135,
+      "density": 1.05
+    }
+  },
+  {
+    "id": "flora-11",
+    "name": "Confident Cloud",
+    "style": "flora",
+    "colors": [
+      "#dad4ec",
+      "#e5ddeb",
+      "#f3e7e9",
+      "#ffffff"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 772,
+      "speed": 0.55,
+      "scale": 0.79,
+      "intensity": 1.1,
+      "warp": 1.01,
+      "grain": 0.09,
+      "angle": 135,
+      "density": 1.13
+    }
+  },
+  {
+    "id": "flora-12",
+    "name": "Jud Mural",
+    "style": "flora",
+    "colors": [
+      "#ca3122",
+      "#4a93a2",
+      "#e2b9bd",
+      "#e3ded8"
+    ],
+    "source": "Chromotome · judson (GitHub)",
+    "tags": [
+      "bright",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 748,
+      "speed": 0.63,
+      "scale": 0.98,
+      "intensity": 1.28,
+      "warp": 0.85,
+      "grain": 0.12,
+      "angle": 352,
+      "density": 1.07
+    }
+  },
+  {
+    "id": "flora-13",
+    "name": "Soft Grass",
+    "style": "flora",
+    "colors": [
+      "#c1dfc4",
+      "#cee5cf",
+      "#deecdd",
+      "#ffffff"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 799,
+      "speed": 0.69,
+      "scale": 1.02,
+      "intensity": 1.2,
+      "warp": 0.72,
+      "grain": 0.14,
+      "angle": 135,
+      "density": 1.32
+    }
+  },
+  {
+    "id": "flora-14",
+    "name": "Sel",
+    "style": "flora",
+    "colors": [
+      "#00467f",
+      "#4a8280",
+      "#a5cc82",
+      "#cbe4c5"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 410,
+      "speed": 0.57,
+      "scale": 0.82,
+      "intensity": 1.31,
+      "warp": 1.13,
+      "grain": 0.14,
+      "angle": 59,
+      "density": 1.19
+    }
+  },
+  {
+    "id": "flora-15",
+    "name": "Radar",
+    "style": "flora",
+    "colors": [
+      "#a770ef",
+      "#cf8bf3",
+      "#e6a2c7",
+      "#fdb99b"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 727,
+      "speed": 0.69,
+      "scale": 0.85,
+      "intensity": 1.09,
+      "warp": 0.78,
+      "grain": 0.15,
+      "angle": 126,
+      "density": 1.08
+    }
+  },
+  {
+    "id": "flora-16",
+    "name": "Ultra Voilet",
+    "style": "flora",
+    "colors": [
+      "#654ea3",
+      "#a17ab4",
+      "#eaafc8",
+      "#fdf8f9"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 300,
+      "speed": 0.7,
+      "scale": 1.11,
+      "intensity": 1.22,
+      "warp": 1.11,
+      "grain": 0.15,
+      "angle": 353,
+      "density": 1.02
+    }
+  },
+  {
+    "id": "flora-17",
+    "name": "Emerald Sea",
+    "style": "flora",
+    "colors": [
+      "#05386b",
+      "#2c817e",
+      "#5cdb95",
+      "#aae9d9"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 326,
+      "speed": 0.55,
+      "scale": 0.94,
+      "intensity": 1.22,
+      "warp": 1,
+      "grain": 0.17,
+      "angle": 101,
+      "density": 1.29
+    }
+  },
+  {
+    "id": "flora-18",
+    "name": "Harvest",
+    "style": "flora",
+    "colors": [
+      "#313a42",
+      "#1b9268",
+      "#8eac9b",
+      "#e5e2cf"
+    ],
+    "source": "Chromotome · flourish (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 30,
+      "speed": 0.62,
+      "scale": 0.95,
+      "intensity": 1.14,
+      "warp": 1.18,
+      "grain": 0.05,
+      "angle": 89,
+      "density": 0.96
+    }
+  },
+  {
+    "id": "flora-19",
+    "name": "Flower",
+    "style": "flora",
+    "colors": [
+      "#cc86d1",
+      "#d5c9c6",
+      "#e8cae1",
+      "#dcffbd"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 559,
+      "speed": 0.58,
+      "scale": 0.9,
+      "intensity": 1.34,
+      "warp": 1.14,
+      "grain": 0.15,
+      "angle": 45,
+      "density": 1.32
+    }
+  },
+  {
+    "id": "flora-20",
+    "name": "Mayo 2",
+    "style": "flora",
+    "colors": [
+      "#242424",
+      "#7ca994",
+      "#f1bbc9",
+      "#f5f6f1"
+    ],
+    "source": "Chromotome · mayo (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 301,
+      "speed": 0.66,
+      "scale": 1.05,
+      "intensity": 1,
+      "warp": 0.93,
+      "grain": 0.15,
+      "angle": 360,
+      "density": 1.1
+    }
+  },
+  {
+    "id": "flora-21",
+    "name": "Digital Water",
+    "style": "flora",
+    "colors": [
+      "#acb6e5",
+      "#8dd3dc",
+      "#74ebd5",
+      "#f3f2fa"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 431,
+      "speed": 0.61,
+      "scale": 0.8,
+      "intensity": 1.18,
+      "warp": 0.84,
+      "grain": 0.1,
+      "angle": 78,
+      "density": 1.14
+    }
+  },
+  {
+    "id": "flora-22",
+    "name": "Crazy Orange I",
+    "style": "flora",
+    "colors": [
+      "#a83279",
+      "#c05f40",
+      "#cc6a87",
+      "#d38312"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 888,
+      "speed": 0.77,
+      "scale": 0.73,
+      "intensity": 1.31,
+      "warp": 0.76,
+      "grain": 0.09,
+      "angle": 28,
+      "density": 1.08
+    }
+  },
+  {
+    "id": "flora-23",
+    "name": "Sea Lord",
+    "style": "flora",
+    "colors": [
+      "#2cd8d5",
+      "#c5c1ff",
+      "#e2bee1",
+      "#ffbac3"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 497,
+      "speed": 0.65,
+      "scale": 1.11,
+      "intensity": 1.09,
+      "warp": 0.89,
+      "grain": 0.13,
+      "angle": -225,
+      "density": 1.22
+    }
+  },
+  {
+    "id": "flora-24",
+    "name": "Sea Blizz",
+    "style": "flora",
+    "colors": [
+      "#1cd8d2",
+      "#52e1cd",
+      "#93edc7",
+      "#e3f9f6"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 535,
+      "speed": 0.72,
+      "scale": 1.07,
+      "intensity": 1.06,
+      "warp": 0.96,
+      "grain": 0.1,
+      "angle": 30,
+      "density": 0.94
+    }
+  },
+  {
+    "id": "flora-25",
+    "name": "Cherfi",
+    "style": "flora",
+    "colors": [
+      "#2e2c1d",
+      "#cfb610",
+      "#99cb9f",
+      "#e3e2c5"
+    ],
+    "source": "Chromotome · flourish (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 380,
+      "speed": 0.63,
+      "scale": 0.87,
+      "intensity": 1.13,
+      "warp": 1.09,
+      "grain": 0.14,
+      "angle": 35,
+      "density": 1.31
+    }
+  },
+  {
+    "id": "flora-26",
+    "name": "Clean Mirror",
+    "style": "flora",
+    "colors": [
+      "#93a5cf",
+      "#b7c6db",
+      "#e4efe9",
+      "#ffffff"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 14,
+      "speed": 0.81,
+      "scale": 0.87,
+      "intensity": 1.37,
+      "warp": 0.83,
+      "grain": 0.15,
+      "angle": 45,
+      "density": 1.29
+    }
+  },
+  {
+    "id": "flora-27",
+    "name": "Forever Lost",
+    "style": "flora",
+    "colors": [
+      "#5d4157",
+      "#7f7f84",
+      "#a8caba",
+      "#e2ecea"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 458,
+      "speed": 0.79,
+      "scale": 0.89,
+      "intensity": 1.02,
+      "warp": 0.96,
+      "grain": 0.07,
+      "angle": 12,
+      "density": 1.13
+    }
+  },
+  {
+    "id": "flora-28",
+    "name": "Purple Division",
+    "style": "flora",
+    "colors": [
+      "#7028e4",
+      "#a566d8",
+      "#e5b2ca",
+      "#fcf7f8"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 228,
+      "speed": 0.68,
+      "scale": 0.78,
+      "intensity": 1.09,
+      "warp": 0.87,
+      "grain": 0.17,
+      "angle": 135,
+      "density": 1.05
+    }
+  },
+  {
+    "id": "flora-29",
+    "name": "Soft Cherish",
+    "style": "flora",
+    "colors": [
+      "#1c1a27",
+      "#801357",
+      "#e2c9cc",
+      "#dddcd7"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 860,
+      "speed": 0.7,
+      "scale": 0.99,
+      "intensity": 1.33,
+      "warp": 0.87,
+      "grain": 0.15,
+      "angle": 135,
+      "density": 1.14
+    }
+  },
+  {
+    "id": "flora-30",
+    "name": "Neon Green",
+    "style": "flora",
+    "colors": [
+      "#64965e",
+      "#98b89e",
+      "#74d076",
+      "#81ff8a"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 383,
+      "speed": 0.56,
+      "scale": 0.98,
+      "intensity": 1,
+      "warp": 1.19,
+      "grain": 0.13,
+      "angle": 110,
+      "density": 1.04
+    }
+  },
+  {
+    "id": "flora-31",
+    "name": "Black Rosé",
+    "style": "flora",
+    "colors": [
+      "#fc67fa",
+      "#f89af6",
+      "#f4c4f3",
+      "#fcc3ea"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 102,
+      "speed": 0.53,
+      "scale": 0.82,
+      "intensity": 1.26,
+      "warp": 0.74,
+      "grain": 0.09,
+      "angle": 48,
+      "density": 1.09
+    }
+  },
+  {
+    "id": "flora-32",
+    "name": "Kyoo Pal",
+    "style": "flora",
+    "colors": [
+      "#dd3e54",
+      "#aa896a",
+      "#6be585",
+      "#bbf1d7"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 523,
+      "speed": 0.69,
+      "scale": 1.06,
+      "intensity": 1.23,
+      "warp": 0.84,
+      "grain": 0.08,
+      "angle": 91,
+      "density": 1.27
+    }
+  },
+  {
+    "id": "flora-33",
+    "name": "System.# 08",
+    "style": "flora",
+    "colors": [
+      "#272c3f",
+      "#f6625a",
+      "#92b29f",
+      "#ffffff"
+    ],
+    "source": "Chromotome · system (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 32,
+      "speed": 0.67,
+      "scale": 1.08,
+      "intensity": 1.16,
+      "warp": 0.75,
+      "grain": 0.15,
+      "angle": 77,
+      "density": 1.24
+    }
+  },
+  {
+    "id": "flora-34",
+    "name": "Cherryblossoms",
+    "style": "flora",
+    "colors": [
+      "#bb377d",
+      "#d37b8f",
+      "#de8db8",
+      "#fbd3e9"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 524,
+      "speed": 0.68,
+      "scale": 0.99,
+      "intensity": 1.22,
+      "warp": 0.99,
+      "grain": 0.11,
+      "angle": 118,
+      "density": 1.11
+    }
+  },
+  {
+    "id": "flora-35",
+    "name": "Ladoga Bottom",
+    "style": "flora",
+    "colors": [
+      "#ebc0fd",
+      "#e3ceec",
+      "#d9ded8",
+      "#ffffff"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 842,
+      "speed": 0.65,
+      "scale": 1.05,
+      "intensity": 1.2,
+      "warp": 0.9,
+      "grain": 0.17,
+      "angle": 135,
+      "density": 1.06
+    }
+  },
+  {
+    "id": "flora-36",
+    "name": "Fresh Turboscent",
+    "style": "flora",
+    "colors": [
+      "#135058",
+      "#286d9f",
+      "#8da98b",
+      "#f1f2b5"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 825,
+      "speed": 0.63,
+      "scale": 0.73,
+      "intensity": 1.07,
+      "warp": 0.87,
+      "grain": 0.17,
+      "angle": 69,
+      "density": 1.32
+    }
+  },
+  {
+    "id": "flora-37",
+    "name": "Mirage 7",
+    "style": "flora",
+    "colors": [
+      "#15212a",
+      "#feab8d",
+      "#99c9bd",
+      "#f4c9a3"
+    ],
+    "source": "Nice Color Palettes (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 206,
+      "speed": 0.59,
+      "scale": 0.72,
+      "intensity": 1.15,
+      "warp": 1.08,
+      "grain": 0.06,
+      "angle": 118,
+      "density": 1.01
+    }
+  },
+  {
+    "id": "flora-38",
+    "name": "Crest 10",
+    "style": "flora",
+    "colors": [
+      "#574b45",
+      "#ff7876",
+      "#bfd6c7",
+      "#e1e6e3"
+    ],
+    "source": "Nice Color Palettes (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 278,
+      "speed": 0.8,
+      "scale": 0.76,
+      "intensity": 0.99,
+      "warp": 1.21,
+      "grain": 0.07,
+      "angle": 6,
+      "density": 1.18
+    }
+  },
+  {
+    "id": "flora-39",
+    "name": "Prism 4",
+    "style": "flora",
+    "colors": [
+      "#615145",
+      "#54787d",
+      "#8ab8a8",
+      "#c6cca5"
+    ],
+    "source": "Nice Color Palettes (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 324,
+      "speed": 0.61,
+      "scale": 1.1,
+      "intensity": 1.34,
+      "warp": 1.12,
+      "grain": 0.06,
+      "angle": 35,
+      "density": 1.02
+    }
+  },
+  {
+    "id": "flora-40",
+    "name": "Ray 12",
+    "style": "flora",
+    "colors": [
+      "#3b3e37",
+      "#d39088",
+      "#9fb39b",
+      "#f0ddb5"
+    ],
+    "source": "Nice Color Palettes (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 561,
+      "speed": 0.79,
+      "scale": 1.04,
+      "intensity": 1.27,
+      "warp": 1.15,
+      "grain": 0.07,
+      "angle": 25,
+      "density": 1.01
+    }
+  },
+  {
+    "id": "flora-41",
+    "name": "Vale 5",
+    "style": "flora",
+    "colors": [
+      "#2e1437",
+      "#51425f",
+      "#cad1c3",
+      "#e7eed0"
+    ],
+    "source": "Nice Color Palettes (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 862,
+      "speed": 0.57,
+      "scale": 0.88,
+      "intensity": 1.01,
+      "warp": 0.9,
+      "grain": 0.12,
+      "angle": 109,
+      "density": 1.13
+    }
+  },
+  {
+    "id": "flora-42",
+    "name": "Flux 7",
+    "style": "flora",
+    "colors": [
+      "#1c0f0e",
+      "#db5643",
+      "#9fb38f",
+      "#c5bd99"
+    ],
+    "source": "Nice Color Palettes (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 281,
+      "speed": 0.57,
+      "scale": 0.79,
+      "intensity": 1.08,
+      "warp": 1.2,
+      "grain": 0.07,
+      "angle": 38,
+      "density": 1.04
+    }
+  },
+  {
+    "id": "flora-43",
+    "name": "Frost 13",
+    "style": "flora",
+    "colors": [
+      "#2f2e30",
+      "#e84b2c",
+      "#7cd164",
+      "#e6d839"
+    ],
+    "source": "Nice Color Palettes (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 840,
+      "speed": 0.52,
+      "scale": 0.91,
+      "intensity": 1.08,
+      "warp": 0.73,
+      "grain": 0.12,
+      "angle": 2,
+      "density": 0.99
+    }
+  },
+  {
+    "id": "flora-44",
+    "name": "Shady Water",
+    "style": "flora",
+    "colors": [
+      "#9face6",
+      "#87cfdd",
+      "#74ebd5",
+      "#eae9f8"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 371,
+      "speed": 0.62,
+      "scale": 0.8,
+      "intensity": 1.19,
+      "warp": 1.04,
+      "grain": 0.09,
+      "angle": 135,
+      "density": 1
+    }
+  },
+  {
+    "id": "flora-45",
+    "name": "Chroma 6",
+    "style": "flora",
+    "colors": [
+      "#1f0310",
+      "#442433",
+      "#aae3ab",
+      "#f6f0bc"
+    ],
+    "source": "Nice Color Palettes (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 568,
+      "speed": 0.7,
+      "scale": 0.87,
+      "intensity": 1.08,
+      "warp": 0.74,
+      "grain": 0.11,
+      "angle": 41,
+      "density": 0.99
+    }
+  },
+  {
+    "id": "flora-46",
+    "name": "Glow 8",
+    "style": "flora",
+    "colors": [
+      "#361f2d",
+      "#63203d",
+      "#88baa3",
+      "#e4e6c3"
+    ],
+    "source": "Nice Color Palettes (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 572,
+      "speed": 0.65,
+      "scale": 1.06,
+      "intensity": 1.36,
+      "warp": 1.07,
+      "grain": 0.06,
+      "angle": 5,
+      "density": 0.99
+    }
+  },
+  {
+    "id": "flora-47",
+    "name": "Mist 10",
+    "style": "flora",
+    "colors": [
+      "#2c171c",
+      "#ff667c",
+      "#b6d0a0",
+      "#f9e5c0"
+    ],
+    "source": "Nice Color Palettes (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 158,
+      "speed": 0.74,
+      "scale": 0.74,
+      "intensity": 1.01,
+      "warp": 1.07,
+      "grain": 0.12,
+      "angle": 119,
+      "density": 1.25
+    }
+  },
+  {
+    "id": "flora-48",
+    "name": "Zenith 14",
+    "style": "flora",
+    "colors": [
+      "#57342d",
+      "#f28a49",
+      "#9dbfa4",
+      "#f7e3b2"
+    ],
+    "source": "Nice Color Palettes (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 83,
+      "speed": 0.56,
+      "scale": 0.9,
+      "intensity": 1.36,
+      "warp": 1.19,
+      "grain": 0.14,
+      "angle": 68,
+      "density": 1.07
+    }
+  },
+  {
+    "id": "flora-49",
+    "name": "Tundra 2",
+    "style": "flora",
+    "colors": [
+      "#3d3638",
+      "#b66239",
+      "#b0a1a4",
+      "#e3dad2"
+    ],
+    "source": "Chromotome · tundra (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 342,
+      "speed": 0.79,
+      "scale": 0.97,
+      "intensity": 1,
+      "warp": 1.06,
+      "grain": 0.15,
+      "angle": 78,
+      "density": 1.13
+    }
+  },
+  {
+    "id": "flora-50",
+    "name": "Zenith 8",
+    "style": "flora",
+    "colors": [
+      "#6b6b6b",
+      "#ff7857",
+      "#95de90",
+      "#cef781"
+    ],
+    "source": "Nice Color Palettes (GitHub)",
+    "tags": [
+      "bright",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 623,
+      "speed": 0.59,
+      "scale": 0.75,
+      "intensity": 1.01,
+      "warp": 0.89,
+      "grain": 0.1,
+      "angle": 50,
+      "density": 1.16
+    }
+  },
+  {
+    "id": "flora-51",
+    "name": "Zephyr 16",
+    "style": "flora",
+    "colors": [
+      "#a76378",
+      "#ef8184",
+      "#a8c896",
+      "#efe2bf"
+    ],
+    "source": "Nice Color Palettes (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 711,
+      "speed": 0.65,
+      "scale": 0.76,
+      "intensity": 1.36,
+      "warp": 0.78,
+      "grain": 0.16,
+      "angle": 71,
+      "density": 1.06
+    }
+  },
+  {
+    "id": "flora-52",
+    "name": "Haze 3",
+    "style": "flora",
+    "colors": [
+      "#181619",
+      "#e32f21",
+      "#abccbd",
+      "#e4ded0"
+    ],
+    "source": "Nice Color Palettes (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 296,
+      "speed": 0.55,
+      "scale": 0.98,
+      "intensity": 1.18,
+      "warp": 0.9,
+      "grain": 0.1,
+      "angle": 46,
+      "density": 1.13
+    }
+  },
+  {
+    "id": "flora-53",
+    "name": "Velvet 19",
+    "style": "flora",
+    "colors": [
+      "#33211c",
+      "#ae0c3e",
+      "#afcca8",
+      "#f5eec3"
+    ],
+    "source": "Nice Color Palettes (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 199,
+      "speed": 0.68,
+      "scale": 1.11,
+      "intensity": 1.16,
+      "warp": 0.74,
+      "grain": 0.16,
+      "angle": 58,
+      "density": 1.08
+    }
+  },
+  {
+    "id": "flora-54",
+    "name": "Star Wine",
+    "style": "flora",
+    "colors": [
+      "#b465da",
+      "#ee609c",
+      "#cf6cc9",
+      "#b8cbb8"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 908,
+      "speed": 0.68,
+      "scale": 0.76,
+      "intensity": 1.01,
+      "warp": 1.04,
+      "grain": 0.13,
+      "angle": 135,
+      "density": 0.98
+    }
+  },
+  {
+    "id": "flora-55",
+    "name": "System.# 01",
+    "style": "flora",
+    "colors": [
+      "#1841fe",
+      "#fec101",
+      "#82e9b5",
+      "#ffffff"
+    ],
+    "source": "Chromotome · system (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 371,
+      "speed": 0.71,
+      "scale": 0.83,
+      "intensity": 1.16,
+      "warp": 0.76,
+      "grain": 0.08,
+      "angle": 32,
+      "density": 1.04
+    }
+  }
+]

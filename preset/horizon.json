@@ -1,0 +1,1484 @@
+[
+  {
+    "id": "horizon-01",
+    "name": "Dusk Line",
+    "style": "horizon",
+    "colors": [
+      "#090d24",
+      "#2c3e75",
+      "#f97316",
+      "#fde68a"
+    ],
+    "source": "Wonder Curated",
+    "tags": [
+      "atmospheric",
+      "signature"
+    ],
+    "params": {
+      "seed": 12,
+      "speed": 0.5,
+      "scale": 1,
+      "intensity": 1.2,
+      "warp": 0.5,
+      "grain": 0.14,
+      "angle": 0,
+      "density": 1
+    }
+  },
+  {
+    "id": "horizon-02",
+    "name": "Dawn Sea",
+    "style": "horizon",
+    "colors": [
+      "#061a26",
+      "#0e7490",
+      "#67e8f9",
+      "#fff7ed"
+    ],
+    "source": "Wonder Curated",
+    "tags": [
+      "atmospheric",
+      "signature"
+    ],
+    "params": {
+      "seed": 49,
+      "speed": 0.5,
+      "scale": 1,
+      "intensity": 1.2,
+      "warp": 0.5,
+      "grain": 0.14,
+      "angle": 0,
+      "density": 1
+    }
+  },
+  {
+    "id": "horizon-03",
+    "name": "Desert Dusk",
+    "style": "horizon",
+    "colors": [
+      "#1c0a0a",
+      "#7c2d12",
+      "#fb923c",
+      "#fef3c7"
+    ],
+    "source": "Wonder Curated",
+    "tags": [
+      "atmospheric",
+      "signature"
+    ],
+    "params": {
+      "seed": 86,
+      "speed": 0.5,
+      "scale": 1,
+      "intensity": 1.2,
+      "warp": 0.5,
+      "grain": 0.14,
+      "angle": 0,
+      "density": 1
+    }
+  },
+  {
+    "id": "horizon-04",
+    "name": "Titanium",
+    "style": "horizon",
+    "colors": [
+      "#283048",
+      "#525d6c",
+      "#859398",
+      "#babcbf"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 666,
+      "speed": 0.5,
+      "scale": 1.07,
+      "intensity": 1.31,
+      "warp": 0.49,
+      "grain": 0.14,
+      "angle": 345,
+      "density": 1.05
+    }
+  },
+  {
+    "id": "horizon-05",
+    "name": "Joomla",
+    "style": "horizon",
+    "colors": [
+      "#1e3c72",
+      "#234683",
+      "#2a5298",
+      "#555cc9"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 188,
+      "speed": 0.5,
+      "scale": 1.12,
+      "intensity": 1.18,
+      "warp": 0.5,
+      "grain": 0.12,
+      "angle": 331,
+      "density": 0.99
+    }
+  },
+  {
+    "id": "horizon-06",
+    "name": "Hyper Blue",
+    "style": "horizon",
+    "colors": [
+      "#1f16d8",
+      "#0a2a88",
+      "#3584bd",
+      "#59cde9"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 55,
+      "speed": 0.49,
+      "scale": 0.84,
+      "intensity": 1.24,
+      "warp": 0.46,
+      "grain": 0.12,
+      "angle": 8,
+      "density": 1.01
+    }
+  },
+  {
+    "id": "horizon-07",
+    "name": "Ducci Jb",
+    "style": "horizon",
+    "colors": [
+      "#050006",
+      "#395e54",
+      "#e77b4d",
+      "#efe0bc"
+    ],
+    "source": "Chromotome · ducci (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 802,
+      "speed": 0.51,
+      "scale": 1,
+      "intensity": 1.24,
+      "warp": 0.56,
+      "grain": 0.19,
+      "angle": 26,
+      "density": 0.86
+    }
+  },
+  {
+    "id": "horizon-08",
+    "name": "Kaffeprat",
+    "style": "horizon",
+    "colors": [
+      "#484a42",
+      "#9a8c73",
+      "#d8cdbe",
+      "#ffffff"
+    ],
+    "source": "Chromotome · misc (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 802,
+      "speed": 0.61,
+      "scale": 1.11,
+      "intensity": 1.32,
+      "warp": 0.47,
+      "grain": 0.1,
+      "angle": 354,
+      "density": 1.19
+    }
+  },
+  {
+    "id": "horizon-09",
+    "name": "Royal Blue + Petrol",
+    "style": "horizon",
+    "colors": [
+      "#292e49",
+      "#3e4c60",
+      "#536976",
+      "#bbd2c5"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 334,
+      "speed": 0.51,
+      "scale": 0.99,
+      "intensity": 1.41,
+      "warp": 0.54,
+      "grain": 0.15,
+      "angle": 316,
+      "density": 0.95
+    }
+  },
+  {
+    "id": "horizon-10",
+    "name": "By Design",
+    "style": "horizon",
+    "colors": [
+      "#ec2f4b",
+      "#6a6dae",
+      "#009fff",
+      "#f09786"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 794,
+      "speed": 0.52,
+      "scale": 1.12,
+      "intensity": 1.18,
+      "warp": 0.54,
+      "grain": 0.19,
+      "angle": 334,
+      "density": 1.02
+    }
+  },
+  {
+    "id": "horizon-11",
+    "name": "Awesome Pine",
+    "style": "horizon",
+    "colors": [
+      "#ebbba7",
+      "#dec0cb",
+      "#cfc7f8",
+      "#ffffff"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 425,
+      "speed": 0.61,
+      "scale": 0.85,
+      "intensity": 1.17,
+      "warp": 0.48,
+      "grain": 0.1,
+      "angle": 135,
+      "density": 1.11
+    }
+  },
+  {
+    "id": "horizon-12",
+    "name": "Hilda 01",
+    "style": "horizon",
+    "colors": [
+      "#ec5526",
+      "#f4ac12",
+      "#e7e8d4",
+      "#f7f4e2"
+    ],
+    "source": "Chromotome · hilda (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 262,
+      "speed": 0.53,
+      "scale": 0.93,
+      "intensity": 1.39,
+      "warp": 0.47,
+      "grain": 0.12,
+      "angle": 309,
+      "density": 0.99
+    }
+  },
+  {
+    "id": "horizon-13",
+    "name": "Premium White",
+    "style": "horizon",
+    "colors": [
+      "#d5d4d0",
+      "#e0e0dd",
+      "#eeeeec",
+      "#ffffff"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 54,
+      "speed": 0.49,
+      "scale": 1.19,
+      "intensity": 1.17,
+      "warp": 0.52,
+      "grain": 0.12,
+      "angle": 135,
+      "density": 1.09
+    }
+  },
+  {
+    "id": "horizon-14",
+    "name": "Cc 242",
+    "style": "horizon",
+    "colors": [
+      "#423c6f",
+      "#fa7b53",
+      "#fcd744",
+      "#faf4e4"
+    ],
+    "source": "Chromotome · colourscafe (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 695,
+      "speed": 0.41,
+      "scale": 1.01,
+      "intensity": 1.12,
+      "warp": 0.44,
+      "grain": 0.14,
+      "angle": 318,
+      "density": 0.9
+    }
+  },
+  {
+    "id": "horizon-15",
+    "name": "Moir",
+    "style": "horizon",
+    "colors": [
+      "#d4501e",
+      "#a49f4f",
+      "#f7c558",
+      "#f7f4ef"
+    ],
+    "source": "Chromotome · misc (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 595,
+      "speed": 0.47,
+      "scale": 0.91,
+      "intensity": 1.23,
+      "warp": 0.46,
+      "grain": 0.17,
+      "angle": 19,
+      "density": 1.02
+    }
+  },
+  {
+    "id": "horizon-16",
+    "name": "Spatial 03",
+    "style": "horizon",
+    "colors": [
+      "#4169ff",
+      "#a89ffd",
+      "#a5b7f9",
+      "#f6f6f4"
+    ],
+    "source": "Chromotome · spatial (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 497,
+      "speed": 0.54,
+      "scale": 0.8,
+      "intensity": 1.27,
+      "warp": 0.5,
+      "grain": 0.09,
+      "angle": 332,
+      "density": 0.91
+    }
+  },
+  {
+    "id": "horizon-17",
+    "name": "Mirage",
+    "style": "horizon",
+    "colors": [
+      "#16222a",
+      "#263e4b",
+      "#3a6073",
+      "#627ba7"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 204,
+      "speed": 0.61,
+      "scale": 1.14,
+      "intensity": 1.28,
+      "warp": 0.41,
+      "grain": 0.13,
+      "angle": 346,
+      "density": 0.92
+    }
+  },
+  {
+    "id": "horizon-18",
+    "name": "Floratopia",
+    "style": "horizon",
+    "colors": [
+      "#1e1a43",
+      "#4e4973",
+      "#cd902a",
+      "#f5d4bc"
+    ],
+    "source": "Chromotome · misc (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 553,
+      "speed": 0.44,
+      "scale": 0.87,
+      "intensity": 1.2,
+      "warp": 0.41,
+      "grain": 0.11,
+      "angle": 61,
+      "density": 0.91
+    }
+  },
+  {
+    "id": "horizon-19",
+    "name": "Earthly",
+    "style": "horizon",
+    "colors": [
+      "#649173",
+      "#9ab089",
+      "#dbd5a4",
+      "#f2f4e7"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 126,
+      "speed": 0.48,
+      "scale": 0.82,
+      "intensity": 1.28,
+      "warp": 0.62,
+      "grain": 0.19,
+      "angle": 36,
+      "density": 0.92
+    }
+  },
+  {
+    "id": "horizon-20",
+    "name": "Happy Fisher",
+    "style": "horizon",
+    "colors": [
+      "#66a6ff",
+      "#79d3fe",
+      "#c3cafd",
+      "#89f7fe"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 95,
+      "speed": 0.5,
+      "scale": 0.9,
+      "intensity": 1.21,
+      "warp": 0.64,
+      "grain": 0.15,
+      "angle": 120,
+      "density": 1.14
+    }
+  },
+  {
+    "id": "horizon-21",
+    "name": "Full Metal",
+    "style": "horizon",
+    "colors": [
+      "#d5dee7",
+      "#e2e7ed",
+      "#e5e9f0",
+      "#e8ebf2"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 868,
+      "speed": 0.55,
+      "scale": 1.17,
+      "intensity": 1.33,
+      "warp": 0.47,
+      "grain": 0.18,
+      "angle": 135,
+      "density": 1.05
+    }
+  },
+  {
+    "id": "horizon-22",
+    "name": "Timber",
+    "style": "horizon",
+    "colors": [
+      "#fc00ff",
+      "#8b63f0",
+      "#40c0fa",
+      "#00dbde"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 493,
+      "speed": 0.56,
+      "scale": 0.84,
+      "intensity": 1.15,
+      "warp": 0.56,
+      "grain": 0.2,
+      "angle": 0,
+      "density": 0.99
+    }
+  },
+  {
+    "id": "horizon-23",
+    "name": "Sunkist",
+    "style": "horizon",
+    "colors": [
+      "#f2994a",
+      "#f2af4b",
+      "#f2c94c",
+      "#f1f6a4"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 377,
+      "speed": 0.56,
+      "scale": 1.04,
+      "intensity": 1.38,
+      "warp": 0.39,
+      "grain": 0.09,
+      "angle": 4,
+      "density": 0.86
+    }
+  },
+  {
+    "id": "horizon-24",
+    "name": "Blue Red",
+    "style": "horizon",
+    "colors": [
+      "#960b33",
+      "#e51a18",
+      "#616684",
+      "#36b1c7"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 23,
+      "speed": 0.45,
+      "scale": 1,
+      "intensity": 1.16,
+      "warp": 0.49,
+      "grain": 0.12,
+      "angle": 66,
+      "density": 1.16
+    }
+  },
+  {
+    "id": "horizon-25",
+    "name": "Cold Evening",
+    "style": "horizon",
+    "colors": [
+      "#0c3483",
+      "#6b8cce",
+      "#87a1d7",
+      "#a2b6df"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 28,
+      "speed": 0.51,
+      "scale": 1.05,
+      "intensity": 1.42,
+      "warp": 0.58,
+      "grain": 0.16,
+      "angle": 135,
+      "density": 1.1
+    }
+  },
+  {
+    "id": "horizon-26",
+    "name": "Frozen Heat",
+    "style": "horizon",
+    "colors": [
+      "#ff057c",
+      "#7c64d5",
+      "#6494ea",
+      "#4cc3ff"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 486,
+      "speed": 0.48,
+      "scale": 1.21,
+      "intensity": 1.13,
+      "warp": 0.41,
+      "grain": 0.18,
+      "angle": -225,
+      "density": 0.94
+    }
+  },
+  {
+    "id": "horizon-27",
+    "name": "Tricolor",
+    "style": "horizon",
+    "colors": [
+      "#1f1e43",
+      "#ec643b",
+      "#f8cb57",
+      "#f7f2df"
+    ],
+    "source": "Chromotome · misc (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 208,
+      "speed": 0.56,
+      "scale": 0.82,
+      "intensity": 1.3,
+      "warp": 0.38,
+      "grain": 0.12,
+      "angle": 354,
+      "density": 0.89
+    }
+  },
+  {
+    "id": "horizon-28",
+    "name": "The Sky And The Sea",
+    "style": "horizon",
+    "colors": [
+      "#063de5",
+      "#004e8f",
+      "#887551",
+      "#f7941e"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 650,
+      "speed": 0.57,
+      "scale": 1.17,
+      "intensity": 1.12,
+      "warp": 0.57,
+      "grain": 0.2,
+      "angle": 17,
+      "density": 1
+    }
+  },
+  {
+    "id": "horizon-29",
+    "name": "Royal",
+    "style": "horizon",
+    "colors": [
+      "#141e30",
+      "#1b2b41",
+      "#243b55",
+      "#455190"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "dark",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 175,
+      "speed": 0.51,
+      "scale": 1.09,
+      "intensity": 1.03,
+      "warp": 0.43,
+      "grain": 0.11,
+      "angle": 13,
+      "density": 1.02
+    }
+  },
+  {
+    "id": "horizon-30",
+    "name": "Magic Lake",
+    "style": "horizon",
+    "colors": [
+      "#ffafbd",
+      "#e4d7be",
+      "#d5dee7",
+      "#c9ffbf"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 193,
+      "speed": 0.6,
+      "scale": 1.02,
+      "intensity": 1.35,
+      "warp": 0.58,
+      "grain": 0.14,
+      "angle": 135,
+      "density": 1.01
+    }
+  },
+  {
+    "id": "horizon-31",
+    "name": "Exposito",
+    "style": "horizon",
+    "colors": [
+      "#000000",
+      "#228345",
+      "#ffae43",
+      "#d1d7d3"
+    ],
+    "source": "Chromotome · exposito (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 569,
+      "speed": 0.43,
+      "scale": 1.17,
+      "intensity": 1.16,
+      "warp": 0.49,
+      "grain": 0.14,
+      "angle": 301,
+      "density": 1.01
+    }
+  },
+  {
+    "id": "horizon-32",
+    "name": "Mango Pulp",
+    "style": "horizon",
+    "colors": [
+      "#f09819",
+      "#efb838",
+      "#edde5d",
+      "#e7f4b2"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 198,
+      "speed": 0.42,
+      "scale": 1.04,
+      "intensity": 1.2,
+      "warp": 0.42,
+      "grain": 0.19,
+      "angle": 0,
+      "density": 1.18
+    }
+  },
+  {
+    "id": "horizon-33",
+    "name": "Curiosity blue",
+    "style": "horizon",
+    "colors": [
+      "#525252",
+      "#49607e",
+      "#3d72b4",
+      "#7f8bce"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 360,
+      "speed": 0.48,
+      "scale": 1.2,
+      "intensity": 1.27,
+      "warp": 0.62,
+      "grain": 0.18,
+      "angle": 309,
+      "density": 1.13
+    }
+  },
+  {
+    "id": "horizon-34",
+    "name": "Dark Blu Two",
+    "style": "horizon",
+    "colors": [
+      "#004680",
+      "#1f629a",
+      "#4484ba",
+      "#8b9bcf"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 783,
+      "speed": 0.5,
+      "scale": 0.9,
+      "intensity": 1.2,
+      "warp": 0.4,
+      "grain": 0.1,
+      "angle": 58,
+      "density": 1
+    }
+  },
+  {
+    "id": "horizon-35",
+    "name": "Mayo 3",
+    "style": "horizon",
+    "colors": [
+      "#2a2a2a",
+      "#137661",
+      "#f8c9b9",
+      "#f5f4f0"
+    ],
+    "source": "Chromotome · mayo (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 902,
+      "speed": 0.52,
+      "scale": 1.11,
+      "intensity": 1.3,
+      "warp": 0.44,
+      "grain": 0.13,
+      "angle": 307,
+      "density": 0.91
+    }
+  },
+  {
+    "id": "horizon-36",
+    "name": "Misty Meadow",
+    "style": "horizon",
+    "colors": [
+      "#215f00",
+      "#799b62",
+      "#e4e4d9",
+      "#ffffff"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 668,
+      "speed": 0.59,
+      "scale": 1.13,
+      "intensity": 1.38,
+      "warp": 0.53,
+      "grain": 0.15,
+      "angle": 65,
+      "density": 1.08
+    }
+  },
+  {
+    "id": "horizon-37",
+    "name": "Solid Vault",
+    "style": "horizon",
+    "colors": [
+      "#3a6073",
+      "#3a6fa9",
+      "#3a7bd5",
+      "#627ba7"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 235,
+      "speed": 0.55,
+      "scale": 0.81,
+      "intensity": 1.16,
+      "warp": 0.6,
+      "grain": 0.15,
+      "angle": 350,
+      "density": 1
+    }
+  },
+  {
+    "id": "horizon-38",
+    "name": "Sublime Light",
+    "style": "horizon",
+    "colors": [
+      "#fc5c7d",
+      "#ba6db6",
+      "#6a82fb",
+      "#ccc5fc"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 260,
+      "speed": 0.43,
+      "scale": 1.17,
+      "intensity": 1.44,
+      "warp": 0.64,
+      "grain": 0.17,
+      "angle": 308,
+      "density": 1.04
+    }
+  },
+  {
+    "id": "horizon-39",
+    "name": "Dense Water",
+    "style": "horizon",
+    "colors": [
+      "#56317a",
+      "#4a659c",
+      "#3d99be",
+      "#3ab5b0"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 75,
+      "speed": 0.48,
+      "scale": 0.86,
+      "intensity": 1.03,
+      "warp": 0.62,
+      "grain": 0.2,
+      "angle": 135,
+      "density": 0.97
+    }
+  },
+  {
+    "id": "horizon-40",
+    "name": "Dt 08",
+    "style": "horizon",
+    "colors": [
+      "#5d9d88",
+      "#a4a962",
+      "#ebb43b",
+      "#efebda"
+    ],
+    "source": "Chromotome · duotone (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 491,
+      "speed": 0.61,
+      "scale": 0.82,
+      "intensity": 1.19,
+      "warp": 0.42,
+      "grain": 0.12,
+      "angle": 330,
+      "density": 1.09
+    }
+  },
+  {
+    "id": "horizon-41",
+    "name": "Rag Belur",
+    "style": "horizon",
+    "colors": [
+      "#3d273a",
+      "#68485f",
+      "#f46e26",
+      "#dcd4a6"
+    ],
+    "source": "Chromotome · ranganath (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 458,
+      "speed": 0.5,
+      "scale": 0.99,
+      "intensity": 1.37,
+      "warp": 0.43,
+      "grain": 0.19,
+      "angle": 49,
+      "density": 0.92
+    }
+  },
+  {
+    "id": "horizon-42",
+    "name": "Zenta",
+    "style": "horizon",
+    "colors": [
+      "#2a2d3e",
+      "#897454",
+      "#fecb6e",
+      "#fdfbcb"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 881,
+      "speed": 0.57,
+      "scale": 1.14,
+      "intensity": 1.14,
+      "warp": 0.54,
+      "grain": 0.1,
+      "angle": 52,
+      "density": 1.1
+    }
+  },
+  {
+    "id": "horizon-43",
+    "name": "Vasily",
+    "style": "horizon",
+    "colors": [
+      "#333333",
+      "#616161",
+      "#978b4d",
+      "#e9d362"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 414,
+      "speed": 0.55,
+      "scale": 1.11,
+      "intensity": 1.27,
+      "warp": 0.49,
+      "grain": 0.18,
+      "angle": 304,
+      "density": 1.01
+    }
+  },
+  {
+    "id": "horizon-44",
+    "name": "Child Care",
+    "style": "horizon",
+    "colors": [
+      "#f794a4",
+      "#fab2af",
+      "#fdd6bd",
+      "#ffffff"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 496,
+      "speed": 0.56,
+      "scale": 0.86,
+      "intensity": 1.33,
+      "warp": 0.5,
+      "grain": 0.17,
+      "angle": -20,
+      "density": 1.18
+    }
+  },
+  {
+    "id": "horizon-45",
+    "name": "Dt 02b",
+    "style": "horizon",
+    "colors": [
+      "#f3c507",
+      "#f1d363",
+      "#eee3d3",
+      "#ffffff"
+    ],
+    "source": "Chromotome · duotone (GitHub)",
+    "tags": [
+      "bright",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 714,
+      "speed": 0.45,
+      "scale": 0.96,
+      "intensity": 1.33,
+      "warp": 0.48,
+      "grain": 0.1,
+      "angle": 35,
+      "density": 0.98
+    }
+  },
+  {
+    "id": "horizon-46",
+    "name": "Vegetable Soup",
+    "style": "horizon",
+    "colors": [
+      "#634754",
+      "#ec6a22",
+      "#ffcd6b",
+      "#fff7e0"
+    ],
+    "source": "Chromotome · orbifold (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 884,
+      "speed": 0.54,
+      "scale": 0.98,
+      "intensity": 1.19,
+      "warp": 0.51,
+      "grain": 0.2,
+      "angle": 315,
+      "density": 1.12
+    }
+  },
+  {
+    "id": "horizon-47",
+    "name": "Cool Brown",
+    "style": "horizon",
+    "colors": [
+      "#603813",
+      "#85664d",
+      "#b29f94",
+      "#d6d3cc"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 197,
+      "speed": 0.56,
+      "scale": 1.06,
+      "intensity": 1.23,
+      "warp": 0.55,
+      "grain": 0.15,
+      "angle": 330,
+      "density": 0.96
+    }
+  },
+  {
+    "id": "horizon-48",
+    "name": "Moonlit Asteroid",
+    "style": "horizon",
+    "colors": [
+      "#0f2027",
+      "#203a43",
+      "#264754",
+      "#2c5364"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "dark",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 40,
+      "speed": 0.43,
+      "scale": 1.13,
+      "intensity": 1.13,
+      "warp": 0.39,
+      "grain": 0.13,
+      "angle": 338,
+      "density": 0.89
+    }
+  },
+  {
+    "id": "horizon-49",
+    "name": "Crystal River",
+    "style": "horizon",
+    "colors": [
+      "#625eb1",
+      "#4077c9",
+      "#1d8fe1",
+      "#22e1ff"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 262,
+      "speed": 0.48,
+      "scale": 1.06,
+      "intensity": 1.28,
+      "warp": 0.4,
+      "grain": 0.2,
+      "angle": -225,
+      "density": 1.03
+    }
+  },
+  {
+    "id": "horizon-50",
+    "name": "Army",
+    "style": "horizon",
+    "colors": [
+      "#414d0b",
+      "#576110",
+      "#727a17",
+      "#88c12b"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 374,
+      "speed": 0.58,
+      "scale": 0.86,
+      "intensity": 1.09,
+      "warp": 0.38,
+      "grain": 0.18,
+      "angle": 20,
+      "density": 0.9
+    }
+  },
+  {
+    "id": "horizon-51",
+    "name": "Colors Of Sky",
+    "style": "horizon",
+    "colors": [
+      "#cfdef3",
+      "#d8e5f8",
+      "#e0eafc",
+      "#ffffff"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 520,
+      "speed": 0.43,
+      "scale": 0.82,
+      "intensity": 1.18,
+      "warp": 0.43,
+      "grain": 0.13,
+      "angle": 327,
+      "density": 1.02
+    }
+  },
+  {
+    "id": "horizon-52",
+    "name": "Orange Fun",
+    "style": "horizon",
+    "colors": [
+      "#fc4a1a",
+      "#fa7b25",
+      "#f7b733",
+      "#f7f58e"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 399,
+      "speed": 0.47,
+      "scale": 0.85,
+      "intensity": 1.14,
+      "warp": 0.55,
+      "grain": 0.14,
+      "angle": 69,
+      "density": 0.94
+    }
+  },
+  {
+    "id": "horizon-53",
+    "name": "Party Bliss",
+    "style": "horizon",
+    "colors": [
+      "#4481eb",
+      "#279cf4",
+      "#04befe",
+      "#63a6fa"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 653,
+      "speed": 0.53,
+      "scale": 1.15,
+      "intensity": 1.12,
+      "warp": 0.41,
+      "grain": 0.17,
+      "angle": 135,
+      "density": 1.08
+    }
+  },
+  {
+    "id": "horizon-54",
+    "name": "Slicks",
+    "style": "horizon",
+    "colors": [
+      "#d95336",
+      "#e0802a",
+      "#e6ac1d",
+      "#e1decd"
+    ],
+    "source": "Chromotome · orbifold (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 752,
+      "speed": 0.62,
+      "scale": 1.05,
+      "intensity": 1.22,
+      "warp": 0.38,
+      "grain": 0.21,
+      "angle": 300,
+      "density": 1.14
+    }
+  },
+  {
+    "id": "horizon-55",
+    "name": "Blooker20",
+    "style": "horizon",
+    "colors": [
+      "#e65c00",
+      "#ef9210",
+      "#f9d423",
+      "#e9f880"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 52,
+      "speed": 0.55,
+      "scale": 0.88,
+      "intensity": 1.39,
+      "warp": 0.4,
+      "grain": 0.2,
+      "angle": 331,
+      "density": 1.03
+    }
+  }
+]

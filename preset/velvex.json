@@ -1,0 +1,1484 @@
+[
+  {
+    "id": "velvex-01",
+    "name": "Velvet Peak",
+    "style": "velvex",
+    "colors": [
+      "#1a0814",
+      "#731942",
+      "#e05279",
+      "#ffe3ec"
+    ],
+    "source": "Wonder Curated",
+    "tags": [
+      "rich",
+      "signature"
+    ],
+    "params": {
+      "seed": 12,
+      "speed": 0.6,
+      "scale": 1.1,
+      "intensity": 1.2,
+      "warp": 0.9,
+      "grain": 0.18,
+      "angle": 40,
+      "density": 1.1
+    }
+  },
+  {
+    "id": "velvex-02",
+    "name": "Alpine Dusk",
+    "style": "velvex",
+    "colors": [
+      "#0b132b",
+      "#1d3557",
+      "#e76f51",
+      "#fefae0"
+    ],
+    "source": "Wonder Curated",
+    "tags": [
+      "rich",
+      "signature"
+    ],
+    "params": {
+      "seed": 49,
+      "speed": 0.6,
+      "scale": 1.1,
+      "intensity": 1.2,
+      "warp": 0.9,
+      "grain": 0.18,
+      "angle": 40,
+      "density": 1.1
+    }
+  },
+  {
+    "id": "velvex-03",
+    "name": "Plum Suede",
+    "style": "velvex",
+    "colors": [
+      "#140721",
+      "#581c87",
+      "#c084fc",
+      "#faf5ff"
+    ],
+    "source": "Wonder Curated",
+    "tags": [
+      "rich",
+      "signature"
+    ],
+    "params": {
+      "seed": 86,
+      "speed": 0.6,
+      "scale": 1.1,
+      "intensity": 1.2,
+      "warp": 0.9,
+      "grain": 0.18,
+      "angle": 40,
+      "density": 1.1
+    }
+  },
+  {
+    "id": "velvex-04",
+    "name": "Newspaper",
+    "style": "velvex",
+    "colors": [
+      "#8a2be2",
+      "#ffa500",
+      "#fccf80",
+      "#f8f8ff"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 283,
+      "speed": 0.73,
+      "scale": 0.95,
+      "intensity": 1.05,
+      "warp": 0.68,
+      "grain": 0.23,
+      "angle": 53,
+      "density": 1
+    }
+  },
+  {
+    "id": "velvex-05",
+    "name": "Purple Division",
+    "style": "velvex",
+    "colors": [
+      "#7028e4",
+      "#a566d8",
+      "#e5b2ca",
+      "#fcf7f8"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 367,
+      "speed": 0.62,
+      "scale": 1.08,
+      "intensity": 1.3,
+      "warp": 0.97,
+      "grain": 0.18,
+      "angle": 135,
+      "density": 0.99
+    }
+  },
+  {
+    "id": "velvex-06",
+    "name": "Politics",
+    "style": "velvex",
+    "colors": [
+      "#f44336",
+      "#80719e",
+      "#2196f3",
+      "#f6b690"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 109,
+      "speed": 0.59,
+      "scale": 1.34,
+      "intensity": 1.31,
+      "warp": 0.75,
+      "grain": 0.14,
+      "angle": 99,
+      "density": 1.23
+    }
+  },
+  {
+    "id": "velvex-07",
+    "name": "Bighead",
+    "style": "velvex",
+    "colors": [
+      "#4b134f",
+      "#942a7b",
+      "#90324d",
+      "#c94b4b"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 86,
+      "speed": 0.51,
+      "scale": 1.27,
+      "intensity": 1.41,
+      "warp": 1.06,
+      "grain": 0.21,
+      "angle": 29,
+      "density": 0.98
+    }
+  },
+  {
+    "id": "velvex-08",
+    "name": "Above The Sky",
+    "style": "velvex",
+    "colors": [
+      "#d3d3d3",
+      "#d9d9d9",
+      "#e0e0e0",
+      "#ffffff"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 48,
+      "speed": 0.53,
+      "scale": 0.95,
+      "intensity": 1.33,
+      "warp": 1.03,
+      "grain": 0.25,
+      "angle": 135,
+      "density": 1.12
+    }
+  },
+  {
+    "id": "velvex-09",
+    "name": "Dt 06",
+    "style": "velvex",
+    "colors": [
+      "#271f47",
+      "#cc2b1c",
+      "#87777e",
+      "#e7ceb5"
+    ],
+    "source": "Chromotome · duotone (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 751,
+      "speed": 0.54,
+      "scale": 1.01,
+      "intensity": 1.25,
+      "warp": 0.85,
+      "grain": 0.16,
+      "angle": 110,
+      "density": 1.22
+    }
+  },
+  {
+    "id": "velvex-10",
+    "name": "Rag Mysore",
+    "style": "velvex",
+    "colors": [
+      "#613a53",
+      "#ec6c26",
+      "#e8ac52",
+      "#d5cda1"
+    ],
+    "source": "Chromotome · ranganath (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 776,
+      "speed": 0.53,
+      "scale": 1.01,
+      "intensity": 1.43,
+      "warp": 0.98,
+      "grain": 0.21,
+      "angle": 345,
+      "density": 1.29
+    }
+  },
+  {
+    "id": "velvex-11",
+    "name": "Very Blue",
+    "style": "velvex",
+    "colors": [
+      "#1b09ce",
+      "#021b79",
+      "#044db5",
+      "#0575e6"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "dark",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 808,
+      "speed": 0.74,
+      "scale": 1.34,
+      "intensity": 1.26,
+      "warp": 1.04,
+      "grain": 0.21,
+      "angle": 40,
+      "density": 1.18
+    }
+  },
+  {
+    "id": "velvex-12",
+    "name": "Grade Grey",
+    "style": "velvex",
+    "colors": [
+      "#2c3e50",
+      "#525c86",
+      "#7c8791",
+      "#bdc3c7"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 403,
+      "speed": 0.49,
+      "scale": 1.32,
+      "intensity": 1.36,
+      "warp": 1.17,
+      "grain": 0.13,
+      "angle": 346,
+      "density": 1.06
+    }
+  },
+  {
+    "id": "velvex-13",
+    "name": "Soft Cherish",
+    "style": "velvex",
+    "colors": [
+      "#1c1a27",
+      "#801357",
+      "#e2c9cc",
+      "#dddcd7"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 595,
+      "speed": 0.51,
+      "scale": 1.26,
+      "intensity": 1.37,
+      "warp": 1.11,
+      "grain": 0.19,
+      "angle": 135,
+      "density": 1.08
+    }
+  },
+  {
+    "id": "velvex-14",
+    "name": "Kov  03",
+    "style": "velvex",
+    "colors": [
+      "#090d15",
+      "#d93f1d",
+      "#e3937b",
+      "#e6cca7"
+    ],
+    "source": "Chromotome · kovecses (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 580,
+      "speed": 0.62,
+      "scale": 1.31,
+      "intensity": 1.04,
+      "warp": 1.03,
+      "grain": 0.19,
+      "angle": 58,
+      "density": 0.94
+    }
+  },
+  {
+    "id": "velvex-15",
+    "name": "Namn",
+    "style": "velvex",
+    "colors": [
+      "#7a2828",
+      "#933030",
+      "#a73737",
+      "#b96845"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 319,
+      "speed": 0.69,
+      "scale": 1.33,
+      "intensity": 1.25,
+      "warp": 0.9,
+      "grain": 0.2,
+      "angle": 68,
+      "density": 1.04
+    }
+  },
+  {
+    "id": "velvex-16",
+    "name": "Frozen Berry",
+    "style": "velvex",
+    "colors": [
+      "#e8198b",
+      "#d977be",
+      "#c7eafd",
+      "#ffffff"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 243,
+      "speed": 0.6,
+      "scale": 0.89,
+      "intensity": 1.34,
+      "warp": 0.88,
+      "grain": 0.22,
+      "angle": 135,
+      "density": 1.17
+    }
+  },
+  {
+    "id": "velvex-17",
+    "name": "Dt 01",
+    "style": "velvex",
+    "colors": [
+      "#172a89",
+      "#8791be",
+      "#f3abb0",
+      "#f7f7f3"
+    ],
+    "source": "Chromotome · duotone (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 873,
+      "speed": 0.69,
+      "scale": 1.09,
+      "intensity": 1.07,
+      "warp": 0.91,
+      "grain": 0.23,
+      "angle": 41,
+      "density": 1.01
+    }
+  },
+  {
+    "id": "velvex-18",
+    "name": "Noon to Dusk",
+    "style": "velvex",
+    "colors": [
+      "#ff6e7f",
+      "#e2a5b9",
+      "#bfe9ff",
+      "#ffffff"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 820,
+      "speed": 0.69,
+      "scale": 1.19,
+      "intensity": 1.13,
+      "warp": 1.11,
+      "grain": 0.19,
+      "angle": 90,
+      "density": 0.98
+    }
+  },
+  {
+    "id": "velvex-19",
+    "name": "What lies Beyond",
+    "style": "velvex",
+    "colors": [
+      "#000c40",
+      "#150498",
+      "#848ba1",
+      "#f0f2f0"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 608,
+      "speed": 0.61,
+      "scale": 1.07,
+      "intensity": 1.41,
+      "warp": 0.97,
+      "grain": 0.15,
+      "angle": 64,
+      "density": 0.99
+    }
+  },
+  {
+    "id": "velvex-20",
+    "name": "Evening Sunshine",
+    "style": "velvex",
+    "colors": [
+      "#b92b27",
+      "#6f456c",
+      "#1565c0",
+      "#4b65e6"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 737,
+      "speed": 0.67,
+      "scale": 0.91,
+      "intensity": 1.26,
+      "warp": 0.76,
+      "grain": 0.25,
+      "angle": 76,
+      "density": 1.13
+    }
+  },
+  {
+    "id": "velvex-21",
+    "name": "Dirty Beauty",
+    "style": "velvex",
+    "colors": [
+      "#6a85b6",
+      "#8ea3c9",
+      "#bac8e0",
+      "#fafafc"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 504,
+      "speed": 0.62,
+      "scale": 1.25,
+      "intensity": 1.23,
+      "warp": 0.87,
+      "grain": 0.19,
+      "angle": 135,
+      "density": 1.28
+    }
+  },
+  {
+    "id": "velvex-22",
+    "name": "Jung Horse",
+    "style": "velvex",
+    "colors": [
+      "#3056a2",
+      "#e72e81",
+      "#f0bf36",
+      "#ffffff"
+    ],
+    "source": "Chromotome · jung (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 132,
+      "speed": 0.59,
+      "scale": 0.9,
+      "intensity": 1.31,
+      "warp": 0.89,
+      "grain": 0.2,
+      "angle": 30,
+      "density": 1.15
+    }
+  },
+  {
+    "id": "velvex-23",
+    "name": "Influenza",
+    "style": "velvex",
+    "colors": [
+      "#480048",
+      "#a00471",
+      "#8a2848",
+      "#c04848"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "dark",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 895,
+      "speed": 0.7,
+      "scale": 1.32,
+      "intensity": 1.13,
+      "warp": 1.1,
+      "grain": 0.19,
+      "angle": 99,
+      "density": 0.96
+    }
+  },
+  {
+    "id": "velvex-24",
+    "name": "Deep Space",
+    "style": "velvex",
+    "colors": [
+      "#000000",
+      "#1e1e1e",
+      "#434343",
+      "#717171"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "dark",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 794,
+      "speed": 0.63,
+      "scale": 0.9,
+      "intensity": 1.38,
+      "warp": 0.99,
+      "grain": 0.2,
+      "angle": 32,
+      "density": 1.23
+    }
+  },
+  {
+    "id": "velvex-25",
+    "name": "Lithium",
+    "style": "velvex",
+    "colors": [
+      "#6d6027",
+      "#9b9068",
+      "#d3cbb8",
+      "#f6f6f1"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 378,
+      "speed": 0.73,
+      "scale": 1.16,
+      "intensity": 1.1,
+      "warp": 1.11,
+      "grain": 0.23,
+      "angle": 40,
+      "density": 1.3
+    }
+  },
+  {
+    "id": "velvex-26",
+    "name": "Juicy Peach",
+    "style": "velvex",
+    "colors": [
+      "#fcb69f",
+      "#fed4bb",
+      "#ffecd2",
+      "#fffcf8"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 845,
+      "speed": 0.74,
+      "scale": 1.31,
+      "intensity": 1.21,
+      "warp": 0.93,
+      "grain": 0.21,
+      "angle": 90,
+      "density": 1.2
+    }
+  },
+  {
+    "id": "velvex-27",
+    "name": "One Dress",
+    "style": "velvex",
+    "colors": [
+      "#212121",
+      "#1767d2",
+      "#f9ab00",
+      "#ffffff"
+    ],
+    "source": "Chromotome · misc (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 176,
+      "speed": 0.71,
+      "scale": 1.37,
+      "intensity": 1.08,
+      "warp": 1,
+      "grain": 0.23,
+      "angle": 350,
+      "density": 1.27
+    }
+  },
+  {
+    "id": "velvex-28",
+    "name": "Purple Love",
+    "style": "velvex",
+    "colors": [
+      "#753a88",
+      "#a53271",
+      "#cc2b5e",
+      "#b667b2"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 240,
+      "speed": 0.56,
+      "scale": 1.11,
+      "intensity": 1.15,
+      "warp": 1.1,
+      "grain": 0.19,
+      "angle": 63,
+      "density": 1.11
+    }
+  },
+  {
+    "id": "velvex-29",
+    "name": "Vice City",
+    "style": "velvex",
+    "colors": [
+      "#3494e6",
+      "#8783cc",
+      "#ec6ead",
+      "#f5c1cb"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 804,
+      "speed": 0.59,
+      "scale": 0.98,
+      "intensity": 1.2,
+      "warp": 0.68,
+      "grain": 0.18,
+      "angle": 34,
+      "density": 1.16
+    }
+  },
+  {
+    "id": "velvex-30",
+    "name": "February Ink",
+    "style": "velvex",
+    "colors": [
+      "#accbee",
+      "#c7dcf5",
+      "#e7f0fd",
+      "#ffffff"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 188,
+      "speed": 0.71,
+      "scale": 0.9,
+      "intensity": 1.34,
+      "warp": 0.84,
+      "grain": 0.18,
+      "angle": 135,
+      "density": 0.98
+    }
+  },
+  {
+    "id": "velvex-31",
+    "name": "Peach",
+    "style": "velvex",
+    "colors": [
+      "#ed4264",
+      "#f58f8c",
+      "#ffedbc",
+      "#ffffff"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 677,
+      "speed": 0.56,
+      "scale": 1.16,
+      "intensity": 1.27,
+      "warp": 1.16,
+      "grain": 0.15,
+      "angle": 4,
+      "density": 0.95
+    }
+  },
+  {
+    "id": "velvex-32",
+    "name": "Miami Dolphins",
+    "style": "velvex",
+    "colors": [
+      "#4da0b0",
+      "#899f7a",
+      "#d39d38",
+      "#e0dc87"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 48,
+      "speed": 0.74,
+      "scale": 1.19,
+      "intensity": 1.23,
+      "warp": 1.11,
+      "grain": 0.24,
+      "angle": 78,
+      "density": 1.15
+    }
+  },
+  {
+    "id": "velvex-33",
+    "name": "Summer",
+    "style": "velvex",
+    "colors": [
+      "#22c1c3",
+      "#85be80",
+      "#fdbb2d",
+      "#fbf98b"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 453,
+      "speed": 0.67,
+      "scale": 1.32,
+      "intensity": 1.2,
+      "warp": 1.16,
+      "grain": 0.25,
+      "angle": 58,
+      "density": 1.26
+    }
+  },
+  {
+    "id": "velvex-34",
+    "name": "Risky Concrete",
+    "style": "velvex",
+    "colors": [
+      "#c4c5c7",
+      "#dcdddf",
+      "#e4e4e5",
+      "#ebebeb"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 766,
+      "speed": 0.52,
+      "scale": 1.08,
+      "intensity": 1.03,
+      "warp": 1.02,
+      "grain": 0.2,
+      "angle": 135,
+      "density": 1
+    }
+  },
+  {
+    "id": "velvex-35",
+    "name": "Book",
+    "style": "velvex",
+    "colors": [
+      "#1c2738",
+      "#037b68",
+      "#d1a082",
+      "#f5b28a"
+    ],
+    "source": "Chromotome · misc (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 133,
+      "speed": 0.73,
+      "scale": 1.08,
+      "intensity": 1.2,
+      "warp": 1.15,
+      "grain": 0.16,
+      "angle": 34,
+      "density": 0.98
+    }
+  },
+  {
+    "id": "velvex-36",
+    "name": "SoundCloud",
+    "style": "velvex",
+    "colors": [
+      "#f83600",
+      "#fb6500",
+      "#fe8c00",
+      "#fbad59"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 491,
+      "speed": 0.5,
+      "scale": 1.28,
+      "intensity": 1.29,
+      "warp": 0.8,
+      "grain": 0.21,
+      "angle": 106,
+      "density": 1
+    }
+  },
+  {
+    "id": "velvex-37",
+    "name": "Loon Crest",
+    "style": "velvex",
+    "colors": [
+      "#989898",
+      "#b1afad",
+      "#d0cbc6",
+      "#f9f9f9"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 710,
+      "speed": 0.56,
+      "scale": 1.08,
+      "intensity": 1.06,
+      "warp": 0.7,
+      "grain": 0.2,
+      "angle": 135,
+      "density": 1.05
+    }
+  },
+  {
+    "id": "velvex-38",
+    "name": "Rich Metal",
+    "style": "velvex",
+    "colors": [
+      "#304352",
+      "#576486",
+      "#8c9295",
+      "#d7d2cc"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 890,
+      "speed": 0.62,
+      "scale": 1.29,
+      "intensity": 1.39,
+      "warp": 0.89,
+      "grain": 0.16,
+      "angle": 135,
+      "density": 1.32
+    }
+  },
+  {
+    "id": "velvex-39",
+    "name": "Hilda 04",
+    "style": "velvex",
+    "colors": [
+      "#e95145",
+      "#589da1",
+      "#f5d9bc",
+      "#f5ede1"
+    ],
+    "source": "Chromotome · hilda (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 614,
+      "speed": 0.49,
+      "scale": 1.04,
+      "intensity": 1.11,
+      "warp": 0.81,
+      "grain": 0.19,
+      "angle": 39,
+      "density": 1.14
+    }
+  },
+  {
+    "id": "velvex-40",
+    "name": "Midnight City",
+    "style": "velvex",
+    "colors": [
+      "#232526",
+      "#313334",
+      "#414345",
+      "#717171"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 622,
+      "speed": 0.68,
+      "scale": 1.17,
+      "intensity": 1.41,
+      "warp": 1.09,
+      "grain": 0.14,
+      "angle": 9,
+      "density": 1.27
+    }
+  },
+  {
+    "id": "velvex-41",
+    "name": "Pale Wood",
+    "style": "velvex",
+    "colors": [
+      "#d6ae7b",
+      "#e1bf91",
+      "#eacda3",
+      "#eae4c3"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 82,
+      "speed": 0.62,
+      "scale": 1.17,
+      "intensity": 1.27,
+      "warp": 0.76,
+      "grain": 0.17,
+      "angle": 88,
+      "density": 1.03
+    }
+  },
+  {
+    "id": "velvex-42",
+    "name": "Andreuzza's",
+    "style": "velvex",
+    "colors": [
+      "#d70652",
+      "#e90457",
+      "#ff025e",
+      "#fb626c"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 866,
+      "speed": 0.66,
+      "scale": 0.92,
+      "intensity": 1.08,
+      "warp": 1.09,
+      "grain": 0.18,
+      "angle": 67,
+      "density": 1.15
+    }
+  },
+  {
+    "id": "velvex-43",
+    "name": "Revolucion",
+    "style": "velvex",
+    "colors": [
+      "#2d1922",
+      "#ed555d",
+      "#eda126",
+      "#fffcc9"
+    ],
+    "source": "Chromotome · misc (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 286,
+      "speed": 0.62,
+      "scale": 1.15,
+      "intensity": 1.24,
+      "warp": 1.01,
+      "grain": 0.15,
+      "angle": 44,
+      "density": 1.12
+    }
+  },
+  {
+    "id": "velvex-44",
+    "name": "Wiretap",
+    "style": "velvex",
+    "colors": [
+      "#8a2387",
+      "#e94057",
+      "#ee593c",
+      "#f27121"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 353,
+      "speed": 0.57,
+      "scale": 1.32,
+      "intensity": 1.22,
+      "warp": 1.15,
+      "grain": 0.14,
+      "angle": 345,
+      "density": 1.19
+    }
+  },
+  {
+    "id": "velvex-45",
+    "name": "Atlas",
+    "style": "velvex",
+    "colors": [
+      "#de4037",
+      "#4e9e48",
+      "#ed942f",
+      "#f4e9d5"
+    ],
+    "source": "Chromotome · flourish (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 757,
+      "speed": 0.69,
+      "scale": 1.15,
+      "intensity": 1.11,
+      "warp": 1.05,
+      "grain": 0.23,
+      "angle": 355,
+      "density": 1.29
+    }
+  },
+  {
+    "id": "velvex-46",
+    "name": "System.# 02",
+    "style": "velvex",
+    "colors": [
+      "#1e365d",
+      "#418dcd",
+      "#ffd480",
+      "#ffffff"
+    ],
+    "source": "Chromotome · system (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 133,
+      "speed": 0.7,
+      "scale": 0.97,
+      "intensity": 1.15,
+      "warp": 1.12,
+      "grain": 0.24,
+      "angle": 335,
+      "density": 1.28
+    }
+  },
+  {
+    "id": "velvex-47",
+    "name": "Electric Violet",
+    "style": "velvex",
+    "colors": [
+      "#8e54e9",
+      "#6767e7",
+      "#4776e6",
+      "#daa8f1"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 469,
+      "speed": 0.74,
+      "scale": 1.1,
+      "intensity": 1.33,
+      "warp": 0.82,
+      "grain": 0.2,
+      "angle": 70,
+      "density": 0.94
+    }
+  },
+  {
+    "id": "velvex-48",
+    "name": "Green and Blue",
+    "style": "velvex",
+    "colors": [
+      "#64b3f4",
+      "#98cfc4",
+      "#bccbf8",
+      "#c2e59c"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 809,
+      "speed": 0.55,
+      "scale": 1.21,
+      "intensity": 1.06,
+      "warp": 0.75,
+      "grain": 0.16,
+      "angle": 95,
+      "density": 1.26
+    }
+  },
+  {
+    "id": "velvex-49",
+    "name": "Alive",
+    "style": "velvex",
+    "colors": [
+      "#cb356b",
+      "#bd3f32",
+      "#c53a51",
+      "#d59b76"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 531,
+      "speed": 0.63,
+      "scale": 0.9,
+      "intensity": 1.26,
+      "warp": 0.72,
+      "grain": 0.2,
+      "angle": 84,
+      "density": 1.31
+    }
+  },
+  {
+    "id": "velvex-50",
+    "name": "Winter Woods",
+    "style": "velvex",
+    "colors": [
+      "#333333",
+      "#a43931",
+      "#a37245",
+      "#a2ab58"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 414,
+      "speed": 0.61,
+      "scale": 0.91,
+      "intensity": 1.29,
+      "warp": 0.68,
+      "grain": 0.24,
+      "angle": 61,
+      "density": 1.06
+    }
+  },
+  {
+    "id": "velvex-51",
+    "name": "Cc 234",
+    "style": "velvex",
+    "colors": [
+      "#ff5736",
+      "#ff99b4",
+      "#ede8dc",
+      "#f7f4ed"
+    ],
+    "source": "Chromotome · colourscafe (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 616,
+      "speed": 0.73,
+      "scale": 1.05,
+      "intensity": 1.2,
+      "warp": 0.97,
+      "grain": 0.16,
+      "angle": 331,
+      "density": 1.15
+    }
+  },
+  {
+    "id": "velvex-52",
+    "name": "Cherryblossoms",
+    "style": "velvex",
+    "colors": [
+      "#bb377d",
+      "#d37b8f",
+      "#de8db8",
+      "#fbd3e9"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 411,
+      "speed": 0.59,
+      "scale": 1.28,
+      "intensity": 1.14,
+      "warp": 0.85,
+      "grain": 0.17,
+      "angle": 23,
+      "density": 1.02
+    }
+  },
+  {
+    "id": "velvex-53",
+    "name": "Margo",
+    "style": "velvex",
+    "colors": [
+      "#ffefba",
+      "#fff6d9",
+      "#fffbec",
+      "#ffffff"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 333,
+      "speed": 0.54,
+      "scale": 0.92,
+      "intensity": 1.13,
+      "warp": 1.05,
+      "grain": 0.17,
+      "angle": 102,
+      "density": 1.13
+    }
+  },
+  {
+    "id": "velvex-54",
+    "name": "Orange Juice",
+    "style": "velvex",
+    "colors": [
+      "#fc6076",
+      "#fd7a60",
+      "#ff9a44",
+      "#fde7a2"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 520,
+      "speed": 0.51,
+      "scale": 0.98,
+      "intensity": 1.41,
+      "warp": 0.88,
+      "grain": 0.15,
+      "angle": -20,
+      "density": 1.12
+    }
+  },
+  {
+    "id": "velvex-55",
+    "name": "Hersche",
+    "style": "velvex",
+    "colors": [
+      "#42064f",
+      "#1f6f50",
+      "#a4a5a7",
+      "#f0f5f6"
+    ],
+    "source": "Chromotome · flourish (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 60,
+      "speed": 0.62,
+      "scale": 1.18,
+      "intensity": 1.32,
+      "warp": 0.7,
+      "grain": 0.24,
+      "angle": 15,
+      "density": 0.98
+    }
+  }
+]

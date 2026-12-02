@@ -1,0 +1,923 @@
+/* Wonder Backgrounds — Multi-Engine Renderer (WebGL + ASCII + Halftone + Pixel + Contour + Gradient + Vector SVG) */
+window.WonderEngine = (() => {
+  const STYLE_INDEX = {
+    'edge-glow': 0,
+    'bloomhaze': 1,
+    'light-beam': 2,
+    'animated-backgrounds': 3,
+    'ascii': 4,
+    'dreamor': 5,
+    'curtains': 6,
+    'aurorix': 7,
+    'etherial': 8,
+    'chromatica': 9,
+    'flow-mesh': 10,
+    'flora': 11,
+    'elysian': 12,
+    'gradience': 13,
+    'spectral': 14,
+    'halftone-wonders': 15,
+    'gradient-bgs': 16,
+    'high-exposure-gradients': 17,
+    'burst': 18,
+    'horizon': 19,
+    'iridescence': 20,
+    'nebuluxe': 21,
+    'aurora': 22,
+    'nocturne': 23,
+    'perplex': 24,
+    'portals': 25,
+    'plasma': 26,
+    'prismal': 27,
+    'reverie': 28,
+    'swirl': 29,
+    'smoke': 30,
+    'smudge': 31,
+    'serenox': 32,
+    'velvex': 33,
+    'mesh-gradient': 34,
+    'viridian': 35,
+    'velvoura': 36,
+    'zephyr': 37,
+    'ember-beam': 38,
+    'surrealis-1': 39,
+    'surrealis-2': 40,
+    'surrealis-3': 41,
+    'peony-curtains': 42,
+    'aether-glow': 43,
+    'glass-halo': 44,
+    'night-rise': 45,
+    'midnight-silk': 46,
+    'sky-prism': 47,
+    'rust-grain': 48,
+    'prism-bloom': 49,
+    'pixel-dawn': 50,
+    'neon-arcs': 51,
+    'contour': 52,
+    'mercury': 53
+  };
+
+  const VS = `attribute vec2 a_pos; void main() { gl_Position = vec4(a_pos, 0.0, 1.0); }`;
+
+  const FS = `
+precision highp float;
+uniform vec2 R;
+uniform float T, S, U_SCALE, U_INT, U_WARP, U_GRAIN, U_ANG, U_DENS;
+uniform int K;
+uniform vec3 C1, C2, C3, C4;
+
+float hash(vec2 p) {
+  return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453123);
+}
+float noise(vec2 p) {
+  vec2 i = floor(p), f = fract(p);
+  f = f * f * (3.0 - 2.0 * f);
+  return mix(
+    mix(hash(i), hash(i + vec2(1.0, 0.0)), f.x),
+    mix(hash(i + vec2(0.0, 1.0)), hash(i + vec2(1.0, 1.0)), f.x),
+    f.y
+  );
+}
+float fbm(vec2 p) {
+  float v = 0.0, a = 0.5;
+  mat2 rot = mat2(0.8, 0.6, -0.6, 0.8);
+  for (int i = 0; i < 5; i++) {
+    v += a * noise(p);
+    p = rot * p * 2.02 + vec2(7.3, 4.1);
+    a *= 0.5;
+  }
+  return v;
+}
+vec2 rot2(vec2 p, float a) {
+  float c = cos(a), s = sin(a);
+  return mat2(c, -s, s, c) * p;
+}
+float heightFn(vec2 w, float t) {
+  return noise(w + noise(w * 1.35 + t * 0.1) * (1.1 * U_WARP)) * 0.72 + noise(w * 2.2 - t * 0.06) * 0.28;
+}
+vec3 calcNormal(vec2 w, float t) {
+  vec2 e = vec2(0.03, 0.0);
+  return normalize(vec3(
+    heightFn(w - e, t) - heightFn(w + e, t),
+    heightFn(w - e.yx, t) - heightFn(w + e.yx, t),
+    0.18 / max(U_WARP, 0.25)
+  ));
+}
+vec3 pal(float t) {
+  t = clamp(t, 0.0, 1.0) * 3.0;
+  return t < 1.0 ? mix(C1, C2, t) : (t < 2.0 ? mix(C2, C3, t - 1.0) : mix(C3, C4, t - 2.0));
+}
+vec3 iridescenceColor(float x) {
+  return 0.5 + 0.5 * cos(6.28318 * (x + vec3(0.0, 0.33, 0.67)));
+}
+
+void main() {
+  vec2 u = gl_FragCoord.xy / R;
+  vec2 p = (gl_FragCoord.xy - 0.5 * R) / R.y;
+  vec2 rp = rot2(p, U_ANG);
+  vec2 seedOff = vec2(mod(S * 0.73, 37.0), mod(S * 0.37, 29.0));
+  vec2 q = rp * U_SCALE + seedOff;
+  float t = T;
+  float v = 0.0;
+  vec3 col = vec3(0.0);
+  bool customCol = false;
+  vec3 L = normalize(vec3(0.45, 0.62, 0.75));
+
+  if (K == 0) { // edge-glow
+    vec2 edge = abs(u - 0.5) * 2.0;
+    float d = max(edge.x, edge.y);
+    float ring = pow(clamp(d, 0.0, 1.0), 2.2 / max(U_SCALE, 0.3));
+    float wv = fbm(vec2(q.x * 2.2, q.y * 2.2 + t * 0.16)) * 0.45 * U_WARP;
+    v = clamp(ring * U_INT + wv * (0.4 + 0.6 * ring) - 0.15, 0.0, 1.0);
+  } else if (K == 1) { // bloomhaze
+    vec2 c1p = vec2(sin(t * 0.2 + S) * 0.28, cos(t * 0.17 + S) * 0.2);
+    vec2 c2p = vec2(cos(t * 0.15 + S * 2.0) * 0.32, sin(t * 0.22) * 0.24);
+    float b1 = exp(-dot(p - c1p, p - c1p) * (3.0 / max(U_SCALE, 0.3)));
+    float b2 = exp(-dot(p - c2p, p - c2p) * (2.5 / max(U_SCALE, 0.3)));
+    float haze = fbm(q * 1.4 + t * 0.08) * U_WARP;
+    v = clamp((b1 * 0.65 + b2 * 0.6 + haze * 0.35) * U_INT, 0.0, 1.0);
+    col = mix(pal(v), C4, clamp(pow(b1 + b2, 2.0) * 0.35 * U_INT, 0.0, 0.85));
+    customCol = true;
+  } else if (K == 2) { // light-beam
+    float x = rp.x * 1.15 + fbm(q * 1.8 + t * 0.12) * 0.32 * U_WARP - 0.08 * sin(t * 0.35);
+    float beam = exp(-x * x * (7.5 / max(U_SCALE, 0.35)));
+    float shaft2 = exp(-pow((rp.x - 0.32) * 2.4, 2.0)) * 0.45;
+    v = clamp((beam + shaft2) * 0.85 * U_INT + fbm(q + t * 0.06) * 0.25, 0.0, 1.0);
+  } else if (K == 3 || K == 10 || K == 34) { // animated-backgrounds, flow-mesh, mesh-gradient
+    vec2 w = q * 0.72;
+    w += vec2(noise(w * 1.9 + t * 0.18), noise(w * 1.9 - t * 0.16 + 4.2)) * (1.25 * U_WARP);
+    if (K == 10) {
+      v = fbm(vec2(q.x + fbm(q * 1.5 + t * 0.15) * U_WARP, q.y + t * 0.1)) * 1.1 + u.x * 0.25 - 0.1;
+    } else if (K == 34) {
+      vec2 p1 = vec2(-0.4, -0.3) + 0.18 * vec2(sin(t * 0.3 + S), cos(t * 0.25));
+      vec2 p2 = vec2(0.45, -0.25) + 0.18 * vec2(cos(t * 0.28), sin(t * 0.33 + S));
+      vec2 p3 = vec2(-0.35, 0.35) + 0.18 * vec2(cos(t * 0.22 + 2.0), sin(t * 0.29));
+      vec2 p4 = vec2(0.38, 0.32) + 0.18 * vec2(sin(t * 0.26 + 1.0), cos(t * 0.31));
+      float d1 = 1.0 / (0.08 + dot(rp - p1, rp - p1) * 2.8);
+      float d2 = 1.0 / (0.08 + dot(rp - p2, rp - p2) * 2.8);
+      float d3 = 1.0 / (0.08 + dot(rp - p3, rp - p3) * 2.8);
+      float d4 = 1.0 / (0.08 + dot(rp - p4, rp - p4) * 2.8);
+      float wsum = d1 + d2 + d3 + d4;
+      col = (C1 * d1 + C2 * d2 + C3 * d3 + C4 * d4) / wsum;
+      col = mix(col, pal(noise(w * 1.4 + t * 0.08)), 0.22 * U_WARP);
+      customCol = true;
+    } else {
+      v = smoothstep(0.12, 0.88, noise(w * 1.45 + t * 0.1) * 0.7 + noise(w * 2.9 - t * 0.08) * 0.3) * U_INT;
+    }
+  } else if (K == 5) { // dreamor
+    float r = length(p - vec2(0.0, -0.15));
+    float planet = smoothstep(0.38, 0.36, r);
+    float rim = exp(-abs(r - 0.37) * 24.0) * (0.65 + 0.35 * sin(atan(p.y + 0.15, p.x) * 2.0 + t * 0.4));
+    float neb = fbm(q * 1.8 + t * 0.08) * U_WARP;
+    v = clamp(neb * 0.65 + rim * 0.9 * U_INT - planet * 0.35, 0.0, 1.0);
+  } else if (K == 6 || K == 42) { // curtains, peony-curtains
+    float pleats = sin(q.x * 7.5 * U_DENS + fbm(vec2(q.x * 2.5, t * 0.18)) * 3.0 * U_WARP + t * 0.3);
+    float fold = 0.5 + 0.5 * pleats;
+    float sheen = pow(fold, 2.2) * (0.65 + 0.35 * (1.0 - u.y));
+    v = clamp((u.y * 0.55 + sheen * 0.65) * U_INT, 0.0, 1.0);
+  } else if (K == 7 || K == 53) { // aurorix, mercury
+    vec3 N = calcNormal(q * 0.78, t);
+    float diff = max(dot(N, L), 0.0);
+    float spec = pow(max(dot(reflect(-L, N), vec3(0.0, 0.0, 1.0)), 0.0), K == 7 ? 32.0 : 22.0);
+    if (K == 53) {
+      float env = 0.5 + 0.5 * sin(N.x * 7.5 + N.y * 5.2 + 1.8);
+      v = clamp(pow(env, 1.3) * U_INT + spec * 0.45, 0.0, 1.0);
+    } else {
+      v = clamp(diff * 0.75 + spec * 0.75 * U_INT, 0.0, 1.0);
+    }
+  } else if (K == 8) { // etherial
+    vec3 N = calcNormal(q * 0.8, t);
+    float rib = exp(-abs(sin(q.x * 3.5 + fbm(q * 1.4 + t * 0.12) * 3.0 * U_WARP)) * 4.5);
+    float spec = pow(max(dot(reflect(-L, N), vec3(0.0, 0.0, 1.0)), 0.0), 28.0);
+    float dust = step(0.992, hash(floor(gl_FragCoord.xy * 0.5) + floor(t * 2.0)));
+    v = clamp((rib * 0.75 + spec * 0.55) * U_INT + dust * 0.5, 0.0, 1.0);
+  } else if (K == 9 || K == 20 || K == 27) { // chromatica, iridescence, prismal
+    vec3 N = calcNormal(q * 0.74, t);
+    float l = clamp(dot(N, L), 0.0, 1.0);
+    float spec = pow(max(dot(reflect(-L, N), vec3(0.0, 0.0, 1.0)), 0.0), 24.0);
+    vec3 film = iridescenceColor(l * 1.25 + heightFn(q * 0.74, t) * (K == 20 ? 1.6 : 1.0) + t * 0.05);
+    float blendAmt = K == 20 ? 0.48 : (K == 9 ? 0.55 : 0.62);
+    col = mix(pal(clamp(l * U_INT, 0.0, 1.0)), film, blendAmt) + spec * 0.35 * U_INT;
+    customCol = true;
+  } else if (K == 11) { // flora
+    float a = atan(p.y, p.x);
+    float r = length(p);
+    float petals = 0.5 + 0.5 * sin(a * 5.0 * U_DENS + fbm(q * 2.0 + t * 0.15) * 3.2 * U_WARP);
+    float glow = exp(-r * 1.9 / max(U_SCALE, 0.4));
+    v = clamp((petals * 0.55 + glow * 0.65) * U_INT, 0.0, 1.0);
+  } else if (K == 12) { // elysian
+    float arch = smoothstep(0.45, 0.1, abs(p.x)) * smoothstep(-0.35, 0.45, p.y);
+    float soft = fbm(q * 1.1 + t * 0.06) * U_WARP;
+    v = clamp((u.y * 0.5 + arch * 0.35 + soft * 0.35) * U_INT, 0.0, 1.0);
+  } else if (K == 14) { // spectral
+    float d = length((u - vec2(0.5, -0.05)) * vec2(R.x / R.y, 1.0));
+    v = 0.5 + 0.5 * sin(6.28318 * (d * 1.3 * U_DENS - t * 0.06 + fbm(q * 2.0) * 0.28 * U_WARP));
+    v = clamp(v * U_INT, 0.0, 1.0);
+  } else if (K == 17) { // high-exposure-gradients
+    float w = fbm(q * 1.3 + t * 0.12) * U_WARP;
+    float streak = exp(-pow((rp.x + rp.y * 0.4 - 0.15 + w * 0.35) * 3.0, 2.0));
+    v = clamp((0.35 + w * 0.45 + streak * 0.75) * U_INT, 0.0, 1.0);
+    col = mix(pal(v), vec3(1.0), clamp(pow(streak, 2.0) * 0.65 * U_INT, 0.0, 0.92));
+    customCol = true;
+  } else if (K == 18) { // burst
+    float a = atan(p.y, p.x);
+    float r = length(p);
+    v = 0.5 + 0.5 * sin(a * (3.0 * U_DENS) + log(r + 0.025) * 3.0 - t * 0.55 + fbm(q * 2.0) * 2.8 * U_WARP);
+    v = clamp(v * U_INT, 0.0, 1.0);
+  } else if (K == 19 || K == 45) { // horizon, night-rise
+    float hor = exp(-abs(u.y - (K == 19 ? 0.42 : 0.32) - fbm(vec2(q.x * 1.6, t * 0.05)) * 0.08 * U_WARP) * 6.5);
+    float sky = K == 19 ? (1.0 - u.y) * 0.65 : u.y * 0.55;
+    v = clamp((hor * 0.85 + sky * 0.5) * U_INT, 0.0, 1.0);
+  } else if (K == 21 || K == 36 || K == 46) { // nebuluxe, velvoura, midnight-silk
+    vec3 N = calcNormal(q * 0.72, t);
+    float l = dot(N, L);
+    float spec = pow(max(dot(reflect(-L, N), vec3(0.0, 0.0, 1.0)), 0.0), 26.0);
+    float fog = fbm(q * 1.6 - t * 0.08) * 0.32 * U_WARP;
+    v = clamp((l * 0.75 + spec * 0.6 + fog) * U_INT, 0.0, 1.0);
+  } else if (K == 22) { // aurora
+    float a = fbm(vec2(q.x * 2.2, t * 0.12)) * U_WARP;
+    float curtain = exp(-pow((u.y - 0.44 - a * 0.38) * 3.4, 2.0)) * 1.05;
+    float rays = fbm(vec2(q.x * 9.0 * U_DENS, q.y * 0.5 + t * 0.14)) * 0.28;
+    v = clamp((curtain + rays) * U_INT, 0.0, 1.0);
+  } else if (K == 23) { // nocturne
+    float hill1 = smoothstep(0.0, 0.02, u.y - (0.28 + 0.08 * sin(u.x * 4.5 + S) + fbm(vec2(u.x * 3.0, 1.0)) * 0.08));
+    float stars = step(0.994, hash(floor(gl_FragCoord.xy * 0.55))) * hill1;
+    float mist = fbm(q * 1.8 + t * 0.05) * 0.45 * U_WARP;
+    v = clamp((u.y * 0.45 + mist) * hill1 * U_INT + stars * 0.9, 0.0, 1.0);
+  } else if (K == 24) { // perplex
+    float facet = abs(sin(q.x * 3.5 + q.y * 1.5)) * 0.45 + fbm(q * 2.0) * 0.4;
+    float beam = exp(-pow((rp.x * 0.8 + rp.y * 0.5) * 3.2, 2.0)) * 0.75;
+    v = clamp((facet * 0.5 + beam) * U_INT, 0.0, 1.0);
+  } else if (K == 25) { // portals
+    float a = atan(p.y, p.x), d = length(p);
+    v = pow(0.5 + 0.5 * sin(d * 18.0 * U_DENS - a * 2.0 + t * 0.45 + fbm(q * 2.0) * 2.0 * U_WARP), 2.0);
+    v = clamp(v * U_INT, 0.0, 1.0);
+  } else if (K == 26) { // plasma
+    v = 0.5 + 0.5 * sin(q.x * 3.2 + t * 0.35 + sin(q.y * 3.0 + t * 0.25) * 2.0 + fbm(q * 2.0) * 3.0 * U_WARP);
+    v = clamp(v * U_INT, 0.0, 1.0);
+  } else if (K == 28) { // reverie
+    float hor = 0.45;
+    if (u.y < hor) {
+      float z = 0.25 / max(hor - u.y, 0.015);
+      vec2 grid = vec2(p.x * z, z + t * 0.8);
+      float gx = smoothstep(0.06, 0.0, abs(fract(grid.x * 1.2) - 0.5));
+      float gz = smoothstep(0.08, 0.0, abs(fract(grid.y * 0.5) - 0.5));
+      float g = max(gx, gz) * exp(-z * 0.08);
+      v = clamp((0.25 + g * 0.8) * U_INT, 0.0, 1.0);
+    } else {
+      float glow = exp(-(u.y - hor) * 6.0);
+      v = clamp((glow * 0.8 + fbm(q * 1.5 + t * 0.05) * 0.35) * U_INT, 0.0, 1.0);
+    }
+  } else if (K == 29) { // swirl
+    float r = length(p);
+    float ang = atan(p.y, p.x) + r * 3.2 * U_WARP - t * 0.35;
+    vec2 sw = vec2(cos(ang), sin(ang)) * r * 2.2 * U_SCALE;
+    vec3 N = calcNormal(sw, t);
+    float spec = pow(max(dot(reflect(-L, N), vec3(0.0, 0.0, 1.0)), 0.0), 20.0);
+    v = clamp((0.5 + 0.5 * sin(sw.x * 2.5 + sw.y * 2.0) + spec * 0.5) * 0.8 * U_INT, 0.0, 1.0);
+  } else if (K == 30) { // smoke
+    vec2 w = q * 1.85;
+    v = fbm(w + fbm(w + fbm(w + t * 0.12) * U_WARP) * U_WARP) * 1.35 - 0.15;
+    v = clamp(v * U_INT, 0.0, 1.0);
+  } else if (K == 31) { // smudge
+    vec2 dir = vec2(cos(U_ANG), sin(U_ANG));
+    vec2 st = q * vec2(0.7, 2.4);
+    float sm = fbm(st + dir * fbm(st * 1.8 + t * 0.08) * 1.8 * U_WARP);
+    v = clamp(sm * 1.2 * U_INT, 0.0, 1.0);
+  } else if (K == 32 || K == 33 || K == 35 || K == 37) { // serenox, velvex, viridian, zephyr
+    float wave1 = 0.34 + 0.09 * sin(q.x * 2.2 + t * 0.12) + fbm(vec2(q.x * 1.3, 1.0)) * 0.14 * U_WARP;
+    float wave2 = 0.58 + 0.07 * cos(q.x * 1.7 - t * 0.09) + fbm(vec2(q.x * 2.0, 3.0)) * 0.12 * U_WARP;
+    float l1 = smoothstep(wave1 - 0.12, wave1 + 0.12, u.y);
+    float l2 = smoothstep(wave2 - 0.14, wave2 + 0.14, u.y);
+    float tex = fbm(q * 2.5 + t * 0.06) * 0.22;
+    v = clamp((l1 * 0.45 + l2 * 0.45 + tex) * U_INT, 0.0, 1.0);
+  } else if (K == 38) { // ember-beam
+    float x = rp.x * 0.9 + fbm(q * 2.2 + t * 0.16) * 0.36 * U_WARP;
+    float beam = exp(-x * x * 9.0) * 1.1;
+    float sparks = pow(hash(floor(gl_FragCoord.xy * 0.35) + floor(t * 4.0)), 18.0) * 1.2;
+    v = clamp((beam + sparks + fbm(q + t * 0.1) * 0.25) * U_INT, 0.0, 1.0);
+  } else if (K == 39) { // surrealis-1 (stacked chrome rings)
+    float d = length(p * vec2(1.0, 1.45));
+    float rings = 0.5 + 0.5 * cos(d * 22.0 * U_DENS - t * 0.45);
+    float mask = smoothstep(0.62, 0.15, d);
+    vec3 N = calcNormal(q * 0.9, t);
+    float spec = pow(max(dot(reflect(-L, N), vec3(0.0, 0.0, 1.0)), 0.0), 26.0);
+    v = clamp((rings * mask * 0.8 + spec * 0.45 + (1.0 - mask) * 0.25) * U_INT, 0.0, 1.0);
+  } else if (K == 40) { // surrealis-2 (floating prism spheres)
+    float d1 = length(p - vec2(-0.22, 0.08 * sin(t * 0.4)));
+    float d2 = length(p - vec2(0.24, -0.06 * cos(t * 0.35)));
+    float s1 = smoothstep(0.26, 0.24, d1);
+    float s2 = smoothstep(0.21, 0.19, d2);
+    vec3 f1 = iridescenceColor(d1 * 3.0 + t * 0.08);
+    vec3 f2 = iridescenceColor(d2 * 3.5 - t * 0.06);
+    vec3 bg = pal(clamp(fbm(q * 1.4 + t * 0.08) * U_INT, 0.0, 1.0));
+    col = mix(bg, mix(pal(0.75), f1, 0.55), s1);
+    col = mix(col, mix(pal(0.85), f2, 0.55), s2);
+    customCol = true;
+  } else if (K == 41) { // surrealis-3 (sculpted light arches)
+    float arch1 = exp(-abs(length(p - vec2(0.0, -0.22)) - 0.36) * 14.0);
+    float arch2 = exp(-abs(length(p - vec2(0.0, -0.22)) - 0.52) * 16.0);
+    float fog = fbm(q * 1.5 + t * 0.08) * 0.4 * U_WARP;
+    v = clamp((arch1 * 0.75 + arch2 * 0.5 + fog + u.y * 0.25) * U_INT, 0.0, 1.0);
+  } else if (K == 43) { // aether-glow
+    vec2 center = vec2(0.25 * sin(t * 0.18 + S), 0.14 * cos(t * 0.15));
+    float d = length(p - center);
+    float glow = exp(-d * 2.3 / max(U_SCALE, 0.35));
+    float mist = fbm(q * 1.8 + t * 0.09) * 0.35 * U_WARP;
+    v = clamp((glow + mist + u.y * 0.15) * U_INT, 0.0, 1.0);
+  } else if (K == 44) { // glass-halo
+    float d = length(p);
+    float ring = exp(-pow((d - 0.28 * U_SCALE) * 9.5, 2.0));
+    float refr = fbm(q * 2.8 + t * 0.1) * 0.2 * (1.0 - ring) * U_WARP;
+    v = clamp((ring * 1.1 + refr) * smoothstep(0.11, 0.29, d) * U_INT, 0.0, 1.0);
+  } else if (K == 47) { // sky-prism
+    float band = exp(-pow((rp.x * 0.7 + rp.y * 0.7 - 0.05) * 4.2, 2.0));
+    vec3 prism = iridescenceColor(rp.x * 1.4 + rp.y * 0.8 + t * 0.06);
+    vec3 sky = pal(clamp((u.y * 0.75 + fbm(q * 1.4 + t * 0.06) * 0.35) * U_INT, 0.0, 1.0));
+    col = mix(sky, prism, band * 0.6 * U_INT);
+    customCol = true;
+  } else if (K == 48) { // rust-grain
+    float base = exp(-length(p - vec2(0.28 * sin(t * 0.16), 0.08)) * 2.0) + u.y * 0.25;
+    float gr = (hash(gl_FragCoord.xy * 1.17 + fract(t) * 19.0) - 0.5) * (0.28 + U_GRAIN * 0.45);
+    col = pal(clamp(base * U_INT, 0.0, 1.0)) + gr;
+    customCol = true;
+  } else if (K == 49) { // prism-bloom
+    float w = fbm(q * 1.7 + t * 0.12) * U_WARP;
+    float caustic = pow(0.5 + 0.5 * sin(w * 10.0 + p.x * 4.0 + t * 0.3), 3.0);
+    vec3 irr = iridescenceColor(w * 1.5 + t * 0.05);
+    col = mix(pal(clamp((caustic * 0.65 + 0.25) * U_INT, 0.0, 1.0)), irr, caustic * 0.42);
+    customCol = true;
+  } else if (K == 51) { // neon-arcs
+    float d = length(p - vec2(0.0, -0.52));
+    float r = 0.5 + 0.5 * sin(d * 18.0 * U_DENS - t * 0.55 + fbm(q * 2.0) * 2.0 * U_WARP);
+    v = clamp((0.08 + 0.92 * pow(r, 3.2) * (1.0 - u.y * 0.42)) * U_INT, 0.0, 1.0);
+  } else {
+    // fallback smooth mesh
+    v = clamp(fbm(q * 1.4 + t * 0.1) * U_INT, 0.0, 1.0);
+  }
+
+  if (!customCol) col = pal(v);
+  float grain = (hash(gl_FragCoord.xy + fract(t) * 31.0) - 0.5) * (0.025 + U_GRAIN * 0.22);
+  gl_FragColor = vec4(clamp(col + grain, 0.0, 1.0), 1.0);
+}
+`;
+
+  function hexToRgbArr(hex) {
+    let h = (hex || '#5b46f6').replace('#', '').trim();
+    if (h.length === 3) h = h.split('').map(c => c + c).join('');
+    if (!/^[0-9a-fA-F]{6}$/.test(h)) h = '5b46f6';
+    return [parseInt(h.slice(0, 2), 16) / 255, parseInt(h.slice(2, 4), 16) / 255, parseInt(h.slice(4, 6), 16) / 255];
+  }
+
+  function hexToRgb255(hex) {
+    return hexToRgbArr(hex).map(v => Math.round(v * 255));
+  }
+
+  function lerpColor(colors, t) {
+    const cl = Math.max(0, Math.min(1, t)) * 3;
+    const idx = Math.min(2, Math.floor(cl));
+    const f = cl - idx;
+    const a = hexToRgb255(colors[idx]);
+    const b = hexToRgb255(colors[idx + 1]);
+    return [
+      Math.round(a[0] + (b[0] - a[0]) * f),
+      Math.round(a[1] + (b[1] - a[1]) * f),
+      Math.round(a[2] + (b[2] - a[2]) * f)
+    ];
+  }
+
+  function rgbCss(rgb) { return `rgb(${rgb[0]},${rgb[1]},${rgb[2]})`; }
+  function rgbHex(rgb) {
+    return '#' + rgb.map(v => Math.max(0, Math.min(255, v)).toString(16).padStart(2, '0')).join('');
+  }
+
+  // Deterministic smooth noise for Canvas2D & SVG vector engines
+  function hash2(x, y) {
+    const s = Math.sin(x * 127.1 + y * 311.7) * 43758.5453;
+    return s - Math.floor(s);
+  }
+  function smoothNoise(x, y) {
+    const ix = Math.floor(x), iy = Math.floor(y);
+    const fx = x - ix, fy = y - iy;
+    const ux = fx * fx * (3 - 2 * fx), uy = fy * fy * (3 - 2 * fy);
+    const a = hash2(ix, iy), b = hash2(ix + 1, iy);
+    const c = hash2(ix, iy + 1), d = hash2(ix + 1, iy + 1);
+    return a + (b - a) * ux + (c - a) * uy + (a - b - c + d) * ux * uy;
+  }
+  function fbm2(x, y) {
+    let v = 0, a = 0.5;
+    for (let i = 0; i < 4; i++) {
+      v += a * smoothNoise(x, y);
+      x = x * 2.03 + 7.1;
+      y = y * 2.03 + 4.3;
+      a *= 0.5;
+    }
+    return v;
+  }
+
+  // Shared WebGL context helper
+  function createGLRenderer(cv) {
+    const gl = cv.getContext('webgl', { preserveDrawingBuffer: true, antialias: true });
+    if (!gl) return null;
+    const compile = (type, src) => {
+      const sh = gl.createShader(type);
+      gl.shaderSource(sh, src);
+      gl.compileShader(sh);
+      if (!gl.getShaderParameter(sh, gl.COMPILE_STATUS)) {
+        console.error('Shader error:', gl.getShaderInfoLog(sh));
+      }
+      return sh;
+    };
+    const prog = gl.createProgram();
+    gl.attachShader(prog, compile(gl.VERTEX_SHADER, VS));
+    gl.attachShader(prog, compile(gl.FRAGMENT_SHADER, FS));
+    gl.linkProgram(prog);
+    gl.useProgram(prog);
+
+    const buf = gl.createBuffer();
+    gl.bindBuffer(gl.ARRAY_BUFFER, buf);
+    gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW);
+    const loc = gl.getAttribLocation(prog, 'a_pos');
+    gl.enableVertexAttribArray(loc);
+    gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
+
+    const U = {};
+    ['R', 'T', 'S', 'K', 'C1', 'C2', 'C3', 'C4', 'U_SCALE', 'U_INT', 'U_WARP', 'U_GRAIN', 'U_ANG', 'U_DENS']
+      .forEach(n => { U[n] = gl.getUniformLocation(prog, n); });
+
+    return (state, t) => {
+      const p = state.params || {};
+      gl.viewport(0, 0, cv.width, cv.height);
+      gl.uniform2f(U.R, cv.width, cv.height);
+      gl.uniform1f(U.T, t);
+      gl.uniform1f(U.S, Number(p.seed ?? 12));
+      gl.uniform1i(U.K, STYLE_INDEX[state.style] ?? 0);
+      gl.uniform3fv(U.C1, hexToRgbArr(state.colors[0]));
+      gl.uniform3fv(U.C2, hexToRgbArr(state.colors[1]));
+      gl.uniform3fv(U.C3, hexToRgbArr(state.colors[2]));
+      gl.uniform3fv(U.C4, hexToRgbArr(state.colors[3]));
+      gl.uniform1f(U.U_SCALE, Number(p.scale ?? 1.0));
+      gl.uniform1f(U.U_INT, Number(p.intensity ?? 1.15));
+      gl.uniform1f(U.U_WARP, Number(p.warp ?? 0.9));
+      gl.uniform1f(U.U_GRAIN, Number(p.grain ?? 0.1));
+      gl.uniform1f(U.U_ANG, (Number(p.angle ?? 0) * Math.PI) / 180);
+      gl.uniform1f(U.U_DENS, Number(p.density ?? 1.0));
+      gl.drawArrays(gl.TRIANGLES, 0, 3);
+    };
+  }
+
+  // ASCII Charsets
+  const ASCII_SETS = {
+    classic: ' .:-=+*#%@',
+    blocks: ' ░▒▓█',
+    binary: ' 0101',
+    dots: ' ·•○●◆★',
+    slash: ' .:/|\\X#'
+  };
+
+  function evalField(nx, ny, state, t) {
+    const p = state.params || {};
+    const seed = Number(p.seed ?? 12) * 0.13;
+    const scale = Number(p.scale ?? 1.0);
+    const warp = Number(p.warp ?? 0.9);
+    const ang = (Number(p.angle ?? 0) * Math.PI) / 180;
+    const cx = nx - 0.5, cy = ny - 0.5;
+    const rx = (cx * Math.cos(ang) - cy * Math.sin(ang)) * scale;
+    const ry = (cx * Math.sin(ang) + cy * Math.cos(ang)) * scale;
+    const n1 = fbm2(rx * 3.1 + seed + t * 0.22, ry * 3.1 + seed - t * 0.18);
+    const wave = 0.5 + 0.5 * Math.sin((rx * 4.5 + ry * 3.2) + n1 * 4.0 * warp - t * 0.7);
+    return Math.max(0, Math.min(1, (wave * 0.55 + n1 * 0.55) * Number(p.intensity ?? 1.1)));
+  }
+
+  // Canvas2D renderers for vector-native engines
+  function renderCanvas2D(ctx, w, h, state, t) {
+    const st = state.style;
+    const p = state.params || {};
+    const colors = state.colors;
+
+    if (st === 'ascii') {
+      const chars = ASCII_SETS[p.mode || 'classic'] || ASCII_SETS.classic;
+      const cell = Math.max(8, Math.round((Math.min(w, h) / 42) / Math.max(0.45, Number(p.density ?? 1.0))));
+      ctx.fillStyle = colors[0];
+      ctx.fillRect(0, 0, w, h);
+      ctx.font = `700 ${Math.round(cell * 0.92)}px ui-monospace, SFMono-Regular, Menlo, monospace`;
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      for (let y = cell * 0.5; y < h; y += cell) {
+        for (let x = cell * 0.5; x < w; x += cell) {
+          const val = evalField(x / w, y / h, state, t);
+          const ci = Math.min(chars.length - 1, Math.floor(val * chars.length));
+          const ch = chars[ci];
+          if (ch === ' ') continue;
+          ctx.fillStyle = rgbCss(lerpColor(colors, Math.min(1, 0.25 + val * 0.85)));
+          ctx.fillText(ch, x, y);
+        }
+      }
+      return;
+    }
+
+    if (st === 'halftone-wonders') {
+      const shape = p.mode || 'circle';
+      const step = Math.max(8, Math.round((Math.min(w, h) / 34) / Math.max(0.45, Number(p.density ?? 1.0))));
+      ctx.fillStyle = colors[0];
+      ctx.fillRect(0, 0, w, h);
+      const ang = (Number(p.angle ?? 28) * Math.PI) / 180;
+      ctx.save();
+      ctx.translate(w / 2, h / 2);
+      ctx.rotate(ang);
+      const diag = Math.hypot(w, h) * 0.62;
+      for (let y = -diag; y <= diag; y += step) {
+        for (let x = -diag; x <= diag; x += step) {
+          const nx = (x * Math.cos(ang) - y * Math.sin(ang) + w / 2) / w;
+          const ny = (x * Math.sin(ang) + y * Math.cos(ang) + h / 2) / h;
+          const val = evalField(nx, ny, state, t);
+          const r = step * 0.46 * Math.pow(val, 0.85);
+          if (r < 0.7) continue;
+          ctx.fillStyle = rgbCss(lerpColor(colors, Math.min(1, 0.2 + val * 0.85)));
+          if (shape === 'square') {
+            ctx.fillRect(x - r, y - r, r * 2, r * 2);
+          } else if (shape === 'diamond') {
+            ctx.beginPath();
+            ctx.moveTo(x, y - r * 1.2);
+            ctx.lineTo(x + r * 1.2, y);
+            ctx.lineTo(x, y + r * 1.2);
+            ctx.lineTo(x - r * 1.2, y);
+            ctx.closePath();
+            ctx.fill();
+          } else if (shape === 'ring') {
+            ctx.beginPath();
+            ctx.arc(x, y, r, 0, Math.PI * 2);
+            ctx.lineWidth = Math.max(1.5, r * 0.35);
+            ctx.strokeStyle = ctx.fillStyle;
+            ctx.stroke();
+          } else {
+            ctx.beginPath();
+            ctx.arc(x, y, r, 0, Math.PI * 2);
+            ctx.fill();
+          }
+        }
+      }
+      ctx.restore();
+      return;
+    }
+
+    if (st === 'pixel-dawn') {
+      const mode = p.mode || 'bayer';
+      const bayer4 = [
+        [0, 8, 2, 10],
+        [12, 4, 14, 6],
+        [3, 11, 1, 9],
+        [15, 7, 13, 5]
+      ];
+      const cell = Math.max(6, Math.round((Math.min(w, h) / 48) / Math.max(0.45, Number(p.density ?? 1.0))));
+      const cols = Math.ceil(w / cell), rows = Math.ceil(h / cell);
+      for (let ry = 0; ry < rows; ry++) {
+        for (let rx = 0; rx < cols; rx++) {
+          const nx = (rx + 0.5) / cols, ny = (ry + 0.5) / rows;
+          const v = (1 - ny) * 0.45 + evalField(nx, ny, state, t) * 0.65;
+          let qv = v;
+          if (mode === 'bayer') {
+            const thresh = (bayer4[ry % 4][rx % 4] / 16 - 0.5) * 0.25;
+            qv = Math.round(Math.max(0, Math.min(1, v + thresh)) * 3) / 3;
+          } else if (mode === 'scanline' && ry % 2 === 1) {
+            qv = Math.max(0, v * 0.72);
+          }
+          ctx.fillStyle = rgbCss(lerpColor(colors, qv));
+          ctx.fillRect(rx * cell, ry * cell, cell + 0.5, cell + 0.5);
+        }
+      }
+      return;
+    }
+
+    if (st === 'contour') {
+      const grad = ctx.createLinearGradient(0, 0, w, h);
+      grad.addColorStop(0, colors[0]);
+      grad.addColorStop(0.55, colors[1]);
+      grad.addColorStop(1, colors[2]);
+      ctx.fillStyle = grad;
+      ctx.fillRect(0, 0, w, h);
+
+      const gx = 72, gy = Math.max(40, Math.round(72 * (h / w)));
+      const levels = Math.max(6, Math.round(12 * Number(p.density ?? 1.1)));
+      const grid = new Float32Array((gx + 1) * (gy + 1));
+      for (let j = 0; j <= gy; j++) {
+        for (let i = 0; i <= gx; i++) {
+          grid[j * (gx + 1) + i] = evalField(i / gx, j / gy, state, t * 0.65);
+        }
+      }
+      const cw = w / gx, ch = h / gy;
+      ctx.lineWidth = Math.max(1.2, Math.min(w, h) * 0.0022);
+      for (let l = 1; l < levels; l++) {
+        const th = l / levels;
+        ctx.strokeStyle = rgbCss(lerpColor(colors, 0.35 + (l / levels) * 0.65));
+        ctx.beginPath();
+        for (let j = 0; j < gy; j++) {
+          for (let i = 0; i < gx; i++) {
+            const a = grid[j * (gx + 1) + i];
+            const b = grid[j * (gx + 1) + i + 1];
+            const c = grid[(j + 1) * (gx + 1) + i + 1];
+            const d = grid[(j + 1) * (gx + 1) + i];
+            const pts = [];
+            if ((a < th) !== (b < th)) pts.push([(i + (th - a) / (b - a)) * cw, j * ch]);
+            if ((b < th) !== (c < th)) pts.push([(i + 1) * cw, (j + (th - b) / (c - b)) * ch]);
+            if ((c < th) !== (d < th)) pts.push([(i + 1 - (th - c) / (d - c)) * cw, (j + 1) * ch]);
+            if ((d < th) !== (a < th)) pts.push([i * cw, (j + 1 - (th - d) / (a - d)) * ch]);
+            if (pts.length >= 2) {
+              ctx.moveTo(pts[0][0], pts[0][1]);
+              ctx.lineTo(pts[1][0], pts[1][1]);
+              if (pts.length === 4) {
+                ctx.moveTo(pts[2][0], pts[2][1]);
+                ctx.lineTo(pts[3][0], pts[3][1]);
+              }
+            }
+          }
+        }
+        ctx.stroke();
+      }
+      return;
+    }
+
+    if (st === 'gradience' || st === 'gradient-bgs') {
+      const mode = p.mode || (st === 'gradience' ? 'linear' : 'radial');
+      const ang = ((Number(p.angle ?? 135) + Math.sin(t * 0.4) * 18 * Number(p.warp ?? 0.3)) * Math.PI) / 180;
+      let g;
+      if (mode === 'radial') {
+        const cx = w * (0.5 + 0.14 * Math.sin(t * 0.5) * Number(p.warp ?? 0.3));
+        const cy = h * (0.5 + 0.14 * Math.cos(t * 0.4) * Number(p.warp ?? 0.3));
+        g = ctx.createRadialGradient(cx, cy, 0, cx, cy, Math.hypot(w, h) * 0.65);
+      } else if (mode === 'conic' && ctx.createConicGradient) {
+        g = ctx.createConicGradient(ang, w * 0.5, h * 0.5);
+      } else {
+        const L = Math.abs(w * Math.sin(ang)) + Math.abs(h * Math.cos(ang));
+        const dx = Math.sin(ang) * L * 0.5, dy = -Math.cos(ang) * L * 0.5;
+        g = ctx.createLinearGradient(w * 0.5 - dx, h * 0.5 - dy, w * 0.5 + dx, h * 0.5 + dy);
+      }
+      g.addColorStop(0, colors[0]);
+      g.addColorStop(0.35, colors[1]);
+      g.addColorStop(0.7, colors[2]);
+      g.addColorStop(1, colors[3]);
+      ctx.fillStyle = g;
+      ctx.fillRect(0, 0, w, h);
+
+      const grainAmt = Number(p.grain ?? 0.05);
+      if (grainAmt > 0.01 && w * h <= 2000000) {
+        const img = ctx.getImageData(0, 0, w, h);
+        const d = img.data;
+        const k = grainAmt * 55;
+        for (let i = 0; i < d.length; i += 4) {
+          const n = (Math.random() - 0.5) * k;
+          d[i] += n; d[i + 1] += n; d[i + 2] += n;
+        }
+        ctx.putImageData(img, 0, 0);
+      }
+      return;
+    }
+  }
+
+  function isCanvas2DStyle(slug) {
+    return slug === 'ascii' || slug === 'halftone-wonders' || slug === 'pixel-dawn' || slug === 'contour' || slug === 'gradience' || slug === 'gradient-bgs';
+  }
+
+  // Offscreen shared renderers for snapshots
+  let glCanvas = null, glDraw = null;
+  let c2dCanvas = null;
+
+  function renderFrameToCanvas(targetCanvas, state, t) {
+    if (isCanvas2DStyle(state.style)) {
+      const ctx = targetCanvas.getContext('2d');
+      renderCanvas2D(ctx, targetCanvas.width, targetCanvas.height, state, t);
+      return;
+    }
+    if (!glCanvas) {
+      glCanvas = document.createElement('canvas');
+      glDraw = createGLRenderer(glCanvas);
+    }
+    if (glDraw) {
+      glCanvas.width = targetCanvas.width;
+      glCanvas.height = targetCanvas.height;
+      glDraw(state, t);
+      const ctx = targetCanvas.getContext('2d');
+      ctx.drawImage(glCanvas, 0, 0);
+    } else {
+      // Software fallback gradient if WebGL unavailable
+      const ctx = targetCanvas.getContext('2d');
+      const g = ctx.createLinearGradient(0, 0, targetCanvas.width, targetCanvas.height);
+      state.colors.forEach((c, i) => g.addColorStop(i / 3, c));
+      ctx.fillStyle = g;
+      ctx.fillRect(0, 0, targetCanvas.width, targetCanvas.height);
+    }
+  }
+
+  function snapDataURL(state, w, h, mime = 'image/png', t = 4.2) {
+    if (!c2dCanvas) c2dCanvas = document.createElement('canvas');
+    c2dCanvas.width = w;
+    c2dCanvas.height = h;
+    renderFrameToCanvas(c2dCanvas, state, t);
+    return c2dCanvas.toDataURL(mime, 0.9);
+  }
+
+  // Mount live preview loop onto a visible canvas
+  function mount(cv, getState) {
+    const st = getState();
+    let glRender = null;
+    if (!isCanvas2DStyle(st.style)) {
+      glRender = createGLRenderer(cv);
+    }
+    const ctx2d = isCanvas2DStyle(st.style) ? cv.getContext('2d') : null;
+    let rafId = 0;
+    let paused = false;
+    let tAccum = 3.5;
+    let lastNow = performance.now();
+
+    function fit() {
+      const dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+      const rect = cv.getBoundingClientRect();
+      const w = Math.max(320, Math.round(rect.width * dpr));
+      const h = Math.max(180, Math.round(rect.height * dpr));
+      if (cv.width !== w || cv.height !== h) {
+        cv.width = w;
+        cv.height = h;
+      }
+    }
+    fit();
+    const ro = new ResizeObserver(() => { fit(); drawNow(); });
+    ro.observe(cv);
+
+    function drawNow() {
+      const cur = getState();
+      if (ctx2d) {
+        renderCanvas2D(ctx2d, cv.width, cv.height, cur, tAccum);
+      } else if (glRender) {
+        glRender(cur, tAccum);
+      }
+    }
+
+    function loop(now) {
+      const dt = Math.min(0.05, (now - lastNow) / 1000);
+      lastNow = now;
+      const cur = getState();
+      if (!paused) {
+        tAccum += dt * Number(cur.params?.speed ?? 1.0);
+      }
+      drawNow();
+      rafId = requestAnimationFrame(loop);
+    }
+    rafId = requestAnimationFrame(loop);
+
+    return {
+      drawNow,
+      getTime: () => tAccum,
+      setPaused(v) { paused = v; },
+      isPaused: () => paused,
+      destroy() { cancelAnimationFrame(rafId); ro.disconnect(); }
+    };
+  }
+
+  // Generate true Vector SVG for vector styles, or crisp layered SVG for shader styles
+  function generateSVG(state, w, h, t = 4.2) {
+    const st = state.style;
+    const p = state.params || {};
+    const colors = state.colors;
+    const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+
+    if (st === 'ascii') {
+      const chars = ASCII_SETS[p.mode || 'classic'] || ASCII_SETS.classic;
+      const cell = Math.max(10, Math.round((Math.min(w, h) / 42) / Math.max(0.45, Number(p.density ?? 1.0))));
+      const fs = Math.round(cell * 0.92);
+      let items = '';
+      for (let y = cell * 0.5; y < h; y += cell) {
+        for (let x = cell * 0.5; x < w; x += cell) {
+          const val = evalField(x / w, y / h, state, t);
+          const ci = Math.min(chars.length - 1, Math.floor(val * chars.length));
+          const ch = chars[ci];
+          if (ch === ' ') continue;
+          const fill = rgbHex(lerpColor(colors, Math.min(1, 0.25 + val * 0.85)));
+          items += `<text x="${x.toFixed(1)}" y="${y.toFixed(1)}" fill="${fill}">${esc(ch)}</text>`;
+        }
+      }
+      return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}"><rect width="${w}" height="${h}" fill="${colors[0]}"/><g font-family="ui-monospace,Menlo,monospace" font-weight="700" font-size="${fs}" text-anchor="middle" dominant-baseline="central">${items}</g></svg>`;
+    }
+
+    if (st === 'halftone-wonders') {
+      const shape = p.mode || 'circle';
+      const step = Math.max(10, Math.round((Math.min(w, h) / 34) / Math.max(0.45, Number(p.density ?? 1.0))));
+      const angDeg = Number(p.angle ?? 28);
+      const ang = (angDeg * Math.PI) / 180;
+      const diag = Math.hypot(w, h) * 0.62;
+      let shapes = '';
+      for (let y = -diag; y <= diag; y += step) {
+        for (let x = -diag; x <= diag; x += step) {
+          const nx = (x * Math.cos(ang) - y * Math.sin(ang) + w / 2) / w;
+          const ny = (x * Math.sin(ang) + y * Math.cos(ang) + h / 2) / h;
+          const val = evalField(nx, ny, state, t);
+          const r = step * 0.46 * Math.pow(val, 0.85);
+          if (r < 0.7) continue;
+          const fill = rgbHex(lerpColor(colors, Math.min(1, 0.2 + val * 0.85)));
+          const px = x + w / 2, py = y + h / 2;
+          if (shape === 'square') {
+            shapes += `<rect x="${(px - r).toFixed(1)}" y="${(py - r).toFixed(1)}" width="${(r * 2).toFixed(1)}" height="${(r * 2).toFixed(1)}" fill="${fill}"/>`;
+          } else if (shape === 'diamond') {
+            const rr = r * 1.2;
+            shapes += `<polygon points="${px.toFixed(1)},${(py - rr).toFixed(1)} ${(px + rr).toFixed(1)},${py.toFixed(1)} ${px.toFixed(1)},${(py + rr).toFixed(1)} ${(px - rr).toFixed(1)},${py.toFixed(1)}" fill="${fill}"/>`;
+          } else if (shape === 'ring') {
+            shapes += `<circle cx="${px.toFixed(1)}" cy="${py.toFixed(1)}" r="${r.toFixed(1)}" fill="none" stroke="${fill}" stroke-width="${Math.max(1.5, r * 0.35).toFixed(1)}"/>`;
+          } else {
+            shapes += `<circle cx="${px.toFixed(1)}" cy="${py.toFixed(1)}" r="${r.toFixed(1)}" fill="${fill}"/>`;
+          }
+        }
+      }
+      return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}"><rect width="${w}" height="${h}" fill="${colors[0]}"/><g transform="rotate(${angDeg} ${w / 2} ${h / 2})">${shapes}</g></svg>`;
+    }
+
+    if (st === 'pixel-dawn') {
+      const mode = p.mode || 'bayer';
+      const bayer4 = [[0,8,2,10],[12,4,14,6],[3,11,1,9],[15,7,13,5]];
+      const cell = Math.max(8, Math.round((Math.min(w, h) / 48) / Math.max(0.45, Number(p.density ?? 1.0))));
+      const cols = Math.ceil(w / cell), rows = Math.ceil(h / cell);
+      let rects = '';
+      for (let ry = 0; ry < rows; ry++) {
+        for (let rx = 0; rx < cols; rx++) {
+          const nx = (rx + 0.5) / cols, ny = (ry + 0.5) / rows;
+          let qv = (1 - ny) * 0.45 + evalField(nx, ny, state, t) * 0.65;
+          if (mode === 'bayer') {
+            const thresh = (bayer4[ry % 4][rx % 4] / 16 - 0.5) * 0.25;
+            qv = Math.round(Math.max(0, Math.min(1, qv + thresh)) * 3) / 3;
+          } else if (mode === 'scanline' && ry % 2 === 1) {
+            qv = Math.max(0, qv * 0.72);
+          }
+          const fill = rgbHex(lerpColor(colors, qv));
+          rects += `<rect x="${rx * cell}" y="${ry * cell}" width="${cell + 1}" height="${cell + 1}" fill="${fill}"/>`;
+        }
+      }
+      return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}">${rects}</svg>`;
+    }
+
+    if (st === 'contour') {
+      const gx = 72, gy = Math.max(40, Math.round(72 * (h / w)));
+      const levels = Math.max(6, Math.round(12 * Number(p.density ?? 1.1)));
+      const grid = new Float32Array((gx + 1) * (gy + 1));
+      for (let j = 0; j <= gy; j++) {
+        for (let i = 0; i <= gx; i++) {
+          grid[j * (gx + 1) + i] = evalField(i / gx, j / gy, state, t * 0.65);
+        }
+      }
+      const cw = w / gx, ch = h / gy;
+      const lw = Math.max(1.2, Math.min(w, h) * 0.0022).toFixed(1);
+      let paths = '';
+      for (let l = 1; l < levels; l++) {
+        const th = l / levels;
+        const sc = rgbHex(lerpColor(colors, 0.35 + (l / levels) * 0.65));
+        let d = '';
+        for (let j = 0; j < gy; j++) {
+          for (let i = 0; i < gx; i++) {
+            const a = grid[j * (gx + 1) + i], b = grid[j * (gx + 1) + i + 1];
+            const c = grid[(j + 1) * (gx + 1) + i + 1], dd = grid[(j + 1) * (gx + 1) + i];
+            const pts = [];
+            if ((a < th) !== (b < th)) pts.push([(i + (th - a) / (b - a)) * cw, j * ch]);
+            if ((b < th) !== (c < th)) pts.push([(i + 1) * cw, (j + (th - b) / (c - b)) * ch]);
+            if ((c < th) !== (dd < th)) pts.push([(i + 1 - (th - c) / (dd - c)) * cw, (j + 1) * ch]);
+            if ((dd < th) !== (a < th)) pts.push([i * cw, (j + 1 - (th - dd) / (a - dd)) * ch]);
+            if (pts.length >= 2) {
+              d += `M${pts[0][0].toFixed(1)},${pts[0][1].toFixed(1)}L${pts[1][0].toFixed(1)},${pts[1][1].toFixed(1)}`;
+              if (pts.length === 4) d += `M${pts[2][0].toFixed(1)},${pts[2][1].toFixed(1)}L${pts[3][0].toFixed(1)},${pts[3][1].toFixed(1)}`;
+            }
+          }
+        }
+        if (d) paths += `<path d="${d}" fill="none" stroke="${sc}" stroke-width="${lw}"/>`;
+      }
+      return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}"><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="${colors[0]}"/><stop offset="55%" stop-color="${colors[1]}"/><stop offset="100%" stop-color="${colors[2]}"/></linearGradient></defs><rect width="${w}" height="${h}" fill="url(#bg)"/>${paths}</svg>`;
+    }
+
+    if (st === 'gradience' || st === 'gradient-bgs') {
+      const mode = p.mode || (st === 'gradience' ? 'linear' : 'radial');
+      const ang = (Number(p.angle ?? 135) * Math.PI) / 180;
+      const stops = `<stop offset="0%" stop-color="${colors[0]}"/><stop offset="35%" stop-color="${colors[1]}"/><stop offset="70%" stop-color="${colors[2]}"/><stop offset="100%" stop-color="${colors[3]}"/>`;
+      let def = '';
+      if (mode === 'radial') {
+        def = `<radialGradient id="g" cx="50%" cy="50%" r="65%">${stops}</radialGradient>`;
+      } else {
+        const L = Math.abs(w * Math.sin(ang)) + Math.abs(h * Math.cos(ang));
+        const dx = Math.sin(ang) * L * 0.5, dy = -Math.cos(ang) * L * 0.5;
+        def = `<linearGradient id="g" gradientUnits="userSpaceOnUse" x1="${(w * 0.5 - dx).toFixed(1)}" y1="${(h * 0.5 - dy).toFixed(1)}" x2="${(w * 0.5 + dx).toFixed(1)}" y2="${(h * 0.5 + dy).toFixed(1)}">${stops}</linearGradient>`;
+      }
+      const grain = Number(p.grain ?? 0.05);
+      const nf = grain > 0.01 ? `<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>` : '';
+      const nr = grain > 0.01 ? `<rect width="${w}" height="${h}" filter="url(#n)" opacity="${(grain * 0.7).toFixed(2)}" style="mix-blend-mode:overlay"/>` : '';
+      return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}"><defs>${def}${nf}</defs><rect width="${w}" height="${h}" fill="url(#g)"/>${nr}</svg>`;
+    }
+
+    // For WebGL fluid/shader styles: emit a clean SVG containing vector gradient defs + crisp embedded raster render at exact WxH
+    const pngData = snapDataURL(state, w, h, 'image/png', t);
+    return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}"><defs><linearGradient id="fallback" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="${colors[0]}"/><stop offset="35%" stop-color="${colors[1]}"/><stop offset="70%" stop-color="${colors[2]}"/><stop offset="100%" stop-color="${colors[3]}"/></linearGradient></defs><rect width="${w}" height="${h}" fill="url(#fallback)"/><image width="${w}" height="${h}" href="${pngData}"/></svg>`;
+  }
+
+  return {
+    STYLE_INDEX,
+    ASCII_SETS,
+    isCanvas2DStyle,
+    mount,
+    renderFrameToCanvas,
+    snapDataURL,
+    generateSVG
+  };
+})();

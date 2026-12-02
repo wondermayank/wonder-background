@@ -1,0 +1,1484 @@
+[
+  {
+    "id": "neon-arcs-01",
+    "name": "Synth Arcs",
+    "style": "neon-arcs",
+    "colors": [
+      "#050314",
+      "#4f46e5",
+      "#06b6d4",
+      "#f472b6"
+    ],
+    "source": "Wonder Curated",
+    "tags": [
+      "neon",
+      "signature"
+    ],
+    "params": {
+      "seed": 12,
+      "speed": 1,
+      "scale": 1,
+      "intensity": 1.4,
+      "warp": 0.8,
+      "grain": 0.06,
+      "angle": 0,
+      "density": 1.3
+    }
+  },
+  {
+    "id": "neon-arcs-02",
+    "name": "Laser Horizon",
+    "style": "neon-arcs",
+    "colors": [
+      "#0d0214",
+      "#9d174d",
+      "#f43f5e",
+      "#fde047"
+    ],
+    "source": "Wonder Curated",
+    "tags": [
+      "neon",
+      "signature"
+    ],
+    "params": {
+      "seed": 49,
+      "speed": 1,
+      "scale": 1,
+      "intensity": 1.4,
+      "warp": 0.8,
+      "grain": 0.06,
+      "angle": 0,
+      "density": 1.3
+    }
+  },
+  {
+    "id": "neon-arcs-03",
+    "name": "Tron Grid",
+    "style": "neon-arcs",
+    "colors": [
+      "#020b14",
+      "#0284c7",
+      "#22d3ee",
+      "#e0f2fe"
+    ],
+    "source": "Wonder Curated",
+    "tags": [
+      "neon",
+      "signature"
+    ],
+    "params": {
+      "seed": 86,
+      "speed": 1,
+      "scale": 1,
+      "intensity": 1.4,
+      "warp": 0.8,
+      "grain": 0.06,
+      "angle": 0,
+      "density": 1.3
+    }
+  },
+  {
+    "id": "neon-arcs-04",
+    "name": "Yoda",
+    "style": "neon-arcs",
+    "colors": [
+      "#261720",
+      "#8f0c5b",
+      "#ff0099",
+      "#7a5d66"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "dark",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 468,
+      "speed": 1.1,
+      "scale": 0.8,
+      "intensity": 1.62,
+      "warp": 0.77,
+      "grain": 0.04,
+      "angle": 358,
+      "density": 1.18
+    }
+  },
+  {
+    "id": "neon-arcs-05",
+    "name": "Superman",
+    "style": "neon-arcs",
+    "colors": [
+      "#3b0302",
+      "#56477f",
+      "#0099f7",
+      "#f2986d"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 441,
+      "speed": 1.21,
+      "scale": 0.81,
+      "intensity": 1.67,
+      "warp": 0.89,
+      "grain": 0.08,
+      "angle": 319,
+      "density": 1.26
+    }
+  },
+  {
+    "id": "neon-arcs-06",
+    "name": "Friday",
+    "style": "neon-arcs",
+    "colors": [
+      "#0e1c2f",
+      "#72bce6",
+      "#b6fbff",
+      "#ffffff"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 219,
+      "speed": 0.93,
+      "scale": 0.83,
+      "intensity": 1.53,
+      "warp": 1.03,
+      "grain": 0.06,
+      "angle": 308,
+      "density": 1.35
+    }
+  },
+  {
+    "id": "neon-arcs-07",
+    "name": "By Design",
+    "style": "neon-arcs",
+    "colors": [
+      "#3a040c",
+      "#4b4fa5",
+      "#009fff",
+      "#f09786"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 482,
+      "speed": 1.08,
+      "scale": 1.1,
+      "intensity": 1.45,
+      "warp": 0.82,
+      "grain": 0.12,
+      "angle": 6,
+      "density": 1.32
+    }
+  },
+  {
+    "id": "neon-arcs-08",
+    "name": "Awesome Pine",
+    "style": "neon-arcs",
+    "colors": [
+      "#33160a",
+      "#d5a0b3",
+      "#cfc7f8",
+      "#ffffff"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 397,
+      "speed": 1,
+      "scale": 0.89,
+      "intensity": 1.36,
+      "warp": 0.63,
+      "grain": 0.05,
+      "angle": 135,
+      "density": 1.4
+    }
+  },
+  {
+    "id": "neon-arcs-09",
+    "name": "Space Shift",
+    "style": "neon-arcs",
+    "colors": [
+      "#120e2f",
+      "#1c619f",
+      "#2cacd1",
+      "#35eb93"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 685,
+      "speed": 0.89,
+      "scale": 1.11,
+      "intensity": 1.48,
+      "warp": 0.76,
+      "grain": 0.06,
+      "angle": 60,
+      "density": 1.41
+    }
+  },
+  {
+    "id": "neon-arcs-10",
+    "name": "Telegram",
+    "style": "neon-arcs",
+    "colors": [
+      "#062638",
+      "#52b5e7",
+      "#f2fcfe",
+      "#ffffff"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 820,
+      "speed": 0.86,
+      "scale": 1.2,
+      "intensity": 1.63,
+      "warp": 0.88,
+      "grain": 0.03,
+      "angle": 343,
+      "density": 1.14
+    }
+  },
+  {
+    "id": "neon-arcs-11",
+    "name": "Zeus Miracle",
+    "style": "neon-arcs",
+    "colors": [
+      "#220638",
+      "#cc9af8",
+      "#f6f3ff",
+      "#ffffff"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 49,
+      "speed": 1.21,
+      "scale": 1.08,
+      "intensity": 1.24,
+      "warp": 0.99,
+      "grain": 0.1,
+      "angle": 135,
+      "density": 1.54
+    }
+  },
+  {
+    "id": "neon-arcs-12",
+    "name": "North Miracle",
+    "style": "neon-arcs",
+    "colors": [
+      "#3c003d",
+      "#454ef0",
+      "#fb60ce",
+      "#00dbde"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 48,
+      "speed": 0.83,
+      "scale": 1.14,
+      "intensity": 1.64,
+      "warp": 0.77,
+      "grain": 0.08,
+      "angle": 135,
+      "density": 1.4
+    }
+  },
+  {
+    "id": "neon-arcs-13",
+    "name": "Spatial 03",
+    "style": "neon-arcs",
+    "colors": [
+      "#000d3d",
+      "#8174ff",
+      "#a5b7f9",
+      "#f6f6f4"
+    ],
+    "source": "Chromotome · spatial (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 59,
+      "speed": 1.02,
+      "scale": 1.15,
+      "intensity": 1.5,
+      "warp": 0.63,
+      "grain": 0.05,
+      "angle": 292,
+      "density": 1.4
+    }
+  },
+  {
+    "id": "neon-arcs-14",
+    "name": "Happy Fisher",
+    "style": "neon-arcs",
+    "colors": [
+      "#001a3d",
+      "#4fc6ff",
+      "#c3cafd",
+      "#89f7fe"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 178,
+      "speed": 0.94,
+      "scale": 1.1,
+      "intensity": 1.41,
+      "warp": 0.74,
+      "grain": 0.02,
+      "angle": 120,
+      "density": 1.28
+    }
+  },
+  {
+    "id": "neon-arcs-15",
+    "name": "Mably",
+    "style": "neon-arcs",
+    "colors": [
+      "#2f1a0e",
+      "#83196f",
+      "#138898",
+      "#dfc792"
+    ],
+    "source": "Chromotome · flourish (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 325,
+      "speed": 1.01,
+      "scale": 0.84,
+      "intensity": 1.26,
+      "warp": 0.99,
+      "grain": 0.05,
+      "angle": 12,
+      "density": 1.32
+    }
+  },
+  {
+    "id": "neon-arcs-16",
+    "name": "Timber",
+    "style": "neon-arcs",
+    "colors": [
+      "#3c003d",
+      "#6c35f5",
+      "#40c0fa",
+      "#00dbde"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 222,
+      "speed": 0.81,
+      "scale": 1.14,
+      "intensity": 1.23,
+      "warp": 0.9,
+      "grain": 0.08,
+      "angle": 45,
+      "density": 1.17
+    }
+  },
+  {
+    "id": "neon-arcs-17",
+    "name": "Frozen Heat",
+    "style": "neon-arcs",
+    "colors": [
+      "#3d001d",
+      "#5b3ad6",
+      "#6494ea",
+      "#4cc3ff"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 707,
+      "speed": 1.12,
+      "scale": 1.24,
+      "intensity": 1.28,
+      "warp": 0.66,
+      "grain": 0.05,
+      "angle": -225,
+      "density": 1.44
+    }
+  },
+  {
+    "id": "neon-arcs-18",
+    "name": "Sublime Light",
+    "style": "neon-arcs",
+    "colors": [
+      "#3d000d",
+      "#b747b1",
+      "#6a82fb",
+      "#ccc5fc"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 574,
+      "speed": 1.11,
+      "scale": 0.97,
+      "intensity": 1.47,
+      "warp": 0.75,
+      "grain": 0.09,
+      "angle": 306,
+      "density": 1.23
+    }
+  },
+  {
+    "id": "neon-arcs-19",
+    "name": "Twitch",
+    "style": "neon-arcs",
+    "colors": [
+      "#220538",
+      "#361860",
+      "#811693",
+      "#6441a5"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "dark",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 479,
+      "speed": 1.19,
+      "scale": 0.85,
+      "intensity": 1.38,
+      "warp": 0.74,
+      "grain": 0.05,
+      "angle": 60,
+      "density": 1.13
+    }
+  },
+  {
+    "id": "neon-arcs-20",
+    "name": "Crystal River",
+    "style": "neon-arcs",
+    "colors": [
+      "#14122b",
+      "#2862b8",
+      "#1d8fe1",
+      "#22e1ff"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 405,
+      "speed": 0.81,
+      "scale": 1.16,
+      "intensity": 1.42,
+      "warp": 0.82,
+      "grain": 0.01,
+      "angle": -225,
+      "density": 1.22
+    }
+  },
+  {
+    "id": "neon-arcs-21",
+    "name": "Colors Of Sky",
+    "style": "neon-arcs",
+    "colors": [
+      "#0b1b32",
+      "#b2cdf5",
+      "#e0eafc",
+      "#ffffff"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 693,
+      "speed": 0.97,
+      "scale": 1.15,
+      "intensity": 1.26,
+      "warp": 0.72,
+      "grain": 0.13,
+      "angle": 358,
+      "density": 1.45
+    }
+  },
+  {
+    "id": "neon-arcs-22",
+    "name": "Lady Lips",
+    "style": "neon-arcs",
+    "colors": [
+      "#3d0002",
+      "#ff89a2",
+      "#fecfef",
+      "#ffffff"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 902,
+      "speed": 0.93,
+      "scale": 0.96,
+      "intensity": 1.34,
+      "warp": 0.64,
+      "grain": 0.11,
+      "angle": 135,
+      "density": 1.4
+    }
+  },
+  {
+    "id": "neon-arcs-23",
+    "name": "Party Bliss",
+    "style": "neon-arcs",
+    "colors": [
+      "#041839",
+      "#028af0",
+      "#04befe",
+      "#63a6fa"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 195,
+      "speed": 0.96,
+      "scale": 1.21,
+      "intensity": 1.3,
+      "warp": 0.77,
+      "grain": 0.06,
+      "angle": 135,
+      "density": 1.25
+    }
+  },
+  {
+    "id": "neon-arcs-24",
+    "name": "Jodhpur",
+    "style": "neon-arcs",
+    "colors": [
+      "#00183d",
+      "#1179e0",
+      "#65c7f7",
+      "#9cecfb"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 58,
+      "speed": 1.25,
+      "scale": 1.04,
+      "intensity": 1.65,
+      "warp": 0.77,
+      "grain": 0.1,
+      "angle": 51,
+      "density": 1.42
+    }
+  },
+  {
+    "id": "neon-arcs-25",
+    "name": "Fly High",
+    "style": "neon-arcs",
+    "colors": [
+      "#0c1431",
+      "#2e98e8",
+      "#48c6ef",
+      "#bcb9e8"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 430,
+      "speed": 0.88,
+      "scale": 1.25,
+      "intensity": 1.33,
+      "warp": 1.03,
+      "grain": 0.08,
+      "angle": 135,
+      "density": 1.15
+    }
+  },
+  {
+    "id": "neon-arcs-26",
+    "name": "Smart Indigo",
+    "style": "neon-arcs",
+    "colors": [
+      "#2a033b",
+      "#801afd",
+      "#7579ff",
+      "#ded2fe"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 826,
+      "speed": 1.04,
+      "scale": 1.01,
+      "intensity": 1.25,
+      "warp": 0.94,
+      "grain": 0.02,
+      "angle": 135,
+      "density": 1.35
+    }
+  },
+  {
+    "id": "neon-arcs-27",
+    "name": "Kimoby Is The New Blue",
+    "style": "neon-arcs",
+    "colors": [
+      "#00093d",
+      "#0739ff",
+      "#396afc",
+      "#9a88fc"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 838,
+      "speed": 1.21,
+      "scale": 0.99,
+      "intensity": 1.24,
+      "warp": 0.69,
+      "grain": 0.09,
+      "angle": 300,
+      "density": 1.32
+    }
+  },
+  {
+    "id": "neon-arcs-28",
+    "name": "Cloudy Apple",
+    "style": "neon-arcs",
+    "colors": [
+      "#2a1317",
+      "#d3cde7",
+      "#e3eeff",
+      "#ffffff"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 481,
+      "speed": 1.2,
+      "scale": 0.83,
+      "intensity": 1.6,
+      "warp": 0.79,
+      "grain": 0.11,
+      "angle": 135,
+      "density": 1.45
+    }
+  },
+  {
+    "id": "neon-arcs-29",
+    "name": "Cosmic Fusion",
+    "style": "neon-arcs",
+    "colors": [
+      "#0e0e2f",
+      "#870c97",
+      "#ff00cc",
+      "#8164c4"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "dark",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 560,
+      "speed": 1.2,
+      "scale": 0.9,
+      "intensity": 1.26,
+      "warp": 0.94,
+      "grain": 0.03,
+      "angle": 48,
+      "density": 1.4
+    }
+  },
+  {
+    "id": "neon-arcs-30",
+    "name": "Lunada",
+    "style": "neon-arcs",
+    "colors": [
+      "#0a003d",
+      "#00adf6",
+      "#63dee5",
+      "#a5fecb"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 893,
+      "speed": 0.87,
+      "scale": 0.99,
+      "intensity": 1.56,
+      "warp": 1.01,
+      "grain": 0.11,
+      "angle": 66,
+      "density": 1.26
+    }
+  },
+  {
+    "id": "neon-arcs-31",
+    "name": "Between Night and Day",
+    "style": "neon-arcs",
+    "colors": [
+      "#141f29",
+      "#205276",
+      "#3498db",
+      "#86a2e5"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 855,
+      "speed": 1.12,
+      "scale": 1.05,
+      "intensity": 1.64,
+      "warp": 0.71,
+      "grain": 0.12,
+      "angle": 16,
+      "density": 1.13
+    }
+  },
+  {
+    "id": "neon-arcs-32",
+    "name": "Teen Party",
+    "style": "neon-arcs",
+    "colors": [
+      "#160835",
+      "#470764",
+      "#8d0b93",
+      "#ff057c"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "dark",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 595,
+      "speed": 1,
+      "scale": 1.02,
+      "intensity": 1.43,
+      "warp": 0.72,
+      "grain": 0.04,
+      "angle": -225,
+      "density": 1.3
+    }
+  },
+  {
+    "id": "neon-arcs-33",
+    "name": "Dark Blue Gradient",
+    "style": "neon-arcs",
+    "colors": [
+      "#001e3d",
+      "#001c90",
+      "#15558a",
+      "#2774ae"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "dark",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 825,
+      "speed": 0.83,
+      "scale": 1.21,
+      "intensity": 1.25,
+      "warp": 1.01,
+      "grain": 0.12,
+      "angle": 10,
+      "density": 1.11
+    }
+  },
+  {
+    "id": "neon-arcs-34",
+    "name": "Light Blue",
+    "style": "neon-arcs",
+    "colors": [
+      "#00303d",
+      "#1edefe",
+      "#57e9f2",
+      "#9efbd3"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 214,
+      "speed": 1.04,
+      "scale": 1.21,
+      "intensity": 1.23,
+      "warp": 0.98,
+      "grain": 0.02,
+      "angle": -225,
+      "density": 1.37
+    }
+  },
+  {
+    "id": "neon-arcs-35",
+    "name": "Bright Vault",
+    "style": "neon-arcs",
+    "colors": [
+      "#1a1825",
+      "#1fa6d3",
+      "#00d2ff",
+      "#cac5cf"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 522,
+      "speed": 1.06,
+      "scale": 0.86,
+      "intensity": 1.53,
+      "warp": 0.85,
+      "grain": 0.04,
+      "angle": 303,
+      "density": 1.37
+    }
+  },
+  {
+    "id": "neon-arcs-36",
+    "name": "Ripe Malinka",
+    "style": "neon-arcs",
+    "colors": [
+      "#3b020a",
+      "#f64ba9",
+      "#f093fb",
+      "#f8bcb0"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 752,
+      "speed": 1.14,
+      "scale": 1,
+      "intensity": 1.34,
+      "warp": 0.8,
+      "grain": 0.1,
+      "angle": 120,
+      "density": 1.27
+    }
+  },
+  {
+    "id": "neon-arcs-37",
+    "name": "Intuitive Purple",
+    "style": "neon-arcs",
+    "colors": [
+      "#21033a",
+      "#b100f8",
+      "#da22ff",
+      "#e18bf2"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 175,
+      "speed": 0.94,
+      "scale": 0.98,
+      "intensity": 1.6,
+      "warp": 0.78,
+      "grain": 0.07,
+      "angle": 8,
+      "density": 1.43
+    }
+  },
+  {
+    "id": "neon-arcs-38",
+    "name": "JShine",
+    "style": "neon-arcs",
+    "colors": [
+      "#3c0105",
+      "#df3590",
+      "#c471ed",
+      "#12c2e9"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 641,
+      "speed": 0.9,
+      "scale": 1.24,
+      "intensity": 1.51,
+      "warp": 0.99,
+      "grain": 0.12,
+      "angle": 13,
+      "density": 1.51
+    }
+  },
+  {
+    "id": "neon-arcs-39",
+    "name": "Sexy Blue",
+    "style": "neon-arcs",
+    "colors": [
+      "#082c35",
+      "#28a0bd",
+      "#6dd5ed",
+      "#c1dcf5"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 772,
+      "speed": 1.02,
+      "scale": 1.23,
+      "intensity": 1.38,
+      "warp": 1,
+      "grain": 0.02,
+      "angle": 344,
+      "density": 1.53
+    }
+  },
+  {
+    "id": "neon-arcs-40",
+    "name": "Amin",
+    "style": "neon-arcs",
+    "colors": [
+      "#14003d",
+      "#5c0dc5",
+      "#8e2de2",
+      "#b642fa"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "dark",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 201,
+      "speed": 1.25,
+      "scale": 0.89,
+      "intensity": 1.54,
+      "warp": 0.73,
+      "grain": 0.09,
+      "angle": 331,
+      "density": 1.52
+    }
+  },
+  {
+    "id": "neon-arcs-41",
+    "name": "Moonrise",
+    "style": "neon-arcs",
+    "colors": [
+      "#2c1111",
+      "#cda8c1",
+      "#dae2f8",
+      "#f2e8e4"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 881,
+      "speed": 0.99,
+      "scale": 1.13,
+      "intensity": 1.63,
+      "warp": 1.02,
+      "grain": 0.06,
+      "angle": 349,
+      "density": 1.18
+    }
+  },
+  {
+    "id": "neon-arcs-42",
+    "name": "Mixed Hopes",
+    "style": "neon-arcs",
+    "colors": [
+      "#26023b",
+      "#db46e5",
+      "#fa71cd",
+      "#fccbdd"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 265,
+      "speed": 0.82,
+      "scale": 0.98,
+      "intensity": 1.64,
+      "warp": 0.97,
+      "grain": 0.11,
+      "angle": 135,
+      "density": 1.16
+    }
+  },
+  {
+    "id": "neon-arcs-43",
+    "name": "Dale Night",
+    "style": "neon-arcs",
+    "colors": [
+      "#2a1325",
+      "#fe4c20",
+      "#58c9ed",
+      "#f1e8bc"
+    ],
+    "source": "Chromotome · dale (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 203,
+      "speed": 1.08,
+      "scale": 0.9,
+      "intensity": 1.6,
+      "warp": 0.74,
+      "grain": 0.05,
+      "angle": 297,
+      "density": 1.11
+    }
+  },
+  {
+    "id": "neon-arcs-44",
+    "name": "Scooter",
+    "style": "neon-arcs",
+    "colors": [
+      "#071636",
+      "#1aa3e4",
+      "#36d1dc",
+      "#adadef"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 655,
+      "speed": 0.8,
+      "scale": 0.89,
+      "intensity": 1.38,
+      "warp": 0.97,
+      "grain": 0.12,
+      "angle": 332,
+      "density": 1.13
+    }
+  },
+  {
+    "id": "neon-arcs-45",
+    "name": "Bluelagoo",
+    "style": "neon-arcs",
+    "colors": [
+      "#00183d",
+      "#123eff",
+      "#598bfa",
+      "#6fb1fc"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 675,
+      "speed": 0.83,
+      "scale": 0.94,
+      "intensity": 1.23,
+      "warp": 0.65,
+      "grain": 0.1,
+      "angle": 40,
+      "density": 1.48
+    }
+  },
+  {
+    "id": "neon-arcs-46",
+    "name": "Blue Raspberry",
+    "style": "neon-arcs",
+    "colors": [
+      "#002e3d",
+      "#0065e3",
+      "#009ec8",
+      "#00b4db"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 845,
+      "speed": 0.93,
+      "scale": 0.94,
+      "intensity": 1.29,
+      "warp": 0.73,
+      "grain": 0.05,
+      "angle": 301,
+      "density": 1.51
+    }
+  },
+  {
+    "id": "neon-arcs-47",
+    "name": "Plum Plate",
+    "style": "neon-arcs",
+    "colors": [
+      "#1e122b",
+      "#473fc9",
+      "#667eea",
+      "#b588c1"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 783,
+      "speed": 1.12,
+      "scale": 0.83,
+      "intensity": 1.31,
+      "warp": 0.8,
+      "grain": 0.03,
+      "angle": 135,
+      "density": 1.21
+    }
+  },
+  {
+    "id": "neon-arcs-48",
+    "name": "Plum Bath",
+    "style": "neon-arcs",
+    "colors": [
+      "#1b043a",
+      "#840e90",
+      "#cc208e",
+      "#c456eb"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 272,
+      "speed": 1.22,
+      "scale": 1.17,
+      "intensity": 1.4,
+      "warp": 0.79,
+      "grain": 0.05,
+      "angle": 135,
+      "density": 1.5
+    }
+  },
+  {
+    "id": "neon-arcs-49",
+    "name": "Magic Ray",
+    "style": "neon-arcs",
+    "colors": [
+      "#200e2f",
+      "#2e458b",
+      "#ff3cac",
+      "#2b86c5"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 222,
+      "speed": 0.82,
+      "scale": 1.15,
+      "intensity": 1.23,
+      "warp": 0.96,
+      "grain": 0.04,
+      "angle": -225,
+      "density": 1.52
+    }
+  },
+  {
+    "id": "neon-arcs-50",
+    "name": "Rose Water",
+    "style": "neon-arcs",
+    "colors": [
+      "#360716",
+      "#9c69aa",
+      "#5fc3e4",
+      "#b0ccef"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 508,
+      "speed": 1.04,
+      "scale": 1.02,
+      "intensity": 1.31,
+      "warp": 0.84,
+      "grain": 0.06,
+      "angle": 30,
+      "density": 1.5
+    }
+  },
+  {
+    "id": "neon-arcs-51",
+    "name": "Politics",
+    "style": "neon-arcs",
+    "colors": [
+      "#3c0602",
+      "#695492",
+      "#2196f3",
+      "#f6b690"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 421,
+      "speed": 1.24,
+      "scale": 0.84,
+      "intensity": 1.4,
+      "warp": 0.76,
+      "grain": 0.07,
+      "angle": 325,
+      "density": 1.55
+    }
+  },
+  {
+    "id": "neon-arcs-52",
+    "name": "Lilac Sky",
+    "style": "neon-arcs",
+    "colors": [
+      "#001f3d",
+      "#8f9fff",
+      "#e0c3fc",
+      "#e8ecfe"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 637,
+      "speed": 1.2,
+      "scale": 1.1,
+      "intensity": 1.41,
+      "warp": 0.79,
+      "grain": 0.01,
+      "angle": 120,
+      "density": 1.48
+    }
+  },
+  {
+    "id": "neon-arcs-53",
+    "name": "Very Blue",
+    "style": "neon-arcs",
+    "colors": [
+      "#06013c",
+      "#001152",
+      "#044db5",
+      "#0575e6"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "dark",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 258,
+      "speed": 1.18,
+      "scale": 0.82,
+      "intensity": 1.26,
+      "warp": 0.88,
+      "grain": 0.09,
+      "angle": 304,
+      "density": 1.18
+    }
+  },
+  {
+    "id": "neon-arcs-54",
+    "name": "Fresh Oasis",
+    "style": "neon-arcs",
+    "colors": [
+      "#110f2f",
+      "#6ebef4",
+      "#7de2fc",
+      "#fbfafd"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 552,
+      "speed": 1.15,
+      "scale": 0.95,
+      "intensity": 1.54,
+      "warp": 0.9,
+      "grain": 0.02,
+      "angle": -225,
+      "density": 1.23
+    }
+  },
+  {
+    "id": "neon-arcs-55",
+    "name": "Winter Neva",
+    "style": "neon-arcs",
+    "colors": [
+      "#00173d",
+      "#84c0ff",
+      "#c2e9fb",
+      "#ffffff"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 464,
+      "speed": 1.13,
+      "scale": 0.85,
+      "intensity": 1.35,
+      "warp": 0.75,
+      "grain": 0.04,
+      "angle": 120,
+      "density": 1.38
+    }
+  }
+]

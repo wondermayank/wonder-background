@@ -1,0 +1,1484 @@
+[
+  {
+    "id": "smudge-01",
+    "name": "Oil Impasto",
+    "style": "smudge",
+    "colors": [
+      "#1c1018",
+      "#8c2d52",
+      "#f4a261",
+      "#faf3dd"
+    ],
+    "source": "Wonder Curated",
+    "tags": [
+      "painterly",
+      "signature"
+    ],
+    "params": {
+      "seed": 12,
+      "speed": 0.55,
+      "scale": 1.15,
+      "intensity": 1.1,
+      "warp": 1.4,
+      "grain": 0.24,
+      "angle": 35,
+      "density": 1
+    }
+  },
+  {
+    "id": "smudge-02",
+    "name": "Cobalt Brush",
+    "style": "smudge",
+    "colors": [
+      "#0b192e",
+      "#1d4ed8",
+      "#93c5fd",
+      "#fef3c7"
+    ],
+    "source": "Wonder Curated",
+    "tags": [
+      "painterly",
+      "signature"
+    ],
+    "params": {
+      "seed": 49,
+      "speed": 0.55,
+      "scale": 1.15,
+      "intensity": 1.1,
+      "warp": 1.4,
+      "grain": 0.24,
+      "angle": 35,
+      "density": 1
+    }
+  },
+  {
+    "id": "smudge-03",
+    "name": "Terracotta Mix",
+    "style": "smudge",
+    "colors": [
+      "#260e07",
+      "#9a3412",
+      "#fb923c",
+      "#ffedd5"
+    ],
+    "source": "Wonder Curated",
+    "tags": [
+      "painterly",
+      "signature"
+    ],
+    "params": {
+      "seed": 86,
+      "speed": 0.55,
+      "scale": 1.15,
+      "intensity": 1.1,
+      "warp": 1.4,
+      "grain": 0.24,
+      "angle": 35,
+      "density": 1
+    }
+  },
+  {
+    "id": "smudge-04",
+    "name": "Venice Blue",
+    "style": "smudge",
+    "colors": [
+      "#085078",
+      "#408d9f",
+      "#85d8ce",
+      "#cce7ed"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 162,
+      "speed": 0.66,
+      "scale": 1.27,
+      "intensity": 1.16,
+      "warp": 1.18,
+      "grain": 0.22,
+      "angle": 52,
+      "density": 1.05
+    }
+  },
+  {
+    "id": "smudge-05",
+    "name": "Poncho",
+    "style": "smudge",
+    "colors": [
+      "#403a3e",
+      "#794851",
+      "#be5869",
+      "#d4a59e"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 591,
+      "speed": 0.6,
+      "scale": 1.16,
+      "intensity": 1.1,
+      "warp": 1.07,
+      "grain": 0.29,
+      "angle": 66,
+      "density": 1.17
+    }
+  },
+  {
+    "id": "smudge-06",
+    "name": "Scooter",
+    "style": "smudge",
+    "colors": [
+      "#5b86e5",
+      "#47afe0",
+      "#36d1dc",
+      "#adadef"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 25,
+      "speed": 0.68,
+      "scale": 1.2,
+      "intensity": 1.2,
+      "warp": 1.11,
+      "grain": 0.31,
+      "angle": 359,
+      "density": 1.05
+    }
+  },
+  {
+    "id": "smudge-07",
+    "name": "Ameena",
+    "style": "smudge",
+    "colors": [
+      "#0c0c6d",
+      "#023c0d",
+      "#5bb226",
+      "#98d0c1"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 260,
+      "speed": 0.48,
+      "scale": 1.1,
+      "intensity": 1.15,
+      "warp": 1.15,
+      "grain": 0.25,
+      "angle": 58,
+      "density": 0.86
+    }
+  },
+  {
+    "id": "smudge-08",
+    "name": "Alchemist Lab",
+    "style": "smudge",
+    "colors": [
+      "#d558c8",
+      "#858fb0",
+      "#24d292",
+      "#70e1da"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 178,
+      "speed": 0.54,
+      "scale": 1.33,
+      "intensity": 1.24,
+      "warp": 1.09,
+      "grain": 0.22,
+      "angle": -20,
+      "density": 1.13
+    }
+  },
+  {
+    "id": "smudge-09",
+    "name": "Cc 232",
+    "style": "smudge",
+    "colors": [
+      "#5c5f46",
+      "#ff7044",
+      "#ffce39",
+      "#e9ecde"
+    ],
+    "source": "Chromotome · colourscafe (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 348,
+      "speed": 0.68,
+      "scale": 1.25,
+      "intensity": 1.16,
+      "warp": 1.19,
+      "grain": 0.22,
+      "angle": 73,
+      "density": 1.17
+    }
+  },
+  {
+    "id": "smudge-10",
+    "name": "Yuma Punk",
+    "style": "smudge",
+    "colors": [
+      "#161616",
+      "#f05e3b",
+      "#ffdb00",
+      "#ebdec4"
+    ],
+    "source": "Chromotome · misc (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 686,
+      "speed": 0.6,
+      "scale": 1.14,
+      "intensity": 1.27,
+      "warp": 1.19,
+      "grain": 0.23,
+      "angle": 333,
+      "density": 0.88
+    }
+  },
+  {
+    "id": "smudge-11",
+    "name": "Bluelagoo",
+    "style": "smudge",
+    "colors": [
+      "#0052d4",
+      "#4364f7",
+      "#598bfa",
+      "#6fb1fc"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 659,
+      "speed": 0.51,
+      "scale": 1.2,
+      "intensity": 1.32,
+      "warp": 1.68,
+      "grain": 0.28,
+      "angle": 327,
+      "density": 1.11
+    }
+  },
+  {
+    "id": "smudge-12",
+    "name": "Parklife",
+    "style": "smudge",
+    "colors": [
+      "#7b920a",
+      "#97b505",
+      "#add100",
+      "#82e216"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 94,
+      "speed": 0.55,
+      "scale": 1.31,
+      "intensity": 1.11,
+      "warp": 1.59,
+      "grain": 0.31,
+      "angle": 36,
+      "density": 1.07
+    }
+  },
+  {
+    "id": "smudge-13",
+    "name": "50 Shades of Grey",
+    "style": "smudge",
+    "colors": [
+      "#2c3e50",
+      "#525c86",
+      "#7c8791",
+      "#bdc3c7"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 364,
+      "speed": 0.54,
+      "scale": 0.94,
+      "intensity": 1.23,
+      "warp": 1.73,
+      "grain": 0.3,
+      "angle": 326,
+      "density": 0.93
+    }
+  },
+  {
+    "id": "smudge-14",
+    "name": "Blue Raspberry",
+    "style": "smudge",
+    "colors": [
+      "#0083b0",
+      "#1379f9",
+      "#009ec8",
+      "#00b4db"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 681,
+      "speed": 0.66,
+      "scale": 1.08,
+      "intensity": 1.13,
+      "warp": 1.3,
+      "grain": 0.31,
+      "angle": 59,
+      "density": 0.96
+    }
+  },
+  {
+    "id": "smudge-15",
+    "name": "Lemon Gate",
+    "style": "smudge",
+    "colors": [
+      "#96fbc4",
+      "#c3f8a8",
+      "#f9f586",
+      "#f4fcde"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 759,
+      "speed": 0.55,
+      "scale": 0.99,
+      "intensity": 1,
+      "warp": 1.24,
+      "grain": 0.29,
+      "angle": 135,
+      "density": 0.98
+    }
+  },
+  {
+    "id": "smudge-16",
+    "name": "Glass Water",
+    "style": "smudge",
+    "colors": [
+      "#dfe9f3",
+      "#edf3f8",
+      "#f6f9fc",
+      "#ffffff"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 751,
+      "speed": 0.46,
+      "scale": 1.2,
+      "intensity": 1.21,
+      "warp": 1.4,
+      "grain": 0.25,
+      "angle": 135,
+      "density": 1.04
+    }
+  },
+  {
+    "id": "smudge-17",
+    "name": "Cherfi",
+    "style": "smudge",
+    "colors": [
+      "#2e2c1d",
+      "#cfb610",
+      "#99cb9f",
+      "#e3e2c5"
+    ],
+    "source": "Chromotome · flourish (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 131,
+      "speed": 0.48,
+      "scale": 1.16,
+      "intensity": 1.01,
+      "warp": 1.75,
+      "grain": 0.29,
+      "angle": 62,
+      "density": 1
+    }
+  },
+  {
+    "id": "smudge-18",
+    "name": "Spatial 02",
+    "style": "smudge",
+    "colors": [
+      "#ff5937",
+      "#faaf9f",
+      "#fcc696",
+      "#f6f6f4"
+    ],
+    "source": "Chromotome · spatial (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 673,
+      "speed": 0.51,
+      "scale": 1.27,
+      "intensity": 0.96,
+      "warp": 1.35,
+      "grain": 0.29,
+      "angle": 14,
+      "density": 1.07
+    }
+  },
+  {
+    "id": "smudge-19",
+    "name": "Mojito",
+    "style": "smudge",
+    "colors": [
+      "#1d976c",
+      "#52c38f",
+      "#93f9b9",
+      "#ebfdf7"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 737,
+      "speed": 0.55,
+      "scale": 1.16,
+      "intensity": 1.01,
+      "warp": 1.42,
+      "grain": 0.27,
+      "angle": 9,
+      "density": 0.92
+    }
+  },
+  {
+    "id": "smudge-20",
+    "name": "Back To Earth",
+    "style": "smudge",
+    "colors": [
+      "#00c9ff",
+      "#42e1d3",
+      "#92fe9d",
+      "#edfef4"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 55,
+      "speed": 0.57,
+      "scale": 1.12,
+      "intensity": 1.26,
+      "warp": 1.71,
+      "grain": 0.3,
+      "angle": 22,
+      "density": 1.18
+    }
+  },
+  {
+    "id": "smudge-21",
+    "name": "Crystal Clear",
+    "style": "smudge",
+    "colors": [
+      "#155799",
+      "#2e51db",
+      "#157b75",
+      "#159957"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 303,
+      "speed": 0.66,
+      "scale": 1,
+      "intensity": 1.27,
+      "warp": 1.8,
+      "grain": 0.27,
+      "angle": 51,
+      "density": 0.96
+    }
+  },
+  {
+    "id": "smudge-22",
+    "name": "Space Light Green",
+    "style": "smudge",
+    "colors": [
+      "#5c7852",
+      "#818e81",
+      "#84a285",
+      "#9fa0a8"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 28,
+      "speed": 0.62,
+      "scale": 1.22,
+      "intensity": 1.04,
+      "warp": 1.27,
+      "grain": 0.21,
+      "angle": 342,
+      "density": 1
+    }
+  },
+  {
+    "id": "smudge-23",
+    "name": "Mountain Rock",
+    "style": "smudge",
+    "colors": [
+      "#596164",
+      "#727a80",
+      "#8b8c8d",
+      "#868f96"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 83,
+      "speed": 0.54,
+      "scale": 0.97,
+      "intensity": 1.28,
+      "warp": 1.4,
+      "grain": 0.24,
+      "angle": 135,
+      "density": 0.95
+    }
+  },
+  {
+    "id": "smudge-24",
+    "name": "Cako 1",
+    "style": "smudge",
+    "colors": [
+      "#000000",
+      "#d55a3a",
+      "#dbdac9",
+      "#f4e9d5"
+    ],
+    "source": "Chromotome · cako (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 98,
+      "speed": 0.56,
+      "scale": 0.94,
+      "intensity": 1.1,
+      "warp": 1.76,
+      "grain": 0.22,
+      "angle": 16,
+      "density": 1.06
+    }
+  },
+  {
+    "id": "smudge-25",
+    "name": "Byrnes",
+    "style": "smudge",
+    "colors": [
+      "#23507f",
+      "#c54514",
+      "#dca215",
+      "#e8e7d4"
+    ],
+    "source": "Chromotome · misc (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 94,
+      "speed": 0.64,
+      "scale": 0.96,
+      "intensity": 1.06,
+      "warp": 1.76,
+      "grain": 0.27,
+      "angle": 353,
+      "density": 1.2
+    }
+  },
+  {
+    "id": "smudge-26",
+    "name": "Blu",
+    "style": "smudge",
+    "colors": [
+      "#00416a",
+      "#678ba2",
+      "#e4e5e6",
+      "#ffffff"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 705,
+      "speed": 0.65,
+      "scale": 1.1,
+      "intensity": 1.27,
+      "warp": 1.35,
+      "grain": 0.29,
+      "angle": 100,
+      "density": 1.06
+    }
+  },
+  {
+    "id": "smudge-27",
+    "name": "The Strain",
+    "style": "smudge",
+    "colors": [
+      "#190a05",
+      "#560502",
+      "#870000",
+      "#624117"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "dark",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 223,
+      "speed": 0.66,
+      "scale": 1.24,
+      "intensity": 1.22,
+      "warp": 1.75,
+      "grain": 0.24,
+      "angle": 82,
+      "density": 1.05
+    }
+  },
+  {
+    "id": "smudge-28",
+    "name": "Firewatch",
+    "style": "smudge",
+    "colors": [
+      "#cb2d3e",
+      "#db393c",
+      "#ef473a",
+      "#f3b692"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 747,
+      "speed": 0.63,
+      "scale": 1.1,
+      "intensity": 1.1,
+      "warp": 1.2,
+      "grain": 0.23,
+      "angle": 11,
+      "density": 0.88
+    }
+  },
+  {
+    "id": "smudge-29",
+    "name": "eXpresso",
+    "style": "smudge",
+    "colors": [
+      "#3c1053",
+      "#96249b",
+      "#7a3571",
+      "#ad5389"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 747,
+      "speed": 0.55,
+      "scale": 1.05,
+      "intensity": 1.18,
+      "warp": 1.47,
+      "grain": 0.19,
+      "angle": 58,
+      "density": 1.1
+    }
+  },
+  {
+    "id": "smudge-30",
+    "name": "Plum Plate",
+    "style": "smudge",
+    "colors": [
+      "#764ba2",
+      "#6d67ca",
+      "#667eea",
+      "#b588c1"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 201,
+      "speed": 0.63,
+      "scale": 1.36,
+      "intensity": 1.14,
+      "warp": 1.3,
+      "grain": 0.31,
+      "angle": 135,
+      "density": 0.98
+    }
+  },
+  {
+    "id": "smudge-31",
+    "name": "Plum Bath",
+    "style": "smudge",
+    "colors": [
+      "#6713d2",
+      "#9f1aad",
+      "#cc208e",
+      "#c456eb"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 305,
+      "speed": 0.66,
+      "scale": 0.98,
+      "intensity": 1.16,
+      "warp": 1.09,
+      "grain": 0.25,
+      "angle": 135,
+      "density": 1.01
+    }
+  },
+  {
+    "id": "smudge-32",
+    "name": "Empusa",
+    "style": "smudge",
+    "colors": [
+      "#48233b",
+      "#13652b",
+      "#e3b3ac",
+      "#f0f0f2"
+    ],
+    "source": "Chromotome · flourish (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 475,
+      "speed": 0.65,
+      "scale": 1.33,
+      "intensity": 1.11,
+      "warp": 1.22,
+      "grain": 0.24,
+      "angle": 53,
+      "density": 0.98
+    }
+  },
+  {
+    "id": "smudge-33",
+    "name": "Retro",
+    "style": "smudge",
+    "colors": [
+      "#936454",
+      "#69766f",
+      "#efad57",
+      "#f7e5cc"
+    ],
+    "source": "Chromotome · roygbivs (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 237,
+      "speed": 0.53,
+      "scale": 1.09,
+      "intensity": 1.3,
+      "warp": 1.36,
+      "grain": 0.25,
+      "angle": 31,
+      "density": 1.06
+    }
+  },
+  {
+    "id": "smudge-34",
+    "name": "Sunrise",
+    "style": "smudge",
+    "colors": [
+      "#ff512f",
+      "#f87125",
+      "#f09819",
+      "#f2e473"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 323,
+      "speed": 0.56,
+      "scale": 1.18,
+      "intensity": 1.28,
+      "warp": 1.71,
+      "grain": 0.24,
+      "angle": 77,
+      "density": 0.99
+    }
+  },
+  {
+    "id": "smudge-35",
+    "name": "Sage Persuasion",
+    "style": "smudge",
+    "colors": [
+      "#757519",
+      "#a5a56d",
+      "#91bb2f",
+      "#ccccb2"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 140,
+      "speed": 0.65,
+      "scale": 1.11,
+      "intensity": 0.98,
+      "warp": 1.26,
+      "grain": 0.23,
+      "angle": 79,
+      "density": 1.02
+    }
+  },
+  {
+    "id": "smudge-36",
+    "name": "Html",
+    "style": "smudge",
+    "colors": [
+      "#e44d26",
+      "#ea5827",
+      "#f16529",
+      "#f3c683"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 802,
+      "speed": 0.6,
+      "scale": 1.23,
+      "intensity": 1.21,
+      "warp": 1.61,
+      "grain": 0.27,
+      "angle": 14,
+      "density": 1.02
+    }
+  },
+  {
+    "id": "smudge-37",
+    "name": "Unicorn Rainbow",
+    "style": "smudge",
+    "colors": [
+      "#f0acf7",
+      "#ced2f4",
+      "#acf7f0",
+      "#f7f0ac"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 732,
+      "speed": 0.61,
+      "scale": 1.08,
+      "intensity": 1.15,
+      "warp": 1.22,
+      "grain": 0.23,
+      "angle": 24,
+      "density": 0.96
+    }
+  },
+  {
+    "id": "smudge-38",
+    "name": "Clean Mirror",
+    "style": "smudge",
+    "colors": [
+      "#93a5cf",
+      "#b7c6db",
+      "#e4efe9",
+      "#ffffff"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 533,
+      "speed": 0.5,
+      "scale": 1.42,
+      "intensity": 1.05,
+      "warp": 1.2,
+      "grain": 0.27,
+      "angle": 45,
+      "density": 0.87
+    }
+  },
+  {
+    "id": "smudge-39",
+    "name": "Magic Ray",
+    "style": "smudge",
+    "colors": [
+      "#562b7c",
+      "#4159a1",
+      "#ff3cac",
+      "#2b86c5"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 403,
+      "speed": 0.46,
+      "scale": 1.3,
+      "intensity": 1.19,
+      "warp": 1.52,
+      "grain": 0.2,
+      "angle": -225,
+      "density": 1.08
+    }
+  },
+  {
+    "id": "smudge-40",
+    "name": "Knotberry 1",
+    "style": "smudge",
+    "colors": [
+      "#20342a",
+      "#686d2c",
+      "#e9b4a6",
+      "#e5ded8"
+    ],
+    "source": "Chromotome · misc (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 829,
+      "speed": 0.49,
+      "scale": 1.17,
+      "intensity": 1.24,
+      "warp": 1.48,
+      "grain": 0.21,
+      "angle": 14,
+      "density": 0.95
+    }
+  },
+  {
+    "id": "smudge-41",
+    "name": "Ibtesam",
+    "style": "smudge",
+    "colors": [
+      "#56b7fb",
+      "#00d9f5",
+      "#00e8c6",
+      "#00f5a0"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 607,
+      "speed": 0.68,
+      "scale": 1.16,
+      "intensity": 0.94,
+      "warp": 1.39,
+      "grain": 0.2,
+      "angle": 88,
+      "density": 1.11
+    }
+  },
+  {
+    "id": "smudge-42",
+    "name": "Forever Lost",
+    "style": "smudge",
+    "colors": [
+      "#5d4157",
+      "#7f7f84",
+      "#a8caba",
+      "#e2ecea"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 549,
+      "speed": 0.47,
+      "scale": 1.1,
+      "intensity": 1.22,
+      "warp": 1.46,
+      "grain": 0.2,
+      "angle": 62,
+      "density": 1.18
+    }
+  },
+  {
+    "id": "smudge-43",
+    "name": "Dusk",
+    "style": "smudge",
+    "colors": [
+      "#2c3e50",
+      "#8a565d",
+      "#fd746c",
+      "#fddbc8"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 415,
+      "speed": 0.64,
+      "scale": 1.07,
+      "intensity": 1.2,
+      "warp": 1.17,
+      "grain": 0.2,
+      "angle": 34,
+      "density": 0.97
+    }
+  },
+  {
+    "id": "smudge-44",
+    "name": "Wedding Day Blues",
+    "style": "smudge",
+    "colors": [
+      "#ff0080",
+      "#ff4640",
+      "#ff8c00",
+      "#40e0d0"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 522,
+      "speed": 0.52,
+      "scale": 1.43,
+      "intensity": 1.24,
+      "warp": 1.2,
+      "grain": 0.28,
+      "angle": 61,
+      "density": 1.2
+    }
+  },
+  {
+    "id": "smudge-45",
+    "name": "Morpheus Den",
+    "style": "smudge",
+    "colors": [
+      "#330867",
+      "#8f14b7",
+      "#3175a1",
+      "#30cfd0"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 842,
+      "speed": 0.62,
+      "scale": 1.1,
+      "intensity": 1,
+      "warp": 1.46,
+      "grain": 0.22,
+      "angle": 135,
+      "density": 1.03
+    }
+  },
+  {
+    "id": "smudge-46",
+    "name": "Cheerful Caramel",
+    "style": "smudge",
+    "colors": [
+      "#e6b980",
+      "#e8c290",
+      "#eacda3",
+      "#fbf9ee"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 265,
+      "speed": 0.54,
+      "scale": 1.33,
+      "intensity": 1.11,
+      "warp": 1.29,
+      "grain": 0.2,
+      "angle": 135,
+      "density": 1.07
+    }
+  },
+  {
+    "id": "smudge-47",
+    "name": "Dt 12",
+    "style": "smudge",
+    "colors": [
+      "#c0d0c3",
+      "#d8dfca",
+      "#f5f2d3",
+      "#ffffff"
+    ],
+    "source": "Chromotome · duotone (GitHub)",
+    "tags": [
+      "bright",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 340,
+      "speed": 0.53,
+      "scale": 1.37,
+      "intensity": 1.05,
+      "warp": 1.49,
+      "grain": 0.19,
+      "angle": 10,
+      "density": 1.19
+    }
+  },
+  {
+    "id": "smudge-48",
+    "name": "Rohlfs  1R",
+    "style": "smudge",
+    "colors": [
+      "#004996",
+      "#ff4c48",
+      "#ffbcb3",
+      "#fff8e7"
+    ],
+    "source": "Chromotome · rohlfs (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 518,
+      "speed": 0.53,
+      "scale": 1.08,
+      "intensity": 1,
+      "warp": 1.69,
+      "grain": 0.24,
+      "angle": 328,
+      "density": 1.14
+    }
+  },
+  {
+    "id": "smudge-49",
+    "name": "Rose Water",
+    "style": "smudge",
+    "colors": [
+      "#e55d87",
+      "#a98bb1",
+      "#5fc3e4",
+      "#b0ccef"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 602,
+      "speed": 0.5,
+      "scale": 1.19,
+      "intensity": 0.94,
+      "warp": 1.18,
+      "grain": 0.27,
+      "angle": 51,
+      "density": 1.13
+    }
+  },
+  {
+    "id": "smudge-50",
+    "name": "Green to dark",
+    "style": "smudge",
+    "colors": [
+      "#141517",
+      "#424245",
+      "#435915",
+      "#6a9113"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 868,
+      "speed": 0.51,
+      "scale": 1.42,
+      "intensity": 0.95,
+      "warp": 1.05,
+      "grain": 0.22,
+      "angle": 333,
+      "density": 1.06
+    }
+  },
+  {
+    "id": "smudge-51",
+    "name": "Celestial",
+    "style": "smudge",
+    "colors": [
+      "#1d2671",
+      "#782f6a",
+      "#4e36b4",
+      "#c33764"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 15,
+      "speed": 0.63,
+      "scale": 1.32,
+      "intensity": 1.19,
+      "warp": 1.56,
+      "grain": 0.2,
+      "angle": 75,
+      "density": 0.99
+    }
+  },
+  {
+    "id": "smudge-52",
+    "name": "Newspaper",
+    "style": "smudge",
+    "colors": [
+      "#8a2be2",
+      "#ffa500",
+      "#fccf80",
+      "#f8f8ff"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 879,
+      "speed": 0.58,
+      "scale": 1.39,
+      "intensity": 1.09,
+      "warp": 1.61,
+      "grain": 0.27,
+      "angle": 29,
+      "density": 0.89
+    }
+  },
+  {
+    "id": "smudge-53",
+    "name": "Purple Division",
+    "style": "smudge",
+    "colors": [
+      "#7028e4",
+      "#a566d8",
+      "#e5b2ca",
+      "#fcf7f8"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 401,
+      "speed": 0.63,
+      "scale": 0.98,
+      "intensity": 1.16,
+      "warp": 1.26,
+      "grain": 0.3,
+      "angle": 135,
+      "density": 1.07
+    }
+  },
+  {
+    "id": "smudge-54",
+    "name": "Supreme Sky",
+    "style": "smudge",
+    "colors": [
+      "#4596fb",
+      "#4ec4e4",
+      "#57f2cc",
+      "#d4ffec"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 723,
+      "speed": 0.53,
+      "scale": 1.2,
+      "intensity": 1.31,
+      "warp": 1.27,
+      "grain": 0.3,
+      "angle": -225,
+      "density": 0.93
+    }
+  },
+  {
+    "id": "smudge-55",
+    "name": "Mayo 1",
+    "style": "smudge",
+    "colors": [
+      "#111111",
+      "#ea510e",
+      "#ffd203",
+      "#ffffff"
+    ],
+    "source": "Chromotome · mayo (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 112,
+      "speed": 0.5,
+      "scale": 1.35,
+      "intensity": 1.15,
+      "warp": 1.22,
+      "grain": 0.31,
+      "angle": 73,
+      "density": 1.1
+    }
+  }
+]

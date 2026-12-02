@@ -1,0 +1,1484 @@
+[
+  {
+    "id": "surrealis-3-01",
+    "name": "Astral Arch",
+    "style": "surrealis-3",
+    "colors": [
+      "#08051a",
+      "#3730a3",
+      "#e879f9",
+      "#fef08a"
+    ],
+    "source": "Wonder Curated",
+    "tags": [
+      "cosmic",
+      "signature"
+    ],
+    "params": {
+      "seed": 12,
+      "speed": 0.7,
+      "scale": 1.15,
+      "intensity": 1.25,
+      "warp": 1.05,
+      "grain": 0.1,
+      "angle": 90,
+      "density": 1.2
+    }
+  },
+  {
+    "id": "surrealis-3-02",
+    "name": "Dune Portal",
+    "style": "surrealis-3",
+    "colors": [
+      "#1a0905",
+      "#9a3412",
+      "#f59e0b",
+      "#fef3c7"
+    ],
+    "source": "Wonder Curated",
+    "tags": [
+      "cosmic",
+      "signature"
+    ],
+    "params": {
+      "seed": 49,
+      "speed": 0.7,
+      "scale": 1.15,
+      "intensity": 1.25,
+      "warp": 1.05,
+      "grain": 0.1,
+      "angle": 90,
+      "density": 1.2
+    }
+  },
+  {
+    "id": "surrealis-3-03",
+    "name": "Mirage Ring",
+    "style": "surrealis-3",
+    "colors": [
+      "#04171c",
+      "#0f766e",
+      "#38bdf8",
+      "#f0fdfa"
+    ],
+    "source": "Wonder Curated",
+    "tags": [
+      "cosmic",
+      "signature"
+    ],
+    "params": {
+      "seed": 86,
+      "speed": 0.7,
+      "scale": 1.15,
+      "intensity": 1.25,
+      "warp": 1.05,
+      "grain": 0.1,
+      "angle": 90,
+      "density": 1.2
+    }
+  },
+  {
+    "id": "surrealis-3-04",
+    "name": "Dracula",
+    "style": "surrealis-3",
+    "colors": [
+      "#dc2424",
+      "#9a3b5a",
+      "#4a569d",
+      "#8d84be"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 238,
+      "speed": 0.85,
+      "scale": 1.18,
+      "intensity": 1.18,
+      "warp": 1.28,
+      "grain": 0.14,
+      "angle": 74,
+      "density": 1.13
+    }
+  },
+  {
+    "id": "surrealis-3-05",
+    "name": "Orange Coral",
+    "style": "surrealis-3",
+    "colors": [
+      "#ff5e62",
+      "#ff7e64",
+      "#ff9966",
+      "#fdcebc"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 562,
+      "speed": 0.68,
+      "scale": 1.15,
+      "intensity": 1.36,
+      "warp": 1.29,
+      "grain": 0.07,
+      "angle": 102,
+      "density": 1.16
+    }
+  },
+  {
+    "id": "surrealis-3-06",
+    "name": "Ducci B",
+    "style": "surrealis-3",
+    "colors": [
+      "#000000",
+      "#ac6548",
+      "#d5c08e",
+      "#ecddc5"
+    ],
+    "source": "Chromotome · ducci (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 329,
+      "speed": 0.56,
+      "scale": 1.04,
+      "intensity": 1.44,
+      "warp": 0.9,
+      "grain": 0.09,
+      "angle": 122,
+      "density": 1.19
+    }
+  },
+  {
+    "id": "surrealis-3-07",
+    "name": "Facebook Messenger",
+    "style": "surrealis-3",
+    "colors": [
+      "#0072ff",
+      "#6077fb",
+      "#00a0ff",
+      "#00c6ff"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 17,
+      "speed": 0.56,
+      "scale": 1.2,
+      "intensity": 1.4,
+      "warp": 1.18,
+      "grain": 0.09,
+      "angle": 156,
+      "density": 1.4
+    }
+  },
+  {
+    "id": "surrealis-3-08",
+    "name": "Shy Rainbow",
+    "style": "surrealis-3",
+    "colors": [
+      "#57c6e1",
+      "#eea2a2",
+      "#89c4d0",
+      "#bbc1bf"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 462,
+      "speed": 0.81,
+      "scale": 1.42,
+      "intensity": 1.39,
+      "warp": 1.26,
+      "grain": 0.05,
+      "angle": 135,
+      "density": 1.35
+    }
+  },
+  {
+    "id": "surrealis-3-09",
+    "name": "Royal Garden",
+    "style": "surrealis-3",
+    "colors": [
+      "#ed6ea0",
+      "#ed7c87",
+      "#ec8c69",
+      "#f4dcbc"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 734,
+      "speed": 0.7,
+      "scale": 1.28,
+      "intensity": 1.07,
+      "warp": 0.82,
+      "grain": 0.16,
+      "angle": 135,
+      "density": 1.23
+    }
+  },
+  {
+    "id": "surrealis-3-10",
+    "name": "Hilda 03",
+    "style": "surrealis-3",
+    "colors": [
+      "#e95145",
+      "#6b7752",
+      "#b8bdc1",
+      "#ffb2a2"
+    ],
+    "source": "Chromotome · hilda (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 297,
+      "speed": 0.7,
+      "scale": 1.17,
+      "intensity": 1.2,
+      "warp": 1.36,
+      "grain": 0.08,
+      "angle": 116,
+      "density": 1.29
+    }
+  },
+  {
+    "id": "surrealis-3-11",
+    "name": "Mystic",
+    "style": "surrealis-3",
+    "colors": [
+      "#757f9a",
+      "#a1a9bd",
+      "#d7dde8",
+      "#ffffff"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 674,
+      "speed": 0.69,
+      "scale": 1.28,
+      "intensity": 1.12,
+      "warp": 0.85,
+      "grain": 0.15,
+      "angle": 152,
+      "density": 1.44
+    }
+  },
+  {
+    "id": "surrealis-3-12",
+    "name": "Purplin",
+    "style": "surrealis-3",
+    "colors": [
+      "#6a3093",
+      "#8239c4",
+      "#a044ff",
+      "#eaa2fd"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 426,
+      "speed": 0.69,
+      "scale": 0.96,
+      "intensity": 1.36,
+      "warp": 1.09,
+      "grain": 0.11,
+      "angle": 33,
+      "density": 1.11
+    }
+  },
+  {
+    "id": "surrealis-3-13",
+    "name": "Socialive",
+    "style": "surrealis-3",
+    "colors": [
+      "#06beb6",
+      "#24b8ba",
+      "#48b1bf",
+      "#90b7d3"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 169,
+      "speed": 0.85,
+      "scale": 1.27,
+      "intensity": 1.5,
+      "warp": 1.32,
+      "grain": 0.12,
+      "angle": 130,
+      "density": 1.07
+    }
+  },
+  {
+    "id": "surrealis-3-14",
+    "name": "Compass",
+    "style": "surrealis-3",
+    "colors": [
+      "#056b3b",
+      "#2f6b67",
+      "#516b8b",
+      "#0ebea0"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 157,
+      "speed": 0.72,
+      "scale": 1.07,
+      "intensity": 1.08,
+      "warp": 1.19,
+      "grain": 0.14,
+      "angle": 131,
+      "density": 1.05
+    }
+  },
+  {
+    "id": "surrealis-3-15",
+    "name": "Eternal Constance",
+    "style": "surrealis-3",
+    "colors": [
+      "#09203f",
+      "#2a4866",
+      "#537895",
+      "#8c97b8"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 160,
+      "speed": 0.8,
+      "scale": 1.31,
+      "intensity": 1.47,
+      "warp": 1.36,
+      "grain": 0.07,
+      "angle": 135,
+      "density": 1.44
+    }
+  },
+  {
+    "id": "surrealis-3-16",
+    "name": "Cc 273",
+    "style": "surrealis-3",
+    "colors": [
+      "#363d4a",
+      "#7b8a56",
+      "#f4c172",
+      "#f0efe2"
+    ],
+    "source": "Chromotome · colourscafe (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 363,
+      "speed": 0.74,
+      "scale": 0.97,
+      "intensity": 1.1,
+      "warp": 0.96,
+      "grain": 0.17,
+      "angle": 25,
+      "density": 1.3
+    }
+  },
+  {
+    "id": "surrealis-3-17",
+    "name": "Bloomberg",
+    "style": "surrealis-3",
+    "colors": [
+      "#2f04fc",
+      "#ff5500",
+      "#f4c145",
+      "#fff3dd"
+    ],
+    "source": "Chromotome · misc (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 441,
+      "speed": 0.77,
+      "scale": 1.39,
+      "intensity": 1.42,
+      "warp": 1.08,
+      "grain": 0.08,
+      "angle": 159,
+      "density": 1.03
+    }
+  },
+  {
+    "id": "surrealis-3-18",
+    "name": "Bupe",
+    "style": "surrealis-3",
+    "colors": [
+      "#00416a",
+      "#678ba2",
+      "#e4e5e6",
+      "#ffffff"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 867,
+      "speed": 0.7,
+      "scale": 1.17,
+      "intensity": 1.14,
+      "warp": 1.11,
+      "grain": 0.09,
+      "angle": 22,
+      "density": 1.06
+    }
+  },
+  {
+    "id": "surrealis-3-19",
+    "name": "Teal Love",
+    "style": "surrealis-3",
+    "colors": [
+      "#11ffbd",
+      "#65ffb2",
+      "#70f8fb",
+      "#aaffa9"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 431,
+      "speed": 0.78,
+      "scale": 0.95,
+      "intensity": 1.16,
+      "warp": 1.2,
+      "grain": 0.06,
+      "angle": 59,
+      "density": 1.16
+    }
+  },
+  {
+    "id": "surrealis-3-20",
+    "name": "Love Couple",
+    "style": "surrealis-3",
+    "colors": [
+      "#89253e",
+      "#5e4666",
+      "#3a6186",
+      "#c54b45"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 861,
+      "speed": 0.69,
+      "scale": 1.3,
+      "intensity": 1.42,
+      "warp": 1.25,
+      "grain": 0.07,
+      "angle": 89,
+      "density": 1.31
+    }
+  },
+  {
+    "id": "surrealis-3-21",
+    "name": "Star Wine",
+    "style": "surrealis-3",
+    "colors": [
+      "#b465da",
+      "#ee609c",
+      "#cf6cc9",
+      "#b8cbb8"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 17,
+      "speed": 0.56,
+      "scale": 1.19,
+      "intensity": 1.12,
+      "warp": 1,
+      "grain": 0.15,
+      "angle": 135,
+      "density": 1.22
+    }
+  },
+  {
+    "id": "surrealis-3-22",
+    "name": "Skyspider",
+    "style": "surrealis-3",
+    "colors": [
+      "#0b1952",
+      "#01799c",
+      "#f4b232",
+      "#f2dbbd"
+    ],
+    "source": "Chromotome · flourish (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 338,
+      "speed": 0.7,
+      "scale": 1.07,
+      "intensity": 1.27,
+      "warp": 1.1,
+      "grain": 0.14,
+      "angle": 71,
+      "density": 1.21
+    }
+  },
+  {
+    "id": "surrealis-3-23",
+    "name": "Kashmir",
+    "style": "surrealis-3",
+    "colors": [
+      "#614385",
+      "#5a518c",
+      "#516395",
+      "#8b8ab8"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 516,
+      "speed": 0.57,
+      "scale": 1.31,
+      "intensity": 1.27,
+      "warp": 1.17,
+      "grain": 0.16,
+      "angle": 43,
+      "density": 1.25
+    }
+  },
+  {
+    "id": "surrealis-3-24",
+    "name": "Light Orange",
+    "style": "surrealis-3",
+    "colors": [
+      "#ed8f03",
+      "#f7a535",
+      "#ffb75e",
+      "#f8e853"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 177,
+      "speed": 0.59,
+      "scale": 0.93,
+      "intensity": 1.12,
+      "warp": 1.1,
+      "grain": 0.12,
+      "angle": 148,
+      "density": 1.39
+    }
+  },
+  {
+    "id": "surrealis-3-25",
+    "name": "Abbas",
+    "style": "surrealis-3",
+    "colors": [
+      "#0083fe",
+      "#5f81fb",
+      "#00c7f6",
+      "#00fff0"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 416,
+      "speed": 0.63,
+      "scale": 1.21,
+      "intensity": 1.46,
+      "warp": 0.93,
+      "grain": 0.12,
+      "angle": 120,
+      "density": 1.24
+    }
+  },
+  {
+    "id": "surrealis-3-26",
+    "name": "October Silence",
+    "style": "surrealis-3",
+    "colors": [
+      "#b721ff",
+      "#7472fe",
+      "#21d4fd",
+      "#7fbffb"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 296,
+      "speed": 0.7,
+      "scale": 1.13,
+      "intensity": 1.41,
+      "warp": 0.97,
+      "grain": 0.17,
+      "angle": -20,
+      "density": 1.25
+    }
+  },
+  {
+    "id": "surrealis-3-27",
+    "name": "Cc 239",
+    "style": "surrealis-3",
+    "colors": [
+      "#78496b",
+      "#f0527f",
+      "#a7e0e2",
+      "#e0eff0"
+    ],
+    "source": "Chromotome · colourscafe (GitHub)",
+    "tags": [
+      "bright",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 461,
+      "speed": 0.83,
+      "scale": 1.4,
+      "intensity": 1.28,
+      "warp": 1.2,
+      "grain": 0.1,
+      "angle": 142,
+      "density": 1.18
+    }
+  },
+  {
+    "id": "surrealis-3-28",
+    "name": "Ash",
+    "style": "surrealis-3",
+    "colors": [
+      "#3f4c6b",
+      "#515e7b",
+      "#606c88",
+      "#69699d"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 750,
+      "speed": 0.71,
+      "scale": 1.42,
+      "intensity": 1.27,
+      "warp": 1.11,
+      "grain": 0.16,
+      "angle": 38,
+      "density": 1.1
+    }
+  },
+  {
+    "id": "surrealis-3-29",
+    "name": "Magic",
+    "style": "surrealis-3",
+    "colors": [
+      "#5d26c1",
+      "#7f53d1",
+      "#a17fe0",
+      "#59c173"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 298,
+      "speed": 0.82,
+      "scale": 1.03,
+      "intensity": 1.46,
+      "warp": 1.25,
+      "grain": 0.13,
+      "angle": 93,
+      "density": 1.31
+    }
+  },
+  {
+    "id": "surrealis-3-30",
+    "name": "Solid Stone",
+    "style": "surrealis-3",
+    "colors": [
+      "#243949",
+      "#385972",
+      "#517fa4",
+      "#8f9cc1"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 477,
+      "speed": 0.87,
+      "scale": 1.04,
+      "intensity": 1.4,
+      "warp": 1.15,
+      "grain": 0.07,
+      "angle": 135,
+      "density": 1.22
+    }
+  },
+  {
+    "id": "surrealis-3-31",
+    "name": "Pinky",
+    "style": "surrealis-3",
+    "colors": [
+      "#dd5e89",
+      "#e9888f",
+      "#f7bb97",
+      "#fdf8ed"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 591,
+      "speed": 0.59,
+      "scale": 1,
+      "intensity": 1.36,
+      "warp": 0.83,
+      "grain": 0.1,
+      "angle": 96,
+      "density": 1.39
+    }
+  },
+  {
+    "id": "surrealis-3-32",
+    "name": "Clear Sky",
+    "style": "surrealis-3",
+    "colors": [
+      "#363795",
+      "#184b96",
+      "#005c97",
+      "#8066c0"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 80,
+      "speed": 0.6,
+      "scale": 0.93,
+      "intensity": 1.4,
+      "warp": 0.83,
+      "grain": 0.07,
+      "angle": 134,
+      "density": 1.39
+    }
+  },
+  {
+    "id": "surrealis-3-33",
+    "name": "Blooze",
+    "style": "surrealis-3",
+    "colors": [
+      "#4b859e",
+      "#5e97b0",
+      "#869dbf",
+      "#6da6be"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 656,
+      "speed": 0.82,
+      "scale": 1.02,
+      "intensity": 1.25,
+      "warp": 0.95,
+      "grain": 0.15,
+      "angle": 77,
+      "density": 1.02
+    }
+  },
+  {
+    "id": "surrealis-3-34",
+    "name": "Hermes",
+    "style": "surrealis-3",
+    "colors": [
+      "#51222f",
+      "#253852",
+      "#ecbb51",
+      "#eeccc2"
+    ],
+    "source": "Chromotome · misc (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 80,
+      "speed": 0.61,
+      "scale": 1.15,
+      "intensity": 1.48,
+      "warp": 1.05,
+      "grain": 0.07,
+      "angle": 134,
+      "density": 1.11
+    }
+  },
+  {
+    "id": "surrealis-3-35",
+    "name": "Blue & Orange",
+    "style": "surrealis-3",
+    "colors": [
+      "#0085ca",
+      "#2c76fa",
+      "#8b8365",
+      "#fd8112"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 471,
+      "speed": 0.68,
+      "scale": 1.29,
+      "intensity": 1.45,
+      "warp": 0.93,
+      "grain": 0.09,
+      "angle": 153,
+      "density": 1.29
+    }
+  },
+  {
+    "id": "surrealis-3-36",
+    "name": "Frost",
+    "style": "surrealis-3",
+    "colors": [
+      "#000428",
+      "#002558",
+      "#063be8",
+      "#004e92"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "dark",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 253,
+      "speed": 0.77,
+      "scale": 1.42,
+      "intensity": 1.18,
+      "warp": 1.22,
+      "grain": 0.06,
+      "angle": 49,
+      "density": 1.37
+    }
+  },
+  {
+    "id": "surrealis-3-37",
+    "name": "Saint Petersburg",
+    "style": "surrealis-3",
+    "colors": [
+      "#c3cfe2",
+      "#dfe5ef",
+      "#f5f7fa",
+      "#ffffff"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 311,
+      "speed": 0.83,
+      "scale": 1.18,
+      "intensity": 1.35,
+      "warp": 0.93,
+      "grain": 0.1,
+      "angle": 135,
+      "density": 1.21
+    }
+  },
+  {
+    "id": "surrealis-3-38",
+    "name": "Colorful Peach",
+    "style": "surrealis-3",
+    "colors": [
+      "#ed6ea0",
+      "#ed7c87",
+      "#ec8c69",
+      "#f4dcbc"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 491,
+      "speed": 0.76,
+      "scale": 1.16,
+      "intensity": 1.14,
+      "warp": 1.31,
+      "grain": 0.16,
+      "angle": 135,
+      "density": 1.22
+    }
+  },
+  {
+    "id": "surrealis-3-39",
+    "name": "Maldives",
+    "style": "surrealis-3",
+    "colors": [
+      "#6bb6f6",
+      "#0ed2f7",
+      "#68eaf9",
+      "#b2fefa"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 521,
+      "speed": 0.57,
+      "scale": 1.25,
+      "intensity": 1.31,
+      "warp": 1.17,
+      "grain": 0.08,
+      "angle": 106,
+      "density": 1.15
+    }
+  },
+  {
+    "id": "surrealis-3-40",
+    "name": "Winter Night",
+    "style": "surrealis-3",
+    "colors": [
+      "#122438",
+      "#dd672e",
+      "#87c7ca",
+      "#ebebeb"
+    ],
+    "source": "Chromotome · misc (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 192,
+      "speed": 0.64,
+      "scale": 1.21,
+      "intensity": 1.22,
+      "warp": 0.98,
+      "grain": 0.08,
+      "angle": 69,
+      "density": 1.24
+    }
+  },
+  {
+    "id": "surrealis-3-41",
+    "name": "Farhan",
+    "style": "surrealis-3",
+    "colors": [
+      "#4b0082",
+      "#7300af",
+      "#9400d3",
+      "#be06d8"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "dark",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 252,
+      "speed": 0.87,
+      "scale": 1.32,
+      "intensity": 1.08,
+      "warp": 1.07,
+      "grain": 0.16,
+      "angle": 30,
+      "density": 1.38
+    }
+  },
+  {
+    "id": "surrealis-3-42",
+    "name": "Dt 10",
+    "style": "surrealis-3",
+    "colors": [
+      "#151513",
+      "#7d7a71",
+      "#e9b500",
+      "#e5dfcf"
+    ],
+    "source": "Chromotome · duotone (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 866,
+      "speed": 0.64,
+      "scale": 1.31,
+      "intensity": 1.24,
+      "warp": 1.08,
+      "grain": 0.13,
+      "angle": 133,
+      "density": 1.12
+    }
+  },
+  {
+    "id": "surrealis-3-43",
+    "name": "Rag Taj",
+    "style": "surrealis-3",
+    "colors": [
+      "#8e1752",
+      "#ce565e",
+      "#f8a100",
+      "#efdea2"
+    ],
+    "source": "Chromotome · ranganath (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 623,
+      "speed": 0.6,
+      "scale": 1.24,
+      "intensity": 1.31,
+      "warp": 1.08,
+      "grain": 0.11,
+      "angle": 89,
+      "density": 1.17
+    }
+  },
+  {
+    "id": "surrealis-3-44",
+    "name": "Monte Carlo",
+    "style": "surrealis-3",
+    "colors": [
+      "#7aa1d2",
+      "#cc95c0",
+      "#abbbc3",
+      "#dbd4b4"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 420,
+      "speed": 0.67,
+      "scale": 1.35,
+      "intensity": 1.1,
+      "warp": 0.97,
+      "grain": 0.17,
+      "angle": 35,
+      "density": 1.08
+    }
+  },
+  {
+    "id": "surrealis-3-45",
+    "name": "Koko Caramel",
+    "style": "surrealis-3",
+    "colors": [
+      "#d1913c",
+      "#e6ae64",
+      "#ffd194",
+      "#fffdf0"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 874,
+      "speed": 0.85,
+      "scale": 1.13,
+      "intensity": 1.39,
+      "warp": 1.32,
+      "grain": 0.12,
+      "angle": 53,
+      "density": 1.42
+    }
+  },
+  {
+    "id": "surrealis-3-46",
+    "name": "Sky Glider",
+    "style": "surrealis-3",
+    "colors": [
+      "#6e45e2",
+      "#7c93d7",
+      "#c797eb",
+      "#88d3ce"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 141,
+      "speed": 0.66,
+      "scale": 1.29,
+      "intensity": 1.44,
+      "warp": 1.34,
+      "grain": 0.17,
+      "angle": 135,
+      "density": 1.04
+    }
+  },
+  {
+    "id": "surrealis-3-47",
+    "name": "Sea Strike",
+    "style": "surrealis-3",
+    "colors": [
+      "#6297db",
+      "#40c2ed",
+      "#1eecff",
+      "#77ffd2"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 601,
+      "speed": 0.58,
+      "scale": 1.36,
+      "intensity": 1.3,
+      "warp": 1.32,
+      "grain": 0.13,
+      "angle": -225,
+      "density": 1.28
+    }
+  },
+  {
+    "id": "surrealis-3-48",
+    "name": "Kov  06b",
+    "style": "surrealis-3",
+    "colors": [
+      "#302f35",
+      "#d57846",
+      "#dfd4c1",
+      "#dfe0cc"
+    ],
+    "source": "Chromotome · kovecses (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 20,
+      "speed": 0.63,
+      "scale": 1.14,
+      "intensity": 1.15,
+      "warp": 0.99,
+      "grain": 0.15,
+      "angle": 103,
+      "density": 1.06
+    }
+  },
+  {
+    "id": "surrealis-3-49",
+    "name": "Sylvia",
+    "style": "surrealis-3",
+    "colors": [
+      "#ff4b1f",
+      "#ff6a40",
+      "#ff9068",
+      "#fee5c5"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 354,
+      "speed": 0.62,
+      "scale": 1.29,
+      "intensity": 1.42,
+      "warp": 0.88,
+      "grain": 0.12,
+      "angle": 49,
+      "density": 1.3
+    }
+  },
+  {
+    "id": "surrealis-3-50",
+    "name": "Amy Crisp",
+    "style": "surrealis-3",
+    "colors": [
+      "#f68084",
+      "#caa3c7",
+      "#a6c0fe",
+      "#fbe0d7"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 110,
+      "speed": 0.64,
+      "scale": 1.31,
+      "intensity": 1.28,
+      "warp": 1.16,
+      "grain": 0.06,
+      "angle": 120,
+      "density": 1.3
+    }
+  },
+  {
+    "id": "surrealis-3-51",
+    "name": "Instagram",
+    "style": "surrealis-3",
+    "colors": [
+      "#fd1d1d",
+      "#833ab4",
+      "#fd6731",
+      "#fcb045"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 512,
+      "speed": 0.79,
+      "scale": 1.32,
+      "intensity": 1.12,
+      "warp": 1.29,
+      "grain": 0.16,
+      "angle": 126,
+      "density": 1.05
+    }
+  },
+  {
+    "id": "surrealis-3-52",
+    "name": "The Blue Lagoon",
+    "style": "surrealis-3",
+    "colors": [
+      "#191654",
+      "#532e98",
+      "#307784",
+      "#43c6ac"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 869,
+      "speed": 0.69,
+      "scale": 1.43,
+      "intensity": 1.29,
+      "warp": 1.1,
+      "grain": 0.11,
+      "angle": 111,
+      "density": 1.33
+    }
+  },
+  {
+    "id": "surrealis-3-53",
+    "name": "Cool Blues",
+    "style": "surrealis-3",
+    "colors": [
+      "#2193b0",
+      "#43b1cb",
+      "#6dd5ed",
+      "#c1dcf5"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 574,
+      "speed": 0.83,
+      "scale": 1.39,
+      "intensity": 1.48,
+      "warp": 1.06,
+      "grain": 0.1,
+      "angle": 134,
+      "density": 1.29
+    }
+  },
+  {
+    "id": "surrealis-3-54",
+    "name": "Salt Mountain",
+    "style": "surrealis-3",
+    "colors": [
+      "#d7fffe",
+      "#edfeff",
+      "#fffeff",
+      "#ffffff"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 415,
+      "speed": 0.84,
+      "scale": 1.02,
+      "intensity": 1.46,
+      "warp": 1.35,
+      "grain": 0.15,
+      "angle": -225,
+      "density": 1.32
+    }
+  },
+  {
+    "id": "surrealis-3-55",
+    "name": "Kov  01",
+    "style": "surrealis-3",
+    "colors": [
+      "#142a36",
+      "#d24c23",
+      "#7ba6bc",
+      "#ede2b3"
+    ],
+    "source": "Chromotome · kovecses (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 850,
+      "speed": 0.81,
+      "scale": 1.01,
+      "intensity": 1.26,
+      "warp": 0.96,
+      "grain": 0.15,
+      "angle": 89,
+      "density": 1.12
+    }
+  }
+]

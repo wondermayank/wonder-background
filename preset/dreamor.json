@@ -1,0 +1,1484 @@
+[
+  {
+    "id": "dreamor-01",
+    "name": "Nebula Rim",
+    "style": "dreamor",
+    "colors": [
+      "#050314",
+      "#28125c",
+      "#9333ea",
+      "#38bdf8"
+    ],
+    "source": "Wonder Curated",
+    "tags": [
+      "cosmic",
+      "signature"
+    ],
+    "params": {
+      "seed": 12,
+      "speed": 0.75,
+      "scale": 1.2,
+      "intensity": 1.25,
+      "warp": 1.05,
+      "grain": 0.14,
+      "angle": 145,
+      "density": 1
+    }
+  },
+  {
+    "id": "dreamor-02",
+    "name": "Solar Eclipse",
+    "style": "dreamor",
+    "colors": [
+      "#09040d",
+      "#4a154b",
+      "#e11d48",
+      "#fde047"
+    ],
+    "source": "Wonder Curated",
+    "tags": [
+      "cosmic",
+      "signature"
+    ],
+    "params": {
+      "seed": 49,
+      "speed": 0.75,
+      "scale": 1.2,
+      "intensity": 1.25,
+      "warp": 1.05,
+      "grain": 0.14,
+      "angle": 145,
+      "density": 1
+    }
+  },
+  {
+    "id": "dreamor-03",
+    "name": "Astral Tide",
+    "style": "dreamor",
+    "colors": [
+      "#030b1a",
+      "#0f3460",
+      "#00b4d8",
+      "#caf0f8"
+    ],
+    "source": "Wonder Curated",
+    "tags": [
+      "cosmic",
+      "signature"
+    ],
+    "params": {
+      "seed": 86,
+      "speed": 0.75,
+      "scale": 1.2,
+      "intensity": 1.25,
+      "warp": 1.05,
+      "grain": 0.14,
+      "angle": 145,
+      "density": 1
+    }
+  },
+  {
+    "id": "dreamor-04",
+    "name": "Almost",
+    "style": "dreamor",
+    "colors": [
+      "#3b0502",
+      "#e4a0b8",
+      "#ddd6f3",
+      "#ffffff"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 319,
+      "speed": 0.65,
+      "scale": 1.39,
+      "intensity": 1.38,
+      "warp": 1.32,
+      "grain": 0.2,
+      "angle": 141,
+      "density": 0.87
+    }
+  },
+  {
+    "id": "dreamor-05",
+    "name": "Marble Wall",
+    "style": "dreamor",
+    "colors": [
+      "#0e122f",
+      "#afafdf",
+      "#e6dee9",
+      "#ffffff"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 385,
+      "speed": 0.86,
+      "scale": 1.15,
+      "intensity": 1.13,
+      "warp": 1.15,
+      "grain": 0.21,
+      "angle": 135,
+      "density": 1
+    }
+  },
+  {
+    "id": "dreamor-06",
+    "name": "Night Call",
+    "style": "dreamor",
+    "colors": [
+      "#11003d",
+      "#4f00dd",
+      "#7918f2",
+      "#ac32e4"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "dark",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 485,
+      "speed": 0.93,
+      "scale": 0.99,
+      "intensity": 1.12,
+      "warp": 1.02,
+      "grain": 0.16,
+      "angle": -225,
+      "density": 1.04
+    }
+  },
+  {
+    "id": "dreamor-07",
+    "name": "Can You Feel The Love Tonight",
+    "style": "dreamor",
+    "colors": [
+      "#081335",
+      "#5241c9",
+      "#b06ab3",
+      "#cfaac5"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 802,
+      "speed": 0.79,
+      "scale": 1.19,
+      "intensity": 1.22,
+      "warp": 1.13,
+      "grain": 0.16,
+      "angle": 140,
+      "density": 0.85
+    }
+  },
+  {
+    "id": "dreamor-08",
+    "name": "Frozen Dreams",
+    "style": "dreamor",
+    "colors": [
+      "#3c012e",
+      "#eeb0e2",
+      "#e6dee9",
+      "#ffffff"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 807,
+      "speed": 0.9,
+      "scale": 1.09,
+      "intensity": 1.24,
+      "warp": 0.83,
+      "grain": 0.17,
+      "angle": 135,
+      "density": 1.01
+    }
+  },
+  {
+    "id": "dreamor-09",
+    "name": "Hazel",
+    "style": "dreamor",
+    "colors": [
+      "#0d1d30",
+      "#e75b97",
+      "#b0a8bc",
+      "#79cbca"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 202,
+      "speed": 0.64,
+      "scale": 1.43,
+      "intensity": 1.24,
+      "warp": 0.82,
+      "grain": 0.17,
+      "angle": 158,
+      "density": 1.08
+    }
+  },
+  {
+    "id": "dreamor-10",
+    "name": "Rose Colored Lenses",
+    "style": "dreamor",
+    "colors": [
+      "#151928",
+      "#8780ba",
+      "#aca2b3",
+      "#e8cbc0"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 595,
+      "speed": 0.78,
+      "scale": 1.35,
+      "intensity": 1.17,
+      "warp": 0.9,
+      "grain": 0.16,
+      "angle": 131,
+      "density": 0.97
+    }
+  },
+  {
+    "id": "dreamor-11",
+    "name": "Dark Ocean",
+    "style": "dreamor",
+    "colors": [
+      "#1a1d23",
+      "#2a497d",
+      "#4286f4",
+      "#9ba3f6"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 688,
+      "speed": 0.74,
+      "scale": 1.19,
+      "intensity": 1.13,
+      "warp": 0.85,
+      "grain": 0.17,
+      "angle": 81,
+      "density": 0.89
+    }
+  },
+  {
+    "id": "dreamor-12",
+    "name": "Witch Dance",
+    "style": "dreamor",
+    "colors": [
+      "#291526",
+      "#aa5e88",
+      "#9a8cc6",
+      "#a8bfff"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 877,
+      "speed": 0.89,
+      "scale": 1.17,
+      "intensity": 1.42,
+      "warp": 1.34,
+      "grain": 0.18,
+      "angle": -225,
+      "density": 0.86
+    }
+  },
+  {
+    "id": "dreamor-13",
+    "name": "Dark Skies",
+    "style": "dreamor",
+    "colors": [
+      "#131f2a",
+      "#284a67",
+      "#4c5a89",
+      "#4b79a1"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 896,
+      "speed": 0.76,
+      "scale": 1.11,
+      "intensity": 1.13,
+      "warp": 1.27,
+      "grain": 0.2,
+      "angle": 121,
+      "density": 1.13
+    }
+  },
+  {
+    "id": "dreamor-14",
+    "name": "Argon",
+    "style": "dreamor",
+    "colors": [
+      "#03001e",
+      "#5b009a",
+      "#ec38bc",
+      "#fdeff9"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 490,
+      "speed": 0.76,
+      "scale": 1.08,
+      "intensity": 1.46,
+      "warp": 1.17,
+      "grain": 0.11,
+      "angle": 107,
+      "density": 0.92
+    }
+  },
+  {
+    "id": "dreamor-15",
+    "name": "Spring Warmth",
+    "style": "dreamor",
+    "colors": [
+      "#3a0f03",
+      "#fda6c4",
+      "#ffd1ff",
+      "#ffffff"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 323,
+      "speed": 0.74,
+      "scale": 1.21,
+      "intensity": 1.2,
+      "warp": 1.21,
+      "grain": 0.2,
+      "angle": 135,
+      "density": 1.14
+    }
+  },
+  {
+    "id": "dreamor-16",
+    "name": "Snow Again",
+    "style": "dreamor",
+    "colors": [
+      "#151b28",
+      "#ced7e5",
+      "#eef1f5",
+      "#ffffff"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 395,
+      "speed": 0.7,
+      "scale": 1.21,
+      "intensity": 1.48,
+      "warp": 1.15,
+      "grain": 0.14,
+      "angle": 135,
+      "density": 1.2
+    }
+  },
+  {
+    "id": "dreamor-17",
+    "name": "Dracula",
+    "style": "dreamor",
+    "colors": [
+      "#360707",
+      "#832946",
+      "#4a569d",
+      "#8d84be"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 279,
+      "speed": 0.68,
+      "scale": 1.17,
+      "intensity": 1.34,
+      "warp": 0.88,
+      "grain": 0.14,
+      "angle": 190,
+      "density": 1.19
+    }
+  },
+  {
+    "id": "dreamor-18",
+    "name": "Mystic",
+    "style": "dreamor",
+    "colors": [
+      "#181c25",
+      "#8190b4",
+      "#d7dde8",
+      "#ffffff"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 774,
+      "speed": 0.84,
+      "scale": 1.25,
+      "intensity": 1.34,
+      "warp": 1.18,
+      "grain": 0.17,
+      "angle": 132,
+      "density": 0.9
+    }
+  },
+  {
+    "id": "dreamor-19",
+    "name": "Purplin",
+    "style": "dreamor",
+    "colors": [
+      "#220e30",
+      "#6d27ad",
+      "#a044ff",
+      "#eaa2fd"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 104,
+      "speed": 0.62,
+      "scale": 1.42,
+      "intensity": 1.2,
+      "warp": 0.96,
+      "grain": 0.2,
+      "angle": 190,
+      "density": 1.01
+    }
+  },
+  {
+    "id": "dreamor-20",
+    "name": "Compass",
+    "style": "dreamor",
+    "colors": [
+      "#013c20",
+      "#1e5350",
+      "#516b8b",
+      "#0ebea0"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 661,
+      "speed": 0.91,
+      "scale": 1.31,
+      "intensity": 1.27,
+      "warp": 0.9,
+      "grain": 0.14,
+      "angle": 111,
+      "density": 0.99
+    }
+  },
+  {
+    "id": "dreamor-21",
+    "name": "Bupe",
+    "style": "dreamor",
+    "colors": [
+      "#00263d",
+      "#4c7894",
+      "#e4e5e6",
+      "#ffffff"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 369,
+      "speed": 0.64,
+      "scale": 1.26,
+      "intensity": 1.43,
+      "warp": 1.05,
+      "grain": 0.13,
+      "angle": 142,
+      "density": 0.97
+    }
+  },
+  {
+    "id": "dreamor-22",
+    "name": "Star Wine",
+    "style": "dreamor",
+    "colors": [
+      "#260a33",
+      "#f33284",
+      "#cf6cc9",
+      "#b8cbb8"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 591,
+      "speed": 0.86,
+      "scale": 1.26,
+      "intensity": 1.12,
+      "warp": 0.97,
+      "grain": 0.15,
+      "angle": 135,
+      "density": 0.88
+    }
+  },
+  {
+    "id": "dreamor-23",
+    "name": "Kashmir",
+    "style": "dreamor",
+    "colors": [
+      "#1e132a",
+      "#443b79",
+      "#516395",
+      "#8b8ab8"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 29,
+      "speed": 0.67,
+      "scale": 0.97,
+      "intensity": 1.15,
+      "warp": 1.31,
+      "grain": 0.16,
+      "angle": 128,
+      "density": 0.86
+    }
+  },
+  {
+    "id": "dreamor-24",
+    "name": "Ash",
+    "style": "dreamor",
+    "colors": [
+      "#151b28",
+      "#3a4969",
+      "#606c88",
+      "#69699d"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 70,
+      "speed": 0.93,
+      "scale": 1.49,
+      "intensity": 1.4,
+      "warp": 0.94,
+      "grain": 0.19,
+      "angle": 181,
+      "density": 1.13
+    }
+  },
+  {
+    "id": "dreamor-25",
+    "name": "Magic",
+    "style": "dreamor",
+    "colors": [
+      "#180935",
+      "#652bd0",
+      "#a17fe0",
+      "#59c173"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 332,
+      "speed": 0.63,
+      "scale": 1.33,
+      "intensity": 1.26,
+      "warp": 1.17,
+      "grain": 0.17,
+      "angle": 172,
+      "density": 0.99
+    }
+  },
+  {
+    "id": "dreamor-26",
+    "name": "Blooze",
+    "style": "dreamor",
+    "colors": [
+      "#12242b",
+      "#4285a3",
+      "#869dbf",
+      "#6da6be"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 317,
+      "speed": 0.62,
+      "scale": 1.39,
+      "intensity": 1.31,
+      "warp": 1.16,
+      "grain": 0.19,
+      "angle": 116,
+      "density": 1
+    }
+  },
+  {
+    "id": "dreamor-27",
+    "name": "Frost",
+    "style": "dreamor",
+    "colors": [
+      "#000428",
+      "#00142f",
+      "#063be8",
+      "#004e92"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "dark",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 430,
+      "speed": 0.64,
+      "scale": 1.29,
+      "intensity": 1.47,
+      "warp": 1.15,
+      "grain": 0.13,
+      "angle": 95,
+      "density": 0.93
+    }
+  },
+  {
+    "id": "dreamor-28",
+    "name": "Saint Petersburg",
+    "style": "dreamor",
+    "colors": [
+      "#121c2b",
+      "#c0cee5",
+      "#f5f7fa",
+      "#ffffff"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 439,
+      "speed": 0.62,
+      "scale": 1.41,
+      "intensity": 1.24,
+      "warp": 1.17,
+      "grain": 0.15,
+      "angle": 135,
+      "density": 1.03
+    }
+  },
+  {
+    "id": "dreamor-29",
+    "name": "Farhan",
+    "style": "dreamor",
+    "colors": [
+      "#23003d",
+      "#580086",
+      "#9400d3",
+      "#be06d8"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "dark",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 526,
+      "speed": 0.64,
+      "scale": 1.14,
+      "intensity": 1.13,
+      "warp": 0.83,
+      "grain": 0.14,
+      "angle": 147,
+      "density": 0.87
+    }
+  },
+  {
+    "id": "dreamor-30",
+    "name": "Sky Glider",
+    "style": "dreamor",
+    "colors": [
+      "#130736",
+      "#5475d6",
+      "#c797eb",
+      "#88d3ce"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 886,
+      "speed": 0.73,
+      "scale": 1.32,
+      "intensity": 1.15,
+      "warp": 1.1,
+      "grain": 0.17,
+      "angle": 135,
+      "density": 1.06
+    }
+  },
+  {
+    "id": "dreamor-31",
+    "name": "Amy Crisp",
+    "style": "dreamor",
+    "colors": [
+      "#3b0304",
+      "#c382be",
+      "#a6c0fe",
+      "#fbe0d7"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 24,
+      "speed": 0.68,
+      "scale": 1.18,
+      "intensity": 1.46,
+      "warp": 0.87,
+      "grain": 0.16,
+      "angle": 120,
+      "density": 1.09
+    }
+  },
+  {
+    "id": "dreamor-32",
+    "name": "Salt Mountain",
+    "style": "dreamor",
+    "colors": [
+      "#003d3c",
+      "#c4fcff",
+      "#fffeff",
+      "#ffffff"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 323,
+      "speed": 0.86,
+      "scale": 1.1,
+      "intensity": 1.37,
+      "warp": 1.32,
+      "grain": 0.16,
+      "angle": -225,
+      "density": 1.2
+    }
+  },
+  {
+    "id": "dreamor-33",
+    "name": "Pinot Noir",
+    "style": "dreamor",
+    "colors": [
+      "#0e192f",
+      "#232570",
+      "#344d85",
+      "#4b6cb7"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "dark",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 703,
+      "speed": 0.8,
+      "scale": 1.32,
+      "intensity": 1.1,
+      "warp": 1.02,
+      "grain": 0.12,
+      "angle": 199,
+      "density": 0.93
+    }
+  },
+  {
+    "id": "dreamor-34",
+    "name": "Rainy Ashville",
+    "style": "dreamor",
+    "colors": [
+      "#081935",
+      "#bf9ee7",
+      "#fbc2eb",
+      "#f3f4fc"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 730,
+      "speed": 0.68,
+      "scale": 1.03,
+      "intensity": 1.42,
+      "warp": 1.21,
+      "grain": 0.19,
+      "angle": 135,
+      "density": 1.16
+    }
+  },
+  {
+    "id": "dreamor-35",
+    "name": "Le Cocktail",
+    "style": "dreamor",
+    "colors": [
+      "#330d0b",
+      "#8d305b",
+      "#874da2",
+      "#d89b77"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 170,
+      "speed": 0.65,
+      "scale": 1,
+      "intensity": 1.1,
+      "warp": 1.08,
+      "grain": 0.12,
+      "angle": 45,
+      "density": 0.86
+    }
+  },
+  {
+    "id": "dreamor-36",
+    "name": "Suzy",
+    "style": "dreamor",
+    "colors": [
+      "#23132a",
+      "#9337a3",
+      "#d04ed6",
+      "#e49cd2"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 781,
+      "speed": 0.63,
+      "scale": 1.46,
+      "intensity": 1.23,
+      "warp": 1.13,
+      "grain": 0.19,
+      "angle": 91,
+      "density": 0.93
+    }
+  },
+  {
+    "id": "dreamor-37",
+    "name": "Night Fade",
+    "style": "dreamor",
+    "colors": [
+      "#19102d",
+      "#bb80d9",
+      "#fbc2eb",
+      "#ffffff"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 802,
+      "speed": 0.93,
+      "scale": 1.37,
+      "intensity": 1.49,
+      "warp": 1.14,
+      "grain": 0.13,
+      "angle": 135,
+      "density": 0.86
+    }
+  },
+  {
+    "id": "dreamor-38",
+    "name": "Skyline",
+    "style": "dreamor",
+    "colors": [
+      "#0a0c33",
+      "#114ea4",
+      "#8165d4",
+      "#1488cc"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 485,
+      "speed": 0.66,
+      "scale": 1.21,
+      "intensity": 1.2,
+      "warp": 0.81,
+      "grain": 0.13,
+      "angle": 164,
+      "density": 1.05
+    }
+  },
+  {
+    "id": "dreamor-39",
+    "name": "Mantle",
+    "style": "dreamor",
+    "colors": [
+      "#14122b",
+      "#2679a9",
+      "#9b84be",
+      "#24c6dc"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 84,
+      "speed": 0.79,
+      "scale": 1.4,
+      "intensity": 1.46,
+      "warp": 1.06,
+      "grain": 0.2,
+      "angle": 119,
+      "density": 1.14
+    }
+  },
+  {
+    "id": "dreamor-40",
+    "name": "Purpink",
+    "style": "dreamor",
+    "colors": [
+      "#1e003d",
+      "#9000d6",
+      "#e100ff",
+      "#fb60df"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 574,
+      "speed": 0.87,
+      "scale": 0.97,
+      "intensity": 1.07,
+      "warp": 1.02,
+      "grain": 0.18,
+      "angle": 197,
+      "density": 1.11
+    }
+  },
+  {
+    "id": "dreamor-41",
+    "name": "Racker",
+    "style": "dreamor",
+    "colors": [
+      "#0c003d",
+      "#4f009a",
+      "#95008a",
+      "#eb0000"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "dark",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 555,
+      "speed": 0.85,
+      "scale": 1.32,
+      "intensity": 1.15,
+      "warp": 1.28,
+      "grain": 0.2,
+      "angle": 108,
+      "density": 0.93
+    }
+  },
+  {
+    "id": "dreamor-42",
+    "name": "Forest Inei",
+    "style": "dreamor",
+    "colors": [
+      "#320c1f",
+      "#c78bcf",
+      "#bfd9fe",
+      "#ffffff"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 155,
+      "speed": 0.79,
+      "scale": 1.2,
+      "intensity": 1.28,
+      "warp": 1.16,
+      "grain": 0.09,
+      "angle": 135,
+      "density": 0.96
+    }
+  },
+  {
+    "id": "dreamor-43",
+    "name": "Mars Party",
+    "style": "dreamor",
+    "colors": [
+      "#240439",
+      "#6029cd",
+      "#5f72bd",
+      "#e37bee"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 430,
+      "speed": 0.8,
+      "scale": 1.5,
+      "intensity": 1.38,
+      "warp": 0.91,
+      "grain": 0.11,
+      "angle": 135,
+      "density": 1.13
+    }
+  },
+  {
+    "id": "dreamor-44",
+    "name": "Steel Gray",
+    "style": "dreamor",
+    "colors": [
+      "#191627",
+      "#3d3854",
+      "#928dab",
+      "#cac5cf"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 274,
+      "speed": 0.68,
+      "scale": 1.04,
+      "intensity": 1.16,
+      "warp": 1.3,
+      "grain": 0.09,
+      "angle": 215,
+      "density": 0.99
+    }
+  },
+  {
+    "id": "dreamor-45",
+    "name": "Mauve",
+    "style": "dreamor",
+    "colors": [
+      "#1f112c",
+      "#43244d",
+      "#734b6d",
+      "#9f7b8f"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 241,
+      "speed": 0.79,
+      "scale": 1.13,
+      "intensity": 1.17,
+      "warp": 1.31,
+      "grain": 0.11,
+      "angle": 122,
+      "density": 0.96
+    }
+  },
+  {
+    "id": "dreamor-46",
+    "name": "Moon Purple",
+    "style": "dreamor",
+    "colors": [
+      "#0d0f30",
+      "#4149e1",
+      "#8f94fb",
+      "#eee8fe"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 284,
+      "speed": 0.68,
+      "scale": 1.49,
+      "intensity": 1.24,
+      "warp": 1.03,
+      "grain": 0.13,
+      "angle": 158,
+      "density": 0.93
+    }
+  },
+  {
+    "id": "dreamor-47",
+    "name": "Spiky Naga",
+    "style": "dreamor",
+    "colors": [
+      "#151628",
+      "#414780",
+      "#5f6399",
+      "#65689f"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 545,
+      "speed": 0.61,
+      "scale": 1.24,
+      "intensity": 1.21,
+      "warp": 1.08,
+      "grain": 0.16,
+      "angle": 135,
+      "density": 0.9
+    }
+  },
+  {
+    "id": "dreamor-48",
+    "name": "Lily Meadow",
+    "style": "dreamor",
+    "colors": [
+      "#1d0e2f",
+      "#4434c0",
+      "#7661d8",
+      "#886aea"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 889,
+      "speed": 0.89,
+      "scale": 1.04,
+      "intensity": 1.44,
+      "warp": 1.27,
+      "grain": 0.19,
+      "angle": -225,
+      "density": 1
+    }
+  },
+  {
+    "id": "dreamor-49",
+    "name": "Virgin America",
+    "style": "dreamor",
+    "colors": [
+      "#36070a",
+      "#8f2455",
+      "#7b4397",
+      "#e59177"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 94,
+      "speed": 0.71,
+      "scale": 1.49,
+      "intensity": 1.09,
+      "warp": 1.22,
+      "grain": 0.14,
+      "angle": 95,
+      "density": 1.04
+    }
+  },
+  {
+    "id": "dreamor-50",
+    "name": "Venice",
+    "style": "dreamor",
+    "colors": [
+      "#061737",
+      "#578ae9",
+      "#a7bfe8",
+      "#f0f1fb"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 682,
+      "speed": 0.67,
+      "scale": 1.09,
+      "intensity": 1.49,
+      "warp": 0.79,
+      "grain": 0.2,
+      "angle": 180,
+      "density": 0.99
+    }
+  },
+  {
+    "id": "dreamor-51",
+    "name": "Deep Relief",
+    "style": "dreamor",
+    "colors": [
+      "#131a2a",
+      "#608fd7",
+      "#b3cde9",
+      "#def3f8"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 56,
+      "speed": 0.87,
+      "scale": 0.99,
+      "intensity": 1.26,
+      "warp": 1.06,
+      "grain": 0.16,
+      "angle": -225,
+      "density": 0.91
+    }
+  },
+  {
+    "id": "dreamor-52",
+    "name": "Lawrencium",
+    "style": "dreamor",
+    "colors": [
+      "#0e0b2a",
+      "#131326",
+      "#2a2851",
+      "#302b63"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "dark",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 769,
+      "speed": 0.72,
+      "scale": 1.27,
+      "intensity": 1.12,
+      "warp": 0.92,
+      "grain": 0.17,
+      "angle": 101,
+      "density": 1.01
+    }
+  },
+  {
+    "id": "dreamor-53",
+    "name": "Polite Rumors",
+    "style": "dreamor",
+    "colors": [
+      "#151528",
+      "#7977bc",
+      "#a7a6cb",
+      "#cbc5d9"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 649,
+      "speed": 0.68,
+      "scale": 1.36,
+      "intensity": 1.26,
+      "warp": 1.23,
+      "grain": 0.21,
+      "angle": 135,
+      "density": 0.88
+    }
+  },
+  {
+    "id": "dreamor-54",
+    "name": "Soft Lipstick",
+    "style": "dreamor",
+    "colors": [
+      "#3b032f",
+      "#c582df",
+      "#b6cee8",
+      "#facfe4"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 745,
+      "speed": 0.93,
+      "scale": 1.19,
+      "intensity": 1.07,
+      "warp": 0.85,
+      "grain": 0.1,
+      "angle": -225,
+      "density": 0.86
+    }
+  },
+  {
+    "id": "dreamor-55",
+    "name": "Talking To Mice Elf",
+    "style": "dreamor",
+    "colors": [
+      "#260f2e",
+      "#5e205c",
+      "#66576d",
+      "#948e99"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 897,
+      "speed": 0.72,
+      "scale": 1.39,
+      "intensity": 1.35,
+      "warp": 0.96,
+      "grain": 0.11,
+      "angle": 205,
+      "density": 1.19
+    }
+  }
+]

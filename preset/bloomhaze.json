@@ -1,0 +1,1484 @@
+[
+  {
+    "id": "bloomhaze-01",
+    "name": "Peony Fog",
+    "style": "bloomhaze",
+    "colors": [
+      "#3d122d",
+      "#9e386d",
+      "#f284b6",
+      "#ffe5f1"
+    ],
+    "source": "Wonder Curated",
+    "tags": [
+      "pastel",
+      "signature"
+    ],
+    "params": {
+      "seed": 12,
+      "speed": 0.65,
+      "scale": 0.95,
+      "intensity": 1.3,
+      "warp": 0.8,
+      "grain": 0.18,
+      "angle": 45,
+      "density": 1
+    }
+  },
+  {
+    "id": "bloomhaze-02",
+    "name": "Apricot Haze",
+    "style": "bloomhaze",
+    "colors": [
+      "#4a1d0f",
+      "#bd4f2c",
+      "#ff9a6c",
+      "#fff0e3"
+    ],
+    "source": "Wonder Curated",
+    "tags": [
+      "pastel",
+      "signature"
+    ],
+    "params": {
+      "seed": 49,
+      "speed": 0.65,
+      "scale": 0.95,
+      "intensity": 1.3,
+      "warp": 0.8,
+      "grain": 0.18,
+      "angle": 45,
+      "density": 1
+    }
+  },
+  {
+    "id": "bloomhaze-03",
+    "name": "Lilac Bloom",
+    "style": "bloomhaze",
+    "colors": [
+      "#24153d",
+      "#6f48aa",
+      "#c8a6ff",
+      "#f7f0ff"
+    ],
+    "source": "Wonder Curated",
+    "tags": [
+      "pastel",
+      "signature"
+    ],
+    "params": {
+      "seed": 86,
+      "speed": 0.65,
+      "scale": 0.95,
+      "intensity": 1.3,
+      "warp": 0.8,
+      "grain": 0.18,
+      "angle": 45,
+      "density": 1
+    }
+  },
+  {
+    "id": "bloomhaze-04",
+    "name": "Lithium",
+    "style": "bloomhaze",
+    "colors": [
+      "#6d6027",
+      "#9b9068",
+      "#e8e3d6",
+      "#f5f5f2"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 567,
+      "speed": 0.65,
+      "scale": 0.98,
+      "intensity": 1.33,
+      "warp": 0.77,
+      "grain": 0.2,
+      "angle": 53,
+      "density": 0.99
+    }
+  },
+  {
+    "id": "bloomhaze-05",
+    "name": "Book",
+    "style": "bloomhaze",
+    "colors": [
+      "#1c2738",
+      "#037b68",
+      "#e2bca4",
+      "#fae0d1"
+    ],
+    "source": "Chromotome · misc (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 667,
+      "speed": 0.62,
+      "scale": 0.85,
+      "intensity": 1.32,
+      "warp": 0.63,
+      "grain": 0.24,
+      "angle": 37,
+      "density": 0.94
+    }
+  },
+  {
+    "id": "bloomhaze-06",
+    "name": "Black Rosé",
+    "style": "bloomhaze",
+    "colors": [
+      "#fc67fa",
+      "#f89af6",
+      "#fceffc",
+      "#fbd0ee"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 768,
+      "speed": 0.57,
+      "scale": 1.16,
+      "intensity": 1.26,
+      "warp": 0.63,
+      "grain": 0.17,
+      "angle": 72,
+      "density": 0.97
+    }
+  },
+  {
+    "id": "bloomhaze-07",
+    "name": "Loon Crest",
+    "style": "bloomhaze",
+    "colors": [
+      "#989898",
+      "#b1afad",
+      "#e8e5e1",
+      "#f9f9f9"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 783,
+      "speed": 0.54,
+      "scale": 1.05,
+      "intensity": 1.32,
+      "warp": 0.78,
+      "grain": 0.17,
+      "angle": 135,
+      "density": 0.98
+    }
+  },
+  {
+    "id": "bloomhaze-08",
+    "name": "Hilda 04",
+    "style": "bloomhaze",
+    "colors": [
+      "#e95145",
+      "#589da1",
+      "#fcf2e8",
+      "#f4ede2"
+    ],
+    "source": "Chromotome · hilda (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 433,
+      "speed": 0.57,
+      "scale": 1.01,
+      "intensity": 1.13,
+      "warp": 0.97,
+      "grain": 0.19,
+      "angle": 114,
+      "density": 1.2
+    }
+  },
+  {
+    "id": "bloomhaze-09",
+    "name": "Pale Wood",
+    "style": "bloomhaze",
+    "colors": [
+      "#d6ae7b",
+      "#e1bf91",
+      "#f5e4cb",
+      "#f1edda"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 214,
+      "speed": 0.8,
+      "scale": 0.77,
+      "intensity": 1.21,
+      "warp": 0.92,
+      "grain": 0.21,
+      "angle": 65,
+      "density": 1.14
+    }
+  },
+  {
+    "id": "bloomhaze-10",
+    "name": "Cc 234",
+    "style": "bloomhaze",
+    "colors": [
+      "#ff5736",
+      "#ff99b4",
+      "#fefefe",
+      "#f6f4ee"
+    ],
+    "source": "Chromotome · colourscafe (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 823,
+      "speed": 0.59,
+      "scale": 0.8,
+      "intensity": 1.17,
+      "warp": 0.86,
+      "grain": 0.21,
+      "angle": 3,
+      "density": 0.86
+    }
+  },
+  {
+    "id": "bloomhaze-11",
+    "name": "Cherryblossoms",
+    "style": "bloomhaze",
+    "colors": [
+      "#bb377d",
+      "#d37b8f",
+      "#ecb2d1",
+      "#fad4e9"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 550,
+      "speed": 0.75,
+      "scale": 0.82,
+      "intensity": 1.5,
+      "warp": 0.79,
+      "grain": 0.19,
+      "angle": 108,
+      "density": 1.06
+    }
+  },
+  {
+    "id": "bloomhaze-12",
+    "name": "Margo",
+    "style": "bloomhaze",
+    "colors": [
+      "#ffefba",
+      "#fff6d9",
+      "#ffffff",
+      "#ffffff"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 569,
+      "speed": 0.58,
+      "scale": 0.79,
+      "intensity": 1.19,
+      "warp": 0.97,
+      "grain": 0.23,
+      "angle": 79,
+      "density": 1.15
+    }
+  },
+  {
+    "id": "bloomhaze-13",
+    "name": "Exposito Sub 3",
+    "style": "bloomhaze",
+    "colors": [
+      "#000000",
+      "#524e9c",
+      "#f8cccc",
+      "#fee9cd"
+    ],
+    "source": "Chromotome · exposito (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 485,
+      "speed": 0.73,
+      "scale": 0.78,
+      "intensity": 1.44,
+      "warp": 0.88,
+      "grain": 0.17,
+      "angle": 31,
+      "density": 0.9
+    }
+  },
+  {
+    "id": "bloomhaze-14",
+    "name": "Lizard",
+    "style": "bloomhaze",
+    "colors": [
+      "#304352",
+      "#7b8389",
+      "#eeebe8",
+      "#ffffff"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 172,
+      "speed": 0.77,
+      "scale": 0.83,
+      "intensity": 1.12,
+      "warp": 0.85,
+      "grain": 0.24,
+      "angle": 346,
+      "density": 1.01
+    }
+  },
+  {
+    "id": "bloomhaze-15",
+    "name": "Sharp Glass",
+    "style": "bloomhaze",
+    "colors": [
+      "#c9ccd3",
+      "#e1e3e7",
+      "#ffffff",
+      "#ffffff"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 685,
+      "speed": 0.69,
+      "scale": 0.88,
+      "intensity": 1.3,
+      "warp": 0.7,
+      "grain": 0.15,
+      "angle": 135,
+      "density": 0.94
+    }
+  },
+  {
+    "id": "bloomhaze-16",
+    "name": "Saami",
+    "style": "bloomhaze",
+    "colors": [
+      "#2c6393",
+      "#e64818",
+      "#fbf2f0",
+      "#e6e6e5"
+    ],
+    "source": "Chromotome · misc (GitHub)",
+    "tags": [
+      "bright",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 38,
+      "speed": 0.81,
+      "scale": 0.98,
+      "intensity": 1.35,
+      "warp": 0.89,
+      "grain": 0.19,
+      "angle": 69,
+      "density": 1.14
+    }
+  },
+  {
+    "id": "bloomhaze-17",
+    "name": "Sand to Blue",
+    "style": "bloomhaze",
+    "colors": [
+      "#3e5151",
+      "#868876",
+      "#ede1c8",
+      "#f5f4e9"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 903,
+      "speed": 0.76,
+      "scale": 0.78,
+      "intensity": 1.18,
+      "warp": 0.85,
+      "grain": 0.22,
+      "angle": 347,
+      "density": 0.91
+    }
+  },
+  {
+    "id": "bloomhaze-18",
+    "name": "Dt 11",
+    "style": "bloomhaze",
+    "colors": [
+      "#75c4bf",
+      "#abd5cf",
+      "#ffffff",
+      "#ffffff"
+    ],
+    "source": "Chromotome · duotone (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 372,
+      "speed": 0.69,
+      "scale": 0.91,
+      "intensity": 1.41,
+      "warp": 0.95,
+      "grain": 0.25,
+      "angle": 60,
+      "density": 1.11
+    }
+  },
+  {
+    "id": "bloomhaze-19",
+    "name": "Kov  02",
+    "style": "bloomhaze",
+    "colors": [
+      "#e94641",
+      "#6c96be",
+      "#f8d7d7",
+      "#eee7dd"
+    ],
+    "source": "Chromotome · kovecses (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 189,
+      "speed": 0.78,
+      "scale": 1.04,
+      "intensity": 1.14,
+      "warp": 0.73,
+      "grain": 0.18,
+      "angle": 64,
+      "density": 1.04
+    }
+  },
+  {
+    "id": "bloomhaze-20",
+    "name": "San Ramon",
+    "style": "bloomhaze",
+    "colors": [
+      "#2c2825",
+      "#589286",
+      "#ffffff",
+      "#ffffff"
+    ],
+    "source": "Chromotome · misc (GitHub)",
+    "tags": [
+      "bright",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 596,
+      "speed": 0.6,
+      "scale": 0.81,
+      "intensity": 1.28,
+      "warp": 0.92,
+      "grain": 0.24,
+      "angle": 23,
+      "density": 0.87
+    }
+  },
+  {
+    "id": "bloomhaze-21",
+    "name": "Metallic Toad",
+    "style": "bloomhaze",
+    "colors": [
+      "#abbaab",
+      "#d1d9d1",
+      "#ffffff",
+      "#ffffff"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 892,
+      "speed": 0.81,
+      "scale": 0.97,
+      "intensity": 1.37,
+      "warp": 0.97,
+      "grain": 0.22,
+      "angle": 18,
+      "density": 1.06
+    }
+  },
+  {
+    "id": "bloomhaze-22",
+    "name": "Tundra 2",
+    "style": "bloomhaze",
+    "colors": [
+      "#3d3638",
+      "#b66239",
+      "#cababd",
+      "#eae5e1"
+    ],
+    "source": "Chromotome · tundra (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 734,
+      "speed": 0.71,
+      "scale": 1.12,
+      "intensity": 1.17,
+      "warp": 0.73,
+      "grain": 0.2,
+      "angle": 69,
+      "density": 0.94
+    }
+  },
+  {
+    "id": "bloomhaze-23",
+    "name": "Ducci B",
+    "style": "bloomhaze",
+    "colors": [
+      "#000000",
+      "#ac6548",
+      "#e5d6b1",
+      "#f1e8da"
+    ],
+    "source": "Chromotome · ducci (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 701,
+      "speed": 0.63,
+      "scale": 1.15,
+      "intensity": 1.43,
+      "warp": 0.65,
+      "grain": 0.2,
+      "angle": 51,
+      "density": 1.16
+    }
+  },
+  {
+    "id": "bloomhaze-24",
+    "name": "Animo",
+    "style": "bloomhaze",
+    "colors": [
+      "#f6c103",
+      "#d1cdc7",
+      "#ffffff",
+      "#f6f6f6"
+    ],
+    "source": "Chromotome · misc (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 708,
+      "speed": 0.75,
+      "scale": 0.77,
+      "intensity": 1.43,
+      "warp": 0.82,
+      "grain": 0.15,
+      "angle": 17,
+      "density": 0.92
+    }
+  },
+  {
+    "id": "bloomhaze-25",
+    "name": "Star Wine",
+    "style": "bloomhaze",
+    "colors": [
+      "#b465da",
+      "#ee609c",
+      "#df8fda",
+      "#e3e8e3"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 225,
+      "speed": 0.63,
+      "scale": 1.03,
+      "intensity": 1.42,
+      "warp": 1,
+      "grain": 0.16,
+      "angle": 135,
+      "density": 1.18
+    }
+  },
+  {
+    "id": "bloomhaze-26",
+    "name": "Relay",
+    "style": "bloomhaze",
+    "colors": [
+      "#3a1c71",
+      "#d76d77",
+      "#f4b2a3",
+      "#fee0cd"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 763,
+      "speed": 0.62,
+      "scale": 0.87,
+      "intensity": 1.16,
+      "warp": 0.8,
+      "grain": 0.18,
+      "angle": 73,
+      "density": 1.03
+    }
+  },
+  {
+    "id": "bloomhaze-27",
+    "name": "Exposito Sub 2",
+    "style": "bloomhaze",
+    "colors": [
+      "#000000",
+      "#ea432c",
+      "#f8cccc",
+      "#ddeeec"
+    ],
+    "source": "Chromotome · exposito (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 628,
+      "speed": 0.62,
+      "scale": 1.04,
+      "intensity": 1.29,
+      "warp": 0.69,
+      "grain": 0.18,
+      "angle": 50,
+      "density": 1.09
+    }
+  },
+  {
+    "id": "bloomhaze-28",
+    "name": "Kov  06b",
+    "style": "bloomhaze",
+    "colors": [
+      "#302f35",
+      "#d57846",
+      "#f1ece2",
+      "#eaeae1"
+    ],
+    "source": "Chromotome · kovecses (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 464,
+      "speed": 0.78,
+      "scale": 0.79,
+      "intensity": 1.56,
+      "warp": 0.78,
+      "grain": 0.22,
+      "angle": 21,
+      "density": 0.9
+    }
+  },
+  {
+    "id": "bloomhaze-29",
+    "name": "Relaxing red",
+    "style": "bloomhaze",
+    "colors": [
+      "#b20a2c",
+      "#ed3e2b",
+      "#eab2ae",
+      "#fefad6"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 554,
+      "speed": 0.56,
+      "scale": 1.01,
+      "intensity": 1.23,
+      "warp": 0.62,
+      "grain": 0.19,
+      "angle": 337,
+      "density": 0.93
+    }
+  },
+  {
+    "id": "bloomhaze-30",
+    "name": "New Retrowave",
+    "style": "bloomhaze",
+    "colors": [
+      "#3b41c5",
+      "#a981bb",
+      "#e7c5cf",
+      "#fedfcd"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 544,
+      "speed": 0.71,
+      "scale": 0.89,
+      "intensity": 1.5,
+      "warp": 0.69,
+      "grain": 0.23,
+      "angle": 135,
+      "density": 1.1
+    }
+  },
+  {
+    "id": "bloomhaze-31",
+    "name": "Jud Cabinet",
+    "style": "bloomhaze",
+    "colors": [
+      "#1477bb",
+      "#41bb9b",
+      "#f9d9dd",
+      "#e8e6e3"
+    ],
+    "source": "Chromotome · judson (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 351,
+      "speed": 0.64,
+      "scale": 0.88,
+      "intensity": 1.4,
+      "warp": 0.85,
+      "grain": 0.19,
+      "angle": 82,
+      "density": 0.93
+    }
+  },
+  {
+    "id": "bloomhaze-32",
+    "name": "Riff",
+    "style": "bloomhaze",
+    "colors": [
+      "#010203",
+      "#e24724",
+      "#e2dfdf",
+      "#f2f2f2"
+    ],
+    "source": "Chromotome · misc (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 379,
+      "speed": 0.79,
+      "scale": 0.81,
+      "intensity": 1.35,
+      "warp": 1.04,
+      "grain": 0.23,
+      "angle": 43,
+      "density": 0.98
+    }
+  },
+  {
+    "id": "bloomhaze-33",
+    "name": "Fresh Milk",
+    "style": "bloomhaze",
+    "colors": [
+      "#feada6",
+      "#facbc7",
+      "#ffffff",
+      "#ffffff"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 38,
+      "speed": 0.79,
+      "scale": 1.06,
+      "intensity": 1.39,
+      "warp": 0.8,
+      "grain": 0.21,
+      "angle": 135,
+      "density": 1.15
+    }
+  },
+  {
+    "id": "bloomhaze-34",
+    "name": "Copper",
+    "style": "bloomhaze",
+    "colors": [
+      "#94716b",
+      "#a78680",
+      "#ceb3ad",
+      "#e7e5e4"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 84,
+      "speed": 0.63,
+      "scale": 0.77,
+      "intensity": 1.16,
+      "warp": 1,
+      "grain": 0.15,
+      "angle": 356,
+      "density": 1.01
+    }
+  },
+  {
+    "id": "bloomhaze-35",
+    "name": "Cc 245",
+    "style": "bloomhaze",
+    "colors": [
+      "#0d4a4e",
+      "#5284ab",
+      "#f5e7ca",
+      "#f5f4ee"
+    ],
+    "source": "Chromotome · colourscafe (GitHub)",
+    "tags": [
+      "bright",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 188,
+      "speed": 0.61,
+      "scale": 0.83,
+      "intensity": 1.39,
+      "warp": 0.73,
+      "grain": 0.15,
+      "angle": 4,
+      "density": 0.98
+    }
+  },
+  {
+    "id": "bloomhaze-36",
+    "name": "Jungle",
+    "style": "bloomhaze",
+    "colors": [
+      "#151c2e",
+      "#689c7d",
+      "#f0c6cb",
+      "#e6f3e9"
+    ],
+    "source": "Chromotome · flourish (GitHub)",
+    "tags": [
+      "bright",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 158,
+      "speed": 0.7,
+      "scale": 1.05,
+      "intensity": 1.34,
+      "warp": 1.01,
+      "grain": 0.24,
+      "angle": 112,
+      "density": 0.86
+    }
+  },
+  {
+    "id": "bloomhaze-37",
+    "name": "Nowak",
+    "style": "bloomhaze",
+    "colors": [
+      "#180305",
+      "#e85b30",
+      "#d8c392",
+      "#f1ebda"
+    ],
+    "source": "Chromotome · flourish (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 819,
+      "speed": 0.76,
+      "scale": 0.83,
+      "intensity": 1.51,
+      "warp": 0.72,
+      "grain": 0.22,
+      "angle": 10,
+      "density": 1.06
+    }
+  },
+  {
+    "id": "bloomhaze-38",
+    "name": "Passion",
+    "style": "bloomhaze",
+    "colors": [
+      "#e53935",
+      "#e44946",
+      "#ee8583",
+      "#f5e0d6"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 445,
+      "speed": 0.73,
+      "scale": 1.11,
+      "intensity": 1.55,
+      "warp": 0.95,
+      "grain": 0.23,
+      "angle": 349,
+      "density": 0.87
+    }
+  },
+  {
+    "id": "bloomhaze-39",
+    "name": "Chemic Aqua",
+    "style": "bloomhaze",
+    "colors": [
+      "#cddcdc",
+      "#e4ecec",
+      "#ffffff",
+      "#ffffff"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 157,
+      "speed": 0.81,
+      "scale": 0.82,
+      "intensity": 1.34,
+      "warp": 0.92,
+      "grain": 0.13,
+      "angle": 135,
+      "density": 0.91
+    }
+  },
+  {
+    "id": "bloomhaze-40",
+    "name": "Dt 09",
+    "style": "bloomhaze",
+    "colors": [
+      "#052e57",
+      "#725e6c",
+      "#ebafa6",
+      "#eeebdd"
+    ],
+    "source": "Chromotome · duotone (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 21,
+      "speed": 0.64,
+      "scale": 0.98,
+      "intensity": 1.39,
+      "warp": 0.65,
+      "grain": 0.2,
+      "angle": 35,
+      "density": 0.95
+    }
+  },
+  {
+    "id": "bloomhaze-41",
+    "name": "Transfile",
+    "style": "bloomhaze",
+    "colors": [
+      "#cb3066",
+      "#677fb9",
+      "#e9a1a5",
+      "#cef1fd"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 41,
+      "speed": 0.72,
+      "scale": 0.96,
+      "intensity": 1.52,
+      "warp": 0.65,
+      "grain": 0.22,
+      "angle": 15,
+      "density": 1.19
+    }
+  },
+  {
+    "id": "bloomhaze-42",
+    "name": "Purple White",
+    "style": "bloomhaze",
+    "colors": [
+      "#ba5370",
+      "#d4939f",
+      "#ffffff",
+      "#ffffff"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 759,
+      "speed": 0.79,
+      "scale": 1,
+      "intensity": 1.12,
+      "warp": 0.99,
+      "grain": 0.25,
+      "angle": 31,
+      "density": 0.9
+    }
+  },
+  {
+    "id": "bloomhaze-43",
+    "name": "Confident Cloud",
+    "style": "bloomhaze",
+    "colors": [
+      "#dad4ec",
+      "#e5ddeb",
+      "#ffffff",
+      "#ffffff"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 94,
+      "speed": 0.65,
+      "scale": 1.13,
+      "intensity": 1.29,
+      "warp": 0.9,
+      "grain": 0.25,
+      "angle": 135,
+      "density": 1.16
+    }
+  },
+  {
+    "id": "bloomhaze-44",
+    "name": "Jud Mural",
+    "style": "bloomhaze",
+    "colors": [
+      "#ca3122",
+      "#4a93a2",
+      "#f2dcde",
+      "#e8e6e3"
+    ],
+    "source": "Chromotome · judson (GitHub)",
+    "tags": [
+      "bright",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 235,
+      "speed": 0.81,
+      "scale": 1.09,
+      "intensity": 1.22,
+      "warp": 0.93,
+      "grain": 0.2,
+      "angle": 359,
+      "density": 1.12
+    }
+  },
+  {
+    "id": "bloomhaze-45",
+    "name": "Zinc",
+    "style": "bloomhaze",
+    "colors": [
+      "#ada996",
+      "#dbdbdb",
+      "#ffffff",
+      "#f2f2f2"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 29,
+      "speed": 0.53,
+      "scale": 0.99,
+      "intensity": 1.41,
+      "warp": 0.99,
+      "grain": 0.18,
+      "angle": 59,
+      "density": 1.09
+    }
+  },
+  {
+    "id": "bloomhaze-46",
+    "name": "Tsu Akasaka",
+    "style": "bloomhaze",
+    "colors": [
+      "#424637",
+      "#ad8470",
+      "#ebd695",
+      "#efe6dc"
+    ],
+    "source": "Chromotome · tsuchimochi (GitHub)",
+    "tags": [
+      "bright",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 741,
+      "speed": 0.59,
+      "scale": 0.9,
+      "intensity": 1.39,
+      "warp": 0.99,
+      "grain": 0.25,
+      "angle": 25,
+      "density": 0.92
+    }
+  },
+  {
+    "id": "bloomhaze-47",
+    "name": "Dull",
+    "style": "bloomhaze",
+    "colors": [
+      "#c9d6ff",
+      "#d4dbf2",
+      "#fcfbfb",
+      "#ffffff"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 160,
+      "speed": 0.56,
+      "scale": 0.94,
+      "intensity": 1.13,
+      "warp": 1.02,
+      "grain": 0.16,
+      "angle": 102,
+      "density": 1.2
+    }
+  },
+  {
+    "id": "bloomhaze-48",
+    "name": "Big Mango",
+    "style": "bloomhaze",
+    "colors": [
+      "#c71d6f",
+      "#cb537f",
+      "#e2b6b4",
+      "#ede3de"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 897,
+      "speed": 0.66,
+      "scale": 0.82,
+      "intensity": 1.39,
+      "warp": 0.88,
+      "grain": 0.16,
+      "angle": 135,
+      "density": 1.09
+    }
+  },
+  {
+    "id": "bloomhaze-49",
+    "name": "Kaffeprat",
+    "style": "bloomhaze",
+    "colors": [
+      "#484a42",
+      "#9a8c73",
+      "#ece6dd",
+      "#ffffff"
+    ],
+    "source": "Chromotome · misc (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 896,
+      "speed": 0.62,
+      "scale": 1.07,
+      "intensity": 1.25,
+      "warp": 0.93,
+      "grain": 0.19,
+      "angle": 64,
+      "density": 1.01
+    }
+  },
+  {
+    "id": "bloomhaze-50",
+    "name": "Snapchat",
+    "style": "bloomhaze",
+    "colors": [
+      "#fffc00",
+      "#fffd73",
+      "#ffffec",
+      "#ffffff"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 513,
+      "speed": 0.71,
+      "scale": 0.79,
+      "intensity": 1.49,
+      "warp": 0.9,
+      "grain": 0.22,
+      "angle": 26,
+      "density": 1.07
+    }
+  },
+  {
+    "id": "bloomhaze-51",
+    "name": "Compare Now",
+    "style": "bloomhaze",
+    "colors": [
+      "#ef3b36",
+      "#f69390",
+      "#fff7f7",
+      "#ffffff"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 681,
+      "speed": 0.78,
+      "scale": 1.18,
+      "intensity": 1.13,
+      "warp": 0.83,
+      "grain": 0.24,
+      "angle": 70,
+      "density": 1.05
+    }
+  },
+  {
+    "id": "bloomhaze-52",
+    "name": "Elate The Euge",
+    "style": "bloomhaze",
+    "colors": [
+      "#998ee0",
+      "#e17dc2",
+      "#f7bebe",
+      "#d9f2f1"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 662,
+      "speed": 0.78,
+      "scale": 0.9,
+      "intensity": 1.53,
+      "warp": 0.93,
+      "grain": 0.23,
+      "angle": 39,
+      "density": 0.99
+    }
+  },
+  {
+    "id": "bloomhaze-53",
+    "name": "Sha la la",
+    "style": "bloomhaze",
+    "colors": [
+      "#d66d75",
+      "#db7f7d",
+      "#eeb8ae",
+      "#f2e5d9"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "bright",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 418,
+      "speed": 0.56,
+      "scale": 0.94,
+      "intensity": 1.29,
+      "warp": 0.63,
+      "grain": 0.2,
+      "angle": 79,
+      "density": 0.89
+    }
+  },
+  {
+    "id": "bloomhaze-54",
+    "name": "Cloudy Knoxville",
+    "style": "bloomhaze",
+    "colors": [
+      "#ebedee",
+      "#f5f5f5",
+      "#ffffff",
+      "#ffffff"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 476,
+      "speed": 0.72,
+      "scale": 0.95,
+      "intensity": 1.39,
+      "warp": 0.64,
+      "grain": 0.2,
+      "angle": 120,
+      "density": 1.06
+    }
+  },
+  {
+    "id": "bloomhaze-55",
+    "name": "Dt 02b",
+    "style": "bloomhaze",
+    "colors": [
+      "#f3c507",
+      "#f1d363",
+      "#fcfaf8",
+      "#ffffff"
+    ],
+    "source": "Chromotome · duotone (GitHub)",
+    "tags": [
+      "bright",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 20,
+      "speed": 0.78,
+      "scale": 0.77,
+      "intensity": 1.54,
+      "warp": 0.77,
+      "grain": 0.21,
+      "angle": 356,
+      "density": 0.87
+    }
+  }
+]

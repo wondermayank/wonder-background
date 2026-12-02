@@ -1,0 +1,1484 @@
+[
+  {
+    "id": "smoke-01",
+    "name": "Incense Plume",
+    "style": "smoke",
+    "colors": [
+      "#07080f",
+      "#272a45",
+      "#6366f1",
+      "#e0e7ff"
+    ],
+    "source": "Wonder Curated",
+    "tags": [
+      "dark",
+      "signature"
+    ],
+    "params": {
+      "seed": 12,
+      "speed": 0.75,
+      "scale": 1.2,
+      "intensity": 1.15,
+      "warp": 1.25,
+      "grain": 0.16,
+      "angle": 90,
+      "density": 1
+    }
+  },
+  {
+    "id": "smoke-02",
+    "name": "Crimson Fog",
+    "style": "smoke",
+    "colors": [
+      "#140307",
+      "#6b0f26",
+      "#e11d48",
+      "#ffe4e6"
+    ],
+    "source": "Wonder Curated",
+    "tags": [
+      "dark",
+      "signature"
+    ],
+    "params": {
+      "seed": 49,
+      "speed": 0.75,
+      "scale": 1.2,
+      "intensity": 1.15,
+      "warp": 1.25,
+      "grain": 0.16,
+      "angle": 90,
+      "density": 1
+    }
+  },
+  {
+    "id": "smoke-03",
+    "name": "Jade Mist",
+    "style": "smoke",
+    "colors": [
+      "#031410",
+      "#0f5242",
+      "#34d399",
+      "#ecfdf5"
+    ],
+    "source": "Wonder Curated",
+    "tags": [
+      "dark",
+      "signature"
+    ],
+    "params": {
+      "seed": 86,
+      "speed": 0.75,
+      "scale": 1.2,
+      "intensity": 1.15,
+      "warp": 1.25,
+      "grain": 0.16,
+      "angle": 90,
+      "density": 1
+    }
+  },
+  {
+    "id": "smoke-04",
+    "name": "Virgin America",
+    "style": "smoke",
+    "colors": [
+      "#36070a",
+      "#8f2455",
+      "#7b4397",
+      "#e59177"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 589,
+      "speed": 0.79,
+      "scale": 1.1,
+      "intensity": 1.35,
+      "warp": 1.25,
+      "grain": 0.18,
+      "angle": 104,
+      "density": 1.04
+    }
+  },
+  {
+    "id": "smoke-05",
+    "name": "Lawrencium",
+    "style": "smoke",
+    "colors": [
+      "#0e0b2a",
+      "#131326",
+      "#2a2851",
+      "#302b63"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "dark",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 479,
+      "speed": 0.62,
+      "scale": 1.15,
+      "intensity": 1,
+      "warp": 1.23,
+      "grain": 0.13,
+      "angle": 71,
+      "density": 1.19
+    }
+  },
+  {
+    "id": "smoke-06",
+    "name": "Sea Blue",
+    "style": "smoke",
+    "colors": [
+      "#191529",
+      "#283b60",
+      "#2b5876",
+      "#8b70a5"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 894,
+      "speed": 0.62,
+      "scale": 1.26,
+      "intensity": 1.03,
+      "warp": 1.21,
+      "grain": 0.2,
+      "angle": 139,
+      "density": 1
+    }
+  },
+  {
+    "id": "smoke-07",
+    "name": "Talking To Mice Elf",
+    "style": "smoke",
+    "colors": [
+      "#260f2e",
+      "#5e205c",
+      "#66576d",
+      "#948e99"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 860,
+      "speed": 0.9,
+      "scale": 1.49,
+      "intensity": 1,
+      "warp": 1.14,
+      "grain": 0.17,
+      "angle": 26,
+      "density": 0.95
+    }
+  },
+  {
+    "id": "smoke-08",
+    "name": "Joomla",
+    "style": "smoke",
+    "colors": [
+      "#0b1932",
+      "#153368",
+      "#2a5298",
+      "#555cc9"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "dark",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 294,
+      "speed": 0.89,
+      "scale": 1.47,
+      "intensity": 1.1,
+      "warp": 1.53,
+      "grain": 0.18,
+      "angle": 140,
+      "density": 1.18
+    }
+  },
+  {
+    "id": "smoke-09",
+    "name": "Royal Blue + Petrol",
+    "style": "smoke",
+    "colors": [
+      "#141829",
+      "#29384c",
+      "#536976",
+      "#bbd2c5"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 753,
+      "speed": 0.72,
+      "scale": 1.38,
+      "intensity": 1.25,
+      "warp": 1.27,
+      "grain": 0.18,
+      "angle": 120,
+      "density": 0.88
+    }
+  },
+  {
+    "id": "smoke-10",
+    "name": "Mirage",
+    "style": "smoke",
+    "colors": [
+      "#14212a",
+      "#152833",
+      "#3a6073",
+      "#627ba7"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 729,
+      "speed": 0.66,
+      "scale": 1.4,
+      "intensity": 1.35,
+      "warp": 1.03,
+      "grain": 0.21,
+      "angle": 143,
+      "density": 1.18
+    }
+  },
+  {
+    "id": "smoke-11",
+    "name": "Blue Red",
+    "style": "smoke",
+    "colors": [
+      "#3b0313",
+      "#c90d0c",
+      "#616684",
+      "#36b1c7"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 744,
+      "speed": 0.68,
+      "scale": 1.31,
+      "intensity": 1.12,
+      "warp": 1.58,
+      "grain": 0.11,
+      "angle": 114,
+      "density": 0.93
+    }
+  },
+  {
+    "id": "smoke-12",
+    "name": "Royal",
+    "style": "smoke",
+    "colors": [
+      "#101b2d",
+      "#0d1826",
+      "#243b55",
+      "#455190"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "dark",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 549,
+      "speed": 0.76,
+      "scale": 1.04,
+      "intensity": 1.09,
+      "warp": 1.12,
+      "grain": 0.22,
+      "angle": 143,
+      "density": 1.18
+    }
+  },
+  {
+    "id": "smoke-13",
+    "name": "Nighthawk",
+    "style": "smoke",
+    "colors": [
+      "#141f29",
+      "#1b4d70",
+      "#525c86",
+      "#2980b9"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 143,
+      "speed": 0.65,
+      "scale": 1.24,
+      "intensity": 1.36,
+      "warp": 1.06,
+      "grain": 0.18,
+      "angle": 112,
+      "density": 0.91
+    }
+  },
+  {
+    "id": "smoke-14",
+    "name": "Vicious Stance",
+    "style": "smoke",
+    "colors": [
+      "#171e26",
+      "#222e3a",
+      "#485563",
+      "#767b91"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 498,
+      "speed": 0.76,
+      "scale": 0.98,
+      "intensity": 1.31,
+      "warp": 1.14,
+      "grain": 0.18,
+      "angle": 60,
+      "density": 0.97
+    }
+  },
+  {
+    "id": "smoke-15",
+    "name": "ServQuick",
+    "style": "smoke",
+    "colors": [
+      "#171e26",
+      "#25313d",
+      "#485563",
+      "#53586e"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "dark",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 443,
+      "speed": 0.78,
+      "scale": 1.02,
+      "intensity": 1.28,
+      "warp": 1.45,
+      "grain": 0.14,
+      "angle": 129,
+      "density": 1.16
+    }
+  },
+  {
+    "id": "smoke-16",
+    "name": "Royal Blue",
+    "style": "smoke",
+    "colors": [
+      "#141829",
+      "#2b3a4e",
+      "#564f7f",
+      "#536976"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 493,
+      "speed": 0.6,
+      "scale": 1.25,
+      "intensity": 1.36,
+      "warp": 1.21,
+      "grain": 0.22,
+      "angle": 105,
+      "density": 1.1
+    }
+  },
+  {
+    "id": "smoke-17",
+    "name": "Night Sky",
+    "style": "smoke",
+    "colors": [
+      "#0b1932",
+      "#153368",
+      "#2a5298",
+      "#555cc9"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "dark",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 233,
+      "speed": 0.83,
+      "scale": 1.32,
+      "intensity": 1.25,
+      "warp": 1.18,
+      "grain": 0.16,
+      "angle": 135,
+      "density": 1.12
+    }
+  },
+  {
+    "id": "smoke-18",
+    "name": "Dark Blue Gradient",
+    "style": "smoke",
+    "colors": [
+      "#001e3d",
+      "#001c90",
+      "#15558a",
+      "#2774ae"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "dark",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 203,
+      "speed": 0.64,
+      "scale": 1.23,
+      "intensity": 1.3,
+      "warp": 1.62,
+      "grain": 0.18,
+      "angle": 155,
+      "density": 0.89
+    }
+  },
+  {
+    "id": "smoke-19",
+    "name": "80's Purple",
+    "style": "smoke",
+    "colors": [
+      "#270439",
+      "#230d34",
+      "#41295a",
+      "#8e1492"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "dark",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 40,
+      "speed": 0.63,
+      "scale": 1.11,
+      "intensity": 1.23,
+      "warp": 1.48,
+      "grain": 0.12,
+      "angle": 92,
+      "density": 1.08
+    }
+  },
+  {
+    "id": "smoke-20",
+    "name": "Moonwalker",
+    "style": "smoke",
+    "colors": [
+      "#000000",
+      "#000000",
+      "#152331",
+      "#2e2e2e"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "dark",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 479,
+      "speed": 0.63,
+      "scale": 1.32,
+      "intensity": 1.01,
+      "warp": 1.57,
+      "grain": 0.21,
+      "angle": 32,
+      "density": 0.88
+    }
+  },
+  {
+    "id": "smoke-21",
+    "name": "Morpheus Den",
+    "style": "smoke",
+    "colors": [
+      "#1c033a",
+      "#760999",
+      "#3175a1",
+      "#30cfd0"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 173,
+      "speed": 0.61,
+      "scale": 1.29,
+      "intensity": 1.21,
+      "warp": 1.51,
+      "grain": 0.14,
+      "angle": 135,
+      "density": 1.02
+    }
+  },
+  {
+    "id": "smoke-22",
+    "name": "Very Blue",
+    "style": "smoke",
+    "colors": [
+      "#06013c",
+      "#001152",
+      "#044db5",
+      "#0575e6"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "dark",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 646,
+      "speed": 0.71,
+      "scale": 1.07,
+      "intensity": 1.15,
+      "warp": 1.16,
+      "grain": 0.16,
+      "angle": 76,
+      "density": 1.09
+    }
+  },
+  {
+    "id": "smoke-23",
+    "name": "Evening Sunshine",
+    "style": "smoke",
+    "colors": [
+      "#340a09",
+      "#5b3058",
+      "#1565c0",
+      "#4b65e6"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 909,
+      "speed": 0.63,
+      "scale": 1.48,
+      "intensity": 1.29,
+      "warp": 1.33,
+      "grain": 0.19,
+      "angle": 140,
+      "density": 0.89
+    }
+  },
+  {
+    "id": "smoke-24",
+    "name": "Midnight City",
+    "style": "smoke",
+    "colors": [
+      "#1c2021",
+      "#1b1f21",
+      "#414345",
+      "#717171"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "dark",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 517,
+      "speed": 0.83,
+      "scale": 1.12,
+      "intensity": 1.24,
+      "warp": 1.16,
+      "grain": 0.23,
+      "angle": 111,
+      "density": 1.03
+    }
+  },
+  {
+    "id": "smoke-25",
+    "name": "Dark Skies",
+    "style": "smoke",
+    "colors": [
+      "#131f2a",
+      "#284a67",
+      "#4c5a89",
+      "#4b79a1"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 526,
+      "speed": 0.76,
+      "scale": 1.05,
+      "intensity": 1.24,
+      "warp": 0.97,
+      "grain": 0.15,
+      "angle": 79,
+      "density": 0.93
+    }
+  },
+  {
+    "id": "smoke-26",
+    "name": "Midnight Bloom",
+    "style": "smoke",
+    "colors": [
+      "#191529",
+      "#283b60",
+      "#2b5876",
+      "#8b70a5"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 418,
+      "speed": 0.67,
+      "scale": 1.11,
+      "intensity": 1.29,
+      "warp": 1.4,
+      "grain": 0.14,
+      "angle": -20,
+      "density": 0.94
+    }
+  },
+  {
+    "id": "smoke-27",
+    "name": "Compass",
+    "style": "smoke",
+    "colors": [
+      "#013c20",
+      "#1e5350",
+      "#516b8b",
+      "#0ebea0"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 358,
+      "speed": 0.6,
+      "scale": 1.04,
+      "intensity": 1.29,
+      "warp": 1.38,
+      "grain": 0.2,
+      "angle": 64,
+      "density": 0.98
+    }
+  },
+  {
+    "id": "smoke-28",
+    "name": "Love Couple",
+    "style": "smoke",
+    "colors": [
+      "#320b15",
+      "#4a3053",
+      "#3a6186",
+      "#c54b45"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 617,
+      "speed": 0.85,
+      "scale": 1.04,
+      "intensity": 1.18,
+      "warp": 1.29,
+      "grain": 0.18,
+      "angle": 36,
+      "density": 0.86
+    }
+  },
+  {
+    "id": "smoke-29",
+    "name": "Clear Sky",
+    "style": "smoke",
+    "colors": [
+      "#0f0f2e",
+      "#0d3878",
+      "#005c97",
+      "#8066c0"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 264,
+      "speed": 0.79,
+      "scale": 1.3,
+      "intensity": 1.36,
+      "warp": 1.25,
+      "grain": 0.22,
+      "angle": 121,
+      "density": 0.88
+    }
+  },
+  {
+    "id": "smoke-30",
+    "name": "Farhan",
+    "style": "smoke",
+    "colors": [
+      "#23003d",
+      "#580086",
+      "#9400d3",
+      "#be06d8"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "dark",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 51,
+      "speed": 0.88,
+      "scale": 1.35,
+      "intensity": 1.36,
+      "warp": 1.41,
+      "grain": 0.15,
+      "angle": 104,
+      "density": 1.07
+    }
+  },
+  {
+    "id": "smoke-31",
+    "name": "Pinot Noir",
+    "style": "smoke",
+    "colors": [
+      "#0e192f",
+      "#232570",
+      "#344d85",
+      "#4b6cb7"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "dark",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 727,
+      "speed": 0.86,
+      "scale": 1.25,
+      "intensity": 1.26,
+      "warp": 1.15,
+      "grain": 0.14,
+      "angle": 128,
+      "density": 1.15
+    }
+  },
+  {
+    "id": "smoke-32",
+    "name": "Breeze 13",
+    "style": "smoke",
+    "colors": [
+      "#000524",
+      "#00020f",
+      "#101f78",
+      "#1c31a5"
+    ],
+    "source": "Nice Color Palettes (GitHub)",
+    "tags": [
+      "dark",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 217,
+      "speed": 0.91,
+      "scale": 1.05,
+      "intensity": 1.31,
+      "warp": 1.55,
+      "grain": 0.17,
+      "angle": 156,
+      "density": 1.18
+    }
+  },
+  {
+    "id": "smoke-33",
+    "name": "Tone 6",
+    "style": "smoke",
+    "colors": [
+      "#00143d",
+      "#1f0d43",
+      "#604878",
+      "#906090"
+    ],
+    "source": "Nice Color Palettes (GitHub)",
+    "tags": [
+      "dark",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 413,
+      "speed": 0.87,
+      "scale": 1.03,
+      "intensity": 1.06,
+      "warp": 1.2,
+      "grain": 0.16,
+      "angle": 132,
+      "density": 0.86
+    }
+  },
+  {
+    "id": "smoke-34",
+    "name": "Tint 12",
+    "style": "smoke",
+    "colors": [
+      "#240e2f",
+      "#cb0b52",
+      "#773d94",
+      "#943d8a"
+    ],
+    "source": "Nice Color Palettes (GitHub)",
+    "tags": [
+      "dark",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 835,
+      "speed": 0.65,
+      "scale": 1.22,
+      "intensity": 1.04,
+      "warp": 1.18,
+      "grain": 0.19,
+      "angle": 27,
+      "density": 0.85
+    }
+  },
+  {
+    "id": "smoke-35",
+    "name": "Tide 16",
+    "style": "smoke",
+    "colors": [
+      "#3c0116",
+      "#451c38",
+      "#447390",
+      "#05a1ad"
+    ],
+    "source": "Nice Color Palettes (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 724,
+      "speed": 0.69,
+      "scale": 1.5,
+      "intensity": 1.35,
+      "warp": 1.57,
+      "grain": 0.23,
+      "angle": 34,
+      "density": 1.14
+    }
+  },
+  {
+    "id": "smoke-36",
+    "name": "Haze 9",
+    "style": "smoke",
+    "colors": [
+      "#211309",
+      "#050a0c",
+      "#3b657a",
+      "#e9f0c9"
+    ],
+    "source": "Nice Color Palettes (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 809,
+      "speed": 0.72,
+      "scale": 1.19,
+      "intensity": 0.98,
+      "warp": 1.54,
+      "grain": 0.16,
+      "angle": 91,
+      "density": 0.87
+    }
+  },
+  {
+    "id": "smoke-37",
+    "name": "Mantle",
+    "style": "smoke",
+    "colors": [
+      "#14122b",
+      "#2679a9",
+      "#9b84be",
+      "#24c6dc"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 143,
+      "speed": 0.82,
+      "scale": 1.05,
+      "intensity": 1.31,
+      "warp": 1.02,
+      "grain": 0.2,
+      "angle": 160,
+      "density": 0.88
+    }
+  },
+  {
+    "id": "smoke-38",
+    "name": "Forest Inei",
+    "style": "smoke",
+    "colors": [
+      "#320c1f",
+      "#c78bcf",
+      "#bfd9fe",
+      "#ffffff"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 550,
+      "speed": 0.77,
+      "scale": 1.04,
+      "intensity": 1.29,
+      "warp": 1.37,
+      "grain": 0.14,
+      "angle": 135,
+      "density": 1.15
+    }
+  },
+  {
+    "id": "smoke-39",
+    "name": "Inbox",
+    "style": "smoke",
+    "colors": [
+      "#0c1c31",
+      "#2e72bf",
+      "#5691c8",
+      "#9facdb"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 206,
+      "speed": 0.81,
+      "scale": 1.07,
+      "intensity": 1.15,
+      "warp": 1.3,
+      "grain": 0.18,
+      "angle": 125,
+      "density": 1.14
+    }
+  },
+  {
+    "id": "smoke-40",
+    "name": "Mars Party",
+    "style": "smoke",
+    "colors": [
+      "#240439",
+      "#6029cd",
+      "#5f72bd",
+      "#e37bee"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 662,
+      "speed": 0.74,
+      "scale": 1.45,
+      "intensity": 1.3,
+      "warp": 1.09,
+      "grain": 0.16,
+      "angle": 135,
+      "density": 1.16
+    }
+  },
+  {
+    "id": "smoke-41",
+    "name": "Steel Gray",
+    "style": "smoke",
+    "colors": [
+      "#191627",
+      "#3d3854",
+      "#928dab",
+      "#cac5cf"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 798,
+      "speed": 0.68,
+      "scale": 1.33,
+      "intensity": 1.09,
+      "warp": 1.23,
+      "grain": 0.13,
+      "angle": 71,
+      "density": 1.07
+    }
+  },
+  {
+    "id": "smoke-42",
+    "name": "Blue Skies",
+    "style": "smoke",
+    "colors": [
+      "#031b3a",
+      "#5b6ef4",
+      "#44aaf0",
+      "#56ccf2"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 55,
+      "speed": 0.91,
+      "scale": 1.26,
+      "intensity": 1.09,
+      "warp": 1.38,
+      "grain": 0.17,
+      "angle": 84,
+      "density": 1.09
+    }
+  },
+  {
+    "id": "smoke-43",
+    "name": "Twitter",
+    "style": "smoke",
+    "colors": [
+      "#00273d",
+      "#008bde",
+      "#1da1f2",
+      "#5d91fb"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 66,
+      "speed": 0.67,
+      "scale": 1.22,
+      "intensity": 1.33,
+      "warp": 1.2,
+      "grain": 0.2,
+      "angle": 144,
+      "density": 1.15
+    }
+  },
+  {
+    "id": "smoke-44",
+    "name": "From Ice To Fire",
+    "style": "smoke",
+    "colors": [
+      "#000f3d",
+      "#003866",
+      "#3f90c4",
+      "#72c6ef"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 424,
+      "speed": 0.85,
+      "scale": 1.16,
+      "intensity": 1.16,
+      "warp": 1.62,
+      "grain": 0.23,
+      "angle": 70,
+      "density": 1.07
+    }
+  },
+  {
+    "id": "smoke-45",
+    "name": "Moon Purple",
+    "style": "smoke",
+    "colors": [
+      "#0d0f30",
+      "#4149e1",
+      "#8f94fb",
+      "#eee8fe"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 206,
+      "speed": 0.92,
+      "scale": 1.39,
+      "intensity": 1.21,
+      "warp": 1.05,
+      "grain": 0.19,
+      "angle": 123,
+      "density": 0.99
+    }
+  },
+  {
+    "id": "smoke-46",
+    "name": "Spiky Naga",
+    "style": "smoke",
+    "colors": [
+      "#151628",
+      "#414780",
+      "#5f6399",
+      "#65689f"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 561,
+      "speed": 0.75,
+      "scale": 1.39,
+      "intensity": 1.3,
+      "warp": 1.46,
+      "grain": 0.17,
+      "angle": 135,
+      "density": 1.15
+    }
+  },
+  {
+    "id": "smoke-47",
+    "name": "Lily Meadow",
+    "style": "smoke",
+    "colors": [
+      "#1d0e2f",
+      "#4434c0",
+      "#7661d8",
+      "#886aea"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 879,
+      "speed": 0.73,
+      "scale": 1.43,
+      "intensity": 1.37,
+      "warp": 1.53,
+      "grain": 0.14,
+      "angle": -225,
+      "density": 1.14
+    }
+  },
+  {
+    "id": "smoke-48",
+    "name": "Omolon",
+    "style": "smoke",
+    "colors": [
+      "#071b37",
+      "#0a69ea",
+      "#2e8fe7",
+      "#2d9ee0"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 34,
+      "speed": 0.76,
+      "scale": 0.97,
+      "intensity": 1.11,
+      "warp": 1.05,
+      "grain": 0.22,
+      "angle": 159,
+      "density": 1.04
+    }
+  },
+  {
+    "id": "smoke-49",
+    "name": "Malibu Beach",
+    "style": "smoke",
+    "colors": [
+      "#00213d",
+      "#01c3ff",
+      "#5fc5fb",
+      "#00f2fe"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "vibrant",
+      "github"
+    ],
+    "params": {
+      "seed": 358,
+      "speed": 0.74,
+      "scale": 1.4,
+      "intensity": 1.1,
+      "warp": 0.97,
+      "grain": 0.16,
+      "angle": 135,
+      "density": 1.14
+    }
+  },
+  {
+    "id": "smoke-50",
+    "name": "Venice",
+    "style": "smoke",
+    "colors": [
+      "#061737",
+      "#578ae9",
+      "#a7bfe8",
+      "#f0f1fb"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 235,
+      "speed": 0.62,
+      "scale": 1.4,
+      "intensity": 1.16,
+      "warp": 1.03,
+      "grain": 0.17,
+      "angle": 152,
+      "density": 1.04
+    }
+  },
+  {
+    "id": "smoke-51",
+    "name": "Deep Relief",
+    "style": "smoke",
+    "colors": [
+      "#131a2a",
+      "#608fd7",
+      "#b3cde9",
+      "#def3f8"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 464,
+      "speed": 0.81,
+      "scale": 1.26,
+      "intensity": 1.06,
+      "warp": 1,
+      "grain": 0.19,
+      "angle": -225,
+      "density": 1.09
+    }
+  },
+  {
+    "id": "smoke-52",
+    "name": "Heavy Rain",
+    "style": "smoke",
+    "colors": [
+      "#172126",
+      "#bbcedc",
+      "#e2ebf0",
+      "#ffffff"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "bright",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 769,
+      "speed": 0.62,
+      "scale": 1.4,
+      "intensity": 1.35,
+      "warp": 1.53,
+      "grain": 0.15,
+      "angle": 135,
+      "density": 0.97
+    }
+  },
+  {
+    "id": "smoke-53",
+    "name": "Polite Rumors",
+    "style": "smoke",
+    "colors": [
+      "#151528",
+      "#7977bc",
+      "#a7a6cb",
+      "#cbc5d9"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "muted",
+      "github"
+    ],
+    "params": {
+      "seed": 734,
+      "speed": 0.74,
+      "scale": 1.44,
+      "intensity": 1.11,
+      "warp": 1.36,
+      "grain": 0.15,
+      "angle": 135,
+      "density": 1.15
+    }
+  },
+  {
+    "id": "smoke-54",
+    "name": "Soft Lipstick",
+    "style": "smoke",
+    "colors": [
+      "#3b032f",
+      "#c582df",
+      "#b6cee8",
+      "#facfe4"
+    ],
+    "source": "WebGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 587,
+      "speed": 0.7,
+      "scale": 1.44,
+      "intensity": 1.02,
+      "warp": 1.3,
+      "grain": 0.12,
+      "angle": -225,
+      "density": 1.08
+    }
+  },
+  {
+    "id": "smoke-55",
+    "name": "Stellar",
+    "style": "smoke",
+    "colors": [
+      "#12122b",
+      "#3666bb",
+      "#348ac7",
+      "#7f98d8"
+    ],
+    "source": "uiGradients (GitHub)",
+    "tags": [
+      "balanced",
+      "rich",
+      "github"
+    ],
+    "params": {
+      "seed": 650,
+      "speed": 0.92,
+      "scale": 1.28,
+      "intensity": 1.2,
+      "warp": 1.44,
+      "grain": 0.22,
+      "angle": 61,
+      "density": 1.05
+    }
+  }
+]
